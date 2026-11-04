@@ -1,6 +1,6 @@
 # Política de privacidade do Flip Atlas
 
-Última atualização: [DATA DA TROCA DE NOME]
+Última atualização: 3 de novembro de 2026
 
 Esta política explica como o jogo **Flip Atlas**, da Single Drop Games, trata informações pessoais. A resposta curta: o jogo não coleta, não guarda fora do aparelho e não compartilha nenhum dado pessoal.
 
