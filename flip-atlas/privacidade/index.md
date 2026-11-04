@@ -1,12 +1,12 @@
-# Política de privacidade do No Way Back
+# Política de privacidade do Flip Atlas
 
-Última atualização: 3 de novembro de 2026
+Última atualização: [DATA DA TROCA DE NOME]
 
-Esta política explica como o jogo **No Way Back**, da Single Drop Games, trata informações pessoais. A resposta curta: o jogo não coleta, não guarda fora do aparelho e não compartilha nenhum dado pessoal.
+Esta política explica como o jogo **Flip Atlas**, da Single Drop Games, trata informações pessoais. A resposta curta: o jogo não coleta, não guarda fora do aparelho e não compartilha nenhum dado pessoal.
 
 ## O que o jogo coleta
 
-Nada. O No Way Back não pede cadastro, não usa conta, não tem anúncios, não tem compras e não se conecta à internet. O aplicativo não pede permissão de acesso à internet, à localização, à câmera, ao microfone, aos contatos nem aos arquivos do aparelho. A única permissão que ele usa é a de vibração, para dar resposta ao toque.
+Nada. O Flip Atlas não pede cadastro, não usa conta, não tem anúncios, não tem compras e não se conecta à internet. O aplicativo não pede permissão de acesso à internet, à localização, à câmera, ao microfone, aos contatos nem aos arquivos do aparelho. A única permissão que ele usa é a de vibração, para dar resposta ao toque.
 
 ## O que fica no seu aparelho
 
@@ -20,7 +20,7 @@ O jogo é distribuído pelo Google Play. O Google pode coletar dados técnicos d
 
 ## Crianças
 
-O No Way Back pode ser jogado por crianças. Como o jogo não coleta nenhum dado pessoal, ele não coleta dados de crianças, em conformidade com a Lei Geral de Proteção de Dados (Lei 13.709/2018, art. 14), a COPPA dos Estados Unidos e as regras do programa Famílias do Google Play.
+O Flip Atlas pode ser jogado por crianças. Como o jogo não coleta nenhum dado pessoal, ele não coleta dados de crianças, em conformidade com a Lei Geral de Proteção de Dados (Lei 13.709/2018, art. 14), a COPPA dos Estados Unidos e as regras do programa Famílias do Google Play.
 
 ## Mudanças nesta política
 

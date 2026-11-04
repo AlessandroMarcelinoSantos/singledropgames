@@ -1,5 +1,5 @@
 # Single Drop Games
 
-- [No Way Back: política de privacidade](no-way-back/privacidade/)
+- [Flip Atlas: política de privacidade](flip-atlas/privacidade/)
 
 Contato: contact@singledropgames.com
