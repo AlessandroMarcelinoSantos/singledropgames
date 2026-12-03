@@ -1,8 +1,8 @@
 # Flip Atlas Online Terms of Use
 
-Last updated: November 29, 2026 · [Versão em português](../termos/)
+Last updated: December 3, 2026 · [Versão em português](../termos/)
 
-These terms apply to **online VERSUS** in **Flip Atlas**, a game by Single Drop Games. Playing solo and against the robot don't depend on them. How we handle data is described in the [privacy policy](../privacy/).
+These terms apply to **online VERSUS** and **online CO-OP** in **Flip Atlas**, a game by Single Drop Games. Playing solo and against the robot don't depend on them. How we handle data is described in the [privacy policy](../privacy/).
 
 By playing online, you agree to these terms. Before you can type a nickname, the game asks you to accept them.
 
@@ -21,9 +21,37 @@ By playing online, you agree to these terms. Before you can type a nickname, the
 - Each season starts at 00:00 UTC on the first Sunday of the month and lasts 28 or 35 days, until the first Sunday of the next month. At the end, the leaderboard restarts. Your best rank is kept in your account.
 - The leaderboard shows the top 1000 to all online players, with rank, nickname, avatar, banner, and points.
 - The point tiers (200, 400, 700, and 1000) show your progress and give no rewards. Your points never drop below the highest tier you reached in the season: at a tier, a loss doesn't take points away. When the season turns over, the tiers restart along with the points.
-- The server checks the moves in every match. A match with impossible or tampered moves is voided, and its points are removed from the leaderboard.
 
-## 3. Typed nicknames
+## 3. Fair play
+
+Online play is for people playing with their own hands. **You may not use:**
+- **bots and automation:** programs, scripts, or devices that play for you, fully or in part;
+- **TAS and pre-recorded input:** solving a slide outside the game and replaying the recorded moves, or using any tool that sends moves faster or more precisely than a person could;
+- **macros:** one key or tap that triggers several moves;
+- **modified apps:** playing with an altered version of Flip Atlas, or with programs that change the game, its connection to the server, or the device clock;
+- **multiple accounts for an advantage:** using more than one account to play against yourself, pass points from one account to another, or repeat rewards that have a limit;
+- **exploiting bugs:** deliberately using a bug or flaw in the game or the server to gain an advantage (points, wins, coins, or rewards), even without an external tool;
+- **any other external tool** that gives you an advantage in the game, even if it isn't on this list.
+
+**What is allowed:** the game's own features, such as hints and undo, and your device's accessibility tools (screen readers, adaptive controllers, switch access), as long as a person is playing.
+
+**How we check:** the server checks every move and may flag matches with impossible or tampered moves, or with a pace no person can reach. A person at Single Drop Games may review the stored moves of a match (see how long they are kept in the [privacy policy](../privacy/)).
+
+**Reservation of rights:** Single Drop Games may apply the consequences below when it judges that an account is abusing a bug in the game or using external tools to gain an advantage, even in cases this list doesn't mention. Such decisions follow the rules below: suspensions and account closures are reviewed by a person, and you can always appeal.
+
+**Found a bug?** Tell us at contact@singledropgames.com. Reporting a bug never gets you penalized for finding it; what is forbidden is using it to gain an advantage.
+
+**Consequences**, depending on how serious and how repeated:
+- voiding matches and removing their points from the leaderboard;
+- removing coins and rewards earned by cheating;
+- suspending your online account for a while;
+- closing your online account.
+
+A match may be voided automatically. Suspensions and account closures are always reviewed by a person. Anything you bought with money is not taken away for this; refunds and chargebacks follow Google Play's rules.
+
+**Notice and appeal:** if a match of yours is voided or your account is suspended, the game tells you the reason, whether the decision was automatic or made by a person, and how to appeal. You can appeal once, from the notice itself, within **30 days**. A person at Single Drop Games reviews the decision and answers in the game within **7 days**. If the appeal succeeds, the matches, points, and coins are restored.
+
+## 4. Typed nicknames
 
 - Every player has a generated nickname. Only players who are **18 or older**, according to Google Play, can replace it with a typed nickname.
 - Your nickname is shown to your opponents and on the leaderboard, including to children. That's why a nickname **may not**:
@@ -34,19 +62,22 @@ By playing online, you agree to these terms. Before you can type a nickname, the
   - impersonate another person, a brand, or the Flip Atlas team;
   - advertise anything.
 - The server runs every typed nickname through a word filter. The filter doesn't catch everything: the rules above apply even to what it lets through.
-- You can go back to a generated nickname at any time.
+- You can change your nickname, including going back to a generated one, once per season. Generating one without saving it doesn't count.
 
-## 4. REPORT
+## 5. REPORT
 
 - During a match or on the leaderboard, any player can report a typed nickname (generated nicknames come from the game's own words and need no reporting) by choosing a reason.
 - Your report is linked to your online account, because the law doesn't allow anonymous reports. The reported player is **not** told who reported them.
 - The reported nickname is replaced with a generated one right away, until it is reviewed.
+- While the report is reviewed, you and the reported player are not put in the same match. If the report is upheld, this lasts for good; if not, it ends. There is no other way to block a player.
 - Single Drop Games reviews the report within **7 days**. The decision may be automatic (the filter) or made by a person.
 - If the report is unfounded, the nickname comes back. If it is upheld, the nickname is removed for good.
 - The reporter gets the outcome in the game.
 - Reporting in bad faith, repeatedly and without reason, is also against these terms.
 
-## 5. Notice and appeal
+## 6. Notice and appeal
+
+For voided matches and accounts suspended for cheating, the notice and appeal are in section 3.
 
 If your nickname is removed, the game tells you:
 - that the nickname was replaced, and why;
@@ -54,11 +85,6 @@ If your nickname is removed, the game tells you:
 - how to appeal.
 
 You can appeal once, from the notice itself, within **30 days**. A person at Single Drop Games reviews the decision and replies in the game within **7 days**.
-
-## 6. BLOCK
-
-- Separate from reporting: a player you block is never put in a match with you again.
-- They are not notified. You can unblock them at any time.
 
 ## 7. Consequences
 

@@ -4,7 +4,7 @@
 
 Esta página é do jogo **Flip Atlas: Volta ao Mundo**, da **Single Drop Games**, no Google Play.
 
-O Flip Atlas cria uma conta anônima quando você entra no VERSUS online. Opcionalmente, ela pode ser ligada ao seu perfil da Google Play Games. Você pode excluir essa conta e todos os dados dela de duas formas.
+O Flip Atlas cria uma conta anônima quando você entra no VERSUS online ou no CO-OP online. Opcionalmente, ela pode ser ligada ao seu perfil da Google Play Games. Você pode excluir essa conta e todos os dados dela de duas formas.
 
 ## No jogo (na hora)
 
@@ -27,7 +27,7 @@ Respondemos e apagamos a conta em até 30 dias, com uma confirmação por e-mail
 ## O que é apagado
 
 - A conta do online: o número anônimo da instalação e o apelido (sorteado ou digitado).
-- As denúncias que você fez ou recebeu e os jogadores que você bloqueou. A única exceção é uma denúncia ainda em análise: ela vai até o fim guardando só o apelido denunciado, o motivo e a decisão, sem ligação com a conta apagada, e é apagada quando a análise e o recurso terminam. Se a denúncia era contra você, não há aviso nem recurso, e isso leva no máximo 7 dias; se foi você quem denunciou, você não recebe o resultado, e leva até 44 dias, por causa do prazo de recurso da outra pessoa.
+- As denúncias que você fez ou recebeu e os bloqueios entre jogadores que vieram delas. A única exceção é uma denúncia ainda em análise: ela vai até o fim guardando só o apelido denunciado, o motivo e a decisão, sem ligação com a conta apagada, e é apagada quando a análise e o recurso terminam. Se a denúncia era contra você, não há aviso nem recurso, e isso leva no máximo 7 dias; se foi você quem denunciou, você não recebe o resultado, e leva até 44 dias, por causa do prazo de recurso da outra pessoa.
 - O avatar e o banner escolhidos.
 - Os pontos, a posição na tabela da temporada (você sai dela na hora), a evolução e os resultados online.
 - A ligação com a Play Games, se houver: o código de jogador guardado no nosso servidor.

@@ -4,7 +4,7 @@
 
 This page is for the game **Flip Atlas: Around the World** (Flip Atlas: Volta ao Mundo), by **Single Drop Games**, on Google Play.
 
-Flip Atlas creates an anonymous account when you enter online VERSUS. Optionally, it can be linked to your Google Play Games profile. You can delete this account and all its data in two ways.
+Flip Atlas creates an anonymous account when you enter online VERSUS or online CO-OP. Optionally, it can be linked to your Google Play Games profile. You can delete this account and all its data in two ways.
 
 ## In the game (right away)
 
@@ -27,7 +27,7 @@ We will reply and delete the account within 30 days, and confirm by email.
 ## What is deleted
 
 - Your online account: the anonymous install number and the nickname (generated or typed).
-- Reports you made or received and players you blocked. The only exception is a report still under review: it runs to the end, keeping only the reported nickname, the reason, and the decision, with no link to the deleted account, and is deleted when the review and any appeal end. If the report was against you, there is no notice or appeal, and this takes at most 7 days; if you made it, you don't get the outcome, and it takes up to 44 days, because of the other player's appeal deadline.
+- Reports you made or received and the match blocks that came from them. The only exception is a report still under review: it runs to the end, keeping only the reported nickname, the reason, and the decision, with no link to the deleted account, and is deleted when the review and any appeal end. If the report was against you, there is no notice or appeal, and this takes at most 7 days; if you made it, you don't get the outcome, and it takes up to 44 days, because of the other player's appeal deadline.
 - Your chosen avatar and banner.
 - Your points, your season leaderboard rank (you leave it right away), your progress, and your online results.
 - The Play Games link, if any: the player code stored on our server.

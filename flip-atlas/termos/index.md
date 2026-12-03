@@ -1,8 +1,8 @@
 # Termos de uso do online do Flip Atlas
 
-Última atualização: 29 de novembro de 2026 · [English version](../terms/)
+Última atualização: 3 de dezembro de 2026 · [English version](../terms/)
 
-Estes termos valem para o **VERSUS online** do jogo **Flip Atlas**, da Single Drop Games. Jogar sozinho e contra o robô não depende deles. A forma como tratamos os dados está na [política de privacidade](../privacidade/).
+Estes termos valem para o **VERSUS online** e o **CO-OP online** do jogo **Flip Atlas**, da Single Drop Games. Jogar sozinho e contra o robô não depende deles. A forma como tratamos os dados está na [política de privacidade](../privacidade/).
 
 Ao entrar no online, você concorda com estes termos. Para digitar um apelido, o jogo pede que você os aceite antes.
 
@@ -21,9 +21,37 @@ Ao entrar no online, você concorda com estes termos. Para digitar um apelido, o
 - Cada temporada começa à 0h UTC (21h de sábado no horário de Brasília) do primeiro domingo do mês e dura 28 ou 35 dias, até o primeiro domingo do mês seguinte. No fim, a tabela recomeça. A sua melhor posição fica guardada na sua conta.
 - A tabela mostra os 1000 primeiros a todos os jogadores do online, com a posição, o apelido, o avatar, o banner e os pontos.
 - Os pisos de pontos (200, 400, 700 e 1000) mostram a sua evolução e não dão prêmio. Os seus pontos nunca caem abaixo do maior piso que você alcançou na temporada: no piso, a derrota não tira pontos. Na virada da temporada, os pisos recomeçam junto com os pontos.
-- O servidor confere as jogadas de cada partida. Uma partida com jogadas impossíveis ou manipuladas é anulada, e os pontos dela saem da tabela.
 
-## 3. O apelido digitado
+## 3. Jogo limpo
+
+O online é para pessoas jogando com as próprias mãos. **Não é permitido:**
+- **bots e automação:** programas, scripts ou aparelhos que joguem por você, no todo ou em parte;
+- **TAS e entradas pré-gravadas:** resolver a cena fora do jogo e reproduzir as jogadas gravadas, ou usar qualquer ferramenta que mande jogadas mais rápido ou com mais precisão do que uma pessoa;
+- **macros:** uma tecla ou um toque que dispare várias jogadas;
+- **app modificado:** jogar com uma versão alterada do Flip Atlas, ou com programas que mudem o jogo, a comunicação com o servidor ou o relógio do aparelho;
+- **multicontas para ganhar vantagem:** usar mais de uma conta para jogar contra si mesmo, passar pontos de uma conta para outra ou repetir recompensas que têm limite;
+- **explorar falhas:** usar de propósito um bug ou uma falha do jogo ou do servidor para ganhar vantagem (pontos, vitórias, moedas ou recompensas), mesmo sem ferramenta externa;
+- **qualquer outra ferramenta externa** que dê vantagem no jogo, mesmo que não esteja nesta lista.
+
+**O que é permitido:** os recursos do próprio jogo, como a dica e o desfazer, e as ferramentas de acessibilidade do aparelho (leitores de tela, controles adaptados, acesso por botão), desde que uma pessoa esteja jogando.
+
+**Como conferimos:** o servidor confere cada jogada e pode marcar partidas com jogadas impossíveis, manipuladas ou num ritmo que nenhuma pessoa alcança. Uma pessoa da Single Drop Games pode rever as jogadas guardadas da partida (veja quanto tempo ficam na [política de privacidade](../privacidade/)).
+
+**Reserva de direito:** a Single Drop Games pode aplicar as consequências abaixo quando julgar que uma conta está abusando de uma falha do jogo ou usando ferramentas externas para obter vantagem, mesmo em casos que esta lista não cite. Essa decisão segue as regras abaixo: a suspensão e o encerramento passam por uma pessoa, e você sempre pode recorrer.
+
+**Achou um bug?** Conte para contact@singledropgames.com. Quem relata uma falha não é punido por tê-la encontrado; o que é proibido é usá-la para ganhar vantagem.
+
+**Consequências**, conforme a gravidade e a repetição:
+- anular as partidas e tirar os pontos delas da tabela;
+- tirar as moedas e as recompensas ganhas com a trapaça;
+- suspender a conta do online por um tempo;
+- encerrar a conta do online.
+
+A anulação de uma partida pode ser automática. A suspensão e o encerramento sempre passam por uma pessoa. O que você comprou com dinheiro não é tirado por isso; o reembolso e o estorno seguem as regras da Google Play.
+
+**Aviso e recurso:** se uma partida sua for anulada ou a sua conta for suspensa, o jogo avisa você e informa o motivo, se a decisão foi automática ou de uma pessoa, e como recorrer. Você pode recorrer uma vez, pelo próprio aviso, em até **30 dias**. Uma pessoa da Single Drop Games revê a decisão e responde no jogo em até **7 dias**. Se o recurso proceder, as partidas, os pontos e as moedas voltam.
+
+## 4. O apelido digitado
 
 - Todo jogador tem um apelido sorteado. Só quem tem **18 anos ou mais**, segundo o Google Play, pode trocá-lo por um apelido digitado.
 - O apelido aparece para os seus adversários e na tabela, inclusive para crianças. Por isso, **não é permitido** um apelido que:
@@ -34,19 +62,22 @@ Ao entrar no online, você concorda com estes termos. Para digitar um apelido, o
   - se passe por outra pessoa, por uma marca ou pela equipe do Flip Atlas;
   - faça propaganda.
 - O servidor passa todo apelido digitado por um filtro de palavras. O filtro não pega tudo: as regras acima valem mesmo para o que ele deixar passar.
-- Você pode voltar ao apelido sorteado quando quiser.
+- Você pode trocar o apelido, inclusive voltar ao sorteado, 1 vez por temporada. Sortear sem salvar não conta.
 
-## 4. DENUNCIAR
+## 5. DENUNCIAR
 
 - Na partida ou na tabela, qualquer jogador pode denunciar um apelido digitado (o sorteado vem das palavras do jogo e não precisa de denúncia), escolhendo o motivo.
 - A denúncia fica ligada à sua conta do online, porque a lei não aceita denúncia anônima. O jogador denunciado **não** fica sabendo quem denunciou.
 - O apelido denunciado é trocado pelo sorteado na hora, até a revisão.
+- Enquanto a denúncia é analisada, você e o denunciado não caem na mesma partida. Se a denúncia proceder, isso vale para sempre; se não proceder, acaba. Não há outra forma de bloquear um jogador.
 - A Single Drop Games analisa a denúncia em até **7 dias**. A decisão pode ser automática (o filtro) ou de uma pessoa.
 - Se a denúncia não proceder, o apelido volta. Se proceder, ele sai de vez.
 - Quem denunciou recebe o resultado no jogo.
 - Denunciar de má-fé, repetidamente e sem motivo, também é contra estes termos.
 
-## 5. Aviso e recurso
+## 6. Aviso e recurso
+
+Para partidas anuladas e contas suspensas por trapaça, o aviso e o recurso estão no item 3.
 
 Se o seu apelido for removido, o jogo avisa você e informa:
 - que o apelido foi trocado e por qual motivo;
@@ -54,11 +85,6 @@ Se o seu apelido for removido, o jogo avisa você e informa:
 - como recorrer.
 
 Você pode recorrer uma vez, pelo próprio aviso, em até **30 dias**. Uma pessoa da Single Drop Games revê a decisão e responde no jogo em até **7 dias**.
-
-## 6. BLOQUEAR
-
-- Separado da denúncia: um jogador que você bloquear nunca mais cai na mesma partida que você.
-- Ele não é avisado. Você pode desbloquear quando quiser.
 
 ## 7. Consequências
 
