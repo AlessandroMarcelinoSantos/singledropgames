@@ -1,18 +1,19 @@
-# Flip Atlas Online Terms of Use
+# Flip Atlas terms of use: online and purchases
 
-Last updated: December 3, 2026 · [Versão em português](../termos/)
+Last updated: December 9, 2026 · [Versão em português](../termos/)
 
-These terms apply to **online VERSUS** and **online CO-OP** in **Flip Atlas**, a game by Single Drop Games. Playing solo and against the robot don't depend on them. How we handle data is described in the [privacy policy](../privacy/).
+These terms apply to **online VERSUS**, **online CO-OP**, and **purchases with money in the SHOP** of the game **Flip Atlas**, by Single Drop Games. Playing solo, against the robot, and using coins earned by playing don't depend on them. How we handle data is described in the [privacy policy](../privacy/).
 
-By playing online, you agree to these terms. Before you can type a nickname, the game asks you to accept them.
+By going online or making a purchase with money, you agree to these terms. Before you can type a nickname, the game asks you to accept them.
 
 ## 1. Online play
 
 - Your online account is anonymous: the game generates a number and a nickname. You can link it to Google Play Games if you want.
 - Each match is one slide, with 5 minutes on the clock. The first to finish wins; if no one finishes, it's a draw.
 - There is no chat between players.
-- Online play is free. Avatars and banners are free, and there are no purchases.
+- Online play is free, and avatars and banners are free. Nothing in online play is bought with money.
 - The server may be down for maintenance or technical problems. Interrupted matches may be voided.
+- In some countries, online play and purchases with money aren't available (see "Country" in the [privacy policy](../privacy/)).
 
 ## 2. Points, seasons, and the leaderboard
 
@@ -96,15 +97,45 @@ Depending on how serious and repeated a violation is, Single Drop Games may:
 
 Content that may indicate a violation of children's and teens' rights is reported to the authorities when the law requires it.
 
-## 8. Closing your account
+## 8. Coins and purchases with money
 
-You can delete your online account at any time with the **DELETE MY ONLINE DATA** button on the ONLINE ACCOUNT screen, or through the [account deletion page](../delete-account/). An account inactive for 12 months is deleted automatically.
+**What coins and power-ups are**
+- Coins and power-ups (hint, undo, and teleport) are in-game items. They **have no cash value**: they can't be exchanged for money, can't be moved from one account to another, and only work in Flip Atlas.
+- You earn coins by playing, and you can also buy coins or power-ups with money in the SHOP.
 
-## 9. Changes to these terms
+**How purchases work**
+- Purchases are made through Google Play. The price is shown in your country's currency before you confirm. Payment, receipts, and taxes are handled by Google Play, and we never see your card.
+- To buy, your game account must be linked to your Google Account. That way, what you bought isn't lost if you change devices.
+- What you buy is delivered right away, or as soon as Google Play confirms the payment.
+- Purchased items are spent last: the game uses the coins and power-ups you earned by playing first.
+
+**Children and teens**
+- On supervised accounts, a purchase only goes through with a parent's approval in Google Play (Family Link). If supervision is pending or was declined, purchases with money are closed.
+- Children under 13, according to Google Play, don't make purchases with money. Coins earned by playing still work.
+
+**Refunds**
+- **Within 7 days of a purchase**, you can cancel it and get a refund for what hasn't been used yet, as guaranteed by Brazil's Consumer Protection Code (art. 49).
+- You can ask for a refund through Google Play, under its rules, through REQUEST REFUND in the BALANCE window (tap your balance in the SHOP), or at contact@singledropgames.com, with the account code or the order number.
+- Parents or guardians can ask for a refund of what was bought and hasn't been used yet. At the same email, you can ask how much of what you bought is still unused.
+- When a purchase is refunded, what it gave you is removed from the account. If the purchased coins were already spent, the rest becomes a negative balance, taken from the next coins you earn.
+
+**Deleting your account**
+- When you delete your account, purchased coins and power-ups **are removed too** and can't be restored. The game warns you before you confirm.
+- If you want a refund for what you haven't used, ask **before** deleting. After deletion, the record of purchases from the last 180 days is still kept for refunds, as described in the [privacy policy](../privacy/).
+
+**Cheating:** what you bought with money isn't taken away by a suspension or closure for cheating (§3).
+
+**If the game shuts down:** we'll announce it in the game at least 30 days in advance. During that period, purchases with money are closed.
+
+## 9. Closing your account
+
+You can delete your account at any time: online, with the **DELETE MY ONLINE DATA** button in ONLINE ACCOUNT; without online, with **DELETE MY SERVER DATA** in OPTIONS; or through the [account deletion page](../delete-account/). An account with no online activity (online matches or wallet use) for 12 months is deleted automatically. In every case, purchases are removed with it (§8).
+
+## 10. Changes to these terms
 
 When these terms change, the new date appears at the top, and the game asks you to accept them again before you type a nickname.
 
-## 10. Law and contact
+## 11. Law and contact
 
 These terms are governed by Brazilian law. Questions, reports outside the game, or requests: contact@singledropgames.com.
 

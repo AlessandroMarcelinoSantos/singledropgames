@@ -1,11 +1,11 @@
 # Política de privacidade do Flip Atlas
 
-Última atualização: 3 de dezembro de 2026 · [English version](../privacy/)
+Última atualização: 9 de dezembro de 2026 · [English version](../privacy/)
 
 Esta política explica como o jogo **Flip Atlas**, da Single Drop Games, trata informações pessoais.
 
 **Resumo:**
-- **Jogando sozinho ou contra o robô,** nada sai do seu aparelho.
+- **Jogando sozinho ou contra o robô,** o seu progresso fica no aparelho. Quando você ganha ou gasta moedas, o jogo usa uma conta anônima no nosso servidor para guardá-las (veja "As moedas").
 - **No VERSUS e no CO-OP online,** o jogo envia ao nosso servidor só o necessário para a partida:
   - um número anônimo sorteado pelo próprio jogo;
   - o avatar e o banner que você escolher e, se você tiver 18 anos ou mais e quiser, o apelido que digitar;
@@ -14,23 +14,58 @@ Esta política explica como o jogo **Flip Atlas**, da Single Drop Games, trata i
 - **A tabela da temporada é pública** para quem joga o online: mostra o apelido, o avatar, o banner e os pontos, nunca nome ou idade.
 - **Menores de 18 anos têm sempre o apelido sorteado.** Os adultos podem digitar um apelido, que passa por filtro e pode ser denunciado.
 - **O que o jogo não pede:** nome, e-mail, telefone, localização nem idade.
-- **Não vendemos nem compartilhamos** dados, e o jogo não tem anúncios nem compras.
+- **Em alguns países, o jogo não usa o nosso servidor:** tudo fica no aparelho, sem online e sem compras com dinheiro (veja "O país").
+- **Não vendemos nem compartilhamos** dados, e o jogo não tem anúncios.
 
 ## Jogando sozinho
 
 - O progresso (fases vencidas, estrelas e opções escolhidas) fica salvo só na memória interna do seu aparelho, na área privada do aplicativo.
 - As partidas contra o robô também não usam a internet.
+- As moedas e os power-ups são a exceção: veja "As moedas", abaixo.
 - Se você desinstalar o jogo, esses dados são apagados.
+
+## As moedas
+
+Na primeira vez que você ganha moedas ou abre a LOJA, o jogo cria uma conta anônima no nosso servidor (menos nos países de "O país" e para menores de 13 anos). Ela não pede nada a você e não mostra termos, porque não tem apelido nem contato com outros jogadores. A LOJA, a troca de moedas por estrelas e a compra rápida de power-ups precisam de internet.
+
+| O quê | Para quê | Por quanto tempo |
+|---|---|---|
+| O número anônimo da instalação, sorteado pelo jogo (o mesmo do online), e o código curto da conta | Saber de quem são as moedas, sem nome nem e-mail, e permitir pedir a exclusão por e-mail | Até você apagar os seus dados, ou depois de 12 meses sem nenhuma atividade online |
+| O saldo de moedas, o estoque de power-ups e o registro de cada ganho ou gasto (quanto, por quê e quando) | Guardar as moedas e os power-ups e impedir que sejam copiados ou criados fora do jogo | O mesmo prazo da conta |
+| Quais locais já pagaram o bônus de local completo | Não pagar o mesmo bônus duas vezes | O mesmo prazo da conta |
+| As jogadas que venceram as cenas de um local (só as teclas e as casas escolhidas no TELEPORTAR) | O servidor refaz as jogadas para conferir as moedas daquele local | Não são guardadas no servidor: ele as confere e descarta na hora |
+| O identificador da sua Conta do Google, só se você comprar | Guardar o que você comprou e recuperá-lo em outro aparelho | O mesmo prazo da conta |
+| Cada compra: a data, o produto, o número do pedido no Google Play, o que foi entregue e o reembolso, se houver | Entregar o que foi comprado, conferir o pagamento com o Google Play e atender aos pedidos de reembolso | O mesmo prazo da conta. **Se a conta for apagada, ficam até 180 dias depois de cada compra** (veja "Apagar os seus dados") |
+
+- **No aparelho:** o jogo guarda a jogada mais curta que venceu cada cena, para enviar quando você completar o local. Sem internet, ela espera e vai na próxima conexão. Depois que o servidor paga o local, o aparelho apaga essas jogadas.
+- O servidor não recebe as estrelas nem as opções escolhidas: elas continuam só no aparelho.
+- **Se você desinstalar o jogo:** o número anônimo some do aparelho, e as moedas ficam presas à conta antiga, que é apagada depois de 12 meses sem uso. Para apagar antes, use o botão antes de desinstalar.
+## As compras com dinheiro
+
+- Na LOJA, você pode comprar moedas e power-ups com dinheiro, pelo Google Play. O pagamento é feito no Google Play: o jogo e o nosso servidor nunca veem o cartão nem outros dados de pagamento.
+- Para comprar, a conta do jogo precisa estar ligada à sua Conta do Google. Assim, o que você comprou não se perde se você trocar de aparelho.
+- Em contas supervisionadas, a compra só acontece com a aprovação do responsável, pelas ferramentas do próprio Google Play (Family Link).
+- O que é comprado é gasto por último: o jogo usa primeiro as moedas e os power-ups que você ganhou jogando.
+- **Reembolso:** se a Google Play reembolsar uma compra, o que foi comprado sai da conta. Na LOJA, tocar no saldo abre a janela SALDO, que mostra o que foi comprado e ainda não foi usado. O botão PEDIR REEMBOLSO dela abre um e-mail para contact@singledropgames.com já com o código da conta. Pais ou responsáveis também podem pedir o reembolso do saldo comprado e não usado escrevendo direto para esse endereço, com o código da conta ou o número do pedido no Google Play. Pelo mesmo e-mail, você pode perguntar quanto do saldo comprado ainda não foi usado.
 
 ## A faixa de idade
 
 - Ao abrir, o jogo pergunta ao Google Play a faixa de idade da conta (por exemplo, "18 anos ou mais"). A resposta só vem se a pessoa ou o responsável tiver escolhido compartilhá-la com os apps.
-- Ela serve só para adequar o jogo à idade: por exemplo, só quem tem 18 anos ou mais pode digitar um apelido.
+- Ela serve só para adequar o jogo à idade: por exemplo, só quem tem 18 anos ou mais pode digitar um apelido, e menores de 13 anos jogam sem o online e sem compras com dinheiro (veja "Crianças e adolescentes"). Junto com ela, o Google Play informa se o responsável aprovou o online e as compras, nas contas supervisionadas.
 - **O que não acontece:**
   - a faixa não é gravada;
   - ela não sai do aparelho;
   - ela não é enviada ao nosso servidor.
-- Sem a idade informada, o jogo age como se fosse de uma criança.
+- Sem a idade informada, o jogo fica com o mais protetivo onde a idade pesa (o apelido sorteado, por exemplo), e o online e as compras seguem as regras de "13 a 17 anos e idade não informada" (veja "Crianças e adolescentes").
+
+## O país
+
+- O jogo lê no aparelho o país da sua conta do Google Play. Se a loja não informar, ele usa a região do idioma do aparelho (por exemplo, "português do Brasil" dá Brasil). O país não é gravado e não é enviado ao nosso servidor.
+- **Na União Europeia, na Noruega, na Islândia, no Liechtenstein, no Reino Unido e na Rússia, o jogo não cria conta no nosso servidor.** Nesses países:
+  - as moedas e os power-ups ficam só no aparelho, e nada é enviado ao servidor, nem o código da Play Games;
+  - não há VERSUS nem CO-OP online, nem compras com dinheiro. As moedas ganhas jogando, o VERSUS contra o robô e o CO-OP no mesmo aparelho continuam;
+  - se você desinstalar o jogo, as moedas e os power-ups somem com ele.
+- **Se a sua conta do Google Play passar para um desses países,** na próxima vez que o jogo abrir com internet ele traz para o aparelho todas as moedas e os power-ups da conta do servidor, inclusive os comprados, e apaga a conta, como no APAGAR MEUS DADOS (com a mesma exceção das compras dos últimos 180 dias, guardadas para o reembolso).
 
 ## O VERSUS online
 
@@ -40,12 +75,13 @@ Quando você entra no VERSUS online, o jogo se conecta ao servidor da Single Dro
 
 | Dado | Para que serve | Por quanto tempo fica |
 |---|---|---|
-| Número anônimo da instalação, sorteado pelo jogo na primeira vez que você entra no online, e um código curto da conta, mostrado a você no jogo | Identificar a sua conta do online, sem nome nem e-mail, e permitir pedir a exclusão por e-mail | Até você apagar os seus dados, ou depois de 12 meses sem jogar o online |
-| Código de jogador da Play Games (só se você ligar a conta) | Recuperar a sua conta do online em outro aparelho | Até você apagar os seus dados, ou depois de 12 meses sem jogar o online |
-| Avatar e banner escolhidos (do conjunto do próprio jogo) | Mostrar ao adversário e na tabela da temporada | Até você apagar os seus dados, ou depois de 12 meses sem jogar o online |
-| Pontos, posição na temporada e os pontos de cada dia | A tabela da temporada e o gráfico da sua evolução | Até você apagar os seus dados, ou depois de 12 meses sem jogar o online. No fim de cada temporada, a tabela recomeça: a sua posição final passa para a sua melhor posição, se for melhor, e a tabela passada é apagada na primeira limpeza depois da virada (a limpeza roda junto das partidas, no máximo a cada 6 horas). Da temporada passada, fica na sua conta só a sua melhor posição |
-| Resultados online: vitórias, empates, derrotas, as últimas 10 partidas, a sequência de vitórias e a melhor posição numa temporada | Mostrar o seu histórico a você | Até você apagar os seus dados, ou depois de 12 meses sem jogar o online |
-| Apelido digitado (só para maiores de 18 anos, se você quiser) | Mostrar quem é você ao adversário e na tabela | Até você trocá-lo ou apagar os seus dados, ou depois de 12 meses sem jogar o online. Se for removido por uma denúncia, fica guardado até o fim da análise e do recurso |
+| Número anônimo da instalação, sorteado pelo jogo na primeira vez que você entra no online, e um código curto da conta, mostrado a você no jogo | Identificar a sua conta do online, sem nome nem e-mail, e permitir pedir a exclusão por e-mail | Até você apagar os seus dados, ou depois de 12 meses sem nenhuma atividade online |
+| Código de jogador da Play Games e um hash dele (só se você ligar a conta) | Recuperar a sua conta do online em outro aparelho. Do hash não dá para recuperar o código; ele serve para reconhecer, numa próxima versão, quem ajudou a testar o jogo (a medalha de alfa-tester) | Até você apagar os seus dados, ou depois de 12 meses sem nenhuma atividade online |
+| Avatar e banner escolhidos (do conjunto do próprio jogo) | Mostrar ao adversário e na tabela da temporada | Até você apagar os seus dados, ou depois de 12 meses sem nenhuma atividade online |
+| Pontos, posição na temporada e os pontos de cada dia | A tabela da temporada e o gráfico da sua evolução | Até você apagar os seus dados, ou depois de 12 meses sem nenhuma atividade online. No fim de cada temporada, a tabela recomeça. A tabela que fechou (a posição e os pontos de cada um) fica guardada até o fechamento seguinte, para a GALERIA da temporada anterior, que chega numa próxima versão, e é apagada na primeira limpeza depois dele (a limpeza roda junto das partidas, no máximo a cada 6 horas). Na sua conta ficam a sua posição na temporada anterior e a sua melhor posição, com a temporada em que você a alcançou |
+| Resultados online: vitórias, empates, derrotas, as últimas 10 partidas, a sequência de vitórias e a melhor posição numa temporada | Mostrar o seu histórico a você | Até você apagar os seus dados, ou depois de 12 meses sem nenhuma atividade online |
+| Medalhas: quantas vezes você ganhou cada uma, os meses que já deram medalha e, das últimas 12 temporadas em que você ganhou medalha, o mês, a posição final e a medalha; e o número de PIONEIRO (a ordem em que a conta foi criada no servidor, para a medalha das 1000 primeiras contas) | Mostrar as suas medalhas e o seu histórico no seu perfil, numa próxima versão. Só você vê o perfil; os outros jogadores vão ver só as medalhas que você escolher para o banner | Até você apagar os seus dados, ou depois de 12 meses sem nenhuma atividade online. Quando chega a 13ª temporada com medalha, a mais antiga sai da lista. Se uma trapaça for confirmada, a medalha daquela temporada é retirada, e volta se o recurso for aceito |
+| Apelido digitado (só para maiores de 18 anos, se você quiser) | Mostrar quem é você ao adversário e na tabela | Até você trocá-lo ou apagar os seus dados, ou depois de 12 meses sem nenhuma atividade online. Se for removido por uma denúncia, fica guardado até o fim da análise e do recurso |
 | Denúncias que você faz ou recebe (quem denunciou, quem foi denunciado, o apelido, o motivo escolhido, as datas, a decisão e o recurso, se houver) | Moderação dos apelidos e resposta aos recursos | 6 meses depois da decisão; apagadas na primeira limpeza depois disso (a limpeza roda junto das partidas, no máximo a cada 6 horas). Uma denúncia em análise fica até a análise e o recurso terminarem |
 | Bloqueio entre quem denunciou e quem foi denunciado | Não colocar os dois na mesma partida enquanto a denúncia é analisada e, se ela proceder, nunca mais | Até a decisão, se a denúncia não proceder; se proceder, até um dos dois apagar os seus dados |
 | Jogadas de cada partida | Conferir o resultado e impedir trapaça; analisar uma denúncia | 30 dias depois da partida |
@@ -114,7 +150,7 @@ No CO-OP online, duas pessoas jogam juntas a mesma cena, cada uma no seu aparelh
 
 Como no VERSUS, o aparelho dele recebe também um código técnico da sua conta, que não aparece na tela e só serve para o botão DENUNCIAR.
 
-**O que não existe:** não há conversa, reações nem texto livre entre os dois. O CO-OP online não dá pontos e não entra na tabela da temporada. O seu progresso (as estrelas e as cenas vencidas) fica salvo no seu aparelho, como no jogo sozinho.
+**O que não existe:** não há conversa, reações nem texto livre entre os dois. O CO-OP online não dá pontos e não entra na tabela da temporada. As estrelas ficam salvas no seu aparelho, como no jogo sozinho. O servidor anota só a cena e a cor que a dupla venceu junta, nas contas dos dois, para valer como prova dessa cena nas moedas de local completo; isso fica até a conta ser apagada.
 
 ## Apelidos e denúncias
 
@@ -136,23 +172,27 @@ Como no VERSUS, o aparelho dele recebe também um código técnico da sua conta,
 
 ## Apagar os seus dados
 
-**Pelo botão:** em **VERSUS › ONLINE**, toque no seu apelido para abrir a **CONTA ONLINE**, use **APAGAR MEUS DADOS DO ONLINE** e confirme.
-- O servidor apaga a sua conta do online com tudo o que está ligado a ela: o apelido digitado, o avatar, o banner, os pontos, a posição na tabela, os resultados, as jogadas, as denúncias, os bloqueios que vieram delas e a ligação com a Play Games. Você sai da tabela na hora.
-- A única exceção é uma denúncia ainda em análise. Ela vai até o fim guardando só o apelido denunciado, o motivo e a decisão, sem ligação com a sua conta apagada:
+**Pelo botão:**
+- **Se você já entrou no online:** em **VERSUS › ONLINE**, toque no seu apelido para abrir a **CONTA ONLINE**, use **APAGAR MEUS DADOS DO ONLINE** e confirme.
+- **Se você nunca entrou no online, mas já ganhou moedas:** em **OPÇÕES**, use **APAGAR MEUS DADOS DO SERVIDOR** e confirme. O botão só aparece quando o jogo já criou a sua conta.
+- O servidor apaga a sua conta com tudo o que está ligado a ela: **as moedas, o estoque de power-ups, o registro deles e os bônus de local já pagos** e, se você joga o online, também o apelido digitado, o avatar, o banner, os pontos, a posição na tabela, as medalhas, os resultados, as jogadas, as denúncias, os bloqueios que vieram delas e a ligação com a Play Games. Você sai da tabela na hora.
+- **A exceção das compras com dinheiro:** se você comprou alguma coisa nos últimos 180 dias, o registro dessas compras fica guardado por 180 dias depois de cada compra, para o reembolso. Ficam o código da conta, a data, o produto, o número do pedido, o que foi entregue, o reembolso e quanto do comprado ainda não tinha sido usado quando a conta foi apagada. Esse registro não tem apelido, aparelho nem o identificador da sua Conta do Google, e é apagado sozinho no fim do prazo, na limpeza diária. As moedas e os power-ups comprados somem com a conta.
+- A outra exceção é uma denúncia ainda em análise. Ela vai até o fim guardando só o apelido denunciado, o motivo e a decisão, sem ligação com a sua conta apagada:
   - se a denúncia era contra você, não há aviso nem recurso, porque a conta não existe mais;
   - se foi você quem denunciou, a pessoa denunciada ainda pode recorrer, e você não recebe o resultado.
   Quando a análise e o recurso terminam, o que restava da sua conta é apagado. Pelos prazos dos [termos de uso](../termos/), isso leva no máximo 7 dias se a denúncia era contra você, e até 44 dias se foi você quem denunciou, por causa do prazo de recurso da outra pessoa.
 - O jogo sorteia um número novo. Se você voltar ao online, começa do zero.
-- O progresso salvo no aparelho não é afetado.
+- **O que foi apagado não volta** (as moedas compradas também; veja os [termos de uso](../termos/)), e o jogo avisa isso antes de você confirmar.
+- O progresso salvo no aparelho (fases e estrelas) não é afetado.
 
-**Apagamento automático:** uma conta que fica 12 meses sem jogar o online também é apagada.
+**Apagamento automático:** uma conta que fica 12 meses sem nenhuma atividade online também é apagada, com as moedas. Conta como atividade jogar uma partida online e usar a carteira: sincronizar as moedas, comprar ou gastar. Também aqui, as compras dos últimos 180 dias ficam guardadas como descrito acima.
 
 **Se você desinstalar o jogo:**
 - o número anônimo some do aparelho, e o jogo não consegue mais apagar a conta antiga;
-- ela é apagada sozinha depois de 12 meses sem uso.
+- ela é apagada sozinha depois de 12 meses, com as moedas que estavam nela.
 - Para apagar antes, use o botão antes de desinstalar.
 
-**Por e-mail:** se não puder usar o botão, siga a [página de exclusão de conta](../excluir-conta/). Ela pede o CÓDIGO DA CONTA, de 8 caracteres, que aparece na CONTA ONLINE logo abaixo do botão. Sem o código, pede o apelido e a data aproximada da última partida online. Se houver dúvida, pedimos mais dados antes de apagar.
+**Por e-mail:** se não puder usar o botão, siga a [página de exclusão de conta](../excluir-conta/). Ela pede o CÓDIGO DA CONTA, de 8 caracteres, que aparece logo abaixo do botão, na CONTA ONLINE ou na janela do APAGAR MEUS DADOS DO SERVIDOR. Sem o código, pede o apelido e a data aproximada da última partida online ou, sem online, a data aproximada em que você ganhou moedas pela última vez. Se houver dúvida, pedimos mais dados antes de apagar. A exclusão por e-mail segue as mesmas regras do botão, inclusive a exceção das compras dos últimos 180 dias. Depois de confirmado o pedido, o servidor apaga a conta em até 5 minutos. O código da conta fica na lista de pedidos de exclusão por mais 30 dias, só para registrar que o pedido foi atendido, e depois sai.
 
 **Outros pedidos previstos na Lei Geral de Proteção de Dados (Lei 13.709/2018, art. 18):** escreva para contact@singledropgames.com.
 
@@ -160,46 +200,67 @@ Como no VERSUS, o aparelho dele recebe também um código técnico da sua conta,
 
 O Flip Atlas pode ser jogado por crianças e participa do programa Famílias do Google Play.
 
-**No online, para todos os jogadores:**
-- menores de 18 anos e quem não tem a idade informada pelo Google Play ficam sempre com o apelido sorteado: o campo de digitar não aparece para eles;
+**Como o jogo sabe a idade:** pela faixa de idade e pela aprovação do responsável que o Google Play informa (API Play Age Signals). Essa informação fica só no aparelho: **a idade nunca vai ao nosso servidor.** O jogo consulta o Google Play antes de criar qualquer conta no servidor. Em muitos países, e no PC, o Google Play não informa a idade. Nesse caso, valem as regras de "13 a 17 anos e idade não informada", abaixo.
+
+**Menores de 13 anos (segundo o Google Play):**
+- jogam só no aparelho: **sem conta no nosso servidor**, sem VERSUS e CO-OP online e sem compras com dinheiro;
+- o jogo sozinho, contra o robô e a campanha continuam iguais, e as moedas ganhas jogando ficam guardadas no aparelho;
+- as opções do online aparecem desligadas, com o aviso "Online a partir de 13 anos";
+- se já existia uma conta no servidor, as moedas vêm para o aparelho, sem perda, e a conta é apagada, como no APAGAR MEUS DADOS (inclusive a exceção das compras dos últimos 180 dias, guardadas para o reembolso). O aparelho guarda o código da conta apagada, para que os pais ainda possam pedir o reembolso pelo PEDIR REEMBOLSO da janela SALDO ou por contact@singledropgames.com.
+
+**Contas supervisionadas pelo Family Link:** se o Google Play pedir a aprovação do responsável e ela estiver pendente ou tiver sido recusada, o online e as compras com dinheiro ficam fechados, com o aviso para pedir ao responsável. O resto do jogo continua.
+
+**13 a 17 anos e idade não informada:**
+- menores de 18 anos e quem não tem a idade informada ficam sempre com o apelido sorteado: o campo de digitar não aparece para eles;
 - não há conversa entre jogadores;
 - todo apelido digitado por um adulto passa pelo filtro e pode ser denunciado, porque as crianças também o veem;
 - na tabela da temporada, menores de 18 anos aparecem só com o apelido sorteado, o avatar e o banner do jogo;
-- os pontos vêm só do resultado das partidas: não há prêmio por dias seguidos nem por tempo jogado.
+- os pontos vêm só do resultado das partidas: não há prêmio por dias seguidos nem por tempo jogado;
+- as compras com dinheiro passam pelos controles do próprio Google Play: em contas supervisionadas, só com a aprovação do responsável.
 
-**O que é tratado:** só o número anônimo, o avatar e o banner escolhidos, as jogadas, os resultados e os pontos, as denúncias que fizer, a lista de locais durante a partida e, se a conta for ligada, o código de jogador da Play Games. Esses dados são tratados no melhor interesse da criança e do adolescente, apenas para o funcionamento das partidas, conforme:
+**Na LOJA, para todos:**
+- a classificação etária do jogo aparece no alto da LOJA;
+- as moedas ganhas jogando nunca dependem de compra: vitórias, campanha, boas-vindas e troca de estrelas;
+- pais ou responsáveis podem pedir o reembolso do que foi comprado e ainda não foi usado, e perguntar quanto ainda não foi usado, por contact@singledropgames.com (veja "As compras com dinheiro");
+- o registro das compras fica guardado pelo menos 180 dias, mesmo se a conta for apagada.
+
+**O que é tratado** (de quem tem conta no servidor, ou seja, quem não é menor de 13 segundo o Google Play): o número anônimo, o saldo e o registro das moedas e dos power-ups, os bônus de local já pagos, as jogadas de um local completo (conferidas e descartadas na hora), o avatar e o banner escolhidos, as jogadas, os resultados e os pontos, as denúncias que fizer, a lista de locais durante a partida, e, se for o caso, o código de jogador da Play Games, o identificador da Conta do Google e o registro das compras. Esses dados são tratados no melhor interesse da criança e do adolescente, apenas para o funcionamento das partidas, das moedas e das compras, conforme:
 - a Lei Geral de Proteção de Dados (art. 14);
 - o Enunciado CD/ANPD nº 1/2023;
 - o Estatuto Digital da Criança e do Adolescente (Lei 15.211/2025).
 
 **Nos Estados Unidos (COPPA):**
-- não coletamos de menores de 13 anos nenhuma informação pessoal além do número anônimo, do código de jogador da Play Games (se a conta for ligada) e do endereço IP da conexão;
-- esses dados são usados só para operar o serviço, ou seja, manter a conexão e as partidas;
-- eles não servem para anúncios, perfis nem contato.
+- de quem o Google Play informa ter menos de 13 anos, não coletamos nenhuma informação pessoal: o jogo funciona sem conta no nosso servidor;
+- quando o Google Play não informa a idade, coletamos só o necessário para operar o serviço (o número anônimo, o código de jogador da Play Games, se a conta for ligada, e o endereço IP da conexão), e nunca para anúncios, perfis ou contato.
 
 **Pais e responsáveis podem:**
-- apagar os dados do online pelo botão acima;
+- aprovar ou recusar, no Family Link, o online e as compras com dinheiro;
+- pedir o reembolso do que foi comprado e não usado;
+- apagar os dados pelo botão da CONTA ONLINE ou, sem online, pelo das OPÇÕES;
 - tirar dúvidas pelo e-mail de contato.
 
 ## Serviços de terceiros
 
 - O jogo não inclui bibliotecas de análise, de publicidade nem de rastreamento.
-- O jogo é distribuído pelo Google Play. O Google pode coletar dados técnicos de instalação, desempenho e falhas, de acordo com a [política de privacidade do Google](https://policies.google.com/privacy). Esses dados são tratados pelo Google, e não pela Single Drop Games.
-- A faixa de idade vem da API Play Age Signals do Google Play e segue as regras descritas acima.
+- O jogo é distribuído pelo Google Play. As compras são feitas pelo Google Play. A biblioteca de compras da Google, que vem dentro do jogo, envia ao Google dados técnicos do aparelho (como modelo, idioma, país e tipo de rede), de acordo com a política de privacidade do Google. O jogo não vê os dados de pagamento. O Google pode coletar dados técnicos de instalação, desempenho e falhas, de acordo com a [política de privacidade do Google](https://policies.google.com/privacy). Esses dados são tratados pelo Google, e não pela Single Drop Games.
+- A faixa de idade e a aprovação do responsável vêm da API Play Age Signals do Google Play. Elas são lidas e usadas só no aparelho, como descrito em "Crianças e adolescentes", e nunca são enviadas ao nosso servidor.
 - A conexão do online passa pela Cloudflare, como descrito acima.
 - A ligação opcional usa a Google Play Games, como descrito acima.
 
 ## Permissões
 
-O jogo usa só duas permissões do Android:
+O jogo usa estas permissões do Android:
 - **vibração**, para dar resposta ao toque;
-- **internet**, só para o VERSUS e o CO-OP online.
+- **internet**, para o VERSUS e o CO-OP online, as moedas e a LOJA;
+- **compras no app pelo Google Play** e **ver conexões de rede**, que vêm com a biblioteca de compras do Google Play.
+
+O aparelho também lista uma permissão interna do próprio jogo, que só o Flip Atlas usa.
 
 Ele não pede acesso à localização, à câmera, ao microfone, aos contatos nem aos arquivos do aparelho.
 
 ## Mudanças nesta política
 
-Quando o jogo passar a tratar algum dado novo, esta política será atualizada antes de essa versão ser publicada, com a nova data no topo. Exemplo: uma loja de itens.
+Quando o jogo passar a tratar algum dado novo, esta política será atualizada antes de essa versão ser publicada, com a nova data no topo.
 
 ## Contato
 

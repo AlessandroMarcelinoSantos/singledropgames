@@ -1,18 +1,19 @@
-# Termos de uso do online do Flip Atlas
+# Termos de uso do Flip Atlas: online e compras
 
-Última atualização: 3 de dezembro de 2026 · [English version](../terms/)
+Última atualização: 9 de dezembro de 2026 · [English version](../terms/)
 
-Estes termos valem para o **VERSUS online** e o **CO-OP online** do jogo **Flip Atlas**, da Single Drop Games. Jogar sozinho e contra o robô não depende deles. A forma como tratamos os dados está na [política de privacidade](../privacidade/).
+Estes termos valem para o **VERSUS online**, o **CO-OP online** e as **compras com dinheiro na LOJA** do jogo **Flip Atlas**, da Single Drop Games. Jogar sozinho, contra o robô e usar as moedas ganhas jogando não depende deles. A forma como tratamos os dados está na [política de privacidade](../privacidade/).
 
-Ao entrar no online, você concorda com estes termos. Para digitar um apelido, o jogo pede que você os aceite antes.
+Ao entrar no online ou fazer uma compra com dinheiro, você concorda com estes termos. Para digitar um apelido, o jogo pede que você os aceite antes.
 
 ## 1. O online
 
 - A conta do online é anônima: o jogo sorteia um número e um apelido. Ela pode ser ligada à Google Play Games, se você quiser.
 - Cada partida é uma cena, com 5 minutos no relógio. Ganha quem terminar primeiro; se ninguém terminar, empata.
 - Não há conversa entre jogadores.
-- O online é gratuito. Os avatares e os banners são livres, e não há compras.
+- O online é gratuito, e os avatares e os banners são livres. Nada do online se compra com dinheiro.
 - O servidor pode ficar fora do ar para manutenção ou por problemas técnicos. Partidas interrompidas podem ser anuladas.
+- Em alguns países, o online e as compras com dinheiro não estão disponíveis (veja "O país" na [política de privacidade](../privacidade/)).
 
 ## 2. Pontos, temporada e tabela
 
@@ -96,14 +97,44 @@ Conforme a gravidade e a repetição, a Single Drop Games pode:
 
 Conteúdo que possa indicar violação de direitos de crianças e adolescentes é comunicado às autoridades, quando a lei exigir.
 
-## 8. Encerrar a conta
+## 8. As moedas e as compras com dinheiro
 
-Você pode apagar a sua conta do online quando quiser, pelo botão **APAGAR MEUS DADOS DO ONLINE** na CONTA ONLINE, ou pela [página de exclusão de conta](../excluir-conta/). Uma conta parada há 12 meses é apagada automaticamente.
+**O que são as moedas e os power-ups**
+- As moedas e os power-ups (dica, desfazer e teleportar) são itens do jogo. Eles **não têm valor em dinheiro**: não se trocam por dinheiro, não passam de uma conta para outra e só valem no Flip Atlas.
+- Você ganha moedas jogando e também pode comprá-las, ou comprar power-ups, com dinheiro, na LOJA.
 
-## 9. Mudanças nestes termos
+**Como funciona a compra**
+- A compra é feita pelo Google Play. O preço aparece na moeda do seu país antes de você confirmar. O pagamento, o recibo e os impostos ficam com o Google Play, e nós nunca vemos o cartão.
+- Para comprar, a conta do jogo precisa estar ligada à sua Conta do Google. Assim, o que você comprou não se perde se você trocar de aparelho.
+- O que você comprou é entregue na hora, ou assim que o Google Play confirmar o pagamento.
+- O que é comprado é gasto por último: o jogo usa primeiro as moedas e os power-ups que você ganhou jogando.
+
+**Crianças e adolescentes**
+- Em contas supervisionadas, a compra só acontece com a aprovação do responsável no Google Play (Family Link). Se a supervisão estiver pendente ou tiver sido recusada, a compra com dinheiro fica fechada.
+- Menores de 13 anos, segundo o Google Play, não fazem compras com dinheiro. As moedas ganhas jogando continuam valendo.
+
+**Reembolso**
+- **Em até 7 dias da compra**, você pode desistir dela e receber o reembolso do que ainda não foi usado, como garante o Código de Defesa do Consumidor (art. 49).
+- Você pode pedir o reembolso pelo Google Play, conforme as regras dele, pelo PEDIR REEMBOLSO da janela SALDO (toque no saldo, na LOJA) ou por contact@singledropgames.com, com o código da conta ou o número do pedido.
+- Pais ou responsáveis podem pedir o reembolso do que foi comprado e ainda não foi usado. Pelo mesmo e-mail, você pode perguntar quanto do comprado ainda não foi usado.
+- Quando uma compra é reembolsada, o que ela trouxe sai da conta. Se as moedas compradas já tiverem sido gastas, o que faltar fica como saldo devedor, descontado das próximas moedas que você ganhar.
+
+**Apagar a conta**
+- Ao apagar a conta, as moedas e os power-ups comprados **também somem** e não voltam. O jogo avisa isso antes de você confirmar.
+- Se quiser o reembolso do que não usou, peça **antes** de apagar. Depois de apagada, o registro das compras dos últimos 180 dias ainda fica guardado para o reembolso, como diz a [política de privacidade](../privacidade/).
+
+**Trapaça:** o que você comprou com dinheiro não é tirado por uma suspensão nem por um encerramento por trapaça (§3).
+
+**Se o jogo for encerrado:** avisamos no próprio jogo com pelo menos 30 dias de antecedência. Nesse período, as compras com dinheiro ficam fechadas.
+
+## 9. Encerrar a conta
+
+Você pode apagar a sua conta quando quiser: no online, pelo botão **APAGAR MEUS DADOS DO ONLINE** na CONTA ONLINE; sem online, pelo **APAGAR MEUS DADOS DO SERVIDOR** nas OPÇÕES; ou pela [página de exclusão de conta](../excluir-conta/). Uma conta que fica 12 meses sem nenhuma atividade online (partida online ou uso da carteira) é apagada automaticamente. Em todos os casos, o comprado some junto (§8).
+
+## 10. Mudanças nestes termos
 
 Quando estes termos mudarem, a nova data aparece no topo, e o jogo pede um novo aceite antes de você digitar um apelido.
 
-## 10. Lei e contato
+## 11. Lei e contato
 
 Estes termos seguem a lei brasileira. Dúvidas, denúncias fora do jogo ou pedidos: contact@singledropgames.com.
