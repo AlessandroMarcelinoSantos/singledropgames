@@ -30,7 +30,7 @@ Agradecemos a cada fotógrafo abaixo. As licenças Creative Commons pedem o cré
 - **F20 · Deserto do Atacama, Chile:** foto de ESO/D.Gadotti, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) ([original](https://commons.wikimedia.org/wiki/File:Atacama_panorama_%28gadotti_1254%29.jpg)), modificada.
 - **F21 · Lago Lácar (Patagônia), Argentina:** foto de Albasmalko, [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/) ([original](https://commons.wikimedia.org/wiki/File:Mirador_bandurrias_panorama.jpg)), modificada.
 - **F22 · Moorea (Baía de Opunohu), Polinésia Francesa:** foto de DANIEL JULIE, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) ([original](https://commons.wikimedia.org/wiki/File:DSC00050_French_Oc%C3%A9ania_Moor%C3%A9a_Island_Mount_Rotui_and_Opunohu_and_Cook_Bay_%288044054128%29.jpg)), modificada.
-- **F23 · Moraine Lake, Canadá:** foto de Alessandro Marcelino Santos (Single Drop Games).
+- **F23 · Moraine Lake, Canadá:** foto de Alessandro Marcelino Santos.
 
 ## Só nas artes das lojas
 
