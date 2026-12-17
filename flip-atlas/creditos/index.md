@@ -1,15 +1,35 @@
-# Créditos das fotos do Flip Atlas
+# Créditos das imagens do Flip Atlas
 
-Última atualização: RASCUNHO · [English version](../credits/)
+Última atualização: RASCUNHO · [English](../credits/)
 
-Os fundos das fases do **Flip Atlas**, da Single Drop Games, são ilustrações feitas sobre fotos reais de uso aberto. A direção de arte é nossa; ferramentas de IA aplicaram o estilo do jogo sobre cada foto, e o resultado foi revisado por pessoas. Por isso, **todas as imagens abaixo foram modificadas** em relação à foto original.
+Os fundos das fases do **Flip Atlas**, da Single Drop Games, são arte original criada a partir de fotos reais de uso aberto. A direção de arte é nossa: ferramentas de IA (Google Gemini) aplicaram o estilo do jogo sobre cada foto, o Upscayl (ampliação por IA) aumentou a resolução, e o resultado foi revisado e retocado sob a nossa direção de arte. Por isso, todas as imagens abaixo foram modificadas em relação à foto original. O logo, as peças, o tabuleiro e o globo foram feitos sem IA.
 
-Agradecemos aos fotógrafos. Quando o autor é conhecido, o nome dele aparece aqui, mesmo quando a licença não exige.
+Agradecemos a cada fotógrafo abaixo. As licenças Creative Commons pedem o crédito, o link da licença e a indicação de que a imagem foi modificada; as fotos em domínio público ou CC0 não pedem crédito, mas citamos por cortesia.
 
-| Fase | Local | Foto original | Autor | Licença |
-|---|---|---|---|---|
-<!-- UMA LINHA POR FUNDO, com os dados do AD:
-| F01 | Nome do local, País | [Título da foto](link da foto) | Autor | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pt_BR), modificada |
--->
+## Fundos das fases
 
-Se você é autor de uma destas fotos e quer corrigir alguma informação, escreva para [contact@singledropgames.com](mailto:contact@singledropgames.com).
+- **F01 · Chapada Diamantina, Brasil:** foto de Cleide Isabel, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) ([original](https://commons.wikimedia.org/wiki/File:Chapada_Diamantina_Panorama_%28cropped%29.jpg)), modificada.
+- **F02 · Lake District (Derwentwater), Reino Unido:** foto de Stch2022, [CC0](https://creativecommons.org/publicdomain/zero/1.0/) ([original](https://commons.wikimedia.org/wiki/File:The_panorama_view_from_the_Cat_Bells_Hike_overlooking_Derwentwater_Lake.jpg)), modificada.
+- **F03 · Jökulsárlón, Islândia:** foto de Manticorp, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) ([original](https://commons.wikimedia.org/wiki/File:J%C3%B6kuls%C3%A1rl%C3%B3n_Glacier_Lake_Panorama_April_2025.jpg)), modificada.
+- **F04 · Alpes de Mürren (Eiger, Mönch e Jungfrau), Suíça:** foto de Gebrüder Wehrli (1896–1897), acervo do Rijksmuseum, [CC0](https://creativecommons.org/publicdomain/zero/1.0/) ([original](https://commons.wikimedia.org/wiki/File:Panorama_van_de_Alpen_nabij_M%C3%BCrren_met_de_Eiger,_M%C3%B6nch_en_de_Jungfrau,_RP-F-F01156-CQ.jpg)), modificada.
+- **F05 · Dolomitas (Seceda), Itália:** foto de Jaromír Kavan, [CC0](https://creativecommons.org/publicdomain/zero/1.0/) ([original](https://commons.wikimedia.org/wiki/File:Seceda_2.518_%28Panorama%29_%28Unsplash%29.jpg)), modificada.
+- **F06 · Cachoeiras do Krka, Croácia:** foto de old_s, [CC0](https://creativecommons.org/publicdomain/zero/1.0/) ([original](https://commons.wikimedia.org/wiki/File:Krka_waterfalls_panorama.jpg)), modificada.
+- **F07 · Falésias de Ta' Ċenċ (Gozo), Malta:** foto de Myriam Thyes, domínio público ([original](https://commons.wikimedia.org/wiki/File:Gozo-cliffs.jpg)).
+- **F08 · Wadi Rum, Jordânia:** foto de Greg Schechter, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) ([original](https://commons.wikimedia.org/wiki/File:Wadi_Rum_-_Flickr_-_GregTheBusker_%281%29.jpg)), modificada.
+- **F09 · Deserto Branco, Egito:** foto de Daniel Fafard, domínio público ([original](https://commons.wikimedia.org/wiki/File:Desert_blanc.jpg)).
+- **F10 · Montes Simien, Etiópia:** foto de Indrik myneur, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) ([original](https://commons.wikimedia.org/wiki/File:Simien_mountains_2.jpg)), modificada.
+- **F11 · Amboseli e Kilimanjaro, Quênia:** foto de Ninaras, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) ([original](https://commons.wikimedia.org/wiki/File:Amboseli_National_Park_and_Mt._Kilimanjaro.jpg)), modificada.
+- **F12 · Avenida dos Baobás, Madagascar:** foto de Haïle Qui, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) ([original](https://commons.wikimedia.org/wiki/File:Baobab_2.jpg)), modificada.
+- **F13 · Railay (Krabi), Tailândia:** foto de Wikigod, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) ([original](https://commons.wikimedia.org/wiki/File:Railay_Beach_Panorama.jpeg)), modificada.
+- **F14 · Zhangjiajie (Wulingyuan), China:** foto de Kuruman, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) ([original](https://commons.wikimedia.org/wiki/File:Zhangjiajie_National_Forest_Park.jpg)), modificada.
+- **F15 · Monte Fuji (Lago Yamanaka), Japão:** foto de Алексей Чикишев, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) ([original](https://commons.wikimedia.org/wiki/File:Mount_Fuji_and_Lake_Yamanaka_-_panoramio.jpg)), modificada.
+- **F16 · Whitehaven (Hill Inlet), Austrália:** foto de Grizzy Kret, domínio público ([original](https://commons.wikimedia.org/wiki/File:Plage_Whitesunday_island.jpg)).
+- **F17 · Tongariro (Ngauruhoe), Nova Zelândia:** foto de Geoff McKay, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) ([original](https://commons.wikimedia.org/wiki/File:Ngauruhoe_-_Tongariro_Panorama_-_Flickr_-_Geoff_J_Mckay.jpg)), modificada.
+- **F18 · Grand Canyon (Toroweap), Estados Unidos:** foto de Jnperdue, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) ([original](https://commons.wikimedia.org/wiki/File:Toroweap_Overlook_of_Grand_Canyon.jpg)), modificada.
+- **F19 · Salar de Uyuni (Incahuasi), Bolívia:** foto de Martin St-Amant (S23678), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) ([original](https://commons.wikimedia.org/wiki/File:Salar_de_Uyuni_D%C3%A9cembre_2007_-_Panorama_2.jpg)), modificada.
+- **F20 · Deserto do Atacama, Chile:** foto de ESO/D.Gadotti, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) ([original](https://commons.wikimedia.org/wiki/File:Atacama_panorama_%28gadotti_1254%29.jpg)), modificada.
+- **F21 · Lago Lácar (Patagônia), Argentina:** foto de Albasmalko, [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/) ([original](https://commons.wikimedia.org/wiki/File:Mirador_bandurrias_panorama.jpg)), modificada.
+- **F22 · Moorea (Baía de Opunohu), Polinésia Francesa:** foto de DANIEL JULIE, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) ([original](https://commons.wikimedia.org/wiki/File:DSC00050_French_Oc%C3%A9ania_Moor%C3%A9a_Island_Mount_Rotui_and_Opunohu_and_Cook_Bay_%288044054128%29.jpg)), modificada.
+- **F23 · Moraine Lake, Canadá:** foto de Alessandro Marcelino Santos (Single Drop Games).
+
+Se você é autor de uma destas fotos e quer corrigir o crédito, escreva para [contact@singledropgames.com](mailto:contact@singledropgames.com).
