@@ -32,4 +32,10 @@ Thank you to every photographer below. Creative Commons licenses ask for credit,
 - **F22 · Moorea (Opunohu Bay), French Polynesia:** photo by DANIEL JULIE, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) ([original](https://commons.wikimedia.org/wiki/File:DSC00050_French_Oc%C3%A9ania_Moor%C3%A9a_Island_Mount_Rotui_and_Opunohu_and_Cook_Bay_%288044054128%29.jpg)), modified.
 - **F23 · Moraine Lake, Canada:** photo by Alessandro Marcelino Santos (Single Drop Games).
 
+## Store art only
+
+Besides the backgrounds above (Moraine Lake, Railay, Mount Fuji and Whitehaven), the Steam capsules use this background, which is not from a level:
+
+- **Deadvlei (Sossusvlei), Namibia:** photo by Sonse, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) ([original](https://commons.wikimedia.org/wiki/File:Deadvlei_%2837710665292%29.jpg)), modified.
+
 If you took one of these photos and want the credit corrected, write to [contact@singledropgames.com](mailto:contact@singledropgames.com).

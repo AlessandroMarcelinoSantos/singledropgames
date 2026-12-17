@@ -32,4 +32,10 @@ Agradecemos a cada fotógrafo abaixo. As licenças Creative Commons pedem o cré
 - **F22 · Moorea (Baía de Opunohu), Polinésia Francesa:** foto de DANIEL JULIE, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) ([original](https://commons.wikimedia.org/wiki/File:DSC00050_French_Oc%C3%A9ania_Moor%C3%A9a_Island_Mount_Rotui_and_Opunohu_and_Cook_Bay_%288044054128%29.jpg)), modificada.
 - **F23 · Moraine Lake, Canadá:** foto de Alessandro Marcelino Santos (Single Drop Games).
 
+## Só nas artes das lojas
+
+Além dos fundos acima (Moraine Lake, Railay, Monte Fuji e Whitehaven), as cápsulas da Steam usam este fundo, que não é de uma fase:
+
+- **Deadvlei (Sossusvlei), Namíbia:** foto de Sonse, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) ([original](https://commons.wikimedia.org/wiki/File:Deadvlei_%2837710665292%29.jpg)), modificada.
+
 Se você é autor de uma destas fotos e quer corrigir o crédito, escreva para [contact@singledropgames.com](mailto:contact@singledropgames.com).
