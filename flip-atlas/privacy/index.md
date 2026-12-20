@@ -1,6 +1,6 @@
 # Flip Atlas Privacy Policy
 
-Last updated: December 9, 2026 · [Versão em português](../privacidade/)
+Last updated: DRAFT · [Versão em português](../privacidade/)
 
 This policy explains how **Flip Atlas**, a game by Single Drop Games, handles personal information.
 
@@ -84,7 +84,8 @@ When you enter online VERSUS, the game connects to the Single Drop Games server 
 | Typed nickname (only for players 18 or older, if they want one) | Showing who you are to your opponent and on the leaderboard | Until you change it or delete your data, or after 12 months without any online activity. If it is removed after a report, it is kept until the review and any appeal end |
 | Reports you make or receive (who reported, who was reported, the nickname, the chosen reason, the dates, the decision, and any appeal) | Moderating nicknames and answering appeals | 6 months after the decision; deleted in the first cleanup after that (the cleanup runs along with matches, at most every 6 hours). A report under review is kept until the review and any appeal end |
 | Match block between the reporter and the reported player | Not putting the two of them in the same match while the report is reviewed and, if it is upheld, never again | Until the decision, if the report is not upheld; if it is upheld, until either player deletes their data |
-| Moves in each match | Checking the result and preventing cheating; reviewing a report | 30 days after the match |
+| Moves in each match | Checking the result and preventing cheating; reviewing a report | 30 days after the match; those of a match under review, or of confirmed cheating, are kept as long as the review is |
+| Fair play reviews: the signals of each flagged match (the intervals between moves, the pace, the hours played in the last 24 hours), the held points and coins, the decision, and the appeal; and the pace history of your matches | Checking that a person is playing ([terms of use](../terms/), section 3) and answering appeals | Pace history: 30 days. Hours played: 24 hours. A cleared review: 30 days after the decision. Confirmed cheating: until the end of the season and of the appeal period (30 days) or, with an appeal, until the answer. The mark of confirmed cheating is kept as long as the account exists, with no figures or moves, for the repeat rule |
 | Who you played in the last 24 hours | Limiting points for the same pair of players to 3 matches in 24 hours | Deleted in the first cleanup after 24 hours (the cleanup runs along with matches, at most every 6 hours) |
 | Which places are unlocked in your game (only the list of places, no stars or slides) | Drawing the match's slides from places both players have | Only during the match; not kept afterwards |
 
@@ -107,6 +108,7 @@ When you enter online VERSUS, the game connects to the Single Drop Games server 
 Their device also receives a technical code for your online account, created by the server, so the match can work. This code is not shown on screen and has no link to your device, your name, or any account outside the game. Your opponent does not receive your anonymous install number or your list of places.
 
 **The season leaderboard:**
+- A win that earns points also earns coins: 5 per win, up to 100 per day (the day resets at 00:00 UTC). They go into your coin balance and record (see "Coins").
 - Each online match earns points based on the result. Each season starts at 00:00 UTC on the first Sunday of the month and lasts 28 or 35 days, until the first Sunday of the next month.
 - So that the REPORT button points to the right player, the device receives, in the match and on the leaderboard, a technical code for each player, created by the server. This code is not shown on screen, identifies no one outside the server, gives access to no other data, and changes every season.
 - The leaderboard shows the season's top 1000 to all online players, with rank, nickname, avatar, banner, and points. Players who haven't played in the season don't appear. Players under 18 always appear with their generated nickname.
@@ -175,7 +177,7 @@ As in VERSUS, their device also receives a technical code for your account, whic
 **With the button:**
 - **If you have played online:** in **VERSUS › ONLINE**, tap your nickname to open **ONLINE ACCOUNT**, tap **DELETE MY ONLINE DATA**, and confirm.
 - **If you have never played online but have earned coins:** in **OPTIONS**, tap **DELETE MY SERVER DATA** and confirm. The button only appears once the game has created your account.
-- The server deletes your account and everything linked to it: **your coins, your power-up stock, their record, and the place bonuses already paid** and, if you play online, also your typed nickname, avatar, banner, points, leaderboard rank, medals, results, moves, reports, the match blocks that came from them, and the Play Games link. You leave the leaderboard right away.
+- The server deletes your account and everything linked to it: **your coins, your power-up stock, their record, and the place bonuses already paid** and, if you play online, also your typed nickname, avatar, banner, points, leaderboard rank, medals, results, moves, reports, the match blocks that came from them, your fair play reviews, and the Play Games link. You leave the leaderboard right away.
 - **The exception for purchases with money:** if you bought anything in the last 180 days, the record of those purchases is kept for 180 days after each purchase, for refunds. It holds the account code, the date, the product, the order number, what was delivered, the refund, and how much of the purchase was still unused when the account was deleted. This record has no nickname, device, or Google Account identifier, and it's deleted automatically at the end of that period, by the daily cleanup. The purchased coins and power-ups are removed with the account.
 - The other exception is a report still under review. It runs to the end, keeping only the reported nickname, the reason, and the decision, with no link to your deleted account:
   - if the report was against you, there is no notice or appeal, because the account no longer exists;

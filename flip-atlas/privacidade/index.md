@@ -1,6 +1,6 @@
 # Política de privacidade do Flip Atlas
 
-Última atualização: 9 de dezembro de 2026 · [English version](../privacy/)
+Última atualização: RASCUNHO · [English version](../privacy/)
 
 Esta política explica como o jogo **Flip Atlas**, da Single Drop Games, trata informações pessoais.
 
@@ -84,7 +84,8 @@ Quando você entra no VERSUS online, o jogo se conecta ao servidor da Single Dro
 | Apelido digitado (só para maiores de 18 anos, se você quiser) | Mostrar quem é você ao adversário e na tabela | Até você trocá-lo ou apagar os seus dados, ou depois de 12 meses sem nenhuma atividade online. Se for removido por uma denúncia, fica guardado até o fim da análise e do recurso |
 | Denúncias que você faz ou recebe (quem denunciou, quem foi denunciado, o apelido, o motivo escolhido, as datas, a decisão e o recurso, se houver) | Moderação dos apelidos e resposta aos recursos | 6 meses depois da decisão; apagadas na primeira limpeza depois disso (a limpeza roda junto das partidas, no máximo a cada 6 horas). Uma denúncia em análise fica até a análise e o recurso terminarem |
 | Bloqueio entre quem denunciou e quem foi denunciado | Não colocar os dois na mesma partida enquanto a denúncia é analisada e, se ela proceder, nunca mais | Até a decisão, se a denúncia não proceder; se proceder, até um dos dois apagar os seus dados |
-| Jogadas de cada partida | Conferir o resultado e impedir trapaça; analisar uma denúncia | 30 dias depois da partida |
+| Jogadas de cada partida | Conferir o resultado e impedir trapaça; analisar uma denúncia | 30 dias depois da partida; as de uma partida em análise, ou de uma trapaça confirmada, ficam enquanto a análise fica |
+| A análise do jogo limpo: os sinais de cada partida marcada (os intervalos entre as jogadas, o ritmo, as horas jogadas nas últimas 24 horas), os pontos e as moedas presos, a decisão e o recurso; e o histórico do ritmo das suas partidas | Conferir se é uma pessoa que está jogando ([termos de uso](../termos/), item 3) e responder ao recurso | O histórico do ritmo: 30 dias. As horas jogadas: 24 horas. Uma análise liberada: 30 dias depois da decisão. Uma trapaça confirmada: até o fim da temporada e do prazo do recurso (30 dias) ou, com recurso, até a resposta. A marca de uma trapaça confirmada fica enquanto a conta existir, sem números nem jogadas, para a regra da repetição |
 | Com quem você jogou nas últimas 24 horas | Limitar os pontos da mesma dupla a 3 partidas em 24 horas | Apagado na primeira limpeza depois de 24 horas (a limpeza roda junto das partidas, no máximo a cada 6 horas) |
 | Quais locais estão liberados no seu jogo (só a lista de locais, sem estrelas nem cenas) | Sortear as cenas da partida entre os locais que os dois jogadores têm | Só durante a partida; não é guardado depois |
 
@@ -107,6 +108,7 @@ Quando você entra no VERSUS online, o jogo se conecta ao servidor da Single Dro
 O aparelho dele também recebe um código técnico da sua conta do online, criado pelo servidor, para a partida funcionar. Esse código não aparece na tela e não tem relação com o seu aparelho, com o seu nome nem com contas fora do jogo. Ele não recebe o número anônimo da instalação nem a lista dos seus locais.
 
 **A tabela da temporada (o RANKING):**
+- A vitória que vale pontos também dá moedas: 5 por vitória, até 100 por dia (o dia vira à 0h UTC). Elas entram no saldo e no registro das moedas (veja "As moedas").
 - Cada partida online vale pontos pelo resultado. Cada temporada começa à 0h UTC (21h de sábado no horário de Brasília) do primeiro domingo do mês e dura 28 ou 35 dias, até o primeiro domingo do mês seguinte.
 - Para o botão DENUNCIAR apontar a pessoa certa, o aparelho recebe, na partida e na tabela, um código técnico de cada jogador, criado pelo servidor. Esse código não aparece na tela, não identifica ninguém fora do servidor, não dá acesso a nenhum outro dado e muda a cada temporada.
 - A tabela mostra os 1000 primeiros da temporada a todos os jogadores do online, com a posição, o apelido, o avatar, o banner e os pontos. Quem ainda não jogou na temporada não aparece. Menores de 18 anos aparecem sempre com o apelido sorteado.
@@ -175,7 +177,7 @@ Como no VERSUS, o aparelho dele recebe também um código técnico da sua conta,
 **Pelo botão:**
 - **Se você já entrou no online:** em **VERSUS › ONLINE**, toque no seu apelido para abrir a **CONTA ONLINE**, use **APAGAR MEUS DADOS DO ONLINE** e confirme.
 - **Se você nunca entrou no online, mas já ganhou moedas:** em **OPÇÕES**, use **APAGAR MEUS DADOS DO SERVIDOR** e confirme. O botão só aparece quando o jogo já criou a sua conta.
-- O servidor apaga a sua conta com tudo o que está ligado a ela: **as moedas, o estoque de power-ups, o registro deles e os bônus de local já pagos** e, se você joga o online, também o apelido digitado, o avatar, o banner, os pontos, a posição na tabela, as medalhas, os resultados, as jogadas, as denúncias, os bloqueios que vieram delas e a ligação com a Play Games. Você sai da tabela na hora.
+- O servidor apaga a sua conta com tudo o que está ligado a ela: **as moedas, o estoque de power-ups, o registro deles e os bônus de local já pagos** e, se você joga o online, também o apelido digitado, o avatar, o banner, os pontos, a posição na tabela, as medalhas, os resultados, as jogadas, as denúncias, os bloqueios que vieram delas, as análises do jogo limpo e a ligação com a Play Games. Você sai da tabela na hora.
 - **A exceção das compras com dinheiro:** se você comprou alguma coisa nos últimos 180 dias, o registro dessas compras fica guardado por 180 dias depois de cada compra, para o reembolso. Ficam o código da conta, a data, o produto, o número do pedido, o que foi entregue, o reembolso e quanto do comprado ainda não tinha sido usado quando a conta foi apagada. Esse registro não tem apelido, aparelho nem o identificador da sua Conta do Google, e é apagado sozinho no fim do prazo, na limpeza diária. As moedas e os power-ups comprados somem com a conta.
 - A outra exceção é uma denúncia ainda em análise. Ela vai até o fim guardando só o apelido denunciado, o motivo e a decisão, sem ligação com a sua conta apagada:
   - se a denúncia era contra você, não há aviso nem recurso, porque a conta não existe mais;

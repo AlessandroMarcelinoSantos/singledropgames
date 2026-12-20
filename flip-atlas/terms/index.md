@@ -1,6 +1,6 @@
 # Flip Atlas terms of use: online and purchases
 
-Last updated: December 9, 2026 · [Versão em português](../termos/)
+Last updated: DRAFT · [Versão em português](../termos/)
 
 These terms apply to **online VERSUS**, **online CO-OP**, and **purchases with money in the SHOP** of the game **Flip Atlas**, by Single Drop Games. Playing solo, against the robot, and using coins earned by playing don't depend on them. How we handle data is described in the [privacy policy](../privacy/).
 
@@ -19,6 +19,7 @@ By going online or making a purchase with money, you agree to these terms. Befor
 
 - Each online match earns points based on the result. Points come only from performance, never from time played or consecutive days.
 - Against the same opponent, only 3 matches in any 24 hours earn points; from the 4th on, a match is worth 0.
+- In online VERSUS, a win that earns points also earns **5 coins**, up to **100 coins per day** (the day resets at 00:00 UTC). A win worth 0 points, a voided match, and matches against the robot don't earn coins.
 - Each season starts at 00:00 UTC on the first Sunday of the month and lasts 28 or 35 days, until the first Sunday of the next month. At the end, the leaderboard restarts. Your best rank is kept in your account.
 - The leaderboard shows the top 1000 to all online players, with rank, nickname, avatar, banner, and points.
 - The point tiers (200, 400, 700, and 1000) show your progress and give no rewards. Your points never drop below the highest tier you reached in the season: at a tier, a loss doesn't take points away. When the season turns over, the tiers restart along with the points.
@@ -36,21 +37,23 @@ Online play is for people playing with their own hands. **You may not use:**
 
 **What is allowed:** the game's own features, such as hints and undo, and your device's accessibility tools (screen readers, adaptive controllers, switch access), as long as a person is playing.
 
-**How we check:** the server checks every move and may flag matches with impossible or tampered moves, or with a pace no person can reach. A person at Single Drop Games may review the stored moves of a match (see how long they are kept in the [privacy policy](../privacy/)).
+**How we check:** the server checks every move and may flag matches with impossible or tampered moves, or with a pace no person can reach. A flag never punishes on its own: a flagged match still counts as a win, draw, or loss, but **its points and coins are held** until a person at Single Drop Games reviews the stored moves, within **7 days** (see how long they are kept in the [privacy policy](../privacy/)). The game tells you when a match is under review. If the person clears the match, the points and coins go into your account; points from a season that has already ended are not added. If they confirm cheating, the held points and coins are discarded.
 
 **Reservation of rights:** Single Drop Games may apply the consequences below when it judges that an account is abusing a bug in the game or using external tools to gain an advantage, even in cases this list doesn't mention. Such decisions follow the rules below: suspensions and account closures are reviewed by a person, and you can always appeal.
 
 **Found a bug?** Tell us at contact@singledropgames.com. Reporting a bug never gets you penalized for finding it; what is forbidden is using it to gain an advantage.
 
 **Consequences**, depending on how serious and how repeated:
-- voiding matches and removing their points from the leaderboard;
+- discarding held points and coins and voiding matches, removing their points from the leaderboard;
+- removing your account from the current season's leaderboard until the season ends;
 - removing coins and rewards earned by cheating;
+- if cheating happens again after a confirmation: the account gets no leaderboard and no VERSUS rewards (points and coins) from then on;
 - suspending your online account for a while;
 - closing your online account.
 
 A match may be voided automatically. Suspensions and account closures are always reviewed by a person. Anything you bought with money is not taken away for this; refunds and chargebacks follow Google Play's rules.
 
-**Notice and appeal:** if a match of yours is voided or your account is suspended, the game tells you the reason, whether the decision was automatic or made by a person, and how to appeal. You can appeal once, from the notice itself, within **30 days**. A person at Single Drop Games reviews the decision and answers in the game within **7 days**. If the appeal succeeds, the matches, points, and coins are restored.
+**Notice and appeal:** if a match of yours is put under review or voided, if cheating is confirmed, or if your account is suspended, the game tells you the reason, whether the decision was automatic or made by a person, and how to appeal. You can appeal once, from the notice itself, within **30 days**. A person at Single Drop Games reviews the decision and answers in the game within **7 days**. If the appeal succeeds, the matches, the held points from the current season, and the coins are restored, and your account returns to the leaderboard.
 
 ## 4. Typed nicknames
 

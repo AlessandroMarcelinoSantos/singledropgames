@@ -1,6 +1,6 @@
 # Termos de uso do Flip Atlas: online e compras
 
-Última atualização: 9 de dezembro de 2026 · [English version](../terms/)
+Última atualização: RASCUNHO · [English version](../terms/)
 
 Estes termos valem para o **VERSUS online**, o **CO-OP online** e as **compras com dinheiro na LOJA** do jogo **Flip Atlas**, da Single Drop Games. Jogar sozinho, contra o robô e usar as moedas ganhas jogando não depende deles. A forma como tratamos os dados está na [política de privacidade](../privacidade/).
 
@@ -19,6 +19,7 @@ Ao entrar no online ou fazer uma compra com dinheiro, você concorda com estes t
 
 - Cada partida online vale pontos pelo resultado. Os pontos vêm só do desempenho, nunca do tempo jogado ou de dias seguidos.
 - Contra o mesmo adversário, só 3 partidas a cada 24 horas valem pontos; da 4ª em diante, a partida vale 0.
+- No VERSUS online, a vitória que vale pontos também dá **5 moedas**, até **100 moedas por dia** (o dia vira à 0h UTC). A vitória que vale 0 ponto, a partida anulada e as partidas contra o robô não dão moedas.
 - Cada temporada começa à 0h UTC (21h de sábado no horário de Brasília) do primeiro domingo do mês e dura 28 ou 35 dias, até o primeiro domingo do mês seguinte. No fim, a tabela recomeça. A sua melhor posição fica guardada na sua conta.
 - A tabela mostra os 1000 primeiros a todos os jogadores do online, com a posição, o apelido, o avatar, o banner e os pontos.
 - Os pisos de pontos (200, 400, 700 e 1000) mostram a sua evolução e não dão prêmio. Os seus pontos nunca caem abaixo do maior piso que você alcançou na temporada: no piso, a derrota não tira pontos. Na virada da temporada, os pisos recomeçam junto com os pontos.
@@ -36,21 +37,23 @@ O online é para pessoas jogando com as próprias mãos. **Não é permitido:**
 
 **O que é permitido:** os recursos do próprio jogo, como a dica e o desfazer, e as ferramentas de acessibilidade do aparelho (leitores de tela, controles adaptados, acesso por botão), desde que uma pessoa esteja jogando.
 
-**Como conferimos:** o servidor confere cada jogada e pode marcar partidas com jogadas impossíveis, manipuladas ou num ritmo que nenhuma pessoa alcança. Uma pessoa da Single Drop Games pode rever as jogadas guardadas da partida (veja quanto tempo ficam na [política de privacidade](../privacidade/)).
+**Como conferimos:** o servidor confere cada jogada e pode marcar partidas com jogadas impossíveis, manipuladas ou num ritmo que nenhuma pessoa alcança. Nenhuma marca pune sozinha: a partida marcada conta como vitória, empate ou derrota, mas **os pontos e as moedas dela ficam presos** até uma pessoa da Single Drop Games rever as jogadas guardadas, em até **7 dias** (veja quanto tempo elas ficam na [política de privacidade](../privacidade/)). O jogo avisa você quando uma partida fica em análise. Se a pessoa liberar a partida, os pontos e as moedas entram na sua conta; os pontos de uma temporada que já terminou não entram. Se ela confirmar a trapaça, os pontos e as moedas presos são descartados.
 
 **Reserva de direito:** a Single Drop Games pode aplicar as consequências abaixo quando julgar que uma conta está abusando de uma falha do jogo ou usando ferramentas externas para obter vantagem, mesmo em casos que esta lista não cite. Essa decisão segue as regras abaixo: a suspensão e o encerramento passam por uma pessoa, e você sempre pode recorrer.
 
 **Achou um bug?** Conte para contact@singledropgames.com. Quem relata uma falha não é punido por tê-la encontrado; o que é proibido é usá-la para ganhar vantagem.
 
 **Consequências**, conforme a gravidade e a repetição:
-- anular as partidas e tirar os pontos delas da tabela;
+- descartar os pontos e as moedas presos e anular as partidas, tirando os pontos delas da tabela;
+- tirar a conta da tabela da temporada em curso, até a virada da temporada;
 - tirar as moedas e as recompensas ganhas com a trapaça;
+- se a trapaça se repetir depois de uma confirmação: a conta fica sem tabela e sem as recompensas do VERSUS (pontos e moedas) dali em diante;
 - suspender a conta do online por um tempo;
 - encerrar a conta do online.
 
 A anulação de uma partida pode ser automática. A suspensão e o encerramento sempre passam por uma pessoa. O que você comprou com dinheiro não é tirado por isso; o reembolso e o estorno seguem as regras da Google Play.
 
-**Aviso e recurso:** se uma partida sua for anulada ou a sua conta for suspensa, o jogo avisa você e informa o motivo, se a decisão foi automática ou de uma pessoa, e como recorrer. Você pode recorrer uma vez, pelo próprio aviso, em até **30 dias**. Uma pessoa da Single Drop Games revê a decisão e responde no jogo em até **7 dias**. Se o recurso proceder, as partidas, os pontos e as moedas voltam.
+**Aviso e recurso:** se uma partida sua ficar em análise ou for anulada, se a trapaça for confirmada ou se a sua conta for suspensa, o jogo avisa você e informa o motivo, se a decisão foi automática ou de uma pessoa, e como recorrer. Você pode recorrer uma vez, pelo próprio aviso, em até **30 dias**. Uma pessoa da Single Drop Games revê a decisão e responde no jogo em até **7 dias**. Se o recurso proceder, as partidas, os pontos presos da temporada em curso e as moedas voltam, e a conta volta à tabela.
 
 ## 4. O apelido digitado
 

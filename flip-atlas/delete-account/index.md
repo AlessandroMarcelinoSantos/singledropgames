@@ -35,7 +35,7 @@ We will reply and delete the account within 30 days, and confirm by email. Once 
 - Your Google Account identifier, if the account made purchases.
 - Reports you made or received and the match blocks that came from them. One exception is a report still under review: it runs to the end, keeping only the reported nickname, the reason, and the decision, with no link to the deleted account, and is deleted when the review and any appeal end. If the report was against you, there is no notice or appeal, and this takes at most 7 days; if you made it, you don't get the outcome, and it takes up to 44 days, because of the other player's appeal deadline.
 - Your chosen avatar and banner.
-- Your points, your season leaderboard rank (you leave it right away), your medals, your progress, and your online results.
+- Your points, your season leaderboard rank (you leave it right away), your medals, your progress, your online results, and your fair play reviews.
 - The Play Games link, if any: the player code stored on our server.
 - Your match moves.
 
