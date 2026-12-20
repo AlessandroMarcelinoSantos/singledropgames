@@ -1,5 +1,7 @@
 # Flip Atlas image credits
 
+Created by Alessandro Marcelino Santos.
+
 Last updated: DRAFT · [Português](../creditos/)
 
 The level backgrounds in **Flip Atlas**, by Single Drop Games, are original art created from openly licensed real photos. The art direction is ours: AI tools (Google Gemini) applied the game's style to each photo, Upscayl (AI upscaling) raised the resolution, and the result was reviewed and retouched under our art direction. That is why every image below has been modified from the original photo. The logo, the game pieces, the board and the globe were made without AI.

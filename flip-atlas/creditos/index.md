@@ -1,5 +1,7 @@
 # Créditos das imagens do Flip Atlas
 
+Idealizado por Alessandro Marcelino Santos.
+
 Última atualização: RASCUNHO · [English](../credits/)
 
 Os fundos das fases do **Flip Atlas**, da Single Drop Games, são arte original criada a partir de fotos reais de uso aberto. A direção de arte é nossa: ferramentas de IA (Google Gemini) aplicaram o estilo do jogo sobre cada foto, o Upscayl (ampliação por IA) aumentou a resolução, e o resultado foi revisado e retocado sob a nossa direção de arte. Por isso, todas as imagens abaixo foram modificadas em relação à foto original. O logo, as peças, o tabuleiro e o globo foram feitos sem IA.
