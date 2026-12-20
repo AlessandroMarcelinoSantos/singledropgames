@@ -2,7 +2,9 @@
 
 Idealizado por Alessandro Marcelino Santos.
 
-Última atualização: RASCUNHO · [English](../credits/)
+Última atualização: RASCUNHO
+
+**Português** · [English](../credits/) · [Español](../es/credits/) · [Français](../fr/credits/) · [Deutsch](../de/credits/) · [Italiano](../it/credits/) · [Русский](../ru/credits/) · [Polski](../pl/credits/) · [Türkçe](../tr/credits/) · [Bahasa Indonesia](../id/credits/) · [日本語](../ja/credits/) · [한국어](../ko/credits/) · [简体中文](../zh-hans/credits/) · [繁體中文](../zh-hant/credits/) · [हिन्दी](../hi/credits/)
 
 Os fundos das fases do **Flip Atlas**, da Single Drop Games, são arte original criada a partir de fotos reais de uso aberto. A direção de arte é nossa: ferramentas de IA (Google Gemini) aplicaram o estilo do jogo sobre cada foto, o Upscayl (ampliação por IA) aumentou a resolução, e o resultado foi revisado e retocado sob a nossa direção de arte. Por isso, todas as imagens abaixo foram modificadas em relação à foto original. O logo, as peças, o tabuleiro e o globo foram feitos sem IA.
 

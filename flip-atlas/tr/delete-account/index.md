@@ -1,0 +1,58 @@
+# Flip Atlas hesabınızı silin
+
+TASLAK
+
+*Bu çeviri ile Portekizce sürüm arasında herhangi bir farklılık olması durumunda Portekizce sürüm geçerlidir.*
+
+[Português](../../excluir-conta/) · [English](../../delete-account/) · [Español](../../es/delete-account/) · [Français](../../fr/delete-account/) · [Deutsch](../../de/delete-account/) · [Italiano](../../it/delete-account/) · [Русский](../../ru/delete-account/) · [Polski](../../pl/delete-account/) · **Türkçe** · [Bahasa Indonesia](../../id/delete-account/) · [日本語](../../ja/delete-account/) · [한국어](../../ko/delete-account/) · [简体中文](../../zh-hans/delete-account/) · [繁體中文](../../zh-hant/delete-account/) · [हिन्दी](../../hi/delete-account/)
+
+Bu sayfa, **Single Drop Games**'in Google Play'deki **Flip Atlas: Dünya Turu** oyununa aittir.
+
+Flip Atlas, çevrimiçi VERSUS'a veya çevrimiçi CO-OP'a girdiğinizde ya da ilk kez jeton kazandığınızda anonim bir hesap oluşturur. Bu hesap isteğe bağlı olarak Google Play Oyunlar profilinize bağlanabilir. Bu hesabı ve tüm verilerini iki şekilde silebilirsiniz.
+
+## Oyunda (hemen)
+
+1. Flip Atlas'ı açın.
+2. **VERSUS › ÇEVRİMİÇİ** bölümüne gidin ve **ÇEVRİMİÇİ HESAP**'ı açmak için takma adınıza dokunun.
+3. **ÇEVRİMİÇİ VERİLERİMİ SİL**'e dokunun ve onaylayın.
+
+Çevrimiçi moda hiç girmediyseniz ama jeton kazandıysanız: **AYARLAR**'da **SUNUCUDAKİ VERİLERİMİ SİL**'e dokunun ve onaylayın. Düğme yalnızca oyun hesabınızı oluşturduktan sonra görünür.
+
+Hesap sunucumuzda anında silinir.
+
+## E-postayla
+
+Düğmeyi kullanamıyorsanız (örneğin oyun artık yüklü değilse), "Flip Atlas hesabını sil" konulu bir e-postayla **contact@singledropgames.com** adresine yazın ve şunları ekleyin:
+- **hesap kodu**: 8 karakterden oluşur (K7Q2 M9XP gibi 4'erli iki grup) ve düğmenin hemen altında, ÇEVRİMİÇİ HESAP'ta veya SUNUCUDAKİ VERİLERİMİ SİL penceresinde "HESAP KODU" olarak görünür;
+- kodunuz yoksa: çevrimiçi takma adınız ve son çevrimiçi maçınızın yaklaşık tarihi ya da hiç çevrimiçi oynamadıysanız en son jeton kazandığınız yaklaşık tarih. Hesabın Play Oyunlar'a bağlı olup olmadığını da belirtin.
+
+Bu bilgiler hesabı güvenli bir şekilde bulmaya yetmezse silmeden önce ek bilgi isteriz. Böylece kimse başkasının hesabını silemez.
+
+30 gün içinde yanıt verir ve hesabı sileriz; bunu e-postayla onaylarız. Talep onaylandıktan sonra sunucu hesabı 5 dakika içinde siler. Hesap kodu, yalnızca talebin karşılandığını kaydetmek için 30 gün daha silme talepleri listesinde kalır ve sonra listeden çıkarılır.
+
+**Parayla jeton veya güçlendirici mi satın aldınız?** Bunlar da silinir ve geri gelmez. Kullanmadığınız kısmın iadesini istiyorsanız, silme işleminden önce aynı e-postada isteyin.
+
+## Silinenler
+
+- Hesap: anonim kurulum numarası ve takma ad (rastgele veya yazılmış).
+- Jetonlar, güçlendirici stoku (parayla satın alınanlar dahil), bunların kaydı ve zaten ödenmiş yer bonusları. Bunlar geri gelmez.
+- Hesap satın alma yaptıysa, Google Hesabınızın tanımlayıcısı.
+- Yaptığınız veya hakkınızda yapılan şikayetler ve bunlardan doğan oyuncular arası engellemeler. Bir istisna, hâlâ incelenmekte olan bir şikayettir: bu şikayet, silinen hesapla bağlantısı olmadan yalnızca şikayet edilen takma adı, nedeni ve kararı saklayarak sonuna kadar devam eder ve inceleme ve itiraz sona erdiğinde silinir. Şikayet size karşıysa bildirim veya itiraz olmaz ve bu en fazla 7 gün sürer; şikayet eden sizseniz sonucu almazsınız ve diğer kişinin itiraz süresi nedeniyle bu en fazla 44 gün sürer.
+- Seçilen avatar ve banner.
+- Puanlar, sezon tablosundaki sıra (tablodan hemen çıkarsınız), madalyalar, gelişim, çevrimiçi sonuçlar ve adil oyun incelemeleri.
+- Varsa Play Oyunlar bağlantısı: sunucumuzda saklanan oyuncu kodu.
+- Maçların hamleleri.
+
+**Diğer istisna, son 180 gündeki parayla yapılan satın almalardır.** Bunların kaydı iade için her satın almadan sonra 180 gün boyunca saklanır: hesap kodu, tarih, ürün, sipariş numarası, teslim edilenler, iade ve satın alınanların ne kadarının henüz kullanılmamış olduğu. Bu kayıtta takma ad, cihaz veya Google Hesabı tanımlayıcısı bulunmaz ve süre sonunda kendiliğinden silinir.
+
+Bu istisnalar dışında, silme işleminden sonra hesaptan hiçbir şey saklanmaz.
+
+## Silinmeyenler
+
+- **Cihazınızda kayıtlı ilerleme** (bölümler, yıldızlar ve ayarlar). Bu ilerleme yalnızca cihazda kalır ve oyun kaldırıldığında kaybolur.
+- **Google Hesabınızda Flip Atlas'a verilen yetki.** Google Hesabı › Güvenlik › Üçüncü taraf uygulamalar ve hizmetler bölümünden iptal edin.
+- **Google Play Oyunlar profiliniz.** Bu profil Google'a aittir. Profili veya içinde saklanan Flip Atlas verilerini silmek için [Play Oyunlar profilini](https://play.google.com/games/profile) ya da [Google Hesabım](https://myaccount.google.com) sayfasını kullanın.
+
+12 ay boyunca hiçbir çevrimiçi etkinlik (çevrimiçi maç veya cüzdan kullanımı: jetonları senkronize etmek, satın almak veya harcamak) olmayan bir hesap da jetonlarıyla birlikte otomatik olarak silinir. Son 180 gündeki satın almalar yukarıda açıklandığı şekilde saklanır.
+
+Daha fazla ayrıntı [gizlilik politikasında](../privacy/).

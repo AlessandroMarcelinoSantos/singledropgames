@@ -1,0 +1,274 @@
+# Datenschutzerklärung von Flip Atlas
+
+Zuletzt aktualisiert: ENTWURF
+
+*Bei Abweichungen zwischen dieser Übersetzung und der portugiesischen Fassung ist die portugiesische Fassung maßgeblich.*
+
+[Português](../../privacidade/) · [English](../../privacy/) · [Español](../../es/privacy/) · [Français](../../fr/privacy/) · **Deutsch** · [Italiano](../../it/privacy/) · [Русский](../../ru/privacy/) · [Polski](../../pl/privacy/) · [Türkçe](../../tr/privacy/) · [Bahasa Indonesia](../../id/privacy/) · [日本語](../../ja/privacy/) · [한국어](../../ko/privacy/) · [简体中文](../../zh-hans/privacy/) · [繁體中文](../../zh-hant/privacy/) · [हिन्दी](../../hi/privacy/)
+
+Diese Datenschutzerklärung erläutert, wie das Spiel **Flip Atlas** von Single Drop Games mit personenbezogenen Daten umgeht.
+
+**Zusammenfassung:**
+- **Wenn du allein oder gegen den Roboter spielst,** bleibt dein Fortschritt auf dem Gerät. Wenn du Münzen verdienst oder ausgibst, nutzt das Spiel ein anonymes Konto auf unserem Server, um sie aufzubewahren (siehe „Die Münzen“).
+- **Im Online-VERSUS und im Online-CO-OP** sendet das Spiel nur das an unseren Server, was für die Partie nötig ist:
+  - eine anonyme Nummer, die das Spiel selbst zufällig erzeugt;
+  - den Avatar und das Banner, die du auswählst, und, wenn du 18 Jahre oder älter bist und es möchtest, den Spitznamen, den du eingibst;
+  - die Züge, die Ergebnisse und die Punkte;
+  - wenn du das Konto mit Play Spiele verknüpfen möchtest, deren Spielercode.
+- **Die Saisontabelle ist öffentlich** für alle, die online spielen: Sie zeigt Spitzname, Avatar, Banner und Punkte, niemals Namen oder Alter.
+- **Unter 18-Jährige haben immer den zufällig erzeugten Spitznamen.** Erwachsene können einen Spitznamen eingeben, der einen Filter durchläuft und gemeldet werden kann.
+- **Was das Spiel nicht abfragt:** Name, E-Mail-Adresse, Telefonnummer, Standort und Alter.
+- **In einigen Ländern nutzt das Spiel unseren Server nicht:** Alles bleibt auf dem Gerät, ohne Online-Modus und ohne Käufe mit Echtgeld (siehe „Das Land“).
+- **Wir verkaufen und teilen keine** Daten, und das Spiel enthält keine Werbung.
+
+## Allein spielen
+
+- Der Fortschritt (geschaffte Level, Sterne und gewählte Optionen) wird nur im internen Speicher deines Geräts gespeichert, im privaten Bereich der App.
+- Auch die Partien gegen den Roboter nutzen kein Internet.
+- Die Münzen und die Power-ups sind die Ausnahme: siehe „Die Münzen“ weiter unten.
+- Wenn du das Spiel deinstallierst, werden diese Daten gelöscht.
+
+## Die Münzen
+
+Wenn du zum ersten Mal Münzen verdienst oder den SHOP öffnest, erstellt das Spiel ein anonymes Konto auf unserem Server (außer in den Ländern unter „Das Land“ und für Kinder unter 13 Jahren). Es fragt dich nach nichts und zeigt keine Nutzungsbedingungen an, weil es weder einen Spitznamen noch Kontakt zu anderen Spielern hat. Der SHOP, der Tausch von Münzen gegen Sterne und der Schnellkauf von Power-ups brauchen Internet.
+
+| Was | Wofür | Wie lange |
+|---|---|---|
+| Die anonyme Installationsnummer, vom Spiel zufällig erzeugt (dieselbe wie im Online-Modus), und der kurze Kontocode | Wissen, wem die Münzen gehören, ohne Namen oder E-Mail-Adresse, und eine Löschanfrage per E-Mail ermöglichen | Bis du deine Daten löschst oder nach 12 Monaten ohne jede Online-Aktivität |
+| Das Münzguthaben, der Bestand an Power-ups und die Aufzeichnung jedes Gewinns und jeder Ausgabe (wie viel, wofür und wann) | Die Münzen und Power-ups aufbewahren und verhindern, dass sie außerhalb des Spiels kopiert oder erzeugt werden | Dieselbe Frist wie das Konto |
+| Welche Orte den Bonus für den abgeschlossenen Ort bereits ausgezahlt haben | Denselben Bonus nicht zweimal auszahlen | Dieselbe Frist wie das Konto |
+| Die Züge, mit denen die Szenen eines Ortes gewonnen wurden (nur die Tasten und die beim TELEPORTIEREN gewählten Felder) | Der Server spielt die Züge nach, um die Münzen dieses Ortes zu prüfen | Werden nicht auf dem Server gespeichert: Er prüft sie und verwirft sie sofort |
+| Die Kennung deines Google-Kontos, nur wenn du etwas kaufst | Speichern, was du gekauft hast, und es auf einem anderen Gerät wiederherstellen | Dieselbe Frist wie das Konto |
+| Jeder Kauf: das Datum, das Produkt, die Bestellnummer bei Google Play, was geliefert wurde, und die Erstattung, falls es eine gab | Das Gekaufte liefern, die Zahlung mit Google Play abgleichen und Erstattungsanfragen bearbeiten | Dieselbe Frist wie das Konto. **Wird das Konto gelöscht, bleiben sie bis 180 Tage nach jedem Kauf gespeichert** (siehe „Deine Daten löschen“) |
+
+- **Auf dem Gerät:** Das Spiel speichert die kürzeste Zugfolge, mit der jede Szene gewonnen wurde, um sie zu senden, wenn du den Ort abschließt. Ohne Internet wartet sie und wird bei der nächsten Verbindung gesendet. Sobald der Server den Ort ausgezahlt hat, löscht das Gerät diese Züge.
+- Der Server erhält weder die Sterne noch die gewählten Optionen: Sie bleiben nur auf dem Gerät.
+- **Wenn du das Spiel deinstallierst:** Die anonyme Nummer verschwindet vom Gerät, und die Münzen bleiben an das alte Konto gebunden, das nach 12 Monaten ohne Nutzung gelöscht wird. Um es früher zu löschen, nutze den Button vor dem Deinstallieren.
+
+## Käufe mit Echtgeld
+
+- Im SHOP kannst du Münzen und Power-ups mit Echtgeld über Google Play kaufen. Die Zahlung erfolgt bei Google Play: Das Spiel und unser Server sehen nie deine Karte oder andere Zahlungsdaten.
+- Zum Kaufen muss das Spielkonto mit deinem Google-Konto verknüpft sein. So geht das Gekaufte nicht verloren, wenn du das Gerät wechselst.
+- Bei beaufsichtigten Konten kommt ein Kauf nur mit Genehmigung der erziehungsberechtigten Person zustande, über die Tools von Google Play selbst (Family Link).
+- Gekauftes wird zuletzt verbraucht: Das Spiel nutzt zuerst die Münzen und Power-ups, die du beim Spielen verdient hast.
+- **Erstattung:** Wenn Google Play einen Kauf erstattet, wird das Gekaufte vom Konto entfernt. Im SHOP öffnet ein Tippen auf das Guthaben das Fenster GUTHABEN, das zeigt, was gekauft und noch nicht verbraucht wurde. Dessen Button ERSTATTUNG ANFORDERN öffnet eine E-Mail an contact@singledropgames.com, in der der Kontocode bereits eingetragen ist. Eltern oder Erziehungsberechtigte können die Erstattung des gekauften und nicht verbrauchten Guthabens auch direkt per E-Mail an diese Adresse anfordern, mit dem Kontocode oder der Bestellnummer bei Google Play. Über dieselbe E-Mail-Adresse kannst du fragen, wie viel vom gekauften Guthaben noch nicht verbraucht ist.
+
+## Die Altersgruppe
+
+- Beim Start fragt das Spiel bei Google Play die Altersgruppe des Kontos ab (zum Beispiel „18 Jahre oder älter“). Eine Antwort kommt nur, wenn die Person oder die erziehungsberechtigte Person entschieden hat, sie mit Apps zu teilen.
+- Sie dient nur dazu, das Spiel an das Alter anzupassen: Zum Beispiel darf nur, wer 18 Jahre oder älter ist, einen Spitznamen eingeben, und Kinder unter 13 Jahren spielen ohne Online-Modus und ohne Käufe mit Echtgeld (siehe „Kinder und Jugendliche“). Zusammen mit ihr teilt Google Play bei beaufsichtigten Konten mit, ob die erziehungsberechtigte Person den Online-Modus und die Käufe genehmigt hat.
+- **Was nicht passiert:**
+  - die Altersgruppe wird nicht gespeichert;
+  - sie verlässt das Gerät nicht;
+  - sie wird nicht an unseren Server gesendet.
+- Ohne Altersangabe wählt das Spiel dort, wo das Alter eine Rolle spielt, die schützendste Einstellung (zum Beispiel den zufällig erzeugten Spitznamen), und Online-Modus und Käufe folgen den Regeln für „13 bis 17 Jahre und Alter nicht angegeben“ (siehe „Kinder und Jugendliche“).
+
+## Das Land
+
+- Das Spiel liest auf dem Gerät das Land deines Google Play-Kontos aus. Wenn der Store es nicht angibt, nutzt es die Region der Gerätesprache (zum Beispiel ergibt „Portugiesisch (Brasilien)“ Brasilien). Das Land wird nicht gespeichert und nicht an unseren Server gesendet.
+- **In der Europäischen Union, in Norwegen, Island, Liechtenstein, im Vereinigten Königreich und in Russland erstellt das Spiel kein Konto auf unserem Server.** In diesen Ländern:
+  - bleiben die Münzen und Power-ups nur auf dem Gerät, und nichts wird an den Server gesendet, nicht einmal der Play Spiele-Code;
+  - gibt es weder Online-VERSUS noch Online-CO-OP noch Käufe mit Echtgeld. Die beim Spielen verdienten Münzen, VERSUS gegen den Roboter und CO-OP auf demselben Gerät bleiben erhalten;
+  - verschwinden die Münzen und Power-ups mit dem Spiel, wenn du es deinstallierst.
+- **Wenn dein Google Play-Konto in eines dieser Länder wechselt,** holt das Spiel beim nächsten Start mit Internetverbindung alle Münzen und Power-ups des Serverkontos auf das Gerät, auch die gekauften, und löscht das Konto, wie bei MEINE DATEN LÖSCHEN (mit derselben Ausnahme für die Käufe der letzten 180 Tage, die für die Erstattung aufbewahrt werden).
+
+## Online-VERSUS
+
+Wenn du das Online-VERSUS betrittst, verbindet sich das Spiel mit dem Server von Single Drop Games. Die Verbindung ist verschlüsselt. Wenn du nie online spielst, passiert nichts von alledem.
+
+**An den Server gesendete Daten:**
+
+| Daten | Wofür sie dienen | Wie lange sie gespeichert bleiben |
+|---|---|---|
+| Anonyme Installationsnummer, die das Spiel zufällig erzeugt, wenn du zum ersten Mal online gehst, und ein kurzer Kontocode, der dir im Spiel angezeigt wird | Dein Online-Konto identifizieren, ohne Namen oder E-Mail-Adresse, und eine Löschanfrage per E-Mail ermöglichen | Bis du deine Daten löschst oder nach 12 Monaten ohne jede Online-Aktivität |
+| Spielercode von Play Spiele und ein Hash davon (nur wenn du das Konto verknüpfst) | Dein Online-Konto auf einem anderen Gerät wiederherstellen. Aus dem Hash lässt sich der Code nicht zurückgewinnen; er dient dazu, in einer künftigen Version zu erkennen, wer beim Testen des Spiels geholfen hat (die Alpha-Tester-Medaille) | Bis du deine Daten löschst oder nach 12 Monaten ohne jede Online-Aktivität |
+| Gewählter Avatar und gewähltes Banner (aus dem Set des Spiels selbst) | Sie dem Gegner und in der Saisontabelle anzeigen | Bis du deine Daten löschst oder nach 12 Monaten ohne jede Online-Aktivität |
+| Punkte, Platz in der Saison und die Punkte jedes Tages | Die Saisontabelle und das Diagramm deiner Entwicklung | Bis du deine Daten löschst oder nach 12 Monaten ohne jede Online-Aktivität. Am Ende jeder Saison beginnt die Tabelle von vorn. Die abgeschlossene Tabelle (Platz und Punkte aller Spieler) bleibt bis zum nächsten Saisonabschluss gespeichert, für die HALLE DER CHAMPIONS der vorherigen Saison, die in einer künftigen Version kommt, und wird bei der ersten Bereinigung danach gelöscht (die Bereinigung läuft zusammen mit den Partien, höchstens alle 6 Stunden). In deinem Konto bleiben dein Platz in der vorherigen Saison und dein bester Platz gespeichert, zusammen mit der Saison, in der du ihn erreicht hast |
+| Online-Ergebnisse: Siege, Unentschieden, Niederlagen, die letzten 10 Partien, die Siegesserie und der beste Platz in einer Saison | Dir deinen Verlauf anzeigen | Bis du deine Daten löschst oder nach 12 Monaten ohne jede Online-Aktivität |
+| Medaillen: wie oft du jede gewonnen hast, die Monate, die bereits eine Medaille gebracht haben, und für die letzten 12 Saisons, in denen du eine Medaille gewonnen hast, der Monat, der Endplatz und die Medaille; außerdem die PIONIER-Nummer (die Reihenfolge, in der das Konto auf dem Server erstellt wurde, für die Medaille der ersten 1000 Konten) | Deine Medaillen und deinen Verlauf in deinem Profil anzeigen, in einer künftigen Version. Nur du siehst das Profil; die anderen Spieler werden nur die Medaillen sehen, die du für das Banner auswählst | Bis du deine Daten löschst oder nach 12 Monaten ohne jede Online-Aktivität. Wenn die 13. Saison mit Medaille hinzukommt, fällt die älteste aus der Liste. Wird Schummeln bestätigt, wird die Medaille dieser Saison entzogen; sie kommt zurück, wenn dem Einspruch stattgegeben wird |
+| Eingegebener Spitzname (nur für Personen ab 18 Jahren, wenn du möchtest) | Dem Gegner und in der Tabelle zeigen, wer du bist | Bis du ihn änderst oder deine Daten löschst oder nach 12 Monaten ohne jede Online-Aktivität. Wird er aufgrund einer Meldung entfernt, bleibt er bis zum Abschluss der Prüfung und des Einspruchs gespeichert |
+| Meldungen, die du machst oder erhältst (wer gemeldet hat, wer gemeldet wurde, der Spitzname, der gewählte Grund, die Datumsangaben, die Entscheidung und der Einspruch, falls es einen gab) | Moderation der Spitznamen und Beantwortung von Einsprüchen | 6 Monate nach der Entscheidung; gelöscht bei der ersten Bereinigung danach (die Bereinigung läuft zusammen mit den Partien, höchstens alle 6 Stunden). Eine Meldung in Prüfung bleibt gespeichert, bis Prüfung und Einspruch abgeschlossen sind |
+| Sperre zwischen der meldenden und der gemeldeten Person | Die beiden nicht in dieselbe Partie bringen, solange die Meldung geprüft wird, und, wenn sie begründet ist, nie wieder | Bis zur Entscheidung, wenn die Meldung unbegründet ist; wenn sie begründet ist, bis eine der beiden Personen ihre Daten löscht |
+| Züge jeder Partie | Das Ergebnis prüfen und Schummeln verhindern; eine Meldung prüfen | 30 Tage nach der Partie; die Züge einer Partie in Prüfung oder eines bestätigten Schummelns bleiben so lange gespeichert wie die Prüfung |
+| Die Fairplay-Prüfung: die Signale jeder markierten Partie (die Abstände zwischen den Zügen, das Tempo, die in den letzten 24 Stunden gespielten Stunden), die zurückgehaltenen Punkte und Münzen, die Entscheidung und der Einspruch; außerdem der Tempoverlauf deiner Partien | Prüfen, ob ein Mensch spielt ([Nutzungsbedingungen](../terms/), Punkt 3), und den Einspruch beantworten | Der Tempoverlauf: 30 Tage. Die gespielten Stunden: 24 Stunden. Eine freigegebene Prüfung: 30 Tage nach der Entscheidung. Ein bestätigtes Schummeln: bis zum Ende der Saison und der Einspruchsfrist (30 Tage) oder, bei einem Einspruch, bis zur Antwort. Die Markierung eines bestätigten Schummelns bleibt bestehen, solange das Konto existiert, ohne Zahlen oder Züge, für die Wiederholungsregel |
+| Mit wem du in den letzten 24 Stunden gespielt hast | Die Punkte desselben Duos auf 3 Partien in 24 Stunden begrenzen | Gelöscht bei der ersten Bereinigung nach 24 Stunden (die Bereinigung läuft zusammen mit den Partien, höchstens alle 6 Stunden) |
+| Welche Orte in deinem Spiel freigeschaltet sind (nur die Liste der Orte, ohne Sterne oder Szenen) | Die Szenen der Partie aus den Orten auslosen, die beide Spieler haben | Nur während der Partie; wird danach nicht gespeichert |
+
+**Die IP-Adresse:** Wie bei jeder Internetverbindung erhält der Server die IP-Adresse des Geräts. Sie wird nur zur Aufrechterhaltung der Verbindung verwendet und nicht gespeichert.
+
+**Der Spitzname:** Jeder Spieler erhält einen vom Spiel zufällig erzeugten Spitznamen aus Wörtern des Spiels selbst, der niemanden identifiziert. Wer 18 Jahre oder älter ist, kann ihn durch einen eingegebenen Spitznamen ersetzen (siehe „Spitznamen und Meldungen“). Es gibt keinen Chat zwischen Spielern: Der Spitzname ist der einzige Text, den ein Spieler vom anderen sieht.
+
+**Mit Play Spiele verknüpfen (optional):** Um dein Online-Konto auf einem anderen Gerät wiederherzustellen, kannst du es mit deinem Google Play Spiele-Profil verknüpfen. Ohne Verknüpfung bleibt das Konto anonym.
+- Play Spiele wird nur aufgerufen, wenn du auf MIT PLAY SPIELE VERKNÜPFEN oder MIT PLAY SPIELE ANMELDEN tippst, nie beim Öffnen des Spiels.
+- Unser Server speichert nur den Spielercode, den Play Spiele für Flip Atlas erstellt. Wir speichern weder deinen Namen noch deine E-Mail-Adresse noch dein Profilbild, und nichts aus deinem Play Spiele-Profil wird anderen Spielern angezeigt.
+- Anmeldung und Profil gehören Google und unterliegen der [Datenschutzerklärung von Google](https://policies.google.com/privacy).
+- Bei beaufsichtigten Konten von Kindern hängt das Play Spiele-Profil von der Genehmigung der erziehungsberechtigten Person in Family Link ab.
+- MEINE ONLINE-DATEN LÖSCHEN löscht das Konto und den Spielercode von unserem Server, ohne eine Aufzeichnung zu hinterlassen. Die Berechtigung, die du Flip Atlas erteilt hast, bleibt in deinem Google-Konto, und du kannst sie in den Einstellungen des Google-Kontos unter „Drittanbieter-Apps und -Dienste“ widerrufen.
+
+**Was dein Gegner sieht:**
+- deinen Spitznamen (zufällig erzeugt oder, wenn du erwachsen bist und es möchtest, eingegeben);
+- deinen Avatar und dein Banner;
+- eine Leiste mit deinem Fortschritt in der Partie.
+
+Sein Gerät erhält außerdem einen technischen Code deines Online-Kontos, den der Server erstellt, damit die Partie funktioniert. Dieser Code erscheint nicht auf dem Bildschirm und steht in keinem Zusammenhang mit deinem Gerät, deinem Namen oder Konten außerhalb des Spiels. Dein Gegner erhält weder die anonyme Installationsnummer noch die Liste deiner Orte.
+
+**Die Saisontabelle (die RANGLISTE):**
+- Ein Sieg, der Punkte bringt, bringt auch Münzen: 5 pro Sieg, bis zu 100 pro Tag (der Tag wechselt um 0:00 Uhr UTC). Sie fließen in das Guthaben und in die Aufzeichnung der Münzen ein (siehe „Die Münzen“).
+- Jede Online-Partie bringt Punkte je nach Ergebnis. Jede Saison beginnt am ersten Sonntag des Monats um 0:00 Uhr UTC (Samstag, 21:00 Uhr Brasília-Zeit) und dauert 28 oder 35 Tage, bis zum ersten Sonntag des Folgemonats.
+- Damit der Button MELDEN auf die richtige Person zielt, erhält das Gerät in der Partie und in der Tabelle einen technischen Code jedes Spielers, den der Server erstellt. Dieser Code erscheint nicht auf dem Bildschirm, identifiziert niemanden außerhalb des Servers, gibt keinen Zugriff auf andere Daten und ändert sich jede Saison.
+- Die Tabelle zeigt allen Online-Spielern die ersten 1000 der Saison, mit Platz, Spitzname, Avatar, Banner und Punkten. Wer in der Saison noch nicht gespielt hat, erscheint nicht. Unter 18-Jährige erscheinen immer mit dem zufällig erzeugten Spitznamen.
+- Du siehst immer deinen eigenen Platz. Es gibt keine Möglichkeit, aus der Tabelle herausgehalten zu werden, weil sie nur den Spitznamen zeigt und ein eingegebener Spitzname keine personenbezogenen Daten enthalten darf (siehe die [Nutzungsbedingungen](../terms/)). Um sie zu verlassen, nutze MEINE ONLINE-DATEN LÖSCHEN.
+- Deine Ergebnisse (Siege, Unentschieden, Niederlagen, letzte Partien, Serie) und das Diagramm deiner Entwicklung siehst nur du.
+- Das Spiel zeigt, wie viele Personen gerade spielen. Das ist nur eine Zählung, ohne Daten über irgendjemanden.
+
+**Was mit den Daten nicht passiert:**
+- Sie werden nicht für Werbung, Verhaltensprofile oder zur Kontaktaufnahme mit dir verwendet;
+- sie werden nicht verkauft;
+- sie werden nicht an andere Unternehmen weitergegeben.
+
+**Wo die Daten gespeichert werden:**
+- Der Server steht in Brasilien und wird von Single Drop Games selbst betrieben.
+- Die Verbindung erreicht ihn über das Netzwerk von Cloudflare, das nur den Datenverkehr weiterleitet und keine Spieldaten speichert. Cloudflare verarbeitet die technischen Verbindungsdaten, wie die IP-Adresse, gemäß der [Datenschutzerklärung von Cloudflare](https://www.cloudflare.com/privacypolicy/).
+- Falls der Server an einen anderen Ort umzieht, wird diese Datenschutzerklärung vor dem Umzug aktualisiert.
+
+## Online-CO-OP
+
+Im Online-CO-OP spielen zwei Personen gemeinsam dieselbe Szene, jede auf ihrem eigenen Gerät. Es nutzt dasselbe Konto wie das Online-VERSUS, denselben Server und dieselbe verschlüsselte Verbindung. Wenn du das Online-CO-OP nie betrittst, passiert nichts von alledem.
+
+**Wie das Duo zustande kommt:**
+- **EINLADEN:** Der Server erstellt einen Raum mit einem Code aus 6 Zeichen, der 10 Minuten gültig ist. Du kannst den Code kopieren oder über die Teilen-Funktion von Android an eine Person deiner Wahl senden. Das Spiel liest deine Kontakte nicht.
+- **CODE EINGEBEN:** Wer den Code erhalten hat, gibt ihn ein und betritt den Raum der einladenden Person.
+- **ZUFÄLLIGER PARTNER:** Der Server bringt zwei Personen zusammen, die einen Partner suchen, vorzugsweise in derselben Szene.
+- Wer durch eine Meldung gesperrt wurde, landet nicht mit der meldenden Person zusammen, weder per Code noch per Zufall.
+
+**Auf dem Server verarbeitete Daten:**
+
+| Daten | Wofür sie dienen | Wie lange sie gespeichert bleiben |
+|---|---|---|
+| Der Raum: der Code, dein Online-Konto und die Gültigkeit | Die eingeladene Person in den richtigen Raum lassen | Bis der Raum abläuft (10 Minuten) oder die Partie beginnt. Fällt der Server zwischendurch aus, bis jemand den Code versucht oder er erneut ausgelost wird |
+| Die Partnersuche: dein Online-Konto, die gewählte Szene und die Uhrzeit | Das Duo für ZUFÄLLIGER PARTNER bilden | Bis sich das Duo bildet oder du die Suche verlässt. Wird die App während der Suche geschlossen, bis zur nächsten Partneranfrage irgendeines Spielers |
+| Die Szene der Partie und die Züge beider | Ein Spielbrett nur für die beiden führen und über den Sieg entscheiden | Nur während der Partie; werden danach nicht gespeichert |
+| Die Sterne, die jeder in der Szene gewonnen hat | Sie dem Partner am Ende der Szene anzeigen | Werden nur an den Partner weitergegeben; werden nicht gespeichert |
+
+**Was dein Partner sieht:**
+- deinen Spitznamen (zufällig erzeugt oder, wenn du erwachsen bist und es möchtest, eingegeben);
+- deinen Avatar und dein Banner;
+- deine Spielfigur, wie sie sich durch die Szene bewegt, und am Ende die Sterne, die du gewonnen hast.
+
+Wie im VERSUS erhält sein Gerät außerdem einen technischen Code deines Kontos, der nicht auf dem Bildschirm erscheint und nur für den Button MELDEN dient.
+
+**Was es nicht gibt:** Es gibt keinen Chat, keine Reaktionen und keinen freien Text zwischen den beiden. Das Online-CO-OP bringt keine Punkte und zählt nicht für die Saisontabelle. Die Sterne bleiben auf deinem Gerät gespeichert, wie beim Spielen allein. Der Server vermerkt nur die Szene und die Farbe, die das Duo gemeinsam gewonnen hat, in beiden Konten, damit dies als Nachweis für diese Szene bei den Münzen für den abgeschlossenen Ort gilt; das bleibt gespeichert, bis das Konto gelöscht wird.
+
+## Spitznamen und Meldungen
+
+**Eingegebener Spitzname:**
+- Das Eingabefeld erscheint nur, wenn Google Play mitteilt, dass das Konto 18 Jahre oder älter ist. Die Prüfung erfolgt auf dem Gerät: Unser Server erhält nur den Spitznamen, nie das Alter.
+- Vor der Eingabe akzeptierst du die [Nutzungsbedingungen](../terms/). Sie verbieten unter anderem Beleidigungen und personenbezogene Daten (vollständiger Name, Telefonnummer, E-Mail-Adresse, @ oder Links).
+- Der Server lässt jeden eingegebenen Spitznamen durch einen Wortfilter laufen. Lehnt der Filter ihn ab, wird der Spitzname nicht gespeichert.
+- Du kannst den Spitznamen 1-mal pro Saison ändern, auch zurück zum zufällig erzeugten. Ein Auslosen ohne Speichern zählt nicht.
+
+**MELDEN:** In der Partie oder in der Tabelle kann jeder Spieler einen eingegebenen Spitznamen melden (der zufällig erzeugte stammt aus den Wörtern des Spiels und muss nicht gemeldet werden), indem er einen Grund auswählt.
+- Die Meldung ist für uns nicht anonym: Sie ist mit dem Online-Konto der meldenden Person verknüpft, wie es das Estatuto Digital da Criança e do Adolescente (brasilianisches Digitalstatut für Kinder und Jugendliche) verlangt. Die gemeldete Person erfährt nicht, wer sie gemeldet hat.
+- Der gemeldete Spitzname wird bis zur Überprüfung durch den zufällig erzeugten ersetzt.
+- Während die Meldung geprüft wird, landen die meldende und die gemeldete Person nicht in derselben Partie. Ist die Meldung begründet, gilt das für immer; ist sie unbegründet, endet es.
+- Die Überprüfung erfolgt durch eine Person bei Single Drop Games mit einem internen Tool, ohne externes Unternehmen. Die automatische Entscheidung ist die des Wortfilters.
+- Die gemeldete Person wird im Spiel benachrichtigt: dass der Spitzname ersetzt wurde, aus welchem Grund, ob die Entscheidung automatisch oder von einer Person getroffen wurde und wie sie Einspruch einlegen kann.
+- Die meldende Person erhält das Ergebnis im Spiel.
+
+**Die Fristen und die Regeln** für Prüfung und Einspruch stehen in den [Nutzungsbedingungen](../terms/).
+
+## Deine Daten löschen
+
+**Per Button:**
+- **Wenn du schon online warst:** Tippe unter **VERSUS › ONLINE** auf deinen Spitznamen, um das **ONLINE-KONTO** zu öffnen, nutze **MEINE ONLINE-DATEN LÖSCHEN** und bestätige.
+- **Wenn du nie online warst, aber schon Münzen verdient hast:** Nutze unter **OPTIONEN** den Button **MEINE SERVERDATEN LÖSCHEN** und bestätige. Der Button erscheint erst, wenn das Spiel dein Konto bereits erstellt hat.
+- Der Server löscht dein Konto mit allem, was damit verknüpft ist: **die Münzen, den Bestand an Power-ups, deren Aufzeichnung und die bereits ausgezahlten Ortsboni** und, wenn du online spielst, auch den eingegebenen Spitznamen, den Avatar, das Banner, die Punkte, den Platz in der Tabelle, die Medaillen, die Ergebnisse, die Züge, die Meldungen, die daraus entstandenen Sperren, die Fairplay-Prüfungen und die Verknüpfung mit Play Spiele. Du verschwindest sofort aus der Tabelle.
+- **Die Ausnahme für Käufe mit Echtgeld:** Wenn du in den letzten 180 Tagen etwas gekauft hast, bleibt die Aufzeichnung dieser Käufe 180 Tage nach jedem Kauf für die Erstattung gespeichert. Gespeichert bleiben der Kontocode, das Datum, das Produkt, die Bestellnummer, was geliefert wurde, die Erstattung und wie viel vom Gekauften beim Löschen des Kontos noch nicht verbraucht war. Diese Aufzeichnung enthält weder einen Spitznamen noch ein Gerät noch die Kennung deines Google-Kontos und wird am Ende der Frist bei der täglichen Bereinigung automatisch gelöscht. Die gekauften Münzen und Power-ups verschwinden mit dem Konto.
+- Die andere Ausnahme ist eine Meldung, die noch geprüft wird. Sie wird zu Ende geführt, wobei nur der gemeldete Spitzname, der Grund und die Entscheidung gespeichert bleiben, ohne Verbindung zu deinem gelöschten Konto:
+  - wenn die Meldung gegen dich gerichtet war, gibt es keine Benachrichtigung und keinen Einspruch, weil das Konto nicht mehr existiert;
+  - wenn du gemeldet hast, kann die gemeldete Person noch Einspruch einlegen, und du erhältst das Ergebnis nicht.
+  Wenn Prüfung und Einspruch abgeschlossen sind, wird der Rest deines Kontos gelöscht. Nach den Fristen der [Nutzungsbedingungen](../terms/) dauert das höchstens 7 Tage, wenn die Meldung gegen dich gerichtet war, und bis zu 44 Tage, wenn du gemeldet hast, wegen der Einspruchsfrist der anderen Person.
+- Das Spiel erzeugt eine neue Nummer. Wenn du wieder online gehst, beginnst du bei null.
+- **Was gelöscht wurde, kommt nicht zurück** (auch die gekauften Münzen nicht; siehe die [Nutzungsbedingungen](../terms/)), und das Spiel weist dich darauf hin, bevor du bestätigst.
+- Der auf dem Gerät gespeicherte Fortschritt (Level und Sterne) ist nicht betroffen.
+
+**Automatische Löschung:** Ein Konto, das 12 Monate lang keinerlei Online-Aktivität hat, wird ebenfalls gelöscht, mitsamt den Münzen. Als Aktivität zählen das Spielen einer Online-Partie und die Nutzung der Wallet: Münzen synchronisieren, kaufen oder ausgeben. Auch hier bleiben die Käufe der letzten 180 Tage wie oben beschrieben gespeichert.
+
+**Wenn du das Spiel deinstallierst:**
+- verschwindet die anonyme Nummer vom Gerät, und das Spiel kann das alte Konto nicht mehr löschen;
+- wird dieses nach 12 Monaten automatisch gelöscht, mitsamt den Münzen, die darauf waren.
+- Um es früher zu löschen, nutze den Button vor dem Deinstallieren.
+
+**Per E-Mail:** Wenn du den Button nicht nutzen kannst, folge der [Seite zur Kontolöschung](../delete-account/). Dort wird der KONTOCODE aus 8 Zeichen verlangt, der direkt unter dem Button erscheint, im ONLINE-KONTO oder im Fenster von MEINE SERVERDATEN LÖSCHEN. Ohne den Code werden der Spitzname und das ungefähre Datum der letzten Online-Partie verlangt oder, ohne Online-Modus, das ungefähre Datum, an dem du zuletzt Münzen verdient hast. Bei Zweifeln fragen wir vor dem Löschen nach weiteren Angaben. Die Löschung per E-Mail folgt denselben Regeln wie der Button, einschließlich der Ausnahme für die Käufe der letzten 180 Tage. Nach Bestätigung der Anfrage löscht der Server das Konto innerhalb von 5 Minuten. Der Kontocode bleibt noch 30 Tage auf der Liste der Löschanfragen, nur um festzuhalten, dass die Anfrage erledigt wurde, und wird dann entfernt.
+
+**Weitere Anfragen nach der Lei Geral de Proteção de Dados (brasilianisches Datenschutzgesetz, Lei 13.709/2018, art. 18):** Schreib an contact@singledropgames.com.
+
+## Kinder und Jugendliche
+
+Flip Atlas kann von Kindern gespielt werden und nimmt am Familienprogramm von Google Play teil.
+
+**Wie das Spiel das Alter erfährt:** über die Altersgruppe und die Genehmigung der erziehungsberechtigten Person, die Google Play mitteilt (API Play Age Signals). Diese Information bleibt nur auf dem Gerät: **Das Alter gelangt nie an unseren Server.** Das Spiel fragt Google Play ab, bevor es irgendein Konto auf dem Server erstellt. In vielen Ländern und auf dem PC teilt Google Play das Alter nicht mit. In diesem Fall gelten die Regeln für „13 bis 17 Jahre und Alter nicht angegeben“ weiter unten.
+
+**Kinder unter 13 Jahren (laut Google Play):**
+- spielen nur auf dem Gerät: **kein Konto auf unserem Server**, kein Online-VERSUS und -CO-OP und keine Käufe mit Echtgeld;
+- das Spielen allein, gegen den Roboter und die Kampagne bleiben unverändert, und die beim Spielen verdienten Münzen bleiben auf dem Gerät gespeichert;
+- die Online-Optionen erscheinen deaktiviert, mit dem Hinweis „Online ab 13 Jahren“;
+- wenn bereits ein Konto auf dem Server existierte, kommen die Münzen ohne Verlust auf das Gerät, und das Konto wird gelöscht, wie bei MEINE DATEN LÖSCHEN (einschließlich der Ausnahme für die Käufe der letzten 180 Tage, die für die Erstattung aufbewahrt werden). Das Gerät speichert den Code des gelöschten Kontos, damit die Eltern die Erstattung weiterhin über ERSTATTUNG ANFORDERN im Fenster GUTHABEN oder über contact@singledropgames.com anfordern können.
+
+**Mit Family Link beaufsichtigte Konten:** Wenn Google Play die Genehmigung der erziehungsberechtigten Person verlangt und diese aussteht oder verweigert wurde, sind der Online-Modus und die Käufe mit Echtgeld gesperrt, mit dem Hinweis, die erziehungsberechtigte Person zu fragen. Der Rest des Spiels funktioniert weiter.
+
+**13 bis 17 Jahre und Alter nicht angegeben:**
+- unter 18-Jährige und Personen ohne Altersangabe behalten immer den zufällig erzeugten Spitznamen: Das Eingabefeld erscheint für sie nicht;
+- es gibt keinen Chat zwischen Spielern;
+- jeder von einem Erwachsenen eingegebene Spitzname durchläuft den Filter und kann gemeldet werden, weil auch Kinder ihn sehen;
+- in der Saisontabelle erscheinen unter 18-Jährige nur mit dem zufällig erzeugten Spitznamen, dem Avatar und dem Banner des Spiels;
+- die Punkte kommen nur aus den Ergebnissen der Partien: Es gibt keine Belohnung für aufeinanderfolgende Tage oder für Spielzeit;
+- Käufe mit Echtgeld laufen über die Kontrollen von Google Play selbst: bei beaufsichtigten Konten nur mit Genehmigung der erziehungsberechtigten Person.
+
+**Im SHOP, für alle:**
+- die Altersfreigabe des Spiels wird oben im SHOP angezeigt;
+- die beim Spielen verdienten Münzen hängen nie von einem Kauf ab: Siege, Kampagne, Willkommensbonus und Sternetausch;
+- Eltern oder Erziehungsberechtigte können die Erstattung des Gekauften und noch nicht Verbrauchten anfordern und fragen, wie viel noch nicht verbraucht ist, über contact@singledropgames.com (siehe „Käufe mit Echtgeld“);
+- die Aufzeichnung der Käufe bleibt mindestens 180 Tage gespeichert, auch wenn das Konto gelöscht wird.
+
+**Was verarbeitet wird** (bei Personen mit einem Konto auf dem Server, also allen, die laut Google Play nicht unter 13 sind): die anonyme Nummer, das Guthaben und die Aufzeichnung der Münzen und Power-ups, die bereits ausgezahlten Ortsboni, die Züge eines abgeschlossenen Ortes (sofort geprüft und verworfen), der gewählte Avatar und das gewählte Banner, die Züge, die Ergebnisse und die Punkte, die Meldungen, die die Person macht, die Liste der Orte während der Partie und gegebenenfalls der Spielercode von Play Spiele, die Kennung des Google-Kontos und die Aufzeichnung der Käufe. Diese Daten werden im besten Interesse des Kindes und des Jugendlichen verarbeitet, ausschließlich für den Betrieb der Partien, der Münzen und der Käufe, gemäß:
+- der Lei Geral de Proteção de Dados (brasilianisches Datenschutzgesetz, art. 14);
+- dem Enunciado CD/ANPD nº 1/2023 (Stellungnahme der brasilianischen Datenschutzbehörde ANPD);
+- dem Estatuto Digital da Criança e do Adolescente (brasilianisches Digitalstatut für Kinder und Jugendliche, Lei 15.211/2025).
+
+**In den Vereinigten Staaten (COPPA):**
+- von Personen, die laut Google Play unter 13 Jahre alt sind, erheben wir keinerlei personenbezogene Daten: Das Spiel funktioniert ohne Konto auf unserem Server;
+- wenn Google Play das Alter nicht mitteilt, erheben wir nur das, was für den Betrieb des Dienstes nötig ist (die anonyme Nummer, den Spielercode von Play Spiele, wenn das Konto verknüpft ist, und die IP-Adresse der Verbindung), und nie für Werbung, Profile oder Kontaktaufnahme.
+
+**Eltern und Erziehungsberechtigte können:**
+- in Family Link den Online-Modus und die Käufe mit Echtgeld genehmigen oder ablehnen;
+- die Erstattung des Gekauften und nicht Verbrauchten anfordern;
+- die Daten über den Button im ONLINE-KONTO oder, ohne Online-Modus, über den Button in den OPTIONEN löschen;
+- Fragen über die Kontakt-E-Mail-Adresse klären.
+
+## Dienste Dritter
+
+- Das Spiel enthält keine Analyse-, Werbe- oder Tracking-Bibliotheken.
+- Das Spiel wird über Google Play vertrieben. Die Käufe erfolgen über Google Play. Die Kaufbibliothek von Google, die im Spiel enthalten ist, sendet technische Daten des Geräts an Google (wie Modell, Sprache, Land und Netzwerktyp), gemäß der Datenschutzerklärung von Google. Das Spiel sieht die Zahlungsdaten nicht. Google kann technische Daten zu Installation, Leistung und Abstürzen erheben, gemäß der [Datenschutzerklärung von Google](https://policies.google.com/privacy). Diese Daten werden von Google verarbeitet und nicht von Single Drop Games.
+- Die Altersgruppe und die Genehmigung der erziehungsberechtigten Person stammen aus der API Play Age Signals von Google Play. Sie werden nur auf dem Gerät gelesen und verwendet, wie unter „Kinder und Jugendliche“ beschrieben, und nie an unseren Server gesendet.
+- Die Online-Verbindung läuft über Cloudflare, wie oben beschrieben.
+- Die optionale Verknüpfung nutzt Google Play Spiele, wie oben beschrieben.
+
+## Berechtigungen
+
+Das Spiel nutzt diese Android-Berechtigungen:
+- **Vibration**, für eine Rückmeldung bei Berührung;
+- **Internet**, für das Online-VERSUS und -CO-OP, die Münzen und den SHOP;
+- **In-App-Käufe über Google Play** und **Netzwerkverbindungen abrufen**, die mit der Kaufbibliothek von Google Play kommen.
+
+Das Gerät listet außerdem eine interne Berechtigung des Spiels selbst auf, die nur Flip Atlas nutzt.
+
+Das Spiel fordert keinen Zugriff auf Standort, Kamera, Mikrofon, Kontakte oder Dateien des Geräts an.
+
+## Änderungen dieser Datenschutzerklärung
+
+Wenn das Spiel neue Daten verarbeitet, wird diese Datenschutzerklärung vor der Veröffentlichung der betreffenden Version aktualisiert, mit dem neuen Datum oben.
+
+## Kontakt
+
+Fragen zu dieser Datenschutzerklärung: contact@singledropgames.com

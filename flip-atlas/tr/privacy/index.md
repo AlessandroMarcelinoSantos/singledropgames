@@ -1,0 +1,273 @@
+# Flip Atlas Gizlilik Politikası
+
+Son güncelleme: TASLAK
+
+*Bu çeviri ile Portekizce sürüm arasında herhangi bir farklılık olması durumunda Portekizce sürüm geçerlidir.*
+
+[Português](../../privacidade/) · [English](../../privacy/) · [Español](../../es/privacy/) · [Français](../../fr/privacy/) · [Deutsch](../../de/privacy/) · [Italiano](../../it/privacy/) · [Русский](../../ru/privacy/) · [Polski](../../pl/privacy/) · **Türkçe** · [Bahasa Indonesia](../../id/privacy/) · [日本語](../../ja/privacy/) · [한국어](../../ko/privacy/) · [简体中文](../../zh-hans/privacy/) · [繁體中文](../../zh-hant/privacy/) · [हिन्दी](../../hi/privacy/)
+
+Bu politika, Single Drop Games'in **Flip Atlas** oyununun kişisel bilgileri nasıl işlediğini açıklar.
+
+**Özet:**
+- **Tek başınıza veya robota karşı oynarken,** ilerlemeniz cihazda kalır. Jeton kazandığınızda veya harcadığınızda oyun, bunları saklamak için sunucumuzda anonim bir hesap kullanır (bkz. "Jetonlar").
+- **Çevrimiçi VERSUS'ta ve CO-OP'ta,** oyun sunucumuza yalnızca maç için gerekli olanı gönderir:
+  - oyunun kendisinin rastgele belirlediği anonim bir numara;
+  - seçtiğiniz avatar ve banner ile, 18 yaşında veya daha büyükseniz ve isterseniz, yazdığınız takma ad;
+  - hamleler, sonuçlar ve puanlar;
+  - hesabı Play Oyunlar'a bağlamak isterseniz, Play Oyunlar oyuncu kodunuz.
+- **Sezon tablosu, çevrimiçi oynayanlara açıktır:** takma adı, avatarı, bannerı ve puanları gösterir; adı veya yaşı asla göstermez.
+- **18 yaşından küçükler her zaman rastgele takma ad kullanır.** Yetişkinler bir takma ad yazabilir; bu takma ad filtreden geçer ve şikayet edilebilir.
+- **Oyunun istemedikleri:** ad, e-posta, telefon, konum ve yaş.
+- **Bazı ülkelerde oyun sunucumuzu kullanmaz:** her şey cihazda kalır; çevrimiçi oyun ve parayla satın alma yoktur (bkz. "Ülke").
+- **Verileri satmayız ve paylaşmayız**; oyunda reklam da yoktur.
+
+## Tek başına oynama
+
+- İlerleme (kazanılan bölümler, yıldızlar ve seçilen ayarlar) yalnızca cihazınızın dahili belleğinde, uygulamanın özel alanında kayıtlı kalır.
+- Robota karşı maçlar da internet kullanmaz.
+- Jetonlar ve güçlendiriciler bunun istisnasıdır: aşağıdaki "Jetonlar" bölümüne bakın.
+- Oyunu kaldırırsanız bu veriler silinir.
+
+## Jetonlar
+
+İlk kez jeton kazandığınızda veya MAĞAZA'yı açtığınızda oyun, sunucumuzda anonim bir hesap oluşturur ("Ülke" bölümündeki ülkeler ve 13 yaşından küçükler hariç). Bu hesap sizden hiçbir şey istemez ve koşul göstermez, çünkü takma adı yoktur ve diğer oyuncularla temas içermez. MAĞAZA, jetonların yıldızlara çevrilmesi ve güçlendiricilerin hızlı satın alınması internet gerektirir.
+
+| Ne | Ne için | Ne kadar süreyle |
+|---|---|---|
+| Oyunun rastgele belirlediği anonim kurulum numarası (çevrimiçi oyundakiyle aynı) ve kısa hesap kodu | Jetonların kime ait olduğunu ad veya e-posta olmadan bilmek ve e-postayla silme talebinde bulunmayı mümkün kılmak | Verilerinizi silene kadar veya hiçbir çevrimiçi etkinlik olmadan 12 ay geçtikten sonra |
+| Jeton bakiyesi, güçlendirici stoku ve her kazanç ya da harcamanın kaydı (ne kadar, neden ve ne zaman) | Jetonları ve güçlendiricileri saklamak ve bunların kopyalanmasını veya oyun dışında oluşturulmasını önlemek | Hesapla aynı süre |
+| Hangi yerler için yer tamamlama bonusunun zaten ödendiği | Aynı bonusu iki kez ödememek | Hesapla aynı süre |
+| Bir yerin sahnelerini kazanan hamleler (yalnızca tuşlar ve IŞINLAN'da seçilen kareler) | Sunucu, o yerin jetonlarını doğrulamak için hamleleri yeniden oynatır | Sunucuda saklanmaz: sunucu onları doğrular ve hemen siler |
+| Google Hesabınızın tanımlayıcısı, yalnızca satın alma yaparsanız | Satın aldıklarınızı saklamak ve başka bir cihazda geri yüklemek | Hesapla aynı süre |
+| Her satın alma: tarih, ürün, Google Play sipariş numarası, teslim edilenler ve varsa iade | Satın alınanı teslim etmek, ödemeyi Google Play ile doğrulamak ve iade taleplerini karşılamak | Hesapla aynı süre. **Hesap silinirse, her satın almadan sonra 180 güne kadar saklanır** (bkz. "Verilerinizi silme") |
+
+- **Cihazda:** oyun, yeri tamamladığınızda göndermek üzere her sahneyi kazanan en kısa hamle dizisini saklar. İnternet yoksa bu hamleler bekler ve bir sonraki bağlantıda gönderilir. Sunucu yerin ödemesini yaptıktan sonra cihaz bu hamleleri siler.
+- Sunucu yıldızları veya seçilen ayarları almaz: bunlar yalnızca cihazda kalmaya devam eder.
+- **Oyunu kaldırırsanız:** anonim numara cihazdan kaybolur ve jetonlar eski hesaba bağlı kalır; bu hesap 12 ay kullanılmadığında silinir. Daha önce silmek için oyunu kaldırmadan önce düğmeyi kullanın.
+## Parayla satın almalar
+
+- MAĞAZA'da Google Play üzerinden parayla jeton ve güçlendirici satın alabilirsiniz. Ödeme Google Play'de yapılır: oyun ve sunucumuz kartınızı veya diğer ödeme bilgilerinizi hiçbir zaman görmez.
+- Satın alma yapabilmek için oyun hesabının Google Hesabınıza bağlı olması gerekir. Böylece cihaz değiştirirseniz satın aldıklarınız kaybolmaz.
+- Denetlenen hesaplarda satın alma yalnızca ebeveynin veya vasinin onayıyla, Google Play'in kendi araçları (Family Link) üzerinden gerçekleşir.
+- Satın alınanlar en son harcanır: oyun önce oynayarak kazandığınız jetonları ve güçlendiricileri kullanır.
+- **İade:** Google Play bir satın almayı iade ederse, satın alınanlar hesaptan çıkarılır. MAĞAZA'da bakiyeye dokunduğunuzda, satın alınan ve henüz kullanılmamış olanları gösteren BAKİYE penceresi açılır. Bu penceredeki İADE İSTE düğmesi, hesap kodu önceden eklenmiş olarak contact@singledropgames.com adresine bir e-posta açar. Ebeveynler veya vasiler de satın alınmış ve kullanılmamış bakiyenin iadesini, hesap kodunu veya Google Play sipariş numarasını belirterek doğrudan bu adrese yazarak isteyebilir. Aynı e-posta adresi üzerinden, satın alınan bakiyenin ne kadarının henüz kullanılmadığını sorabilirsiniz.
+
+## Yaş aralığı
+
+- Oyun açılırken Google Play'e hesabın yaş aralığını sorar (örneğin "18 yaş ve üzeri"). Yanıt yalnızca kişi veya ebeveyni ya da vasisi bunu uygulamalarla paylaşmayı seçmişse gelir.
+- Bu bilgi yalnızca oyunu yaşa uygun hâle getirmek için kullanılır: örneğin yalnızca 18 yaşında veya daha büyük olanlar takma ad yazabilir ve 13 yaşından küçükler çevrimiçi oyun ve parayla satın alma olmadan oynar (bkz. "Çocuklar ve ergenler"). Google Play bununla birlikte, denetlenen hesaplarda ebeveynin veya vasinin çevrimiçi oyunu ve satın almaları onaylayıp onaylamadığını da bildirir.
+- **Olmayanlar:**
+  - yaş aralığı kaydedilmez;
+  - cihazdan çıkmaz;
+  - sunucumuza gönderilmez.
+- Yaş bildirilmezse oyun, yaşın önemli olduğu yerlerde en koruyucu seçeneği uygular (örneğin rastgele takma ad); çevrimiçi oyun ve satın almalar ise "13–17 yaş ve yaşı bildirilmeyenler" kurallarına uyar (bkz. "Çocuklar ve ergenler").
+
+## Ülke
+
+- Oyun, Google Play hesabınızın ülkesini cihazda okur. Mağaza bunu bildirmezse cihaz dilinin bölgesini kullanır (örneğin "Brezilya Portekizcesi" Brezilya anlamına gelir). Ülke kaydedilmez ve sunucumuza gönderilmez.
+- **Avrupa Birliği'nde, Norveç'te, İzlanda'da, Lihtenştayn'da, Birleşik Krallık'ta ve Rusya'da oyun sunucumuzda hesap oluşturmaz.** Bu ülkelerde:
+  - jetonlar ve güçlendiriciler yalnızca cihazda kalır ve sunucuya hiçbir şey, Play Oyunlar kodu bile gönderilmez;
+  - çevrimiçi VERSUS veya CO-OP ve parayla satın alma yoktur. Oynayarak kazanılan jetonlar, robota karşı VERSUS ve aynı cihazda CO-OP devam eder;
+  - oyunu kaldırırsanız jetonlar ve güçlendiriciler de onunla birlikte kaybolur.
+- **Google Play hesabınız bu ülkelerden birine geçerse,** oyun internet bağlantısıyla bir sonraki açılışında, satın alınanlar dahil sunucu hesabındaki tüm jetonları ve güçlendiricileri cihaza aktarır ve hesabı VERİLERİMİ SİL'de olduğu gibi siler (iade için saklanan son 180 gündeki satın almalarla ilgili aynı istisna geçerlidir).
+
+## Çevrimiçi VERSUS
+
+Çevrimiçi VERSUS'a girdiğinizde oyun, Single Drop Games sunucusuna bağlanır. Bağlantı şifrelidir. Çevrimiçi moda hiç girmezseniz bunların hiçbiri gerçekleşmez.
+
+**Sunucuya gönderilen veriler:**
+
+| Veri | Ne için kullanılır | Ne kadar süre saklanır |
+|---|---|---|
+| Çevrimiçi moda ilk girdiğinizde oyunun rastgele belirlediği anonim kurulum numarası ve oyunda size gösterilen kısa bir hesap kodu | Çevrimiçi hesabınızı ad veya e-posta olmadan tanımlamak ve e-postayla silme talebinde bulunmayı mümkün kılmak | Verilerinizi silene kadar veya hiçbir çevrimiçi etkinlik olmadan 12 ay geçtikten sonra |
+| Play Oyunlar oyuncu kodu ve bu kodun bir hash'i (yalnızca hesabı bağlarsanız) | Çevrimiçi hesabınızı başka bir cihazda geri yüklemek. Hash'ten kod geri elde edilemez; hash, gelecek bir sürümde oyunu test etmeye yardım edenleri tanımak (alfa test kullanıcısı madalyası) için kullanılır | Verilerinizi silene kadar veya hiçbir çevrimiçi etkinlik olmadan 12 ay geçtikten sonra |
+| Seçilen avatar ve banner (oyunun kendi setinden) | Rakibe ve sezon tablosunda göstermek | Verilerinizi silene kadar veya hiçbir çevrimiçi etkinlik olmadan 12 ay geçtikten sonra |
+| Puanlar, sezondaki sıra ve her günün puanları | Sezon tablosu ve gelişim grafiğiniz | Verilerinizi silene kadar veya hiçbir çevrimiçi etkinlik olmadan 12 ay geçtikten sonra. Her sezonun sonunda tablo yeniden başlar. Kapanan tablo (herkesin sırası ve puanları), gelecek bir sürümde gelecek olan önceki sezonun ŞAMPİYONLAR GALERİSİ için bir sonraki kapanışa kadar saklanır ve bu kapanıştan sonraki ilk temizlikte silinir (temizlik maçlarla birlikte, en fazla 6 saatte bir çalışır). Hesabınızda önceki sezondaki sıranız ile en iyi sıranız ve bu sıraya ulaştığınız sezon kalır |
+| Çevrimiçi sonuçlar: galibiyetler, beraberlikler, mağlubiyetler, son 10 maç, galibiyet serisi ve bir sezondaki en iyi sıra | Geçmişinizi size göstermek | Verilerinizi silene kadar veya hiçbir çevrimiçi etkinlik olmadan 12 ay geçtikten sonra |
+| Madalyalar: her birini kaç kez kazandığınız, size madalya kazandırmış aylar ve madalya kazandığınız son 12 sezonun her biri için ay, final sırası ve madalya; ayrıca ÖNCÜ numarası (ilk 1000 hesaba verilen madalya için, hesabın sunucuda oluşturulma sırası) | Gelecek bir sürümde madalyalarınızı ve geçmişinizi profilinizde göstermek. Profili yalnızca siz görürsünüz; diğer oyuncular yalnızca bannerınız için seçtiğiniz madalyaları görecek | Verilerinizi silene kadar veya hiçbir çevrimiçi etkinlik olmadan 12 ay geçtikten sonra. Madalyalı 13. sezon geldiğinde en eskisi listeden çıkar. Bir hile onaylanırsa o sezonun madalyası geri alınır ve itiraz kabul edilirse geri verilir |
+| Yazılan takma ad (yalnızca 18 yaşını doldurmuş olanlar için, isterseniz) | Kim olduğunuzu rakibe ve tabloda göstermek | Siz onu değiştirene veya verilerinizi silene kadar ya da hiçbir çevrimiçi etkinlik olmadan 12 ay geçtikten sonra. Bir şikayet nedeniyle kaldırılırsa inceleme ve itiraz sona erene kadar saklanır |
+| Yaptığınız veya hakkınızda yapılan şikayetler (şikayet eden, şikayet edilen, takma ad, seçilen neden, tarihler, karar ve varsa itiraz) | Takma adların moderasyonu ve itirazların yanıtlanması | Karardan 6 ay sonrasına kadar; bundan sonraki ilk temizlikte silinir (temizlik maçlarla birlikte, en fazla 6 saatte bir çalışır). İncelenmekte olan bir şikayet, inceleme ve itiraz sona erene kadar saklanır |
+| Şikayet eden ile şikayet edilen arasındaki engelleme | Şikayet incelenirken ikisini aynı maça koymamak ve şikayet haklı bulunursa bir daha asla koymamak | Şikayet haklı bulunmazsa karara kadar; haklı bulunursa ikisinden biri verilerini silene kadar |
+| Her maçın hamleleri | Sonucu doğrulamak ve hileyi önlemek; bir şikayeti incelemek | Maçtan 30 gün sonrasına kadar; incelenen bir maçın veya onaylanmış bir hilenin hamleleri inceleme sürdüğü sürece saklanır |
+| Adil oyun incelemesi: işaretlenen her maçın sinyalleri (hamleler arasındaki aralıklar, tempo, son 24 saatte oynanan saatler), bekletilen puanlar ve jetonlar, karar ve itiraz; ayrıca maçlarınızın tempo geçmişi | Oynayanın bir insan olup olmadığını kontrol etmek ([kullanım koşulları](../terms/), madde 3) ve itiraza yanıt vermek | Tempo geçmişi: 30 gün. Oynanan saatler: 24 saat. Serbest bırakılan bir inceleme: karardan 30 gün sonrasına kadar. Onaylanmış bir hile: sezonun ve itiraz süresinin (30 gün) sonuna kadar veya itiraz varsa yanıta kadar. Onaylanmış bir hilenin işareti, tekrar kuralı için, sayılar veya hamleler olmadan, hesap var olduğu sürece saklanır |
+| Son 24 saatte kiminle oynadığınız | Aynı ikilinin puanlarını 24 saatte 3 maçla sınırlamak | 24 saatten sonraki ilk temizlikte silinir (temizlik maçlarla birlikte, en fazla 6 saatte bir çalışır) |
+| Oyununuzda hangi yerlerin açık olduğu (yalnızca yer listesi; yıldızlar veya sahneler olmadan) | Maçın sahnelerini, iki oyuncunun da sahip olduğu yerler arasından rastgele seçmek | Yalnızca maç süresince; sonrasında saklanmaz |
+
+**IP adresi:** her internet bağlantısında olduğu gibi sunucu, cihazın IP adresini alır. Bu adres yalnızca bağlantıyı sürdürmek için kullanılır ve saklanmaz.
+
+**Takma ad:** her oyuncu, oyunun kendi kelimelerinden oluşan, kimseyi tanımlamayan ve oyunun rastgele belirlediği bir takma ad alır. 18 yaşında veya daha büyük olanlar bunu kendi yazdıkları bir takma adla değiştirebilir (bkz. "Takma adlar ve şikayetler"). Oyuncular arasında sohbet yoktur: takma ad, bir oyuncunun diğerinden gördüğü tek metindir.
+
+**Play Oyunlar'a bağlama (isteğe bağlı):** çevrimiçi hesabınızı başka bir cihazda geri yükleyebilmek için onu Google Play Oyunlar profilinize bağlayabilirsiniz. Bağlamazsanız hesap anonim kalmaya devam eder.
+- Play Oyunlar yalnızca PLAY OYUNLAR'A BAĞLA veya PLAY OYUNLAR İLE GİRİŞ YAP düğmesine dokunduğunuzda devreye girer; oyunu açtığınızda asla devreye girmez.
+- Sunucumuz yalnızca Play Oyunlar'ın Flip Atlas için oluşturduğu oyuncu kodunu saklar. Adınızı, e-postanızı veya profil fotoğrafınızı saklamayız ve Play Oyunlar profilinizden hiçbir şey diğer oyunculara görünmez.
+- Giriş ve profil Google'a aittir ve [Google gizlilik politikasına](https://policies.google.com/privacy) tabidir.
+- Çocukların denetlenen hesaplarında Play Oyunlar profili, ebeveynin veya vasinin Family Link'teki onayına bağlıdır.
+- ÇEVRİMİÇİ VERİLERİMİ SİL, hesabı ve oyuncu kodunu sunucumuzdan hiçbir kayıt bırakmadan siler. Flip Atlas'a verdiğiniz yetki Google Hesabınızda kalır ve bunu Google Hesabı ayarlarındaki "Üçüncü taraf uygulamalar ve hizmetler" bölümünden iptal edebilirsiniz.
+
+**Rakibinizin gördükleri:**
+- takma adınız (rastgele ya da yetişkinseniz ve isterseniz, yazdığınız);
+- avatarınız ve bannerınız;
+- maçtaki ilerlemenizi gösteren bir çubuk.
+
+Rakibinizin cihazı, maçın çalışabilmesi için sunucunun oluşturduğu, çevrimiçi hesabınıza ait teknik bir kod da alır. Bu kod ekranda görünmez ve cihazınızla, adınızla veya oyun dışındaki hesaplarla hiçbir ilişkisi yoktur. Rakibinizin cihazı anonim kurulum numarasını veya yerlerinizin listesini almaz.
+
+**Sezon tablosu (SIRALAMA):**
+- Puan kazandıran galibiyet jeton da kazandırır: galibiyet başına 5, günde en fazla 100 (gün UTC 00.00'da değişir). Bu jetonlar bakiyeye ve jeton kaydına eklenir (bkz. "Jetonlar").
+- Her çevrimiçi maç, sonuca göre puan kazandırır. Her sezon, ayın ilk pazar günü UTC 00.00'da (Brasília saatiyle cumartesi 21.00) başlar ve bir sonraki ayın ilk pazar gününe kadar 28 veya 35 gün sürer.
+- ŞİKAYET ET düğmesinin doğru kişiyi gösterebilmesi için cihaz, maçta ve tabloda, sunucunun oluşturduğu ve her oyuncuya ait teknik bir kod alır. Bu kod ekranda görünmez, sunucu dışında kimseyi tanımlamaz, başka hiçbir veriye erişim sağlamaz ve her sezon değişir.
+- Tablo, sezonun ilk 1000 oyuncusunu sıra, takma ad, avatar, banner ve puanlarla tüm çevrimiçi oyunculara gösterir. Sezonda henüz oynamamış olanlar görünmez. 18 yaşından küçükler her zaman rastgele takma adla görünür.
+- Kendi sıranızı her zaman görürsünüz. Tablonun dışında kalma seçeneği yoktur, çünkü tablo yalnızca takma adı gösterir ve yazılan bir takma ad kişisel veri içeremez (bkz. [kullanım koşulları](../terms/)). Tablodan çıkmak için ÇEVRİMİÇİ VERİLERİMİ SİL'i kullanın.
+- Sonuçlarınız (galibiyetler, beraberlikler, mağlubiyetler, son maçlar, seri) ve gelişim grafiğiniz yalnızca size görünür.
+- Oyun, şu anda kaç kişinin oynadığını gösterir. Bu yalnızca bir sayımdır; kimsenin verisini içermez.
+
+**Verilerle yapılmayanlar:**
+- reklam, davranış profili oluşturma veya sizinle iletişime geçme amacıyla kullanılmaz;
+- satılmaz;
+- başka şirketlerle paylaşılmaz.
+
+**Verilerin bulunduğu yer:**
+- Sunucu Brezilya'dadır ve doğrudan Single Drop Games tarafından işletilir.
+- Bağlantı sunucuya, yalnızca trafiği ileten ve oyun verilerini saklamayan Cloudflare ağı üzerinden ulaşır. Cloudflare, IP adresi gibi bağlantıya ait teknik verileri [Cloudflare gizlilik politikasına](https://www.cloudflare.com/privacypolicy/) uygun olarak işler.
+- Sunucunun yeri değişirse bu politika, değişiklikten önce güncellenir.
+
+## Çevrimiçi CO-OP
+
+Çevrimiçi CO-OP'ta iki kişi, her biri kendi cihazında olmak üzere aynı sahneyi birlikte oynar. Çevrimiçi CO-OP, çevrimiçi VERSUS ile aynı hesabı, aynı sunucuyu ve aynı şifreli bağlantıyı kullanır. Çevrimiçi CO-OP'a hiç girmezseniz bunların hiçbiri gerçekleşmez.
+
+**İkili nasıl oluşur:**
+- **DAVET ET:** sunucu, 10 dakika geçerli olan 6 karakterlik bir kodla bir oda oluşturur. Kodu kopyalayabilir veya Android'in paylaşma özelliğiyle seçtiğiniz kişiye gönderebilirsiniz. Oyun kişilerinizi okumaz.
+- **KOD GİR:** kodu alan kişi kodu yazar ve davet eden kişinin odasına girer.
+- **RASTGELE ORTAK:** sunucu, ortak arayan iki kişiyi, tercihen aynı sahnede olacak şekilde eşleştirir.
+- Bir şikayet nedeniyle engellenen kişi, ne kodla ne de rastgele eşleşmede şikayet eden kişiyle bir araya gelir.
+
+**Sunucuda işlenen veriler:**
+
+| Veri | Ne için kullanılır | Ne kadar süre saklanır |
+|---|---|---|
+| Oda: kod, çevrimiçi hesabınız ve geçerlilik süresi | Davet edilen kişinin doğru odaya girmesini sağlamak | Odanın süresi dolana (10 dakika) veya maç başlayana kadar. Sunucu bu sırada çökerse, biri kodu deneyene veya kod yeniden rastgele seçilene kadar |
+| Ortak arama: çevrimiçi hesabınız, seçilen sahne ve saat | RASTGELE ORTAK ikilisini oluşturmak | İkili oluşana veya siz aramadan çıkana kadar. Arama sırasında uygulama kapanırsa, herhangi bir oyuncunun bir sonraki ortak talebine kadar |
+| Maçın sahnesi ve iki oyuncunun hamleleri | İkisi için tek bir oyun tahtası tutmak ve galibiyete karar vermek | Yalnızca maç süresince; sonrasında saklanmaz |
+| Her birinin sahnede kazandığı yıldızlar | Sahnenin sonunda ortağa göstermek | Yalnızca ortağa iletilir; saklanmaz |
+
+**Ortağınızın gördükleri:**
+- takma adınız (rastgele ya da yetişkinseniz ve isterseniz, yazdığınız);
+- avatarınız ve bannerınız;
+- sahnede ilerleyen taşınız ve sonunda kazandığınız yıldızlar.
+
+VERSUS'ta olduğu gibi ortağınızın cihazı da hesabınıza ait, ekranda görünmeyen ve yalnızca ŞİKAYET ET düğmesi için kullanılan teknik bir kod alır.
+
+**Olmayanlar:** ikisi arasında sohbet, tepki veya serbest metin yoktur. Çevrimiçi CO-OP puan kazandırmaz ve sezon tablosuna girmez. Yıldızlar, tek başına oyunda olduğu gibi cihazınızda kayıtlı kalır. Sunucu, yer tamamlama jetonlarında o sahnenin kanıtı sayılması için yalnızca ikilinin birlikte kazandığı sahneyi ve rengi, iki oyuncunun hesabına not eder; bu bilgi hesap silinene kadar saklanır.
+
+## Takma adlar ve şikayetler
+
+**Yazılan takma ad:**
+- Yazma alanı yalnızca Google Play, hesabın 18 yaşında veya daha büyük olduğunu bildirdiğinde görünür. Doğrulama cihazda yapılır: sunucumuz yalnızca takma adı alır, yaşı asla almaz.
+- Yazmadan önce [kullanım koşullarını](../terms/) kabul edersiniz. Bu koşullar, diğerlerinin yanı sıra hakaretleri ve kişisel verileri (tam ad, telefon, e-posta, @ veya bağlantılar) yasaklar.
+- Sunucu, yazılan her takma adı bir kelime filtresinden geçirir. Filtre reddederse takma ad kaydedilmez.
+- Takma adınızı, rastgele olana geri dönmek de dahil, sezon başına 1 kez değiştirebilirsiniz. Kaydetmeden rastgele üretmek sayılmaz.
+
+**ŞİKAYET ET:** maçta veya tabloda herhangi bir oyuncu, bir neden seçerek yazılmış bir takma adı şikayet edebilir (rastgele takma ad oyunun kelimelerinden gelir ve şikayet gerektirmez).
+- Şikayet bizim için anonim değildir: Estatuto Digital da Criança e do Adolescente'nin (Brezilya Çocuk ve Ergenlerin Dijital Statüsü) gerektirdiği gibi, şikayet edenin çevrimiçi hesabına bağlıdır. Şikayet edilen kişi, kimin şikayet ettiğini öğrenmez.
+- Şikayet edilen takma ad, inceleme yapılana kadar rastgele takma adla değiştirilir.
+- Şikayet incelenirken şikayet eden ile şikayet edilen aynı maça düşmez. Şikayet haklı bulunursa bu kalıcı olur; haklı bulunmazsa sona erer.
+- İnceleme, Single Drop Games'ten bir kişi tarafından, dışarıdan bir şirkete başvurulmadan, şirket içi bir araçla yapılır. Otomatik karar, kelime filtresinin kararıdır.
+- Şikayet edilen kişi oyunda bilgilendirilir: takma adın değiştirildiği, nedeni, kararın otomatik mi yoksa bir kişi tarafından mı verildiği ve nasıl itiraz edileceği.
+- Şikayet eden kişi sonucu oyunda öğrenir.
+
+İnceleme ve itirazın **süreleri ve kuralları** [kullanım koşullarında](../terms/) yer alır.
+
+## Verilerinizi silme
+
+**Düğmeyle:**
+- **Daha önce çevrimiçi moda girdiyseniz:** **VERSUS › ÇEVRİMİÇİ** bölümünde takma adınıza dokunarak **ÇEVRİMİÇİ HESAP**'ı açın, **ÇEVRİMİÇİ VERİLERİMİ SİL**'i kullanın ve onaylayın.
+- **Çevrimiçi moda hiç girmediyseniz ama jeton kazandıysanız:** **AYARLAR**'da **SUNUCUDAKİ VERİLERİMİ SİL**'i kullanın ve onaylayın. Düğme yalnızca oyun hesabınızı oluşturduktan sonra görünür.
+- Sunucu hesabınızı ona bağlı her şeyle birlikte siler: **jetonlar, güçlendirici stoku, bunların kaydı ve zaten ödenmiş yer bonusları**; çevrimiçi oynuyorsanız ayrıca yazılan takma ad, avatar, banner, puanlar, tablodaki sıra, madalyalar, sonuçlar, hamleler, şikayetler, bunlardan doğan engellemeler, adil oyun incelemeleri ve Play Oyunlar bağlantısı. Tablodan hemen çıkarsınız.
+- **Parayla satın almalar istisnası:** son 180 gün içinde bir şey satın aldıysanız, bu satın almaların kaydı iade için her satın almadan sonra 180 gün boyunca saklanır. Saklananlar şunlardır: hesap kodu, tarih, ürün, sipariş numarası, teslim edilenler, iade ve hesap silindiğinde satın alınanların ne kadarının henüz kullanılmamış olduğu. Bu kayıtta takma ad, cihaz veya Google Hesabınızın tanımlayıcısı bulunmaz ve süre sonunda günlük temizlikte kendiliğinden silinir. Satın alınan jetonlar ve güçlendiriciler hesapla birlikte kaybolur.
+- Diğer istisna, hâlâ incelenmekte olan bir şikayettir. Bu şikayet, silinen hesabınızla bağlantısı olmadan, yalnızca şikayet edilen takma adı, nedeni ve kararı saklayarak sonuna kadar devam eder:
+  - şikayet size karşıysa, hesap artık var olmadığı için bildirim veya itiraz olmaz;
+  - şikayet eden sizseniz, şikayet edilen kişi yine de itiraz edebilir ve siz sonucu almazsınız.
+  İnceleme ve itiraz sona erdiğinde hesabınızdan kalanlar silinir. [Kullanım koşullarındaki](../terms/) sürelere göre bu, şikayet size karşıysa en fazla 7 gün, şikayet eden sizseniz diğer kişinin itiraz süresi nedeniyle en fazla 44 gün sürer.
+- Oyun yeni bir numara belirler. Çevrimiçi moda dönerseniz sıfırdan başlarsınız.
+- **Silinenler geri gelmez** (satın alınan jetonlar da; bkz. [kullanım koşulları](../terms/)) ve oyun bunu onaylamanızdan önce size bildirir.
+- Cihazda kayıtlı ilerleme (bölümler ve yıldızlar) etkilenmez.
+
+**Otomatik silme:** 12 ay boyunca hiçbir çevrimiçi etkinlik olmayan bir hesap da jetonlarıyla birlikte silinir. Çevrimiçi maç oynamak ve cüzdanı kullanmak (jetonları senkronize etmek, satın almak veya harcamak) etkinlik sayılır. Burada da son 180 gündeki satın almalar yukarıda açıklandığı şekilde saklanır.
+
+**Oyunu kaldırırsanız:**
+- anonim numara cihazdan kaybolur ve oyun eski hesabı artık silemez;
+- bu hesap, içindeki jetonlarla birlikte 12 ay sonra kendiliğinden silinir.
+- Daha önce silmek için oyunu kaldırmadan önce düğmeyi kullanın.
+
+**E-postayla:** düğmeyi kullanamıyorsanız [hesap silme sayfasındaki](../delete-account/) adımları izleyin. Bu sayfa, düğmenin hemen altında, ÇEVRİMİÇİ HESAP'ta veya SUNUCUDAKİ VERİLERİMİ SİL penceresinde görünen 8 karakterlik HESAP KODU'nu ister. Kod yoksa takma adı ve son çevrimiçi maçın yaklaşık tarihini ya da çevrimiçi oynamadıysanız en son jeton kazandığınız yaklaşık tarihi ister. Şüphe olursa silmeden önce ek bilgi isteriz. E-postayla silme, son 180 gündeki satın almalar istisnası dahil, düğmeyle aynı kurallara tabidir. Talep onaylandıktan sonra sunucu hesabı 5 dakika içinde siler. Hesap kodu, yalnızca talebin karşılandığını kaydetmek için 30 gün daha silme talepleri listesinde kalır ve sonra listeden çıkarılır.
+
+**Lei Geral de Proteção de Dados (Brezilya Genel Veri Koruma Kanunu; Lei 13.709/2018, art. 18) kapsamındaki diğer talepler:** contact@singledropgames.com adresine yazın.
+
+## Çocuklar ve ergenler
+
+Flip Atlas çocuklar tarafından oynanabilir ve Google Play Aileler programına katılır.
+
+**Oyun yaşı nasıl öğrenir:** Google Play'in bildirdiği yaş aralığı ve ebeveyn veya vasi onayı aracılığıyla (Play Age Signals API'si). Bu bilgi yalnızca cihazda kalır: **yaş asla sunucumuza gitmez.** Oyun, sunucuda herhangi bir hesap oluşturmadan önce Google Play'e danışır. Birçok ülkede ve PC'de Google Play yaşı bildirmez. Bu durumda aşağıdaki "13–17 yaş ve yaşı bildirilmeyenler" kuralları geçerlidir.
+
+**13 yaşından küçükler (Google Play'e göre):**
+- yalnızca cihazda oynar: **sunucumuzda hesap olmadan**, çevrimiçi VERSUS ve CO-OP olmadan ve parayla satın alma olmadan;
+- tek başına oyun, robota karşı oyun ve kampanya aynı kalır; oynayarak kazanılan jetonlar cihazda saklanır;
+- çevrimiçi seçenekler "Çevrimiçi 13 yaşından itibaren" uyarısıyla kapalı görünür;
+- sunucuda zaten bir hesap varsa jetonlar kayıpsız olarak cihaza aktarılır ve hesap VERİLERİMİ SİL'de olduğu gibi silinir (iade için saklanan son 180 gündeki satın almalar istisnası dahil). Ebeveynlerin BAKİYE penceresindeki İADE İSTE ile veya contact@singledropgames.com üzerinden yine de iade isteyebilmesi için cihaz, silinen hesabın kodunu saklar.
+
+**Family Link ile denetlenen hesaplar:** Google Play ebeveyn veya vasi onayı ister ve bu onay beklemedeyse ya da reddedilmişse, çevrimiçi oyun ve parayla satın almalar, ebeveyninizden veya vasinizden izin istemenizi söyleyen bir uyarıyla kapalı kalır. Oyunun geri kalanı devam eder.
+
+**13–17 yaş ve yaşı bildirilmeyenler:**
+- 18 yaşından küçükler ve yaşı bildirilmemiş olanlar her zaman rastgele takma ad kullanır: yazma alanı onlara görünmez;
+- oyuncular arasında sohbet yoktur;
+- bir yetişkinin yazdığı her takma ad filtreden geçer ve şikayet edilebilir, çünkü çocuklar da onu görür;
+- sezon tablosunda 18 yaşından küçükler yalnızca rastgele takma ad, oyunun avatarı ve bannerıyla görünür;
+- puanlar yalnızca maç sonuçlarından gelir: art arda oynanan günler veya oynama süresi için ödül yoktur;
+- parayla satın almalar Google Play'in kendi kontrollerinden geçer: denetlenen hesaplarda yalnızca ebeveyn veya vasi onayıyla.
+
+**MAĞAZA'da, herkes için:**
+- oyunun yaş sınıflandırması MAĞAZA'nın üst kısmında görünür;
+- oynayarak kazanılan jetonlar asla satın almaya bağlı değildir: galibiyetler, kampanya, hoş geldin hediyesi ve yıldız takası;
+- ebeveynler veya vasiler, satın alınan ve henüz kullanılmamış olanların iadesini isteyebilir ve ne kadarının henüz kullanılmadığını contact@singledropgames.com üzerinden sorabilir (bkz. "Parayla satın almalar");
+- satın alma kaydı, hesap silinse bile en az 180 gün saklanır.
+
+**İşlenenler** (sunucuda hesabı olanların, yani Google Play'e göre 13 yaşından küçük olmayanların): anonim numara, jetonların ve güçlendiricilerin bakiyesi ve kaydı, zaten ödenmiş yer bonusları, tamamlanan bir yerin hamleleri (hemen doğrulanır ve silinir), seçilen avatar ve banner, hamleler, sonuçlar ve puanlar, yapılan şikayetler, maç süresince yer listesi ve varsa Play Oyunlar oyuncu kodu, Google Hesabı tanımlayıcısı ve satın alma kaydı. Bu veriler, çocuğun ve ergenin üstün yararı gözetilerek, yalnızca maçların, jetonların ve satın almaların işleyişi için ve aşağıdakilere uygun olarak işlenir:
+- Lei Geral de Proteção de Dados (art. 14);
+- Enunciado CD/ANPD nº 1/2023 (Brezilya Ulusal Veri Koruma Kurumu ilke kararı);
+- Estatuto Digital da Criança e do Adolescente (Lei 15.211/2025).
+
+**Amerika Birleşik Devletleri'nde (COPPA):**
+- Google Play'in 13 yaşından küçük olduğunu bildirdiği kişilerden hiçbir kişisel bilgi toplamayız: oyun sunucumuzda hesap olmadan çalışır;
+- Google Play yaşı bildirmediğinde yalnızca hizmeti yürütmek için gerekli olanı (anonim numara, hesap bağlıysa Play Oyunlar oyuncu kodu ve bağlantının IP adresi) toplarız; bunları asla reklam, profil oluşturma veya iletişim için kullanmayız.
+
+**Ebeveynler ve vasiler şunları yapabilir:**
+- Family Link'te çevrimiçi oyunu ve parayla satın almaları onaylamak veya reddetmek;
+- satın alınan ve kullanılmamış olanların iadesini istemek;
+- verileri ÇEVRİMİÇİ HESAP'taki düğmeyle ya da çevrimiçi oyun yoksa AYARLAR'daki düğmeyle silmek;
+- sorularını iletişim e-posta adresine yazmak.
+
+## Üçüncü taraf hizmetleri
+
+- Oyun analiz, reklam veya izleme kütüphaneleri içermez.
+- Oyun Google Play üzerinden dağıtılır. Satın almalar Google Play üzerinden yapılır. Oyunun içinde gelen Google satın alma kütüphanesi, Google gizlilik politikasına uygun olarak Google'a cihaza ait teknik veriler (model, dil, ülke ve ağ türü gibi) gönderir. Oyun ödeme verilerini görmez. Google, [Google gizlilik politikasına](https://policies.google.com/privacy) uygun olarak kurulum, performans ve hatalarla ilgili teknik veriler toplayabilir. Bu veriler Single Drop Games tarafından değil, Google tarafından işlenir.
+- Yaş aralığı ve ebeveyn veya vasi onayı, Google Play'in Play Age Signals API'sinden gelir. Bunlar, "Çocuklar ve ergenler" bölümünde açıklandığı gibi yalnızca cihazda okunur ve kullanılır ve asla sunucumuza gönderilmez.
+- Çevrimiçi bağlantı, yukarıda açıklandığı gibi Cloudflare üzerinden geçer.
+- İsteğe bağlı bağlama, yukarıda açıklandığı gibi Google Play Oyunlar'ı kullanır.
+
+## İzinler
+
+Oyun şu Android izinlerini kullanır:
+- **titreşim**, dokunmaya geri bildirim vermek için;
+- **internet**, çevrimiçi VERSUS ve CO-OP, jetonlar ve MAĞAZA için;
+- **Google Play üzerinden uygulama içi satın alma** ve **ağ bağlantılarını görüntüleme**; bunlar Google Play satın alma kütüphanesiyle birlikte gelir.
+
+Cihaz ayrıca oyunun kendisine ait ve yalnızca Flip Atlas'ın kullandığı dahili bir izni de listeler.
+
+Oyun konuma, kameraya, mikrofona, kişilere veya cihazdaki dosyalara erişim istemez.
+
+## Bu politikadaki değişiklikler
+
+Oyun yeni bir veriyi işlemeye başladığında bu politika, o sürüm yayımlanmadan önce en üstte yeni tarihle güncellenir.
+
+## İletişim
+
+Bu politikayla ilgili sorular: contact@singledropgames.com

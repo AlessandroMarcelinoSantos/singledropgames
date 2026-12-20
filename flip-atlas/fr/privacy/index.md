@@ -1,0 +1,274 @@
+# Politique de confidentialité de Flip Atlas
+
+Dernière mise à jour : BROUILLON
+
+*En cas de divergence entre cette traduction et la version portugaise, la version portugaise prévaut.*
+
+[Português](../../privacidade/) · [English](../../privacy/) · [Español](../../es/privacy/) · **Français** · [Deutsch](../../de/privacy/) · [Italiano](../../it/privacy/) · [Русский](../../ru/privacy/) · [Polski](../../pl/privacy/) · [Türkçe](../../tr/privacy/) · [Bahasa Indonesia](../../id/privacy/) · [日本語](../../ja/privacy/) · [한국어](../../ko/privacy/) · [简体中文](../../zh-hans/privacy/) · [繁體中文](../../zh-hant/privacy/) · [हिन्दी](../../hi/privacy/)
+
+Cette politique explique comment le jeu **Flip Atlas**, de Single Drop Games, traite les informations personnelles.
+
+**Résumé :**
+- **En jouant seul ou contre le robot,** votre progression reste sur l'appareil. Quand vous gagnez ou dépensez des pièces, le jeu utilise un compte anonyme sur notre serveur pour les conserver (voir « Les pièces »).
+- **Dans le VERSUS et le CO-OP en ligne,** le jeu n'envoie à notre serveur que le strict nécessaire pour la partie :
+  - un numéro anonyme tiré au sort par le jeu lui-même ;
+  - l'avatar et la bannière que vous choisissez et, si vous avez 18 ans ou plus et le souhaitez, le pseudo que vous saisissez ;
+  - les coups, les résultats et les points ;
+  - si vous choisissez d'associer le compte à Play Jeux, son code de joueur.
+- **Le classement de la saison est public** pour ceux qui jouent en ligne : il affiche le pseudo, l'avatar, la bannière et les points, jamais le nom ni l'âge.
+- **Les moins de 18 ans ont toujours le pseudo tiré au sort.** Les adultes peuvent saisir un pseudo, qui passe par un filtre et peut être signalé.
+- **Ce que le jeu ne demande pas :** ni nom, ni e-mail, ni téléphone, ni localisation, ni âge.
+- **Dans certains pays, le jeu n'utilise pas notre serveur :** tout reste sur l'appareil, sans jeu en ligne et sans achats avec de l'argent réel (voir « Le pays »).
+- **Nous ne vendons ni ne partageons** de données, et le jeu ne contient pas de publicité.
+
+## Jouer seul
+
+- La progression (niveaux réussis, étoiles et options choisies) est enregistrée uniquement dans la mémoire interne de votre appareil, dans la zone privée de l'application.
+- Les parties contre le robot n'utilisent pas non plus Internet.
+- Les pièces et les bonus sont l'exception : voir « Les pièces », ci-dessous.
+- Si vous désinstallez le jeu, ces données sont effacées.
+
+## Les pièces
+
+La première fois que vous gagnez des pièces ou ouvrez la BOUTIQUE, le jeu crée un compte anonyme sur notre serveur (sauf dans les pays de « Le pays » et pour les moins de 13 ans). Ce compte ne vous demande rien et n'affiche pas de conditions, car il n'a ni pseudo ni contact avec d'autres joueurs. La BOUTIQUE, l'échange de pièces contre des étoiles et l'achat rapide de bonus nécessitent Internet.
+
+| Quoi | Pour quoi faire | Pendant combien de temps |
+|---|---|---|
+| Le numéro anonyme de l'installation, tiré au sort par le jeu (le même que pour le jeu en ligne), et le code court du compte | Savoir à qui appartiennent les pièces, sans nom ni e-mail, et permettre de demander la suppression par e-mail | Jusqu'à ce que vous supprimiez vos données, ou après 12 mois sans aucune activité en ligne |
+| Le solde de pièces, le stock de bonus et l'historique de chaque gain ou dépense (combien, pourquoi et quand) | Conserver les pièces et les bonus et empêcher qu'ils soient copiés ou créés en dehors du jeu | La même durée que le compte |
+| Les lieux pour lesquels la prime de lieu complet a déjà été versée | Ne pas verser deux fois la même prime | La même durée que le compte |
+| Les coups qui ont réussi les scènes d'un lieu (uniquement les touches et les cases choisies avec TÉLÉPORTER) | Le serveur rejoue les coups pour vérifier les pièces de ce lieu | Ils ne sont pas conservés sur le serveur : il les vérifie et les supprime aussitôt |
+| L'identifiant de votre compte Google, uniquement si vous faites un achat | Conserver ce que vous avez acheté et le récupérer sur un autre appareil | La même durée que le compte |
+| Chaque achat : la date, le produit, le numéro de commande Google Play, ce qui a été livré et le remboursement, le cas échéant | Livrer ce qui a été acheté, vérifier le paiement auprès de Google Play et traiter les demandes de remboursement | La même durée que le compte. **Si le compte est supprimé, ces données sont conservées jusqu'à 180 jours après chaque achat** (voir « Supprimer vos données ») |
+
+- **Sur l'appareil :** le jeu conserve la suite de coups la plus courte qui a réussi chaque scène, pour l'envoyer quand vous complétez le lieu. Sans Internet, elle attend et part à la prochaine connexion. Une fois le lieu payé par le serveur, l'appareil efface ces coups.
+- Le serveur ne reçoit ni les étoiles ni les options choisies : elles restent uniquement sur l'appareil.
+- **Si vous désinstallez le jeu :** le numéro anonyme disparaît de l'appareil, et les pièces restent liées à l'ancien compte, qui est supprimé après 12 mois sans utilisation. Pour le supprimer plus tôt, utilisez le bouton avant de désinstaller.
+
+## Les achats avec de l'argent réel
+
+- Dans la BOUTIQUE, vous pouvez acheter des pièces et des bonus avec de l'argent réel, via Google Play. Le paiement s'effectue sur Google Play : le jeu et notre serveur ne voient jamais la carte ni les autres données de paiement.
+- Pour acheter, le compte du jeu doit être associé à votre compte Google. Ainsi, ce que vous avez acheté n'est pas perdu si vous changez d'appareil.
+- Sur les comptes supervisés, l'achat n'a lieu qu'avec l'approbation du parent ou tuteur, via les outils de Google Play lui-même (Family Link).
+- Ce qui est acheté est dépensé en dernier : le jeu utilise d'abord les pièces et les bonus que vous avez gagnés en jouant.
+- **Remboursement :** si Google Play rembourse un achat, ce qui a été acheté est retiré du compte. Dans la BOUTIQUE, toucher le solde ouvre la fenêtre SOLDE, qui affiche ce qui a été acheté et n'a pas encore été utilisé. Son bouton DEMANDER UN REMBOURSEMENT ouvre un e-mail à contact@singledropgames.com contenant déjà le code du compte. Les parents ou tuteurs peuvent aussi demander le remboursement du solde acheté et non utilisé en écrivant directement à cette adresse, avec le code du compte ou le numéro de commande Google Play. Par ce même e-mail, vous pouvez demander quelle part du solde acheté n'a pas encore été utilisée.
+
+## La tranche d'âge
+
+- À l'ouverture, le jeu demande à Google Play la tranche d'âge du compte (par exemple, « 18 ans ou plus »). La réponse n'arrive que si la personne ou son parent ou tuteur a choisi de la partager avec les applications.
+- Elle sert uniquement à adapter le jeu à l'âge : par exemple, seules les personnes de 18 ans ou plus peuvent saisir un pseudo, et les moins de 13 ans jouent sans le jeu en ligne et sans achats avec de l'argent réel (voir « Enfants et adolescents »). En même temps, Google Play indique si le parent ou tuteur a approuvé le jeu en ligne et les achats, sur les comptes supervisés.
+- **Ce qui n'arrive pas :**
+  - la tranche n'est pas enregistrée ;
+  - elle ne quitte pas l'appareil ;
+  - elle n'est pas envoyée à notre serveur.
+- Sans âge indiqué, le jeu applique l'option la plus protectrice là où l'âge compte (le pseudo tiré au sort, par exemple), et le jeu en ligne et les achats suivent les règles de « 13 à 17 ans et âge non indiqué » (voir « Enfants et adolescents »).
+
+## Le pays
+
+- Le jeu lit sur l'appareil le pays de votre compte Google Play. Si la boutique ne l'indique pas, il utilise la région de la langue de l'appareil (par exemple, « portugais du Brésil » donne Brésil). Le pays n'est pas enregistré et n'est pas envoyé à notre serveur.
+- **Dans l'Union européenne, en Norvège, en Islande, au Liechtenstein, au Royaume-Uni et en Russie, le jeu ne crée pas de compte sur notre serveur.** Dans ces pays :
+  - les pièces et les bonus restent uniquement sur l'appareil, et rien n'est envoyé au serveur, pas même le code Play Jeux ;
+  - il n'y a ni VERSUS ni CO-OP en ligne, ni achats avec de l'argent réel. Les pièces gagnées en jouant, le VERSUS contre le robot et le CO-OP sur le même appareil restent disponibles ;
+  - si vous désinstallez le jeu, les pièces et les bonus disparaissent avec lui.
+- **Si votre compte Google Play passe dans l'un de ces pays,** la prochaine fois que le jeu s'ouvre avec Internet, il rapatrie sur l'appareil toutes les pièces et tous les bonus du compte du serveur, y compris ceux achetés, et supprime le compte, comme avec SUPPRIMER MES DONNÉES (avec la même exception pour les achats des 180 derniers jours, conservés pour le remboursement).
+
+## Le VERSUS en ligne
+
+Quand vous entrez dans le VERSUS en ligne, le jeu se connecte au serveur de Single Drop Games. La connexion est chiffrée. Si vous n'entrez jamais dans le jeu en ligne, rien de tout cela ne se produit.
+
+**Données envoyées au serveur :**
+
+| Donnée | À quoi elle sert | Combien de temps elle est conservée |
+|---|---|---|
+| Numéro anonyme de l'installation, tiré au sort par le jeu la première fois que vous entrez dans le jeu en ligne, et un code court du compte, qui vous est affiché dans le jeu | Identifier votre compte en ligne, sans nom ni e-mail, et permettre de demander la suppression par e-mail | Jusqu'à ce que vous supprimiez vos données, ou après 12 mois sans aucune activité en ligne |
+| Code de joueur Play Jeux et un hachage de ce code (uniquement si vous associez le compte) | Récupérer votre compte en ligne sur un autre appareil. Le hachage ne permet pas de retrouver le code ; il sert à reconnaître, dans une prochaine version, ceux qui ont aidé à tester le jeu (la médaille d'alpha-testeur) | Jusqu'à ce que vous supprimiez vos données, ou après 12 mois sans aucune activité en ligne |
+| Avatar et bannière choisis (parmi ceux proposés par le jeu) | Les montrer à l'adversaire et dans le classement de la saison | Jusqu'à ce que vous supprimiez vos données, ou après 12 mois sans aucune activité en ligne |
+| Points, rang dans la saison et points de chaque jour | Le classement de la saison et le graphique de votre progression | Jusqu'à ce que vous supprimiez vos données, ou après 12 mois sans aucune activité en ligne. À la fin de chaque saison, le classement repart à zéro. Le classement clôturé (le rang et les points de chacun) est conservé jusqu'à la clôture suivante, pour la GALERIE de la saison précédente, qui arrivera dans une prochaine version, et il est supprimé lors du premier nettoyage qui suit cette clôture (le nettoyage s'exécute en même temps que les parties, au maximum toutes les 6 heures). Votre compte conserve votre rang de la saison précédente et votre meilleur rang, avec la saison où vous l'avez atteint |
+| Résultats en ligne : victoires, matchs nuls, défaites, les 10 dernières parties, la série de victoires et le meilleur rang sur une saison | Vous montrer votre historique | Jusqu'à ce que vous supprimiez vos données, ou après 12 mois sans aucune activité en ligne |
+| Médailles : combien de fois vous avez gagné chacune d'elles, les mois qui vous ont déjà valu une médaille et, pour les 12 dernières saisons où vous avez gagné une médaille, le mois, le rang final et la médaille ; et le numéro de PIONNIER (l'ordre dans lequel le compte a été créé sur le serveur, pour la médaille des 1000 premiers comptes) | Afficher vos médailles et votre historique sur votre profil, dans une prochaine version. Vous seul voyez le profil ; les autres joueurs ne verront que les médailles que vous choisirez pour la bannière | Jusqu'à ce que vous supprimiez vos données, ou après 12 mois sans aucune activité en ligne. Quand arrive la 13e saison avec médaille, la plus ancienne sort de la liste. Si une triche est confirmée, la médaille de cette saison est retirée, et elle revient si l'appel est accepté |
+| Pseudo saisi (uniquement pour les plus de 18 ans, si vous le souhaitez) | Montrer qui vous êtes à l'adversaire et dans le classement | Jusqu'à ce que vous le changiez ou supprimiez vos données, ou après 12 mois sans aucune activité en ligne. S'il est retiré à la suite d'un signalement, il est conservé jusqu'à la fin de l'examen et de l'appel |
+| Signalements que vous faites ou recevez (qui a signalé, qui a été signalé, le pseudo, le motif choisi, les dates, la décision et l'appel, le cas échéant) | Modération des pseudos et réponse aux appels | 6 mois après la décision ; supprimés lors du premier nettoyage qui suit ce délai (le nettoyage s'exécute en même temps que les parties, au maximum toutes les 6 heures). Un signalement en cours d'examen est conservé jusqu'à la fin de l'examen et de l'appel |
+| Blocage entre la personne qui a signalé et la personne signalée | Ne pas mettre les deux dans la même partie pendant l'examen du signalement et, s'il est fondé, plus jamais | Jusqu'à la décision, si le signalement n'est pas fondé ; s'il est fondé, jusqu'à ce que l'une des deux personnes supprime ses données |
+| Coups de chaque partie | Vérifier le résultat et empêcher la triche ; examiner un signalement | 30 jours après la partie ; ceux d'une partie en cours d'examen, ou d'une triche confirmée, sont conservés aussi longtemps que l'examen |
+| L'examen du fair-play : les signaux de chaque partie marquée (les intervalles entre les coups, le rythme, les heures jouées au cours des dernières 24 heures), les points et les pièces bloqués, la décision et l'appel ; et l'historique du rythme de vos parties | Vérifier que c'est bien une personne qui joue ([conditions d'utilisation](../terms/), point 3) et répondre à l'appel | L'historique du rythme : 30 jours. Les heures jouées : 24 heures. Un examen clos en faveur du joueur : 30 jours après la décision. Une triche confirmée : jusqu'à la fin de la saison et du délai d'appel (30 jours) ou, en cas d'appel, jusqu'à la réponse. La marque d'une triche confirmée est conservée tant que le compte existe, sans chiffres ni coups, pour la règle de récidive |
+| Avec qui vous avez joué au cours des dernières 24 heures | Limiter les points d'une même paire de joueurs à 3 parties en 24 heures | Supprimé lors du premier nettoyage après 24 heures (le nettoyage s'exécute en même temps que les parties, au maximum toutes les 6 heures) |
+| Les lieux débloqués dans votre jeu (uniquement la liste des lieux, sans étoiles ni scènes) | Tirer au sort les scènes de la partie parmi les lieux que les deux joueurs ont débloqués | Uniquement pendant la partie ; non conservé ensuite |
+
+**L'adresse IP :** comme pour toute connexion à Internet, le serveur reçoit l'adresse IP de l'appareil. Elle sert uniquement à maintenir la connexion et n'est pas conservée.
+
+**Le pseudo :** chaque joueur reçoit un pseudo tiré au sort par le jeu, formé de mots du jeu lui-même, qui n'identifie personne. Les personnes de 18 ans ou plus peuvent le remplacer par un pseudo saisi (voir « Pseudos et signalements »). Il n'y a pas de discussion entre joueurs : le pseudo est le seul texte qu'un joueur voit de l'autre.
+
+**Associer à Play Jeux (facultatif) :** pour récupérer votre compte en ligne sur un autre appareil, vous pouvez l'associer à votre profil Google Play Jeux. Sans cela, le compte reste anonyme.
+- Play Jeux n'est sollicité que lorsque vous touchez ASSOCIER À PLAY JEUX ou SE CONNECTER AVEC PLAY JEUX, jamais à l'ouverture du jeu.
+- Notre serveur conserve uniquement le code de joueur que Play Jeux crée pour Flip Atlas. Nous ne conservons ni votre nom, ni votre e-mail, ni votre photo de profil, et rien de votre profil Play Jeux n'est visible par les autres joueurs.
+- La connexion et le profil relèvent de Google et suivent les [règles de confidentialité de Google](https://policies.google.com/privacy).
+- Sur les comptes supervisés d'enfants, le profil Play Jeux dépend de l'approbation du parent ou tuteur dans Family Link.
+- SUPPRIMER MES DONNÉES EN LIGNE supprime le compte et le code de joueur de notre serveur, sans laisser de trace. L'autorisation que vous avez donnée à Flip Atlas reste dans votre compte Google, et vous pouvez la révoquer dans les paramètres du compte Google, sous « Applications et services tiers ».
+
+**Ce que voit votre adversaire :**
+- votre pseudo (tiré au sort ou, si vous êtes adulte et le souhaitez, saisi) ;
+- votre avatar et votre bannière ;
+- une barre indiquant votre progression dans la partie.
+
+Son appareil reçoit aussi un code technique de votre compte en ligne, créé par le serveur, pour que la partie fonctionne. Ce code n'apparaît pas à l'écran et n'a aucun lien avec votre appareil, votre nom ni des comptes extérieurs au jeu. Son appareil ne reçoit ni le numéro anonyme de l'installation ni la liste de vos lieux.
+
+**Le classement de la saison (le CLASSEMENT) :**
+- La victoire qui rapporte des points donne aussi des pièces : 5 par victoire, jusqu'à 100 par jour (le jour change à 0 h UTC). Elles s'ajoutent au solde et à l'historique des pièces (voir « Les pièces »).
+- Chaque partie en ligne rapporte des points selon le résultat. Chaque saison commence à 0 h UTC (21 h le samedi, heure de Brasília) le premier dimanche du mois et dure 28 ou 35 jours, jusqu'au premier dimanche du mois suivant.
+- Pour que le bouton SIGNALER vise la bonne personne, l'appareil reçoit, dans la partie et dans le classement, un code technique de chaque joueur, créé par le serveur. Ce code n'apparaît pas à l'écran, n'identifie personne en dehors du serveur, ne donne accès à aucune autre donnée et change à chaque saison.
+- Le classement affiche les 1000 premiers de la saison à tous les joueurs en ligne, avec le rang, le pseudo, l'avatar, la bannière et les points. Ceux qui n'ont pas encore joué pendant la saison n'y apparaissent pas. Les moins de 18 ans y apparaissent toujours avec le pseudo tiré au sort.
+- Vous voyez toujours votre propre rang. Il n'est pas possible de ne pas figurer au classement, car il n'affiche que le pseudo, et un pseudo saisi ne peut pas contenir de données personnelles (voir les [conditions d'utilisation](../terms/)). Pour en sortir, utilisez SUPPRIMER MES DONNÉES EN LIGNE.
+- Vos résultats (victoires, matchs nuls, défaites, dernières parties, série) et le graphique de votre progression ne sont visibles que par vous.
+- Le jeu affiche combien de personnes jouent en ce moment. Il s'agit uniquement d'un décompte, sans aucune donnée sur quiconque.
+
+**Ce qui n'arrive pas aux données :**
+- elles ne servent ni à la publicité, ni à des profils de comportement, ni à vous contacter ;
+- elles ne sont pas vendues ;
+- elles ne sont pas partagées avec d'autres entreprises.
+
+**Où se trouvent les données :**
+- Le serveur se trouve au Brésil et est exploité par Single Drop Games elle-même.
+- La connexion lui parvient par le réseau de Cloudflare, qui se contente d'acheminer le trafic et ne conserve pas les données du jeu. Cloudflare traite les données techniques de la connexion, comme l'adresse IP, conformément à la [politique de confidentialité de Cloudflare](https://www.cloudflare.com/privacypolicy/).
+- Si le serveur change d'emplacement, cette politique sera mise à jour avant le changement.
+
+## Le CO-OP en ligne
+
+Dans le CO-OP en ligne, deux personnes jouent ensemble la même scène, chacune sur son appareil. Il utilise le même compte que le VERSUS en ligne, le même serveur et la même connexion chiffrée. Si vous n'entrez jamais dans le CO-OP en ligne, rien de tout cela ne se produit.
+
+**Comment se forme le duo :**
+- **INVITER :** le serveur crée un salon avec un code de 6 caractères, valable 10 minutes. Vous pouvez copier le code ou l'envoyer avec la fonction de partage d'Android, à la personne de votre choix. Le jeu ne lit pas vos contacts.
+- **ENTRER UN CODE :** la personne qui a reçu le code le saisit et entre dans le salon de celle qui l'a invitée.
+- **PARTENAIRE ALÉATOIRE :** le serveur réunit deux personnes qui cherchent un partenaire, de préférence sur la même scène.
+- Une personne bloquée à la suite d'un signalement ne tombe pas avec celle qui l'a signalée, ni par code ni en aléatoire.
+
+**Données traitées sur le serveur :**
+
+| Donnée | À quoi elle sert | Combien de temps elle est conservée |
+|---|---|---|
+| Le salon : le code, votre compte en ligne et la durée de validité | Permettre à l'invité d'entrer dans le bon salon | Jusqu'à l'expiration du salon (10 minutes) ou le début de la partie. Si le serveur tombe en panne entre-temps, jusqu'à ce que quelqu'un essaie le code ou qu'il soit de nouveau tiré au sort |
+| La recherche de partenaire : votre compte en ligne, la scène choisie et l'heure | Former le duo du PARTENAIRE ALÉATOIRE | Jusqu'à ce que le duo se forme ou que vous quittiez la recherche. Si l'application se ferme pendant la recherche, jusqu'à la prochaine demande de partenaire de n'importe quel joueur |
+| La scène de la partie et les coups des deux joueurs | Maintenir un plateau unique pour les deux et déterminer la victoire | Uniquement pendant la partie ; ils ne sont pas conservés ensuite |
+| Les étoiles que chacun a gagnées dans la scène | Les montrer au partenaire à la fin de la scène | Uniquement transmises au partenaire ; elles ne sont pas conservées |
+
+**Ce que voit votre partenaire :**
+- votre pseudo (tiré au sort ou, si vous êtes adulte et le souhaitez, saisi) ;
+- votre avatar et votre bannière ;
+- votre pion qui se déplace dans la scène et, à la fin, les étoiles que vous avez gagnées.
+
+Comme dans le VERSUS, son appareil reçoit aussi un code technique de votre compte, qui n'apparaît pas à l'écran et sert uniquement au bouton SIGNALER.
+
+**Ce qui n'existe pas :** il n'y a ni discussion, ni réactions, ni texte libre entre les deux joueurs. Le CO-OP en ligne ne rapporte pas de points et ne compte pas pour le classement de la saison. Les étoiles sont enregistrées sur votre appareil, comme en jeu solo. Le serveur note uniquement la scène et la couleur que le duo a réussies ensemble, sur les comptes des deux joueurs, pour qu'elles comptent comme preuve de cette scène pour les pièces de lieu complet ; cette information est conservée jusqu'à la suppression du compte.
+
+## Pseudos et signalements
+
+**Pseudo saisi :**
+- Le champ de saisie n'apparaît que lorsque Google Play indique que le compte a 18 ans ou plus. La vérification a lieu sur l'appareil : notre serveur reçoit uniquement le pseudo, jamais l'âge.
+- Avant la saisie, vous acceptez les [conditions d'utilisation](../terms/). Elles interdisent notamment les insultes et les données personnelles (nom complet, téléphone, e-mail, @ ou liens).
+- Le serveur fait passer chaque pseudo saisi par un filtre de mots. Si le filtre le refuse, le pseudo n'est pas enregistré.
+- Vous pouvez changer de pseudo, y compris revenir au pseudo tiré au sort, 1 fois par saison. Un tirage au sort sans enregistrement ne compte pas.
+
+**SIGNALER :** dans la partie ou dans le classement, tout joueur peut signaler un pseudo saisi (le pseudo tiré au sort provient des mots du jeu et n'a pas besoin d'être signalé), en choisissant un motif.
+- Le signalement n'est pas anonyme pour nous : il est lié au compte en ligne de la personne qui a signalé, comme l'exige l'Estatuto Digital da Criança e do Adolescente (statut numérique brésilien de l'enfant et de l'adolescent). La personne signalée ne sait pas qui l'a signalée.
+- Le pseudo signalé est remplacé par le pseudo tiré au sort jusqu'à la révision.
+- Pendant l'examen du signalement, la personne qui a signalé et la personne signalée ne tombent pas dans la même partie. Si le signalement est fondé, cela vaut pour toujours ; s'il ne l'est pas, cela prend fin.
+- La révision est faite par une personne de Single Drop Games, dans un outil interne, sans entreprise extérieure. La décision automatique est celle du filtre de mots.
+- La personne signalée est avertie dans le jeu : que son pseudo a été remplacé, du motif, de si la décision a été automatique ou prise par une personne, et de la façon de faire appel.
+- La personne qui a signalé reçoit le résultat dans le jeu.
+
+**Les délais et les règles** de l'examen et de l'appel figurent dans les [conditions d'utilisation](../terms/).
+
+## Supprimer vos données
+
+**Par le bouton :**
+- **Si vous êtes déjà entré dans le jeu en ligne :** dans **VERSUS › EN LIGNE**, touchez votre pseudo pour ouvrir le **COMPTE EN LIGNE**, utilisez **SUPPRIMER MES DONNÉES EN LIGNE** et confirmez.
+- **Si vous n'êtes jamais entré dans le jeu en ligne, mais avez déjà gagné des pièces :** dans **OPTIONS**, utilisez **SUPPRIMER MES DONNÉES DU SERVEUR** et confirmez. Le bouton n'apparaît que si le jeu a déjà créé votre compte.
+- Le serveur supprime votre compte avec tout ce qui y est lié : **les pièces, le stock de bonus, leur historique et les primes de lieu déjà versées** et, si vous jouez en ligne, également le pseudo saisi, l'avatar, la bannière, les points, le rang dans le classement, les médailles, les résultats, les coups, les signalements, les blocages qui en découlent, les examens de fair-play et l'association avec Play Jeux. Vous quittez le classement immédiatement.
+- **L'exception des achats avec de l'argent réel :** si vous avez acheté quelque chose au cours des 180 derniers jours, l'historique de ces achats est conservé pendant 180 jours après chaque achat, pour le remboursement. Sont conservés le code du compte, la date, le produit, le numéro de commande, ce qui a été livré, le remboursement et la part de l'achat qui n'avait pas encore été utilisée au moment de la suppression du compte. Cet historique ne contient ni pseudo, ni appareil, ni l'identifiant de votre compte Google, et il est supprimé automatiquement à la fin du délai, lors du nettoyage quotidien. Les pièces et les bonus achetés disparaissent avec le compte.
+- L'autre exception est un signalement encore en cours d'examen. Il est mené à son terme en ne conservant que le pseudo signalé, le motif et la décision, sans lien avec votre compte supprimé :
+  - si le signalement vous visait, il n'y a ni avertissement ni appel, car le compte n'existe plus ;
+  - si c'est vous qui avez signalé, la personne signalée peut encore faire appel, et vous ne recevez pas le résultat.
+  Quand l'examen et l'appel sont terminés, ce qui restait de votre compte est supprimé. Selon les délais des [conditions d'utilisation](../terms/), cela prend au maximum 7 jours si le signalement vous visait, et jusqu'à 44 jours si c'est vous qui avez signalé, en raison du délai d'appel de l'autre personne.
+- Le jeu tire au sort un nouveau numéro. Si vous revenez en ligne, vous repartez de zéro.
+- **Ce qui a été supprimé ne revient pas** (les pièces achetées non plus ; voir les [conditions d'utilisation](../terms/)), et le jeu vous en avertit avant que vous ne confirmiez.
+- La progression enregistrée sur l'appareil (niveaux et étoiles) n'est pas affectée.
+
+**Suppression automatique :** un compte qui reste 12 mois sans aucune activité en ligne est également supprimé, avec les pièces. Comptent comme activité le fait de jouer une partie en ligne et d'utiliser le portefeuille : synchroniser les pièces, acheter ou dépenser. Ici aussi, les achats des 180 derniers jours sont conservés comme décrit ci-dessus.
+
+**Si vous désinstallez le jeu :**
+- le numéro anonyme disparaît de l'appareil, et le jeu ne peut plus supprimer l'ancien compte ;
+- celui-ci est supprimé automatiquement après 12 mois, avec les pièces qu'il contenait.
+- Pour le supprimer plus tôt, utilisez le bouton avant de désinstaller.
+
+**Par e-mail :** si vous ne pouvez pas utiliser le bouton, suivez la [page de suppression de compte](../delete-account/). Elle demande le CODE DU COMPTE, de 8 caractères, qui apparaît juste sous le bouton, dans le COMPTE EN LIGNE ou dans la fenêtre de SUPPRIMER MES DONNÉES DU SERVEUR. Sans le code, elle demande le pseudo et la date approximative de la dernière partie en ligne ou, sans jeu en ligne, la date approximative à laquelle vous avez gagné des pièces pour la dernière fois. En cas de doute, nous demandons plus d'informations avant de supprimer. La suppression par e-mail suit les mêmes règles que le bouton, y compris l'exception des achats des 180 derniers jours. Une fois la demande confirmée, le serveur supprime le compte en 5 minutes au maximum. Le code du compte reste dans la liste des demandes de suppression pendant 30 jours de plus, uniquement pour attester que la demande a été traitée, puis il en est retiré.
+
+**Autres demandes prévues par la Lei Geral de Proteção de Dados (loi générale brésilienne sur la protection des données, Lei 13.709/2018, art. 18) :** écrivez à contact@singledropgames.com.
+
+## Enfants et adolescents
+
+Flip Atlas peut être joué par des enfants et participe au programme Familles de Google Play.
+
+**Comment le jeu connaît l'âge :** par la tranche d'âge et l'approbation du parent ou tuteur que Google Play fournit (API Play Age Signals). Cette information reste uniquement sur l'appareil : **l'âge n'est jamais envoyé à notre serveur.** Le jeu consulte Google Play avant de créer le moindre compte sur le serveur. Dans de nombreux pays, et sur PC, Google Play n'indique pas l'âge. Dans ce cas, ce sont les règles de « 13 à 17 ans et âge non indiqué », ci-dessous, qui s'appliquent.
+
+**Moins de 13 ans (selon Google Play) :**
+- ils jouent uniquement sur l'appareil : **sans compte sur notre serveur**, sans VERSUS ni CO-OP en ligne et sans achats avec de l'argent réel ;
+- le jeu en solo, contre le robot et la campagne restent identiques, et les pièces gagnées en jouant sont conservées sur l'appareil ;
+- les options en ligne apparaissent désactivées, avec le message « En ligne dès 13 ans » ;
+- si un compte existait déjà sur le serveur, les pièces sont rapatriées sur l'appareil, sans perte, et le compte est supprimé, comme avec SUPPRIMER MES DONNÉES (y compris l'exception des achats des 180 derniers jours, conservés pour le remboursement). L'appareil conserve le code du compte supprimé, pour que les parents puissent encore demander le remboursement via DEMANDER UN REMBOURSEMENT dans la fenêtre SOLDE ou à contact@singledropgames.com.
+
+**Comptes supervisés par Family Link :** si Google Play demande l'approbation du parent ou tuteur et qu'elle est en attente ou a été refusée, le jeu en ligne et les achats avec de l'argent réel restent fermés, avec un message invitant à demander au parent ou tuteur. Le reste du jeu reste accessible.
+
+**13 à 17 ans et âge non indiqué :**
+- les moins de 18 ans et les personnes dont l'âge n'est pas indiqué ont toujours le pseudo tiré au sort : le champ de saisie ne s'affiche pas pour eux ;
+- il n'y a pas de discussion entre joueurs ;
+- tout pseudo saisi par un adulte passe par le filtre et peut être signalé, car les enfants le voient aussi ;
+- dans le classement de la saison, les moins de 18 ans apparaissent uniquement avec le pseudo tiré au sort, l'avatar et la bannière du jeu ;
+- les points proviennent uniquement du résultat des parties : il n'y a pas de récompense pour les jours consécutifs ni pour le temps de jeu ;
+- les achats avec de l'argent réel passent par les contrôles de Google Play lui-même : sur les comptes supervisés, uniquement avec l'approbation du parent ou tuteur.
+
+**Dans la BOUTIQUE, pour tous :**
+- la classification par âge du jeu apparaît en haut de la BOUTIQUE ;
+- les pièces gagnées en jouant ne dépendent jamais d'un achat : victoires, campagne, bienvenue et échange d'étoiles ;
+- les parents ou tuteurs peuvent demander le remboursement de ce qui a été acheté et n'a pas encore été utilisé, et demander quelle part n'a pas encore été utilisée, à contact@singledropgames.com (voir « Les achats avec de l'argent réel ») ;
+- l'historique des achats est conservé au moins 180 jours, même si le compte est supprimé.
+
+**Ce qui est traité** (pour les personnes qui ont un compte sur le serveur, c'est-à-dire celles qui n'ont pas moins de 13 ans selon Google Play) : le numéro anonyme, le solde et l'historique des pièces et des bonus, les primes de lieu déjà versées, les coups d'un lieu complet (vérifiés et supprimés aussitôt), l'avatar et la bannière choisis, les coups, les résultats et les points, les signalements effectués, la liste des lieux pendant la partie et, le cas échéant, le code de joueur Play Jeux, l'identifiant du compte Google et l'historique des achats. Ces données sont traitées dans l'intérêt supérieur de l'enfant et de l'adolescent, uniquement pour le fonctionnement des parties, des pièces et des achats, conformément à :
+- la Lei Geral de Proteção de Dados (art. 14) ;
+- l'Enunciado CD/ANPD nº 1/2023 (avis de l'autorité brésilienne de protection des données) ;
+- l'Estatuto Digital da Criança e do Adolescente (Lei 15.211/2025).
+
+**Aux États-Unis (COPPA) :**
+- nous ne collectons aucune information personnelle auprès des personnes dont Google Play indique qu'elles ont moins de 13 ans : le jeu fonctionne sans compte sur notre serveur ;
+- quand Google Play n'indique pas l'âge, nous collectons uniquement le nécessaire pour faire fonctionner le service (le numéro anonyme, le code de joueur Play Jeux, si le compte est associé, et l'adresse IP de la connexion), et jamais à des fins de publicité, de profilage ou de contact.
+
+**Les parents et tuteurs peuvent :**
+- approuver ou refuser, dans Family Link, le jeu en ligne et les achats avec de l'argent réel ;
+- demander le remboursement de ce qui a été acheté et non utilisé ;
+- supprimer les données avec le bouton du COMPTE EN LIGNE ou, sans jeu en ligne, avec celui des OPTIONS ;
+- poser leurs questions à l'e-mail de contact.
+
+## Services tiers
+
+- Le jeu n'inclut aucune bibliothèque d'analyse, de publicité ni de suivi.
+- Le jeu est distribué par Google Play. Les achats sont effectués via Google Play. La bibliothèque d'achats de Google, intégrée au jeu, envoie à Google des données techniques de l'appareil (comme le modèle, la langue, le pays et le type de réseau), conformément aux règles de confidentialité de Google. Le jeu ne voit pas les données de paiement. Google peut collecter des données techniques d'installation, de performances et de plantages, conformément aux [règles de confidentialité de Google](https://policies.google.com/privacy). Ces données sont traitées par Google, et non par Single Drop Games.
+- La tranche d'âge et l'approbation du parent ou tuteur proviennent de l'API Play Age Signals de Google Play. Elles sont lues et utilisées uniquement sur l'appareil, comme décrit dans « Enfants et adolescents », et ne sont jamais envoyées à notre serveur.
+- La connexion en ligne passe par Cloudflare, comme décrit ci-dessus.
+- L'association facultative utilise Google Play Jeux, comme décrit ci-dessus.
+
+## Autorisations
+
+Le jeu utilise ces autorisations Android :
+- **vibreur**, pour donner un retour au toucher ;
+- **Internet**, pour le VERSUS et le CO-OP en ligne, les pièces et la BOUTIQUE ;
+- **achats via Google Play** et **afficher les connexions réseau**, qui accompagnent la bibliothèque d'achats de Google Play.
+
+L'appareil indique aussi une autorisation interne propre au jeu, que seul Flip Atlas utilise.
+
+Le jeu ne demande pas l'accès à la localisation, à l'appareil photo, au micro, aux contacts ni aux fichiers de l'appareil.
+
+## Modifications de cette politique
+
+Lorsque le jeu commencera à traiter une nouvelle donnée, cette politique sera mise à jour avant la publication de cette version, avec la nouvelle date en haut.
+
+## Contact
+
+Questions sur cette politique : contact@singledropgames.com

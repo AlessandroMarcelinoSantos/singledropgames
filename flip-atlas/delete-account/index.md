@@ -1,6 +1,6 @@
 # Delete your Flip Atlas account
 
-[Português](../excluir-conta/)
+[Português](../excluir-conta/) · **English** · [Español](../es/delete-account/) · [Français](../fr/delete-account/) · [Deutsch](../de/delete-account/) · [Italiano](../it/delete-account/) · [Русский](../ru/delete-account/) · [Polski](../pl/delete-account/) · [Türkçe](../tr/delete-account/) · [Bahasa Indonesia](../id/delete-account/) · [日本語](../ja/delete-account/) · [한국어](../ko/delete-account/) · [简体中文](../zh-hans/delete-account/) · [繁體中文](../zh-hant/delete-account/) · [हिन्दी](../hi/delete-account/)
 
 This page is for the game **Flip Atlas: Around the World** (Flip Atlas: Volta ao Mundo), by **Single Drop Games**, on Google Play.
 

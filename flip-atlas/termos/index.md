@@ -1,6 +1,8 @@
 # Termos de uso do Flip Atlas: online e compras
 
-Última atualização: RASCUNHO · [English version](../terms/)
+Última atualização: RASCUNHO
+
+**Português** · [English](../terms/) · [Español](../es/terms/) · [Français](../fr/terms/) · [Deutsch](../de/terms/) · [Italiano](../it/terms/) · [Русский](../ru/terms/) · [Polski](../pl/terms/) · [Türkçe](../tr/terms/) · [Bahasa Indonesia](../id/terms/) · [日本語](../ja/terms/) · [한국어](../ko/terms/) · [简体中文](../zh-hans/terms/) · [繁體中文](../zh-hant/terms/) · [हिन्दी](../hi/terms/)
 
 Estes termos valem para o **VERSUS online**, o **CO-OP online** e as **compras com dinheiro na LOJA** do jogo **Flip Atlas**, da Single Drop Games. Jogar sozinho, contra o robô e usar as moedas ganhas jogando não depende deles. A forma como tratamos os dados está na [política de privacidade](../privacidade/).
 

@@ -1,6 +1,8 @@
 # Flip Atlas terms of use: online and purchases
 
-Last updated: DRAFT · [Versão em português](../termos/)
+Last updated: DRAFT
+
+[Português](../termos/) · **English** · [Español](../es/terms/) · [Français](../fr/terms/) · [Deutsch](../de/terms/) · [Italiano](../it/terms/) · [Русский](../ru/terms/) · [Polski](../pl/terms/) · [Türkçe](../tr/terms/) · [Bahasa Indonesia](../id/terms/) · [日本語](../ja/terms/) · [한국어](../ko/terms/) · [简体中文](../zh-hans/terms/) · [繁體中文](../zh-hant/terms/) · [हिन्दी](../hi/terms/)
 
 These terms apply to **online VERSUS**, **online CO-OP**, and **purchases with money in the SHOP** of the game **Flip Atlas**, by Single Drop Games. Playing solo, against the robot, and using coins earned by playing don't depend on them. How we handle data is described in the [privacy policy](../privacy/).
 

@@ -1,0 +1,274 @@
+# Polityka prywatności Flip Atlas
+
+Ostatnia aktualizacja: WERSJA ROBOCZA
+
+*W przypadku jakichkolwiek rozbieżności między tym tłumaczeniem a wersją portugalską rozstrzygająca jest wersja portugalska.*
+
+[Português](../../privacidade/) · [English](../../privacy/) · [Español](../../es/privacy/) · [Français](../../fr/privacy/) · [Deutsch](../../de/privacy/) · [Italiano](../../it/privacy/) · [Русский](../../ru/privacy/) · **Polski** · [Türkçe](../../tr/privacy/) · [Bahasa Indonesia](../../id/privacy/) · [日本語](../../ja/privacy/) · [한국어](../../ko/privacy/) · [简体中文](../../zh-hans/privacy/) · [繁體中文](../../zh-hant/privacy/) · [हिन्दी](../../hi/privacy/)
+
+Niniejsza polityka wyjaśnia, w jaki sposób gra **Flip Atlas** od Single Drop Games przetwarza dane osobowe.
+
+**Podsumowanie:**
+- **Gdy grasz w pojedynkę lub przeciwko robotowi,** Twój postęp pozostaje na urządzeniu. Gdy zdobywasz lub wydajesz monety, gra korzysta z anonimowego konta na naszym serwerze, aby je przechowywać (zob. „Monety”).
+- **W VERSUS i CO-OP online** gra wysyła na nasz serwer tylko to, co jest niezbędne do rozgrywki:
+  - anonimowy numer wylosowany przez samą grę;
+  - wybrany przez Ciebie awatar i baner oraz, jeśli masz 18 lat lub więcej i tego chcesz, wpisany przez Ciebie pseudonim;
+  - ruchy, wyniki i punkty;
+  - jeśli zechcesz połączyć konto z Grami Play, Twój kod gracza Gier Play.
+- **Tabela sezonu jest publiczna** dla osób grających online: pokazuje pseudonim, awatar, baner i punkty, nigdy imienia ani wieku.
+- **Osoby poniżej 18 lat zawsze mają losowy pseudonim.** Dorośli mogą wpisać własny pseudonim, który przechodzi przez filtr i może zostać zgłoszony.
+- **Czego gra nie wymaga:** imienia, adresu e-mail, numeru telefonu, lokalizacji ani wieku.
+- **W niektórych krajach gra nie korzysta z naszego serwera:** wszystko pozostaje na urządzeniu, bez trybu online i bez zakupów za prawdziwe pieniądze (zob. „Kraj”).
+- **Nie sprzedajemy ani nie udostępniamy** danych, a gra nie zawiera reklam.
+
+## Gra w pojedynkę
+
+- Postęp (ukończone poziomy, gwiazdki i wybrane opcje) jest zapisywany wyłącznie w pamięci wewnętrznej Twojego urządzenia, w prywatnym obszarze aplikacji.
+- Rozgrywki przeciwko robotowi również nie korzystają z internetu.
+- Wyjątkiem są monety i wzmocnienia: zob. „Monety” poniżej.
+- Jeśli odinstalujesz grę, te dane zostaną usunięte.
+
+## Monety
+
+Gdy po raz pierwszy zdobędziesz monety lub otworzysz SKLEP, gra tworzy anonimowe konto na naszym serwerze (z wyjątkiem krajów wymienionych w sekcji „Kraj” oraz osób poniżej 13 lat). Konto to niczego od Ciebie nie wymaga i nie wyświetla warunków korzystania, ponieważ nie ma pseudonimu ani kontaktu z innymi graczami. SKLEP, wymiana monet na gwiazdki i szybki zakup wzmocnień wymagają internetu.
+
+| Co | W jakim celu | Jak długo |
+|---|---|---|
+| Anonimowy numer instalacji, wylosowany przez grę (ten sam co w trybie online), oraz krótki kod konta | Ustalenie, do kogo należą monety, bez imienia i adresu e-mail, oraz umożliwienie złożenia żądania usunięcia przez e-mail | Do czasu usunięcia przez Ciebie danych lub po 12 miesiącach bez żadnej aktywności online |
+| Saldo monet, zapas wzmocnień i rejestr każdego zdobycia lub wydania (ile, dlaczego i kiedy) | Przechowywanie monet i wzmocnień oraz zapobieganie ich kopiowaniu lub tworzeniu poza grą | Tak długo jak konto |
+| Miejsca, za które wypłacono już premię za ukończenie miejsca | Niewypłacanie tej samej premii dwa razy | Tak długo jak konto |
+| Ruchy, którymi wygrano sceny danego miejsca (tylko klawisze i pola wybrane we wzmocnieniu TELEPORT) | Serwer odtwarza ruchy, aby zweryfikować monety za to miejsce | Nie są przechowywane na serwerze: serwer je weryfikuje i natychmiast odrzuca |
+| Identyfikator Twojego konta Google, tylko jeśli dokonasz zakupu | Przechowywanie Twoich zakupów i ich odzyskanie na innym urządzeniu | Tak długo jak konto |
+| Każdy zakup: data, produkt, numer zamówienia w Google Play, co zostało dostarczone oraz ewentualny zwrot | Dostarczenie zakupionych produktów, weryfikacja płatności w Google Play i obsługa wniosków o zwrot | Tak długo jak konto. **Jeśli konto zostanie usunięte, dane te są przechowywane do upływu 180 dni od każdego zakupu** (zob. „Usuwanie Twoich danych”) |
+
+- **Na urządzeniu:** gra zapisuje najkrótszą serię ruchów, która wygrała każdą scenę, aby wysłać ją, gdy ukończysz miejsce. Bez internetu seria ta czeka i zostaje wysłana przy następnym połączeniu. Gdy serwer wypłaci nagrodę za miejsce, urządzenie usuwa te ruchy.
+- Serwer nie otrzymuje gwiazdek ani wybranych opcji: pozostają one wyłącznie na urządzeniu.
+- **Jeśli odinstalujesz grę:** anonimowy numer znika z urządzenia, a monety pozostają przypisane do starego konta, które zostanie usunięte po 12 miesiącach nieużywania. Aby usunąć je wcześniej, użyj przycisku przed odinstalowaniem.
+
+## Zakupy za prawdziwe pieniądze
+
+- W zakładce SKLEP możesz kupić monety i wzmocnienia za prawdziwe pieniądze, przez Google Play. Płatność odbywa się w Google Play: gra i nasz serwer nigdy nie widzą karty ani innych danych płatniczych.
+- Aby dokonać zakupu, konto gry musi być połączone z Twoim kontem Google. Dzięki temu Twoje zakupy nie przepadną, jeśli zmienisz urządzenie.
+- Na kontach nadzorowanych zakup jest możliwy tylko za zgodą opiekuna, za pomocą narzędzi samego Google Play (Family Link).
+- Zakupione produkty są wykorzystywane na końcu: gra najpierw zużywa monety i wzmocnienia zdobyte w grze.
+- **Zwrot pieniędzy:** jeśli Google Play zwróci pieniądze za zakup, zakupione produkty zostaną usunięte z konta. W zakładce SKLEP dotknięcie salda otwiera okno SALDO, które pokazuje, co zostało kupione i nie zostało jeszcze wykorzystane. Znajdujący się w nim przycisk POPROŚ O ZWROT otwiera wiadomość e-mail do contact@singledropgames.com z już wpisanym kodem konta. Rodzice lub opiekunowie mogą również poprosić o zwrot za kupione i niewykorzystane saldo, pisząc bezpośrednio na ten adres i podając kod konta lub numer zamówienia w Google Play. Pod tym samym adresem e-mail możesz zapytać, jaka część kupionego salda nie została jeszcze wykorzystana.
+
+## Przedział wiekowy
+
+- Po uruchomieniu gra pyta Google Play o przedział wiekowy konta (na przykład „18 lat lub więcej”). Odpowiedź przychodzi tylko wtedy, gdy dana osoba lub jej opiekun zdecydowali się udostępniać ją aplikacjom.
+- Przedział ten służy wyłącznie do dostosowania gry do wieku: na przykład tylko osoby, które mają 18 lat lub więcej, mogą wpisać pseudonim, a osoby poniżej 13 lat grają bez trybu online i bez zakupów za prawdziwe pieniądze (zob. „Dzieci i młodzież”). Wraz z nim Google Play informuje, czy na kontach nadzorowanych opiekun zatwierdził tryb online i zakupy.
+- **Co się nie dzieje:**
+  - przedział nie jest zapisywany;
+  - nie opuszcza urządzenia;
+  - nie jest wysyłany na nasz serwer.
+- Jeśli wiek nie zostanie podany, tam, gdzie wiek ma znaczenie, gra stosuje najbardziej ochronne rozwiązanie (na przykład losowy pseudonim), a tryb online i zakupy podlegają zasadom z sekcji „Od 13 do 17 lat i wiek niepodany” (zob. „Dzieci i młodzież”).
+
+## Kraj
+
+- Gra odczytuje na urządzeniu kraj Twojego konta Google Play. Jeśli sklep go nie poda, gra używa regionu języka urządzenia (na przykład „portugalski (Brazylia)” oznacza Brazylię). Kraj nie jest zapisywany ani wysyłany na nasz serwer.
+- **W Unii Europejskiej, Norwegii, Islandii, Liechtensteinie, Zjednoczonym Królestwie i Rosji gra nie tworzy konta na naszym serwerze.** W tych krajach:
+  - monety i wzmocnienia pozostają wyłącznie na urządzeniu i nic nie jest wysyłane na serwer, nawet kod Gier Play;
+  - nie ma VERSUS ani CO-OP online ani zakupów za prawdziwe pieniądze. Monety zdobywane w grze, VERSUS przeciwko robotowi i CO-OP na jednym urządzeniu pozostają dostępne;
+  - jeśli odinstalujesz grę, monety i wzmocnienia znikną razem z nią.
+- **Jeśli Twoje konto Google Play zostanie przeniesione do jednego z tych krajów,** przy najbliższym uruchomieniu gry z dostępem do internetu gra przeniesie na urządzenie wszystkie monety i wzmocnienia z konta na serwerze, w tym zakupione, i usunie to konto, tak jak przycisk USUŃ MOJE DANE (z tym samym wyjątkiem dotyczącym zakupów z ostatnich 180 dni, przechowywanych na potrzeby zwrotu).
+
+## VERSUS online
+
+Gdy wchodzisz do VERSUS online, gra łączy się z serwerem Single Drop Games. Połączenie jest szyfrowane. Jeśli nigdy nie wejdziesz do trybu online, nic z poniższego nie ma miejsca.
+
+**Dane wysyłane na serwer:**
+
+| Dane | Do czego służą | Jak długo są przechowywane |
+|---|---|---|
+| Anonimowy numer instalacji, wylosowany przez grę przy pierwszym wejściu do trybu online, oraz krótki kod konta, wyświetlany Ci w grze | Identyfikacja Twojego konta online bez imienia i adresu e-mail oraz umożliwienie złożenia żądania usunięcia przez e-mail | Do czasu usunięcia przez Ciebie danych lub po 12 miesiącach bez żadnej aktywności online |
+| Kod gracza Gier Play i jego hash (tylko jeśli połączysz konto) | Odzyskanie Twojego konta online na innym urządzeniu. Z hasha nie da się odtworzyć kodu; służy on do rozpoznania, w przyszłej wersji, osób, które pomogły testować grę (medal alfa-testera) | Do czasu usunięcia przez Ciebie danych lub po 12 miesiącach bez żadnej aktywności online |
+| Wybrany awatar i baner (z zestawu dostępnego w samej grze) | Wyświetlanie przeciwnikowi i w tabeli sezonu | Do czasu usunięcia przez Ciebie danych lub po 12 miesiącach bez żadnej aktywności online |
+| Punkty, pozycja w sezonie i punkty z każdego dnia | Tabela sezonu i wykres Twoich postępów | Do czasu usunięcia przez Ciebie danych lub po 12 miesiącach bez żadnej aktywności online. Na koniec każdego sezonu tabela zaczyna się od nowa. Zamknięta tabela (pozycja i punkty każdego gracza) jest przechowywana do następnego zamknięcia, na potrzeby ekranu GALERIA poprzedniego sezonu, który pojawi się w przyszłej wersji, i jest usuwana przy pierwszym czyszczeniu po tym zamknięciu (czyszczenie odbywa się wraz z rozgrywkami, najwyżej co 6 godzin). Na Twoim koncie pozostają Twoja pozycja w poprzednim sezonie i Twoja najlepsza pozycja, wraz z sezonem, w którym została osiągnięta |
+| Wyniki online: zwycięstwa, remisy, porażki, ostatnie 10 rozgrywek, seria zwycięstw i najlepsza pozycja w sezonie | Pokazywanie Ci Twojej historii | Do czasu usunięcia przez Ciebie danych lub po 12 miesiącach bez żadnej aktywności online |
+| Medale: ile razy zdobyto każdy z nich, miesiące, które przyniosły już medal, a z ostatnich 12 sezonów, w których zdobyto medal: miesiąc, końcowa pozycja i medal; oraz numer PIONIER (kolejność utworzenia konta na serwerze, na potrzeby medalu dla pierwszych 1000 kont) | Pokazywanie Twoich medali i Twojej historii w Twoim profilu, w przyszłej wersji. Profil widzisz tylko Ty; inni gracze zobaczą tylko medale, które wybierzesz na swój baner | Do czasu usunięcia przez Ciebie danych lub po 12 miesiącach bez żadnej aktywności online. Gdy pojawi się 13. sezon z medalem, najstarszy zostaje usunięty z listy. Jeśli oszustwo zostanie potwierdzone, medal z tego sezonu zostaje odebrany i wraca, jeśli odwołanie zostanie uwzględnione |
+| Wpisany pseudonim (tylko dla osób powyżej 18 lat, jeśli zechcesz) | Pokazywanie przeciwnikowi i w tabeli, kim jesteś | Do czasu jego zmiany lub usunięcia przez Ciebie danych albo po 12 miesiącach bez żadnej aktywności online. Jeśli zostanie usunięty w wyniku zgłoszenia, jest przechowywany do zakończenia analizy i odwołania |
+| Zgłoszenia dokonane przez Ciebie lub dotyczące Ciebie (kto zgłosił, kto został zgłoszony, pseudonim, wybrany powód, daty, decyzja i ewentualne odwołanie) | Moderacja pseudonimów i rozpatrywanie odwołań | 6 miesięcy od decyzji; usuwane przy pierwszym czyszczeniu po tym terminie (czyszczenie odbywa się wraz z rozgrywkami, najwyżej co 6 godzin). Zgłoszenie w trakcie analizy jest przechowywane do zakończenia analizy i odwołania |
+| Blokada między osobą zgłaszającą a osobą zgłoszoną | Niełączenie tych dwóch osób w jednej rozgrywce w trakcie analizy zgłoszenia, a jeśli zgłoszenie okaże się zasadne, już nigdy | Do decyzji, jeśli zgłoszenie okaże się niezasadne; jeśli okaże się zasadne, do czasu usunięcia danych przez jedną z tych osób |
+| Ruchy z każdej rozgrywki | Weryfikacja wyniku i zapobieganie oszustwom; analiza zgłoszenia | 30 dni od rozgrywki; ruchy z rozgrywki objętej analizą lub z potwierdzonego oszustwa są przechowywane tak długo jak analiza |
+| Analiza fair play: sygnały z każdej oznaczonej rozgrywki (odstępy między ruchami, tempo, godziny gry w ciągu ostatnich 24 godzin), wstrzymane punkty i monety, decyzja i odwołanie; oraz historia tempa Twoich rozgrywek | Sprawdzenie, czy gra człowiek ([warunki korzystania](../terms/), punkt 3), i rozpatrzenie odwołania | Historia tempa: 30 dni. Godziny gry: 24 godziny. Analiza zakończona zwolnieniem rozgrywki: 30 dni od decyzji. Potwierdzone oszustwo: do końca sezonu i terminu na odwołanie (30 dni) lub, w przypadku odwołania, do udzielenia odpowiedzi. Oznaczenie potwierdzonego oszustwa jest przechowywane tak długo, jak istnieje konto, bez liczb i ruchów, na potrzeby zasady dotyczącej powtórzeń |
+| Twoi przeciwnicy z ostatnich 24 godzin | Ograniczenie punktów tej samej pary do 3 rozgrywek w ciągu 24 godzin | Usuwane przy pierwszym czyszczeniu po 24 godzinach (czyszczenie odbywa się wraz z rozgrywkami, najwyżej co 6 godzin) |
+| Miejsca odblokowane w Twojej grze (tylko lista miejsc, bez gwiazdek i scen) | Losowanie scen rozgrywki spośród miejsc, które mają obaj gracze | Tylko na czas rozgrywki; potem nie są przechowywane |
+
+**Adres IP:** jak przy każdym połączeniu z internetem, serwer otrzymuje adres IP urządzenia. Jest on używany wyłącznie do utrzymania połączenia i nie jest przechowywany.
+
+**Pseudonim:** każdy gracz otrzymuje pseudonim wylosowany przez grę, złożony ze słów pochodzących z samej gry, który nikogo nie identyfikuje. Osoby, które mają 18 lat lub więcej, mogą zamienić go na wpisany pseudonim (zob. „Pseudonimy i zgłoszenia”). Między graczami nie ma czatu: pseudonim jest jedynym tekstem, jaki jeden gracz widzi od drugiego.
+
+**Połączenie z Grami Play (opcjonalne):** aby móc odzyskać swoje konto online na innym urządzeniu, możesz połączyć je ze swoim profilem w Grach Google Play. Bez tego konto pozostaje anonimowe.
+- Gry Play są uruchamiane tylko po dotknięciu przycisku POŁĄCZ Z GRAMI PLAY lub ZALOGUJ SIĘ PRZEZ GRY PLAY, nigdy przy otwieraniu gry.
+- Nasz serwer przechowuje tylko kod gracza, który tworzą Gry Play dla Flip Atlas. Nie przechowujemy Twojego imienia, adresu e-mail ani zdjęcia profilowego, a nic z Twojego profilu Gier Play nie jest widoczne dla innych graczy.
+- Logowanie i profil należą do Google i podlegają [polityce prywatności Google](https://policies.google.com/privacy).
+- Na nadzorowanych kontach dzieci profil Gier Play wymaga zgody opiekuna w Family Link.
+- Przycisk USUŃ MOJE DANE ONLINE usuwa konto i kod gracza z naszego serwera, nie pozostawiając żadnego zapisu. Uprawnienie przyznane przez Ciebie Flip Atlas pozostaje na Twoim koncie Google i możesz je cofnąć w ustawieniach konta Google, w sekcji „Aplikacje i usługi innych firm”.
+
+**Co widzi Twój przeciwnik:**
+- Twój pseudonim (losowy lub, jeśli jesteś osobą dorosłą i tego chcesz, wpisany);
+- Twój awatar i Twój baner;
+- pasek z Twoim postępem w rozgrywce.
+
+Jego urządzenie otrzymuje też techniczny kod Twojego konta online, utworzony przez serwer, aby rozgrywka mogła działać. Kod ten nie pojawia się na ekranie i nie ma związku z Twoim urządzeniem, Twoim imieniem ani kontami poza grą. Urządzenie przeciwnika nie otrzymuje anonimowego numeru instalacji ani listy Twoich miejsc.
+
+**Tabela sezonu (RANKING):**
+- Zwycięstwo, które daje punkty, daje też monety: 5 za zwycięstwo, do 100 dziennie (doba zmienia się o 0:00 UTC). Trafiają one do salda i rejestru monet (zob. „Monety”).
+- Każda rozgrywka online daje punkty za wynik. Każdy sezon zaczyna się o 0:00 UTC (w sobotę o 21:00 czasu Brasílii) w pierwszą niedzielę miesiąca i trwa 28 lub 35 dni, do pierwszej niedzieli następnego miesiąca.
+- Aby przycisk ZGŁOŚ wskazywał właściwą osobę, urządzenie otrzymuje w rozgrywce i w tabeli techniczny kod każdego gracza, utworzony przez serwer. Kod ten nie pojawia się na ekranie, nie identyfikuje nikogo poza serwerem, nie daje dostępu do żadnych innych danych i zmienia się co sezon.
+- Tabela pokazuje 1000 pierwszych graczy sezonu wszystkim graczom online, z pozycją, pseudonimem, awatarem, banerem i punktami. Osoby, które jeszcze nie grały w danym sezonie, nie są w niej widoczne. Osoby poniżej 18 lat są w niej zawsze widoczne z losowym pseudonimem.
+- Zawsze widzisz swoją własną pozycję. Nie ma możliwości wyłączenia się z tabeli, ponieważ pokazuje ona tylko pseudonim, a wpisany pseudonim nie może zawierać danych osobowych (zob. [warunki korzystania](../terms/)). Aby z niej zniknąć, użyj przycisku USUŃ MOJE DANE ONLINE.
+- Twoje wyniki (zwycięstwa, remisy, porażki, ostatnie rozgrywki, seria) i wykres Twoich postępów widzisz tylko Ty.
+- Gra pokazuje, ile osób gra w tej chwili. To tylko licznik, bez niczyich danych.
+
+**Co nie dzieje się z danymi:**
+- nie służą do reklam, profilowania zachowań ani kontaktowania się z Tobą;
+- nie są sprzedawane;
+- nie są udostępniane innym firmom.
+
+**Gdzie przechowywane są dane:**
+- Serwer znajduje się w Brazylii i jest obsługiwany przez samą Single Drop Games.
+- Połączenie dociera do niego przez sieć Cloudflare, która jedynie przekazuje ruch i nie przechowuje danych gry. Cloudflare przetwarza techniczne dane połączenia, takie jak adres IP, zgodnie z [polityką prywatności Cloudflare](https://www.cloudflare.com/privacypolicy/).
+- Jeśli serwer zostanie przeniesiony w inne miejsce, niniejsza polityka zostanie zaktualizowana przed przeniesieniem.
+
+## CO-OP online
+
+W CO-OP online dwie osoby grają razem w tę samą scenę, każda na swoim urządzeniu. Tryb ten korzysta z tego samego konta co VERSUS online, z tego samego serwera i z tego samego szyfrowanego połączenia. Jeśli nigdy nie wejdziesz do CO-OP online, nic z poniższego nie ma miejsca.
+
+**Jak tworzy się para:**
+- **ZAPROŚ:** serwer tworzy pokój z kodem składającym się z 6 znaków, ważnym 10 minut. Możesz skopiować kod lub wysłać go wybranej przez siebie osobie za pomocą funkcji udostępniania Androida. Gra nie odczytuje Twoich kontaktów.
+- **WPISZ KOD:** osoba, która otrzymała kod, wpisuje go i dołącza do pokoju osoby zapraszającej.
+- **LOSOWY PARTNER:** serwer łączy dwie osoby szukające partnera, najlepiej w tej samej scenie.
+- Osoba zablokowana w wyniku zgłoszenia nie zostanie połączona z osobą, która ją zgłosiła, ani przez kod, ani losowo.
+
+**Dane przetwarzane na serwerze:**
+
+| Dane | Do czego służą | Jak długo są przechowywane |
+|---|---|---|
+| Pokój: kod, Twoje konto online i termin ważności | Umożliwienie zaproszonej osobie wejścia do właściwego pokoju | Do wygaśnięcia pokoju (10 minut) lub rozpoczęcia rozgrywki. Jeśli serwer przestanie działać w trakcie, do czasu, aż ktoś spróbuje użyć kodu lub zostanie on ponownie wylosowany |
+| Szukanie partnera: Twoje konto online, wybrana scena i godzina | Utworzenie pary w trybie LOSOWY PARTNER | Do utworzenia pary lub Twojego wyjścia z wyszukiwania. Jeśli aplikacja zostanie zamknięta w trakcie wyszukiwania, do następnego szukania partnera przez dowolnego gracza |
+| Scena rozgrywki i ruchy obu graczy | Utrzymanie jednej planszy dla obu graczy i rozstrzygnięcie zwycięstwa | Tylko na czas rozgrywki; potem nie są przechowywane |
+| Gwiazdki zdobyte przez każdego z graczy w scenie | Pokazanie ich partnerowi na koniec sceny | Tylko przekazywane partnerowi; nie są przechowywane |
+
+**Co widzi Twój partner:**
+- Twój pseudonim (losowy lub, jeśli jesteś osobą dorosłą i tego chcesz, wpisany);
+- Twój awatar i Twój baner;
+- Twój pionek poruszający się po scenie, a na koniec zdobyte przez Ciebie gwiazdki.
+
+Tak jak w VERSUS, jego urządzenie otrzymuje też techniczny kod Twojego konta, który nie pojawia się na ekranie i służy wyłącznie do działania przycisku ZGŁOŚ.
+
+**Czego nie ma:** nie ma czatu, reakcji ani dowolnego tekstu między graczami. CO-OP online nie daje punktów i nie jest uwzględniany w tabeli sezonu. Gwiazdki są zapisywane na Twoim urządzeniu, tak jak w grze w pojedynkę. Serwer zapisuje na kontach obu graczy tylko scenę i kolor, w którym para wygrała razem, aby liczyło się to jako dowód ukończenia tej sceny przy monetach za ukończenie miejsca; zapis ten jest przechowywany do usunięcia konta.
+
+## Pseudonimy i zgłoszenia
+
+**Wpisany pseudonim:**
+- Pole do wpisania pojawia się tylko wtedy, gdy Google Play poinformuje, że konto należy do osoby, która ma 18 lat lub więcej. Weryfikacja odbywa się na urządzeniu: nasz serwer otrzymuje tylko pseudonim, nigdy wiek.
+- Przed wpisaniem akceptujesz [warunki korzystania](../terms/). Zabraniają one między innymi obraźliwych treści i danych osobowych (imienia i nazwiska, numeru telefonu, adresu e-mail, @ ani linków).
+- Serwer sprawdza każdy wpisany pseudonim filtrem słów. Jeśli filtr go odrzuci, pseudonim nie zostanie zapisany.
+- Pseudonim możesz zmienić, także wracając do losowego, 1 raz na sezon. Losowanie bez zapisania się nie liczy.
+
+**ZGŁOŚ:** w rozgrywce lub w tabeli każdy gracz może zgłosić wpisany pseudonim (losowy pochodzi ze słów gry i nie wymaga zgłaszania), wybierając powód.
+- Zgłoszenie nie jest dla nas anonimowe: jest powiązane z kontem online osoby zgłaszającej, zgodnie z wymogiem Estatuto Digital da Criança e do Adolescente (brazylijska ustawa: Cyfrowy statut dziecka i nastolatka). Osoba zgłoszona nie dowiaduje się, kto ją zgłosił.
+- Zgłoszony pseudonim zostaje zastąpiony losowym do czasu weryfikacji.
+- W trakcie analizy zgłoszenia osoba zgłaszająca i osoba zgłoszona nie trafiają do tej samej rozgrywki. Jeśli zgłoszenie okaże się zasadne, obowiązuje to na zawsze; jeśli okaże się niezasadne, przestaje obowiązywać.
+- Weryfikację przeprowadza osoba z Single Drop Games w wewnętrznym narzędziu, bez udziału zewnętrznej firmy. Decyzją automatyczną jest decyzja filtra słów.
+- Osoba zgłoszona otrzymuje w grze powiadomienie: że jej pseudonim został zmieniony, z jakiego powodu, czy decyzja była automatyczna czy podjęta przez człowieka, oraz jak się odwołać.
+- Osoba zgłaszająca otrzymuje wynik w grze.
+
+**Terminy i zasady** analizy i odwołania są określone w [warunkach korzystania](../terms/).
+
+## Usuwanie Twoich danych
+
+**Za pomocą przycisku:**
+- **Jeśli zdarzyło Ci się już wejść do trybu online:** w **VERSUS › ONLINE** dotknij swojego pseudonimu, aby otworzyć okno **KONTO ONLINE**, użyj przycisku **USUŃ MOJE DANE ONLINE** i potwierdź.
+- **Jeśli nigdy nie zdarzyło Ci się wejść do trybu online, ale masz już zdobyte monety:** w menu **OPCJE** użyj przycisku **USUŃ MOJE DANE Z SERWERA** i potwierdź. Przycisk pojawia się dopiero wtedy, gdy gra utworzy już Twoje konto.
+- Serwer usuwa Twoje konto wraz ze wszystkim, co jest z nim powiązane: **monetami, zapasem wzmocnień, ich rejestrem i wypłaconymi już premiami za miejsca**, a jeśli grasz online, także wpisanym pseudonimem, awatarem, banerem, punktami, pozycją w tabeli, medalami, wynikami, ruchami, zgłoszeniami, wynikającymi z nich blokadami, analizami fair play i połączeniem z Grami Play. Natychmiast znikasz z tabeli.
+- **Wyjątek dotyczący zakupów za prawdziwe pieniądze:** jeśli w ciągu ostatnich 180 dni coś zostało kupione, rejestr tych zakupów jest przechowywany przez 180 dni od każdego zakupu, na potrzeby zwrotu. Zachowywane są: kod konta, data, produkt, numer zamówienia, co zostało dostarczone, zwrot oraz jaka część zakupionych produktów nie została jeszcze wykorzystana w chwili usunięcia konta. Rejestr ten nie zawiera pseudonimu, urządzenia ani identyfikatora Twojego konta Google i jest automatycznie usuwany po upływie terminu, podczas codziennego czyszczenia. Zakupione monety i wzmocnienia znikają wraz z kontem.
+- Drugim wyjątkiem jest zgłoszenie, które jest jeszcze analizowane. Jest ono rozpatrywane do końca, przy czym zachowywane są tylko zgłoszony pseudonim, powód i decyzja, bez powiązania z Twoim usuniętym kontem:
+  - jeśli zgłoszenie dotyczyło Ciebie, nie ma powiadomienia ani odwołania, ponieważ konto już nie istnieje;
+  - jeśli zgłoszenie pochodziło od Ciebie, zgłoszona osoba nadal może się odwołać, a Ty nie otrzymasz wyniku.
+  Gdy analiza i odwołanie się zakończą, to, co pozostało z Twojego konta, zostaje usunięte. Zgodnie z terminami z [warunków korzystania](../terms/) trwa to maksymalnie 7 dni, jeśli zgłoszenie dotyczyło Ciebie, i do 44 dni, jeśli zgłoszenie pochodziło od Ciebie, ze względu na termin na odwołanie przysługujący drugiej osobie.
+- Gra losuje nowy numer. Jeśli wrócisz do trybu online, zaczniesz od zera.
+- **Tego, co zostało usunięte, nie można przywrócić** (dotyczy to również kupionych monet; zob. [warunki korzystania](../terms/)), a gra ostrzega o tym przed potwierdzeniem.
+- Postęp zapisany na urządzeniu (poziomy i gwiazdki) pozostaje nienaruszony.
+
+**Automatyczne usuwanie:** konto, które przez 12 miesięcy nie wykazuje żadnej aktywności online, również zostaje usunięte, razem z monetami. Za aktywność uznaje się udział w rozgrywce online i korzystanie z portfela: synchronizację monet, zakup lub wydawanie. Również w tym przypadku zakupy z ostatnich 180 dni są przechowywane w sposób opisany powyżej.
+
+**Jeśli odinstalujesz grę:**
+- anonimowy numer znika z urządzenia, a gra nie może już usunąć starego konta;
+- konto zostanie usunięte automatycznie po 12 miesiącach, wraz z monetami, które się na nim znajdowały.
+- Aby usunąć je wcześniej, użyj przycisku przed odinstalowaniem.
+
+**Przez e-mail:** jeśli nie możesz użyć przycisku, postępuj zgodnie z instrukcjami na [stronie usuwania konta](../delete-account/). Strona prosi o 8-znakowy KOD KONTA, widoczny tuż pod przyciskiem, w oknie KONTO ONLINE lub w oknie USUŃ MOJE DANE Z SERWERA. Bez kodu prosi o pseudonim i przybliżoną datę ostatniej rozgrywki online lub, bez trybu online, przybliżoną datę ostatniego zdobycia monet. W razie wątpliwości przed usunięciem prosimy o dodatkowe dane. Usunięcie przez e-mail podlega tym samym zasadom co przycisk, w tym wyjątkowi dotyczącemu zakupów z ostatnich 180 dni. Po potwierdzeniu żądania serwer usuwa konto w ciągu 5 minut. Kod konta pozostaje na liście żądań usunięcia przez kolejne 30 dni, wyłącznie w celu odnotowania, że żądanie zostało zrealizowane, a następnie jest z niej usuwany.
+
+**Inne żądania przewidziane w Lei Geral de Proteção de Dados (brazylijska ogólna ustawa o ochronie danych osobowych, Lei 13.709/2018, art. 18):** napisz na adres contact@singledropgames.com.
+
+## Dzieci i młodzież
+
+Z Flip Atlas mogą korzystać dzieci, a gra uczestniczy w programie Google Play dla rodzin.
+
+**Skąd gra zna wiek:** z przedziału wiekowego i ze zgody opiekuna, które przekazuje Google Play (API Play Age Signals). Informacja ta pozostaje wyłącznie na urządzeniu: **wiek nigdy nie trafia na nasz serwer.** Gra sprawdza te dane w Google Play przed utworzeniem jakiegokolwiek konta na serwerze. W wielu krajach, a także na PC, Google Play nie podaje wieku. W takim przypadku obowiązują zasady z sekcji „Od 13 do 17 lat i wiek niepodany” poniżej.
+
+**Osoby poniżej 13 lat (według Google Play):**
+- grają tylko na urządzeniu: **bez konta na naszym serwerze**, bez VERSUS i CO-OP online oraz bez zakupów za prawdziwe pieniądze;
+- gra w pojedynkę, przeciwko robotowi i kampania działają tak samo, a monety zdobyte w grze są przechowywane na urządzeniu;
+- opcje online są wyłączone i wyświetla się komunikat „Online od 13 lat”;
+- jeśli konto na serwerze już istniało, monety zostają przeniesione na urządzenie bez strat, a konto zostaje usunięte, tak jak przyciskiem USUŃ MOJE DANE (łącznie z wyjątkiem dotyczącym zakupów z ostatnich 180 dni, przechowywanych na potrzeby zwrotu). Urządzenie przechowuje kod usuniętego konta, aby rodzice nadal mogli poprosić o zwrot przyciskiem POPROŚ O ZWROT w oknie SALDO lub pod adresem contact@singledropgames.com.
+
+**Konta nadzorowane przez Family Link:** jeśli Google Play wymaga zgody opiekuna, a zgoda ta oczekuje na decyzję lub została odmówiona, tryb online i zakupy za prawdziwe pieniądze są zablokowane, z komunikatem, aby poprosić o nią opiekuna. Reszta gry działa dalej.
+
+**Od 13 do 17 lat i wiek niepodany:**
+- osoby poniżej 18 lat oraz osoby, których wiek nie został podany, zawsze mają losowy pseudonim: pole do wpisania nie jest dla nich wyświetlane;
+- nie ma czatu między graczami;
+- każdy pseudonim wpisany przez osobę dorosłą przechodzi przez filtr i może zostać zgłoszony, ponieważ widzą go także dzieci;
+- w tabeli sezonu osoby poniżej 18 lat są widoczne tylko z losowym pseudonimem, awatarem i banerem z gry;
+- punkty pochodzą wyłącznie z wyników rozgrywek: nie ma nagród za kolejne dni gry ani za czas gry;
+- zakupy za prawdziwe pieniądze podlegają mechanizmom kontroli samego Google Play: na kontach nadzorowanych są możliwe tylko za zgodą opiekuna.
+
+**W zakładce SKLEP, dla wszystkich:**
+- klasyfikacja wiekowa gry jest wyświetlana u góry ekranu SKLEP;
+- monety zdobywane w grze nigdy nie zależą od zakupów: zwycięstwa, kampania, premia powitalna i wymiana gwiazdek;
+- rodzice lub opiekunowie mogą poprosić o zwrot za to, co zostało kupione i nie zostało jeszcze wykorzystane, oraz zapytać, ile jeszcze nie wykorzystano, pod adresem contact@singledropgames.com (zob. „Zakupy za prawdziwe pieniądze”);
+- rejestr zakupów jest przechowywany przez co najmniej 180 dni, nawet jeśli konto zostanie usunięte.
+
+**Co jest przetwarzane** (w przypadku osób, które mają konto na serwerze, czyli osób, które według Google Play nie są poniżej 13 lat): anonimowy numer, saldo i rejestr monet i wzmocnień, wypłacone już premie za miejsca, ruchy z ukończonego miejsca (weryfikowane i natychmiast odrzucane), wybrany awatar i baner, ruchy, wyniki i punkty, dokonane zgłoszenia, lista miejsc w trakcie rozgrywki oraz, w stosownych przypadkach, kod gracza Gier Play, identyfikator konta Google i rejestr zakupów. Dane te są przetwarzane w najlepszym interesie dziecka i nastolatka, wyłącznie na potrzeby działania rozgrywek, monet i zakupów, zgodnie z:
+- Lei Geral de Proteção de Dados (art. 14);
+- Enunciado CD/ANPD nº 1/2023 (stanowisko brazylijskiego organu ochrony danych);
+- Estatuto Digital da Criança e do Adolescente (Lei 15.211/2025).
+
+**W Stanach Zjednoczonych (COPPA):**
+- od osób, które według Google Play mają mniej niż 13 lat, nie zbieramy żadnych danych osobowych: gra działa bez konta na naszym serwerze;
+- gdy Google Play nie podaje wieku, zbieramy tylko to, co niezbędne do działania usługi (anonimowy numer, kod gracza Gier Play, jeśli konto zostanie połączone, oraz adres IP połączenia), i nigdy w celach reklamowych, profilowania ani kontaktu.
+
+**Rodzice i opiekunowie mogą:**
+- zatwierdzać lub odrzucać w Family Link tryb online i zakupy za prawdziwe pieniądze;
+- prosić o zwrot za to, co zostało kupione i nie zostało wykorzystane;
+- usunąć dane przyciskiem w oknie KONTO ONLINE lub, bez trybu online, przyciskiem w menu OPCJE;
+- zadawać pytania pod adresem e-mail do kontaktu.
+
+## Usługi podmiotów trzecich
+
+- Gra nie zawiera bibliotek analitycznych, reklamowych ani śledzących.
+- Gra jest dystrybuowana przez Google Play. Zakupy są realizowane przez Google Play. Biblioteka zakupów Google, wbudowana w grę, wysyła do Google dane techniczne urządzenia (takie jak model, język, kraj i typ sieci), zgodnie z polityką prywatności Google. Gra nie widzi danych płatniczych. Google może zbierać dane techniczne dotyczące instalacji, wydajności i awarii zgodnie z [polityką prywatności Google](https://policies.google.com/privacy). Dane te przetwarza Google, a nie Single Drop Games.
+- Przedział wiekowy i zgoda opiekuna pochodzą z API Play Age Signals Google Play. Są odczytywane i wykorzystywane wyłącznie na urządzeniu, jak opisano w sekcji „Dzieci i młodzież”, i nigdy nie są wysyłane na nasz serwer.
+- Połączenie online przechodzi przez Cloudflare, jak opisano powyżej.
+- Opcjonalne połączenie konta korzysta z Gier Google Play, jak opisano powyżej.
+
+## Uprawnienia
+
+Gra korzysta z następujących uprawnień Androida:
+- **wibracje**, aby reagować na dotyk;
+- **internet**, na potrzeby VERSUS i CO-OP online, monet oraz zakładki SKLEP;
+- **zakupy w aplikacji przez Google Play** i **wyświetlanie połączeń sieciowych**, które są dołączane wraz z biblioteką zakupów Google Play.
+
+Urządzenie wyświetla również wewnętrzne uprawnienie samej gry, z którego korzysta wyłącznie Flip Atlas.
+
+Gra nie prosi o dostęp do lokalizacji, aparatu, mikrofonu, kontaktów ani plików na urządzeniu.
+
+## Zmiany w niniejszej polityce
+
+Gdy gra zacznie przetwarzać jakiekolwiek nowe dane, niniejsza polityka zostanie zaktualizowana przed opublikowaniem tej wersji gry, z nową datą na górze.
+
+## Kontakt
+
+Pytania dotyczące niniejszej polityki: contact@singledropgames.com

@@ -1,6 +1,8 @@
 # Política de privacidade do Flip Atlas
 
-Última atualização: RASCUNHO · [English version](../privacy/)
+Última atualização: RASCUNHO
+
+**Português** · [English](../privacy/) · [Español](../es/privacy/) · [Français](../fr/privacy/) · [Deutsch](../de/privacy/) · [Italiano](../it/privacy/) · [Русский](../ru/privacy/) · [Polski](../pl/privacy/) · [Türkçe](../tr/privacy/) · [Bahasa Indonesia](../id/privacy/) · [日本語](../ja/privacy/) · [한국어](../ko/privacy/) · [简体中文](../zh-hans/privacy/) · [繁體中文](../zh-hant/privacy/) · [हिन्दी](../hi/privacy/)
 
 Esta política explica como o jogo **Flip Atlas**, da Single Drop Games, trata informações pessoais.
 
