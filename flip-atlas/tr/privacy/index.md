@@ -226,7 +226,7 @@ Flip Atlas çocuklar tarafından oynanabilir ve Google Play Aileler programına 
 
 **MAĞAZA'da, herkes için:**
 - oyunun yaş sınıflandırması MAĞAZA'nın üst kısmında görünür;
-- oynayarak kazanılan jetonlar asla satın almaya bağlı değildir: galibiyetler, kampanya, hoş geldin hediyesi ve yıldız takası;
+- oynayarak kazanılan jetonlar asla satın almaya bağlı değildir: galibiyetler, kampanya ve hoş geldin hediyesi;
 - ebeveynler veya vasiler, satın alınan ve henüz kullanılmamış olanların iadesini isteyebilir ve ne kadarının henüz kullanılmadığını contact@singledropgames.com üzerinden sorabilir (bkz. "Parayla satın almalar");
 - satın alma kaydı, hesap silinse bile en az 180 gün saklanır.
 
