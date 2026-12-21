@@ -8,6 +8,8 @@ Son güncelleme: TASLAK
 
 Bu politika, Single Drop Games'in **Flip Atlas** oyununun kişisel bilgileri nasıl işlediğini açıklar.
 
+**Veri sorumlusu:** Single Drop Games LTDA (CNPJ 70.804.189/0001-50), R. Olegário Paiva, 670, sala 02, Centro, 08780-040 Mogi das Cruzes/SP, Brezilya. contact@singledropgames.com · +55 11 4798-3307
+
 **Özet:**
 - **Tek başınıza veya robota karşı oynarken,** ilerlemeniz cihazda kalır. Jeton kazandığınızda veya harcadığınızda oyun, bunları saklamak için sunucumuzda anonim bir hesap kullanır (bkz. "Jetonlar").
 - **Çevrimiçi VERSUS'ta ve CO-OP'ta,** oyun sunucumuza yalnızca maç için gerekli olanı gönderir:

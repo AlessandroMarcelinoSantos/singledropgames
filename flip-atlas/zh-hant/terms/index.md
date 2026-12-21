@@ -8,6 +8,8 @@
 
 本條款適用於 Single Drop Games 推出的遊戲 **Flip Atlas** 中的 **VERSUS 線上模式**、**CO-OP 線上模式**，以及**在「商店」中以真實貨幣購買**。單人遊玩、與機器人對戰以及使用遊玩賺得的金幣，都不受本條款約束。我們處理資料的方式載於[隱私權政策](../privacy/)。
 
+**服務提供者：**Single Drop Games LTDA (CNPJ 70.804.189/0001-50), R. Olegário Paiva, 670, sala 02, Centro, 08780-040 Mogi das Cruzes/SP, 巴西. contact@singledropgames.com · +55 11 4798-3307
+
 當您進入線上模式或以真實貨幣購買時，即表示您同意本條款。若要輸入暱稱，遊戲會要求您先接受本條款。
 
 ## 1. 線上模式

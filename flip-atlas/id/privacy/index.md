@@ -8,6 +8,8 @@ Terakhir diperbarui: DRAF
 
 Kebijakan ini menjelaskan cara game **Flip Atlas**, dari Single Drop Games, memperlakukan informasi pribadi.
 
+**Pengendali data:** Single Drop Games LTDA (CNPJ 70.804.189/0001-50), R. Olegário Paiva, 670, sala 02, Centro, 08780-040 Mogi das Cruzes/SP, Brasil. contact@singledropgames.com · +55 11 4798-3307
+
 **Ringkasan:**
 - **Saat bermain sendiri atau melawan robot,** progres Anda tetap di perangkat. Saat Anda mendapatkan atau membelanjakan koin, game menggunakan akun anonim di server kami untuk menyimpannya (lihat "Koin").
 - **Di VERSUS dan CO-OP online,** game hanya mengirimkan ke server kami apa yang diperlukan untuk pertandingan:

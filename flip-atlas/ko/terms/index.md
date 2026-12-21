@@ -8,6 +8,8 @@
 
 본 약관은 Single Drop Games의 게임 **Flip Atlas**의 **온라인 VERSUS**, **온라인 CO-OP**, **상점에서의 유료 구매**에 적용됩니다. 혼자 플레이하기, 로봇과의 대전, 플레이로 얻은 코인의 사용은 본 약관과 관계없습니다. 당사가 데이터를 처리하는 방식은 [개인정보 처리방침](../privacy/)에 있습니다.
 
+**제공자:** Single Drop Games LTDA (CNPJ 70.804.189/0001-50), R. Olegário Paiva, 670, sala 02, Centro, 08780-040 Mogi das Cruzes/SP, 브라질. contact@singledropgames.com · +55 11 4798-3307
+
 이용자는 온라인에 들어가거나 유료 구매를 함으로써 본 약관에 동의합니다. 닉네임을 입력하려면, 게임이 먼저 본 약관에 동의하도록 요청합니다.
 
 ## 1. 온라인

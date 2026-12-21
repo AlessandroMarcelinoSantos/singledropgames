@@ -8,6 +8,8 @@ Dernière mise à jour : BROUILLON
 
 Cette politique explique comment le jeu **Flip Atlas**, de Single Drop Games, traite les informations personnelles.
 
+**Responsable du traitement:** Single Drop Games LTDA (CNPJ 70.804.189/0001-50), R. Olegário Paiva, 670, sala 02, Centro, 08780-040 Mogi das Cruzes/SP, Brésil. contact@singledropgames.com · +55 11 4798-3307
+
 **Résumé :**
 - **En jouant seul ou contre le robot,** votre progression reste sur l'appareil. Quand vous gagnez ou dépensez des pièces, le jeu utilise un compte anonyme sur notre serveur pour les conserver (voir « Les pièces »).
 - **Dans le VERSUS et le CO-OP en ligne,** le jeu n'envoie à notre serveur que le strict nécessaire pour la partie :
