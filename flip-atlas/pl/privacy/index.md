@@ -1,6 +1,6 @@
 # Polityka prywatności Flip Atlas
 
-Ostatnia aktualizacja: WERSJA ROBOCZA
+Ostatnia aktualizacja: 21 grudnia 2026
 
 *W przypadku jakichkolwiek rozbieżności między tym tłumaczeniem a wersją portugalską rozstrzygająca jest wersja portugalska.*
 

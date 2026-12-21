@@ -1,6 +1,6 @@
 # Crédits des images de Flip Atlas
 
-BROUILLON
+Dernière mise à jour : 21 décembre 2026
 
 *En cas de divergence entre cette traduction et la version portugaise, la version portugaise prévaut.*
 

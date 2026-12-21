@@ -1,6 +1,6 @@
 # Política de privacidad de Flip Atlas
 
-Última actualización: BORRADOR
+Última actualización: 21 de diciembre de 2026
 
 *En caso de cualquier diferencia entre esta traducción y la versión en portugués, prevalece la versión en portugués.*
 

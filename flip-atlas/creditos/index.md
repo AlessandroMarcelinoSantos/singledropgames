@@ -2,7 +2,7 @@
 
 Idealizado por Alessandro Marcelino Santos.
 
-Última atualização: RASCUNHO
+Última atualização: 21 de dezembro de 2026
 
 **Português** · [English](../credits/) · [Español](../es/credits/) · [Français](../fr/credits/) · [Deutsch](../de/credits/) · [Italiano](../it/credits/) · [Русский](../ru/credits/) · [Polski](../pl/credits/) · [Türkçe](../tr/credits/) · [Bahasa Indonesia](../id/credits/) · [日本語](../ja/credits/) · [한국어](../ko/credits/) · [简体中文](../zh-hans/credits/) · [繁體中文](../zh-hant/credits/) · [हिन्दी](../hi/credits/)
 

@@ -1,6 +1,6 @@
 # Ketentuan penggunaan Flip Atlas: online dan pembelian
 
-Terakhir diperbarui: DRAF
+Terakhir diperbarui: 21 Desember 2026
 
 *Jika terdapat perbedaan antara terjemahan ini dan versi bahasa Portugis, versi bahasa Portugis yang berlaku.*
 

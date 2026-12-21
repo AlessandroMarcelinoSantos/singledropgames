@@ -1,6 +1,6 @@
 # Cancellare il tuo account di Flip Atlas
 
-BOZZA
+Ultimo aggiornamento: 21 dicembre 2026
 
 *In caso di differenze tra questa traduzione e la versione in portoghese, prevale la versione in portoghese.*
 

@@ -1,6 +1,6 @@
 # Flip Atlas hesabınızı silin
 
-TASLAK
+Son güncelleme: 21 Aralık 2026
 
 *Bu çeviri ile Portekizce sürüm arasında herhangi bir farklılık olması durumunda Portekizce sürüm geçerlidir.*
 
