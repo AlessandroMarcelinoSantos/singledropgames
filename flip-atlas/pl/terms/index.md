@@ -8,7 +8,7 @@ Ostatnia aktualizacja: WERSJA ROBOCZA
 
 Niniejsze warunki dotyczą **VERSUS online**, **CO-OP online** oraz **zakupów za prawdziwe pieniądze w zakładce SKLEP** w grze **Flip Atlas** od Single Drop Games. Gra w pojedynkę, gra przeciwko robotowi i korzystanie z monet zdobytych w grze nie są od nich zależne. Sposób, w jaki przetwarzamy dane, opisuje [polityka prywatności](../privacy/).
 
-**Usługodawca:** Single Drop Games LTDA (CNPJ 70.804.189/0001-50), R. Olegário Paiva, 670, sala 02, Centro, 08780-040 Mogi das Cruzes/SP, Brazylia. contact@singledropgames.com · +55 11 4798-3307
+**Usługodawca:** Single Drop Games LTDA (CNPJ 70.804.189/0001-50), R. Olegário Paiva, 670, sala 02, Centro, 08780-040 Mogi das Cruzes/SP, Brazylia. contact@singledropgames.com
 
 Wchodząc do trybu online lub dokonując zakupu za prawdziwe pieniądze, akceptujesz niniejsze warunki. Przed wpisaniem pseudonimu gra prosi Cię o ich zaakceptowanie.
 

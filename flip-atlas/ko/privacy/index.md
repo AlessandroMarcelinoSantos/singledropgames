@@ -8,7 +8,7 @@
 
 본 방침은 Single Drop Games의 게임 **Flip Atlas**가 개인정보를 어떻게 처리하는지 설명합니다.
 
-**개인정보 처리자:** Single Drop Games LTDA (CNPJ 70.804.189/0001-50), R. Olegário Paiva, 670, sala 02, Centro, 08780-040 Mogi das Cruzes/SP, 브라질. contact@singledropgames.com · +55 11 4798-3307
+**개인정보 처리자:** Single Drop Games LTDA (CNPJ 70.804.189/0001-50), R. Olegário Paiva, 670, sala 02, Centro, 08780-040 Mogi das Cruzes/SP, 브라질. contact@singledropgames.com
 
 **요약:**
 - **혼자 플레이하거나 로봇과 대전할 때,** 이용자의 진행 상황은 기기에 남습니다. 이용자가 코인을 얻거나 사용할 때는 코인을 보관하기 위해 게임이 당사 서버의 익명 계정을 사용합니다("코인" 참조).

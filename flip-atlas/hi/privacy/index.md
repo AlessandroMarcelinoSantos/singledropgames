@@ -8,7 +8,7 @@
 
 यह नीति बताती है कि Single Drop Games का गेम **Flip Atlas** व्यक्तिगत जानकारी को कैसे संभालता है।
 
-**डेटा नियंत्रक:** Single Drop Games LTDA (CNPJ 70.804.189/0001-50), R. Olegário Paiva, 670, sala 02, Centro, 08780-040 Mogi das Cruzes/SP, ब्राज़ील. contact@singledropgames.com · +55 11 4798-3307
+**डेटा नियंत्रक:** Single Drop Games LTDA (CNPJ 70.804.189/0001-50), R. Olegário Paiva, 670, sala 02, Centro, 08780-040 Mogi das Cruzes/SP, ब्राज़ील. contact@singledropgames.com
 
 **सारांश:**
 - **अकेले या रोबोट के ख़िलाफ़ खेलते समय,** आपकी प्रगति डिवाइस पर ही रहती है। जब आप सिक्के कमाते या ख़र्च करते हैं, तो गेम उन्हें सँभालकर रखने के लिए हमारे सर्वर पर एक गुमनाम खाते का इस्तेमाल करता है (देखें "सिक्के")।

@@ -8,7 +8,7 @@ Son güncelleme: TASLAK
 
 Bu koşullar, Single Drop Games'in **Flip Atlas** oyunundaki **çevrimiçi VERSUS**, **çevrimiçi CO-OP** ve **MAĞAZA'da parayla yapılan satın almalar** için geçerlidir. Tek başına oynamak, robota karşı oynamak ve oynayarak kazanılan jetonları kullanmak bu koşullara bağlı değildir. Verileri nasıl işlediğimiz [gizlilik politikasında](../privacy/) yer alır.
 
-**Hizmet sağlayıcı:** Single Drop Games LTDA (CNPJ 70.804.189/0001-50), R. Olegário Paiva, 670, sala 02, Centro, 08780-040 Mogi das Cruzes/SP, Brezilya. contact@singledropgames.com · +55 11 4798-3307
+**Hizmet sağlayıcı:** Single Drop Games LTDA (CNPJ 70.804.189/0001-50), R. Olegário Paiva, 670, sala 02, Centro, 08780-040 Mogi das Cruzes/SP, Brezilya. contact@singledropgames.com
 
 Çevrimiçi moda girerek veya parayla bir satın alma yaparak bu koşulları kabul etmiş olursunuz. Takma ad yazabilmeniz için oyun, önce bu koşulları kabul etmenizi ister.
 

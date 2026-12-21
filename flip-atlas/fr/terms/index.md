@@ -8,7 +8,7 @@ Dernière mise à jour : BROUILLON
 
 Ces conditions s'appliquent au **VERSUS en ligne**, au **CO-OP en ligne** et aux **achats avec de l'argent réel dans la BOUTIQUE** du jeu **Flip Atlas**, de Single Drop Games. Jouer seul, jouer contre le robot et utiliser les pièces gagnées en jouant n'en dépendent pas. La façon dont nous traitons les données est décrite dans la [politique de confidentialité](../privacy/).
 
-**Société responsable:** Single Drop Games LTDA (CNPJ 70.804.189/0001-50), R. Olegário Paiva, 670, sala 02, Centro, 08780-040 Mogi das Cruzes/SP, Brésil. contact@singledropgames.com · +55 11 4798-3307
+**Société responsable:** Single Drop Games LTDA (CNPJ 70.804.189/0001-50), R. Olegário Paiva, 670, sala 02, Centro, 08780-040 Mogi das Cruzes/SP, Brésil. contact@singledropgames.com
 
 En entrant dans le jeu en ligne ou en effectuant un achat avec de l'argent réel, vous acceptez ces conditions. Pour saisir un pseudo, le jeu vous demande de les accepter au préalable.
 

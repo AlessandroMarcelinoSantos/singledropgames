@@ -8,7 +8,7 @@ Terakhir diperbarui: DRAF
 
 Ketentuan ini berlaku untuk **VERSUS online**, **CO-OP online**, dan **pembelian dengan uang di TOKO** dalam game **Flip Atlas**, dari Single Drop Games. Bermain sendiri, melawan robot, dan menggunakan koin yang didapat dari bermain tidak bergantung pada ketentuan ini. Cara kami memproses data tercantum dalam [kebijakan privasi](../privacy/).
 
-**Penyedia layanan:** Single Drop Games LTDA (CNPJ 70.804.189/0001-50), R. Olegário Paiva, 670, sala 02, Centro, 08780-040 Mogi das Cruzes/SP, Brasil. contact@singledropgames.com · +55 11 4798-3307
+**Penyedia layanan:** Single Drop Games LTDA (CNPJ 70.804.189/0001-50), R. Olegário Paiva, 670, sala 02, Centro, 08780-040 Mogi das Cruzes/SP, Brasil. contact@singledropgames.com
 
 Dengan masuk ke online atau melakukan pembelian dengan uang, Anda menyetujui ketentuan ini. Untuk mengetik nama panggilan, game meminta Anda menyetujuinya terlebih dahulu.
 

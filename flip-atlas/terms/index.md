@@ -6,7 +6,7 @@ Last updated: DRAFT
 
 These terms apply to **online VERSUS**, **online CO-OP**, and **purchases with money in the SHOP** of the game **Flip Atlas**, by Single Drop Games. Playing solo, against the robot, and using coins earned by playing don't depend on them. How we handle data is described in the [privacy policy](../privacy/).
 
-**Company:** Single Drop Games LTDA (CNPJ 70.804.189/0001-50), R. Olegário Paiva, 670, sala 02, Centro, 08780-040 Mogi das Cruzes/SP, Brazil. contact@singledropgames.com · +55 11 4798-3307
+**Company:** Single Drop Games LTDA (CNPJ 70.804.189/0001-50), R. Olegário Paiva, 670, sala 02, Centro, 08780-040 Mogi das Cruzes/SP, Brazil. contact@singledropgames.com
 
 By going online or making a purchase with money, you agree to these terms. Before you can type a nickname, the game asks you to accept them.
 

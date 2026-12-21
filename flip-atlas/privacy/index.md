@@ -6,7 +6,7 @@ Last updated: DRAFT
 
 This policy explains how **Flip Atlas**, a game by Single Drop Games, handles personal information.
 
-**Data controller:** Single Drop Games LTDA (CNPJ 70.804.189/0001-50), R. Olegário Paiva, 670, sala 02, Centro, 08780-040 Mogi das Cruzes/SP, Brazil. contact@singledropgames.com · +55 11 4798-3307
+**Data controller:** Single Drop Games LTDA (CNPJ 70.804.189/0001-50), R. Olegário Paiva, 670, sala 02, Centro, 08780-040 Mogi das Cruzes/SP, Brazil. contact@singledropgames.com
 
 **In short:**
 - **Playing solo or against the robot,** your progress stays on your device. When you earn or spend coins, the game uses an anonymous account on our server to keep them (see "Coins").

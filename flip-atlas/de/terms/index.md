@@ -8,7 +8,7 @@ Zuletzt aktualisiert: ENTWURF
 
 Diese Nutzungsbedingungen gelten für das **Online-VERSUS**, das **Online-CO-OP** und die **Käufe mit Echtgeld im SHOP** des Spiels **Flip Atlas** von Single Drop Games. Das Spielen allein, das Spielen gegen den Roboter und die Nutzung der beim Spielen verdienten Münzen hängen nicht von ihnen ab. Wie wir Daten verarbeiten, steht in der [Datenschutzerklärung](../privacy/).
 
-**Anbieter:** Single Drop Games LTDA (CNPJ 70.804.189/0001-50), R. Olegário Paiva, 670, sala 02, Centro, 08780-040 Mogi das Cruzes/SP, Brasilien. contact@singledropgames.com · +55 11 4798-3307
+**Anbieter:** Single Drop Games LTDA (CNPJ 70.804.189/0001-50), R. Olegário Paiva, 670, sala 02, Centro, 08780-040 Mogi das Cruzes/SP, Brasilien. contact@singledropgames.com
 
 Wenn du online gehst oder einen Kauf mit Echtgeld tätigst, stimmst du diesen Nutzungsbedingungen zu. Bevor du einen Spitznamen eingeben kannst, bittet dich das Spiel, sie zu akzeptieren.
 

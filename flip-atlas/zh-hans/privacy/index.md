@@ -8,7 +8,7 @@
 
 本政策说明 Single Drop Games 旗下游戏 **Flip Atlas** 如何处理个人信息。
 
-**数据控制者：**Single Drop Games LTDA (CNPJ 70.804.189/0001-50), R. Olegário Paiva, 670, sala 02, Centro, 08780-040 Mogi das Cruzes/SP, 巴西. contact@singledropgames.com · +55 11 4798-3307
+**数据控制者：**Single Drop Games LTDA (CNPJ 70.804.189/0001-50), R. Olegário Paiva, 670, sala 02, Centro, 08780-040 Mogi das Cruzes/SP, 巴西. contact@singledropgames.com
 
 **摘要：**
 - **单人游戏或与机器人对战时**，您的进度保存在设备上。当您获得或花费金币时，游戏会使用我们服务器上的一个匿名账号来保存金币（参见“金币”）。
