@@ -138,7 +138,7 @@ I contenuti che possano indicare una violazione dei diritti di bambini e adolesc
 
 ## 9. Chiudere l'account
 
-Puoi cancellare il tuo account quando vuoi: nell'online, con il pulsante **ELIMINA I MIEI DATI ONLINE** in ACCOUNT ONLINE; senza online, con **ELIMINA I MIEI DATI DEL SERVER** nelle OPZIONI; oppure tramite la [pagina di cancellazione dell'account](../delete-account/). Un account che resta 12 mesi senza alcuna attività online (partita online o uso del portafoglio) viene cancellato automaticamente. In tutti i casi, ciò che è stato acquistato sparisce insieme all'account (§8).
+Puoi cancellare il tuo account quando vuoi: con il pulsante **ELIMINA I MIEI DATI DEL SERVER** nel PROFILO; oppure tramite la [pagina di cancellazione dell'account](../delete-account/). Un account che resta 12 mesi senza alcuna attività online (partita online o uso del portafoglio) viene cancellato automaticamente. In tutti i casi, ciò che è stato acquistato sparisce insieme all'account (§8).
 
 ## 10. Modifiche a questi termini
 

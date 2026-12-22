@@ -138,7 +138,7 @@ Konten yang dapat mengindikasikan pelanggaran hak anak dan remaja dilaporkan kep
 
 ## 9. Menutup akun
 
-Anda dapat menghapus akun Anda kapan saja: di online, melalui tombol **HAPUS DATA ONLINE SAYA** di AKUN ONLINE; tanpa online, melalui **HAPUS DATA SAYA DI SERVER** di OPSI; atau melalui [halaman penghapusan akun](../delete-account/). Akun yang tidak memiliki aktivitas online apa pun selama 12 bulan (pertandingan online atau penggunaan dompet) dihapus secara otomatis. Dalam semua kasus, yang dibeli ikut hilang (§8).
+Anda dapat menghapus akun Anda kapan saja: melalui tombol **HAPUS DATA SAYA DI SERVER** di PROFIL; atau melalui [halaman penghapusan akun](../delete-account/). Akun yang tidak memiliki aktivitas online apa pun selama 12 bulan (pertandingan online atau penggunaan dompet) dihapus secara otomatis. Dalam semua kasus, yang dibeli ikut hilang (§8).
 
 ## 10. Perubahan pada ketentuan ini
 

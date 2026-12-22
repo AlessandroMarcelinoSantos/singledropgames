@@ -13,17 +13,17 @@ Flip Atlas, çevrimiçi VERSUS'a veya çevrimiçi CO-OP'a girdiğinizde ya da il
 ## Oyunda (hemen)
 
 1. Flip Atlas'ı açın.
-2. **VERSUS › ÇEVRİMİÇİ** bölümüne gidin ve **ÇEVRİMİÇİ HESAP**'ı açmak için takma adınıza dokunun.
-3. **ÇEVRİMİÇİ VERİLERİMİ SİL**'e dokunun ve onaylayın.
+2. Menüde, **PROFİL**'i açmak için sol üst köşedeki avatarınıza dokunun. VERSUS'taki takma adınız da aynı PROFİL'i açar.
+3. **SUNUCUDAKİ VERİLERİMİ SİL**'e dokunun ve onaylayın.
 
-Çevrimiçi moda hiç girmediyseniz ama jeton kazandıysanız: **AYARLAR**'da **SUNUCUDAKİ VERİLERİMİ SİL**'e dokunun ve onaylayın. Düğme yalnızca oyun hesabınızı oluşturduktan sonra görünür.
+PROFİL'de "Çevrimiçi hesap yok" görünüyorsa sunucumuzda silinecek hiçbir veriniz yoktur ve düğme görünmez.
 
 Hesap sunucumuzda anında silinir.
 
 ## E-postayla
 
 Düğmeyi kullanamıyorsanız (örneğin oyun artık yüklü değilse), "Flip Atlas hesabını sil" konulu bir e-postayla **contact@singledropgames.com** adresine yazın ve şunları ekleyin:
-- **hesap kodu**: 8 karakterden oluşur (K7Q2 M9XP gibi 4'erli iki grup) ve düğmenin hemen altında, ÇEVRİMİÇİ HESAP'ta veya SUNUCUDAKİ VERİLERİMİ SİL penceresinde "HESAP KODU" olarak görünür;
+- **hesap kodu**: 8 karakterden oluşur (K7Q2 M9XP gibi 4'erli iki grup) ve PROFİL'de, SUNUCUDAKİ VERİLERİMİ SİL düğmesinin yanında "HESAP KODU" olarak görünür;
 - kodunuz yoksa: çevrimiçi takma adınız ve son çevrimiçi maçınızın yaklaşık tarihi ya da hiç çevrimiçi oynamadıysanız en son jeton kazandığınız yaklaşık tarih. Hesabın Play Oyunlar'a bağlı olup olmadığını da belirtin.
 
 Bu bilgiler hesabı güvenli bir şekilde bulmaya yetmezse silmeden önce ek bilgi isteriz. Böylece kimse başkasının hesabını silemez.

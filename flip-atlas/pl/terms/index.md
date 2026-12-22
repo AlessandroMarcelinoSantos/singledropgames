@@ -138,7 +138,7 @@ Treści, które mogą wskazywać na naruszenie praw dzieci i młodzieży, są zg
 
 ## 9. Zamknięcie konta
 
-Możesz usunąć swoje konto w dowolnym momencie: w trybie online przyciskiem **USUŃ MOJE DANE ONLINE** w oknie KONTO ONLINE; bez trybu online przyciskiem **USUŃ MOJE DANE Z SERWERA** w menu OPCJE; albo za pomocą [strony usuwania konta](../delete-account/). Konto, które przez 12 miesięcy nie wykazuje żadnej aktywności online (rozgrywki online ani korzystania z portfela), jest usuwane automatycznie. We wszystkich przypadkach zakupione produkty znikają razem z nim (§8).
+Możesz usunąć swoje konto w dowolnym momencie: przyciskiem **USUŃ MOJE DANE Z SERWERA** w oknie PROFIL; albo za pomocą [strony usuwania konta](../delete-account/). Konto, które przez 12 miesięcy nie wykazuje żadnej aktywności online (rozgrywki online ani korzystania z portfela), jest usuwane automatycznie. We wszystkich przypadkach zakupione produkty znikają razem z nim (§8).
 
 ## 10. Zmiany w niniejszych warunkach
 

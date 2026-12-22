@@ -105,7 +105,7 @@ Quand vous entrez dans le VERSUS en ligne, le jeu se connecte au serveur de Sing
 - Notre serveur conserve uniquement le code de joueur que Play Jeux crée pour Flip Atlas. Nous ne conservons ni votre nom, ni votre e-mail, ni votre photo de profil, et rien de votre profil Play Jeux n'est visible par les autres joueurs.
 - La connexion et le profil relèvent de Google et suivent les [règles de confidentialité de Google](https://policies.google.com/privacy).
 - Sur les comptes supervisés d'enfants, le profil Play Jeux dépend de l'approbation du parent ou tuteur dans Family Link.
-- SUPPRIMER MES DONNÉES EN LIGNE supprime le compte et le code de joueur de notre serveur, sans laisser de trace. L'autorisation que vous avez donnée à Flip Atlas reste dans votre compte Google, et vous pouvez la révoquer dans les paramètres du compte Google, sous « Applications et services tiers ».
+- SUPPRIMER MES DONNÉES DU SERVEUR supprime le compte et le code de joueur de notre serveur, sans laisser de trace. L'autorisation que vous avez donnée à Flip Atlas reste dans votre compte Google, et vous pouvez la révoquer dans les paramètres du compte Google, sous « Applications et services tiers ».
 
 **Ce que voit votre adversaire :**
 - votre pseudo (tiré au sort ou, si vous êtes adulte et le souhaitez, saisi) ;
@@ -119,7 +119,7 @@ Son appareil reçoit aussi un code technique de votre compte en ligne, créé pa
 - Chaque partie en ligne rapporte des points selon le résultat. Chaque saison commence à 0 h UTC (21 h le samedi, heure de Brasília) le premier dimanche du mois et dure 28 ou 35 jours, jusqu'au premier dimanche du mois suivant.
 - Pour que le bouton SIGNALER vise la bonne personne, l'appareil reçoit, dans la partie et dans le classement, un code technique de chaque joueur, créé par le serveur. Ce code n'apparaît pas à l'écran, n'identifie personne en dehors du serveur, ne donne accès à aucune autre donnée et change à chaque saison.
 - Le classement affiche les 1000 premiers de la saison à tous les joueurs en ligne, avec le rang, le pseudo, l'avatar, la bannière et les points. Ceux qui n'ont pas encore joué pendant la saison n'y apparaissent pas. Les moins de 18 ans y apparaissent toujours avec le pseudo tiré au sort.
-- Vous voyez toujours votre propre rang. Il n'est pas possible de ne pas figurer au classement, car il n'affiche que le pseudo, et un pseudo saisi ne peut pas contenir de données personnelles (voir les [conditions d'utilisation](../terms/)). Pour en sortir, utilisez SUPPRIMER MES DONNÉES EN LIGNE.
+- Vous voyez toujours votre propre rang. Il n'est pas possible de ne pas figurer au classement, car il n'affiche que le pseudo, et un pseudo saisi ne peut pas contenir de données personnelles (voir les [conditions d'utilisation](../terms/)). Pour en sortir, utilisez SUPPRIMER MES DONNÉES DU SERVEUR.
 - Vos résultats (victoires, matchs nuls, défaites, dernières parties, série) et le graphique de votre progression ne sont visibles que par vous.
 - Le jeu affiche combien de personnes jouent en ce moment. Il s'agit uniquement d'un décompte, sans aucune donnée sur quiconque.
 
@@ -182,8 +182,7 @@ Comme dans le VERSUS, son appareil reçoit aussi un code technique de votre comp
 ## Supprimer vos données
 
 **Par le bouton :**
-- **Si vous êtes déjà entré dans le jeu en ligne :** dans **VERSUS › EN LIGNE**, touchez votre pseudo pour ouvrir le **COMPTE EN LIGNE**, utilisez **SUPPRIMER MES DONNÉES EN LIGNE** et confirmez.
-- **Si vous n'êtes jamais entré dans le jeu en ligne, mais avez déjà gagné des pièces :** dans **OPTIONS**, utilisez **SUPPRIMER MES DONNÉES DU SERVEUR** et confirmez. Le bouton n'apparaît que si le jeu a déjà créé votre compte.
+- Dans le menu, touchez votre avatar en haut à gauche pour ouvrir le **PROFIL**, utilisez **SUPPRIMER MES DONNÉES DU SERVEUR** et confirmez. Si le PROFIL affiche « Aucun compte en ligne », il n'y a rien à vous sur le serveur, et le bouton n'apparaît pas.
 - Le serveur supprime votre compte avec tout ce qui y est lié : **les pièces, le stock de bonus, leur historique et les primes de lieu déjà versées** et, si vous jouez en ligne, également le pseudo saisi, l'avatar, la bannière, les points, le rang dans le classement, les médailles, les résultats, les coups, les signalements, les blocages qui en découlent, les examens de fair-play et l'association avec Play Jeux. Vous quittez le classement immédiatement.
 - **L'exception des achats avec de l'argent réel :** si vous avez acheté quelque chose au cours des 180 derniers jours, l'historique de ces achats est conservé pendant 180 jours après chaque achat, pour le remboursement. Sont conservés le code du compte, la date, le produit, le numéro de commande, ce qui a été livré, le remboursement et la part de l'achat qui n'avait pas encore été utilisée au moment de la suppression du compte. Cet historique ne contient ni pseudo, ni appareil, ni l'identifiant de votre compte Google, et il est supprimé automatiquement à la fin du délai, lors du nettoyage quotidien. Les pièces et les bonus achetés disparaissent avec le compte.
 - L'autre exception est un signalement encore en cours d'examen. Il est mené à son terme en ne conservant que le pseudo signalé, le motif et la décision, sans lien avec votre compte supprimé :
@@ -201,7 +200,7 @@ Comme dans le VERSUS, son appareil reçoit aussi un code technique de votre comp
 - celui-ci est supprimé automatiquement après 12 mois, avec les pièces qu'il contenait.
 - Pour le supprimer plus tôt, utilisez le bouton avant de désinstaller.
 
-**Par e-mail :** si vous ne pouvez pas utiliser le bouton, suivez la [page de suppression de compte](../delete-account/). Elle demande le CODE DU COMPTE, de 8 caractères, qui apparaît juste sous le bouton, dans le COMPTE EN LIGNE ou dans la fenêtre de SUPPRIMER MES DONNÉES DU SERVEUR. Sans le code, elle demande le pseudo et la date approximative de la dernière partie en ligne ou, sans jeu en ligne, la date approximative à laquelle vous avez gagné des pièces pour la dernière fois. En cas de doute, nous demandons plus d'informations avant de supprimer. La suppression par e-mail suit les mêmes règles que le bouton, y compris l'exception des achats des 180 derniers jours. Une fois la demande confirmée, le serveur supprime le compte en 5 minutes au maximum. Le code du compte reste dans la liste des demandes de suppression pendant 30 jours de plus, uniquement pour attester que la demande a été traitée, puis il en est retiré.
+**Par e-mail :** si vous ne pouvez pas utiliser le bouton, suivez la [page de suppression de compte](../delete-account/). Elle demande le CODE DU COMPTE, de 8 caractères, qui apparaît dans le PROFIL, à côté du bouton SUPPRIMER MES DONNÉES DU SERVEUR. Sans le code, elle demande le pseudo et la date approximative de la dernière partie en ligne ou, sans jeu en ligne, la date approximative à laquelle vous avez gagné des pièces pour la dernière fois. En cas de doute, nous demandons plus d'informations avant de supprimer. La suppression par e-mail suit les mêmes règles que le bouton, y compris l'exception des achats des 180 derniers jours. Une fois la demande confirmée, le serveur supprime le compte en 5 minutes au maximum. Le code du compte reste dans la liste des demandes de suppression pendant 30 jours de plus, uniquement pour attester que la demande a été traitée, puis il en est retiré.
 
 **Autres demandes prévues par la Lei Geral de Proteção de Dados (loi générale brésilienne sur la protection des données, Lei 13.709/2018, art. 18) :** écrivez à contact@singledropgames.com.
 
@@ -245,7 +244,7 @@ Flip Atlas peut être joué par des enfants et participe au programme Familles d
 **Les parents et tuteurs peuvent :**
 - approuver ou refuser, dans Family Link, le jeu en ligne et les achats avec de l'argent réel ;
 - demander le remboursement de ce qui a été acheté et non utilisé ;
-- supprimer les données avec le bouton du COMPTE EN LIGNE ou, sans jeu en ligne, avec celui des OPTIONS ;
+- supprimer les données avec le bouton du PROFIL ;
 - poser leurs questions à l'e-mail de contact.
 
 ## Services tiers

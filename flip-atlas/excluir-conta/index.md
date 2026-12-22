@@ -9,17 +9,17 @@ O Flip Atlas cria uma conta anônima quando você entra no VERSUS online ou no C
 ## No jogo (na hora)
 
 1. Abra o Flip Atlas.
-2. Vá a **VERSUS › ONLINE** e toque no seu apelido para abrir a **CONTA ONLINE**.
-3. Toque em **APAGAR MEUS DADOS DO ONLINE** e confirme.
+2. No menu, toque no seu avatar, no canto de cima à esquerda, para abrir o **PERFIL**. O seu apelido no VERSUS abre o mesmo PERFIL.
+3. Toque em **APAGAR MEUS DADOS DO SERVIDOR** e confirme.
 
-Se você nunca entrou no online, mas já ganhou moedas: em **OPÇÕES**, toque em **APAGAR MEUS DADOS DO SERVIDOR** e confirme. O botão só aparece quando o jogo já criou a sua conta.
+Se o PERFIL mostrar "Sem conta online", não há nada seu no nosso servidor para apagar, e o botão não aparece.
 
 A conta é apagada no nosso servidor na mesma hora.
 
 ## Por e-mail
 
 Se você não consegue usar o botão (por exemplo, não tem mais o jogo instalado), escreva para **contact@singledropgames.com** com o assunto "Excluir conta do Flip Atlas" e:
-- **o código da conta**, de 8 caracteres (dois grupos de 4, como K7Q2 M9XP), que aparece como "CÓDIGO DA CONTA" logo abaixo do botão, na CONTA ONLINE ou na janela do APAGAR MEUS DADOS DO SERVIDOR;
+- **o código da conta**, de 8 caracteres (dois grupos de 4, como K7Q2 M9XP), que aparece como "CÓDIGO DA CONTA" no PERFIL, junto do botão APAGAR MEUS DADOS DO SERVIDOR;
 - se você não tiver o código: o seu apelido no online e a data aproximada da sua última partida online ou, se nunca jogou online, a data aproximada em que ganhou moedas pela última vez. Diga também se a conta estava ligada à Play Games.
 
 Se os dados não bastarem para achar a conta com segurança, pedimos mais informações antes de apagar. Assim ninguém consegue apagar a conta de outra pessoa.

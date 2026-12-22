@@ -13,17 +13,17 @@ Flip Atlas crea un account anonimo quando entri nel VERSUS online o nel CO-OP on
 ## Nel gioco (subito)
 
 1. Apri Flip Atlas.
-2. Vai in **VERSUS › ONLINE** e tocca il tuo nickname per aprire **ACCOUNT ONLINE**.
-3. Tocca **ELIMINA I MIEI DATI ONLINE** e conferma.
+2. Nel menu, tocca il tuo avatar nell'angolo in alto a sinistra per aprire il **PROFILO**. Il tuo nickname nel VERSUS apre lo stesso PROFILO.
+3. Tocca **ELIMINA I MIEI DATI DEL SERVER** e conferma.
 
-Se non sei mai entrato nell'online, ma hai già guadagnato monete: in **OPZIONI**, tocca **ELIMINA I MIEI DATI DEL SERVER** e conferma. Il pulsante compare solo quando il gioco ha già creato il tuo account.
+Se il PROFILO mostra "Nessun account online", sul nostro server non c'è nulla di tuo da cancellare, e il pulsante non compare.
 
 L'account viene cancellato dal nostro server all'istante.
 
 ## Via e-mail
 
 Se non riesci a usare il pulsante (per esempio, non hai più il gioco installato), scrivi a **contact@singledropgames.com** con l'oggetto "Cancellare account Flip Atlas" e:
-- **il codice dell'account**, di 8 caratteri (due gruppi di 4, come K7Q2 M9XP), che compare come "CODICE ACCOUNT" subito sotto il pulsante, in ACCOUNT ONLINE o nella finestra di ELIMINA I MIEI DATI DEL SERVER;
+- **il codice dell'account**, di 8 caratteri (due gruppi di 4, come K7Q2 M9XP), che compare come "CODICE ACCOUNT" nel PROFILO, accanto al pulsante ELIMINA I MIEI DATI DEL SERVER;
 - se non hai il codice: il tuo nickname online e la data approssimativa della tua ultima partita online o, se non hai mai giocato online, la data approssimativa in cui hai guadagnato monete l'ultima volta. Indica anche se l'account era collegato a Play Giochi.
 
 Se i dati non bastano per trovare l'account in modo sicuro, chiediamo altre informazioni prima di cancellarlo. Così nessuno può cancellare l'account di un'altra persona.

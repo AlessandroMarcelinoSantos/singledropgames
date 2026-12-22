@@ -13,17 +13,17 @@ Flip Atlas crea una cuenta anónima cuando entras al VERSUS en línea o al CO-OP
 ## En el juego (en el momento)
 
 1. Abre Flip Atlas.
-2. Ve a **VERSUS › EN LÍNEA** y toca tu apodo para abrir la **CUENTA EN LÍNEA**.
-3. Toca **BORRAR MIS DATOS EN LÍNEA** y confirma.
+2. En el menú, toca tu avatar en la esquina superior izquierda para abrir el **PERFIL**. Tu apodo en VERSUS abre el mismo PERFIL.
+3. Toca **BORRAR MIS DATOS DEL SERVIDOR** y confirma.
 
-Si nunca entraste al modo en línea, pero ya ganaste monedas: en **OPCIONES**, toca **BORRAR MIS DATOS DEL SERVIDOR** y confirma. El botón solo aparece cuando el juego ya creó tu cuenta.
+Si el PERFIL muestra "Sin cuenta en línea", no hay nada tuyo en nuestro servidor que borrar, y el botón no aparece.
 
 La cuenta se borra de nuestro servidor en el mismo momento.
 
 ## Por correo electrónico
 
 Si no puedes usar el botón (por ejemplo, ya no tienes el juego instalado), escribe a **contact@singledropgames.com** con el asunto "Eliminar cuenta de Flip Atlas" e incluye:
-- **el código de la cuenta**, de 8 caracteres (dos grupos de 4, como K7Q2 M9XP), que aparece como "CÓDIGO DE LA CUENTA" justo debajo del botón, en la CUENTA EN LÍNEA o en la ventana de BORRAR MIS DATOS DEL SERVIDOR;
+- **el código de la cuenta**, de 8 caracteres (dos grupos de 4, como K7Q2 M9XP), que aparece como "CÓDIGO DE LA CUENTA" en el PERFIL, junto al botón BORRAR MIS DATOS DEL SERVIDOR;
 - si no tienes el código: tu apodo en línea y la fecha aproximada de tu última partida en línea o, si nunca jugaste en línea, la fecha aproximada en que ganaste monedas por última vez. Indica también si la cuenta estaba vinculada a Play Juegos.
 
 Si los datos no bastan para encontrar la cuenta con seguridad, pedimos más información antes de borrarla. Así nadie puede borrar la cuenta de otra persona.

@@ -105,7 +105,7 @@ Wenn du das Online-VERSUS betrittst, verbindet sich das Spiel mit dem Server von
 - Unser Server speichert nur den Spielercode, den Play Spiele für Flip Atlas erstellt. Wir speichern weder deinen Namen noch deine E-Mail-Adresse noch dein Profilbild, und nichts aus deinem Play Spiele-Profil wird anderen Spielern angezeigt.
 - Anmeldung und Profil gehören Google und unterliegen der [Datenschutzerklärung von Google](https://policies.google.com/privacy).
 - Bei beaufsichtigten Konten von Kindern hängt das Play Spiele-Profil von der Genehmigung der erziehungsberechtigten Person in Family Link ab.
-- MEINE ONLINE-DATEN LÖSCHEN löscht das Konto und den Spielercode von unserem Server, ohne eine Aufzeichnung zu hinterlassen. Die Berechtigung, die du Flip Atlas erteilt hast, bleibt in deinem Google-Konto, und du kannst sie in den Einstellungen des Google-Kontos unter „Drittanbieter-Apps und -Dienste“ widerrufen.
+- MEINE SERVERDATEN LÖSCHEN löscht das Konto und den Spielercode von unserem Server, ohne eine Aufzeichnung zu hinterlassen. Die Berechtigung, die du Flip Atlas erteilt hast, bleibt in deinem Google-Konto, und du kannst sie in den Einstellungen des Google-Kontos unter „Drittanbieter-Apps und -Dienste“ widerrufen.
 
 **Was dein Gegner sieht:**
 - deinen Spitznamen (zufällig erzeugt oder, wenn du erwachsen bist und es möchtest, eingegeben);
@@ -119,7 +119,7 @@ Sein Gerät erhält außerdem einen technischen Code deines Online-Kontos, den d
 - Jede Online-Partie bringt Punkte je nach Ergebnis. Jede Saison beginnt am ersten Sonntag des Monats um 0:00 Uhr UTC (Samstag, 21:00 Uhr Brasília-Zeit) und dauert 28 oder 35 Tage, bis zum ersten Sonntag des Folgemonats.
 - Damit der Button MELDEN auf die richtige Person zielt, erhält das Gerät in der Partie und in der Tabelle einen technischen Code jedes Spielers, den der Server erstellt. Dieser Code erscheint nicht auf dem Bildschirm, identifiziert niemanden außerhalb des Servers, gibt keinen Zugriff auf andere Daten und ändert sich jede Saison.
 - Die Tabelle zeigt allen Online-Spielern die ersten 1000 der Saison, mit Platz, Spitzname, Avatar, Banner und Punkten. Wer in der Saison noch nicht gespielt hat, erscheint nicht. Unter 18-Jährige erscheinen immer mit dem zufällig erzeugten Spitznamen.
-- Du siehst immer deinen eigenen Platz. Es gibt keine Möglichkeit, aus der Tabelle herausgehalten zu werden, weil sie nur den Spitznamen zeigt und ein eingegebener Spitzname keine personenbezogenen Daten enthalten darf (siehe die [Nutzungsbedingungen](../terms/)). Um sie zu verlassen, nutze MEINE ONLINE-DATEN LÖSCHEN.
+- Du siehst immer deinen eigenen Platz. Es gibt keine Möglichkeit, aus der Tabelle herausgehalten zu werden, weil sie nur den Spitznamen zeigt und ein eingegebener Spitzname keine personenbezogenen Daten enthalten darf (siehe die [Nutzungsbedingungen](../terms/)). Um sie zu verlassen, nutze MEINE SERVERDATEN LÖSCHEN.
 - Deine Ergebnisse (Siege, Unentschieden, Niederlagen, letzte Partien, Serie) und das Diagramm deiner Entwicklung siehst nur du.
 - Das Spiel zeigt, wie viele Personen gerade spielen. Das ist nur eine Zählung, ohne Daten über irgendjemanden.
 
@@ -182,8 +182,7 @@ Wie im VERSUS erhält sein Gerät außerdem einen technischen Code deines Kontos
 ## Deine Daten löschen
 
 **Per Button:**
-- **Wenn du schon online warst:** Tippe unter **VERSUS › ONLINE** auf deinen Spitznamen, um das **ONLINE-KONTO** zu öffnen, nutze **MEINE ONLINE-DATEN LÖSCHEN** und bestätige.
-- **Wenn du nie online warst, aber schon Münzen verdient hast:** Nutze unter **OPTIONEN** den Button **MEINE SERVERDATEN LÖSCHEN** und bestätige. Der Button erscheint erst, wenn das Spiel dein Konto bereits erstellt hat.
+- Tippe im Menü oben links auf deinen Avatar, um das **PROFIL** zu öffnen, nutze **MEINE SERVERDATEN LÖSCHEN** und bestätige. Wenn das PROFIL „Kein Online-Konto“ zeigt, ist nichts von dir auf dem Server, und der Button erscheint nicht.
 - Der Server löscht dein Konto mit allem, was damit verknüpft ist: **die Münzen, den Bestand an Power-ups, deren Aufzeichnung und die bereits ausgezahlten Ortsboni** und, wenn du online spielst, auch den eingegebenen Spitznamen, den Avatar, das Banner, die Punkte, den Platz in der Tabelle, die Medaillen, die Ergebnisse, die Züge, die Meldungen, die daraus entstandenen Sperren, die Fairplay-Prüfungen und die Verknüpfung mit Play Spiele. Du verschwindest sofort aus der Tabelle.
 - **Die Ausnahme für Käufe mit Echtgeld:** Wenn du in den letzten 180 Tagen etwas gekauft hast, bleibt die Aufzeichnung dieser Käufe 180 Tage nach jedem Kauf für die Erstattung gespeichert. Gespeichert bleiben der Kontocode, das Datum, das Produkt, die Bestellnummer, was geliefert wurde, die Erstattung und wie viel vom Gekauften beim Löschen des Kontos noch nicht verbraucht war. Diese Aufzeichnung enthält weder einen Spitznamen noch ein Gerät noch die Kennung deines Google-Kontos und wird am Ende der Frist bei der täglichen Bereinigung automatisch gelöscht. Die gekauften Münzen und Power-ups verschwinden mit dem Konto.
 - Die andere Ausnahme ist eine Meldung, die noch geprüft wird. Sie wird zu Ende geführt, wobei nur der gemeldete Spitzname, der Grund und die Entscheidung gespeichert bleiben, ohne Verbindung zu deinem gelöschten Konto:
@@ -201,7 +200,7 @@ Wie im VERSUS erhält sein Gerät außerdem einen technischen Code deines Kontos
 - wird dieses nach 12 Monaten automatisch gelöscht, mitsamt den Münzen, die darauf waren.
 - Um es früher zu löschen, nutze den Button vor dem Deinstallieren.
 
-**Per E-Mail:** Wenn du den Button nicht nutzen kannst, folge der [Seite zur Kontolöschung](../delete-account/). Dort wird der KONTOCODE aus 8 Zeichen verlangt, der direkt unter dem Button erscheint, im ONLINE-KONTO oder im Fenster von MEINE SERVERDATEN LÖSCHEN. Ohne den Code werden der Spitzname und das ungefähre Datum der letzten Online-Partie verlangt oder, ohne Online-Modus, das ungefähre Datum, an dem du zuletzt Münzen verdient hast. Bei Zweifeln fragen wir vor dem Löschen nach weiteren Angaben. Die Löschung per E-Mail folgt denselben Regeln wie der Button, einschließlich der Ausnahme für die Käufe der letzten 180 Tage. Nach Bestätigung der Anfrage löscht der Server das Konto innerhalb von 5 Minuten. Der Kontocode bleibt noch 30 Tage auf der Liste der Löschanfragen, nur um festzuhalten, dass die Anfrage erledigt wurde, und wird dann entfernt.
+**Per E-Mail:** Wenn du den Button nicht nutzen kannst, folge der [Seite zur Kontolöschung](../delete-account/). Dort wird der KONTOCODE aus 8 Zeichen verlangt, der im PROFIL neben dem Button MEINE SERVERDATEN LÖSCHEN erscheint. Ohne den Code werden der Spitzname und das ungefähre Datum der letzten Online-Partie verlangt oder, ohne Online-Modus, das ungefähre Datum, an dem du zuletzt Münzen verdient hast. Bei Zweifeln fragen wir vor dem Löschen nach weiteren Angaben. Die Löschung per E-Mail folgt denselben Regeln wie der Button, einschließlich der Ausnahme für die Käufe der letzten 180 Tage. Nach Bestätigung der Anfrage löscht der Server das Konto innerhalb von 5 Minuten. Der Kontocode bleibt noch 30 Tage auf der Liste der Löschanfragen, nur um festzuhalten, dass die Anfrage erledigt wurde, und wird dann entfernt.
 
 **Weitere Anfragen nach der Lei Geral de Proteção de Dados (brasilianisches Datenschutzgesetz, Lei 13.709/2018, art. 18):** Schreib an contact@singledropgames.com.
 
@@ -245,7 +244,7 @@ Flip Atlas kann von Kindern gespielt werden und nimmt am Familienprogramm von Go
 **Eltern und Erziehungsberechtigte können:**
 - in Family Link den Online-Modus und die Käufe mit Echtgeld genehmigen oder ablehnen;
 - die Erstattung des Gekauften und nicht Verbrauchten anfordern;
-- die Daten über den Button im ONLINE-KONTO oder, ohne Online-Modus, über den Button in den OPTIONEN löschen;
+- die Daten über den Button im PROFIL löschen;
 - Fragen über die Kontakt-E-Mail-Adresse klären.
 
 ## Dienste Dritter

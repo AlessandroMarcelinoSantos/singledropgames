@@ -105,7 +105,7 @@ Gdy wchodzisz do VERSUS online, gra łączy się z serwerem Single Drop Games. P
 - Nasz serwer przechowuje tylko kod gracza, który tworzą Gry Play dla Flip Atlas. Nie przechowujemy Twojego imienia, adresu e-mail ani zdjęcia profilowego, a nic z Twojego profilu Gier Play nie jest widoczne dla innych graczy.
 - Logowanie i profil należą do Google i podlegają [polityce prywatności Google](https://policies.google.com/privacy).
 - Na nadzorowanych kontach dzieci profil Gier Play wymaga zgody opiekuna w Family Link.
-- Przycisk USUŃ MOJE DANE ONLINE usuwa konto i kod gracza z naszego serwera, nie pozostawiając żadnego zapisu. Uprawnienie przyznane przez Ciebie Flip Atlas pozostaje na Twoim koncie Google i możesz je cofnąć w ustawieniach konta Google, w sekcji „Aplikacje i usługi innych firm”.
+- Przycisk USUŃ MOJE DANE Z SERWERA usuwa konto i kod gracza z naszego serwera, nie pozostawiając żadnego zapisu. Uprawnienie przyznane przez Ciebie Flip Atlas pozostaje na Twoim koncie Google i możesz je cofnąć w ustawieniach konta Google, w sekcji „Aplikacje i usługi innych firm”.
 
 **Co widzi Twój przeciwnik:**
 - Twój pseudonim (losowy lub, jeśli jesteś osobą dorosłą i tego chcesz, wpisany);
@@ -119,7 +119,7 @@ Jego urządzenie otrzymuje też techniczny kod Twojego konta online, utworzony p
 - Każda rozgrywka online daje punkty za wynik. Każdy sezon zaczyna się o 0:00 UTC (w sobotę o 21:00 czasu Brasílii) w pierwszą niedzielę miesiąca i trwa 28 lub 35 dni, do pierwszej niedzieli następnego miesiąca.
 - Aby przycisk ZGŁOŚ wskazywał właściwą osobę, urządzenie otrzymuje w rozgrywce i w tabeli techniczny kod każdego gracza, utworzony przez serwer. Kod ten nie pojawia się na ekranie, nie identyfikuje nikogo poza serwerem, nie daje dostępu do żadnych innych danych i zmienia się co sezon.
 - Tabela pokazuje 1000 pierwszych graczy sezonu wszystkim graczom online, z pozycją, pseudonimem, awatarem, banerem i punktami. Osoby, które jeszcze nie grały w danym sezonie, nie są w niej widoczne. Osoby poniżej 18 lat są w niej zawsze widoczne z losowym pseudonimem.
-- Zawsze widzisz swoją własną pozycję. Nie ma możliwości wyłączenia się z tabeli, ponieważ pokazuje ona tylko pseudonim, a wpisany pseudonim nie może zawierać danych osobowych (zob. [warunki korzystania](../terms/)). Aby z niej zniknąć, użyj przycisku USUŃ MOJE DANE ONLINE.
+- Zawsze widzisz swoją własną pozycję. Nie ma możliwości wyłączenia się z tabeli, ponieważ pokazuje ona tylko pseudonim, a wpisany pseudonim nie może zawierać danych osobowych (zob. [warunki korzystania](../terms/)). Aby z niej zniknąć, użyj przycisku USUŃ MOJE DANE Z SERWERA.
 - Twoje wyniki (zwycięstwa, remisy, porażki, ostatnie rozgrywki, seria) i wykres Twoich postępów widzisz tylko Ty.
 - Gra pokazuje, ile osób gra w tej chwili. To tylko licznik, bez niczyich danych.
 
@@ -182,8 +182,7 @@ Tak jak w VERSUS, jego urządzenie otrzymuje też techniczny kod Twojego konta, 
 ## Usuwanie Twoich danych
 
 **Za pomocą przycisku:**
-- **Jeśli zdarzyło Ci się już wejść do trybu online:** w **VERSUS › ONLINE** dotknij swojego pseudonimu, aby otworzyć okno **KONTO ONLINE**, użyj przycisku **USUŃ MOJE DANE ONLINE** i potwierdź.
-- **Jeśli nigdy nie zdarzyło Ci się wejść do trybu online, ale masz już zdobyte monety:** w menu **OPCJE** użyj przycisku **USUŃ MOJE DANE Z SERWERA** i potwierdź. Przycisk pojawia się dopiero wtedy, gdy gra utworzy już Twoje konto.
+- W menu dotknij swojego awatara w lewym górnym rogu, aby otworzyć okno **PROFIL**, użyj przycisku **USUŃ MOJE DANE Z SERWERA** i potwierdź. Jeśli w oknie PROFIL widać „Brak konta online”, na serwerze nie ma żadnych Twoich danych, a przycisk się nie pojawia.
 - Serwer usuwa Twoje konto wraz ze wszystkim, co jest z nim powiązane: **monetami, zapasem wzmocnień, ich rejestrem i wypłaconymi już premiami za miejsca**, a jeśli grasz online, także wpisanym pseudonimem, awatarem, banerem, punktami, pozycją w tabeli, medalami, wynikami, ruchami, zgłoszeniami, wynikającymi z nich blokadami, analizami fair play i połączeniem z Grami Play. Natychmiast znikasz z tabeli.
 - **Wyjątek dotyczący zakupów za prawdziwe pieniądze:** jeśli w ciągu ostatnich 180 dni coś zostało kupione, rejestr tych zakupów jest przechowywany przez 180 dni od każdego zakupu, na potrzeby zwrotu. Zachowywane są: kod konta, data, produkt, numer zamówienia, co zostało dostarczone, zwrot oraz jaka część zakupionych produktów nie została jeszcze wykorzystana w chwili usunięcia konta. Rejestr ten nie zawiera pseudonimu, urządzenia ani identyfikatora Twojego konta Google i jest automatycznie usuwany po upływie terminu, podczas codziennego czyszczenia. Zakupione monety i wzmocnienia znikają wraz z kontem.
 - Drugim wyjątkiem jest zgłoszenie, które jest jeszcze analizowane. Jest ono rozpatrywane do końca, przy czym zachowywane są tylko zgłoszony pseudonim, powód i decyzja, bez powiązania z Twoim usuniętym kontem:
@@ -201,7 +200,7 @@ Tak jak w VERSUS, jego urządzenie otrzymuje też techniczny kod Twojego konta, 
 - konto zostanie usunięte automatycznie po 12 miesiącach, wraz z monetami, które się na nim znajdowały.
 - Aby usunąć je wcześniej, użyj przycisku przed odinstalowaniem.
 
-**Przez e-mail:** jeśli nie możesz użyć przycisku, postępuj zgodnie z instrukcjami na [stronie usuwania konta](../delete-account/). Strona prosi o 8-znakowy KOD KONTA, widoczny tuż pod przyciskiem, w oknie KONTO ONLINE lub w oknie USUŃ MOJE DANE Z SERWERA. Bez kodu prosi o pseudonim i przybliżoną datę ostatniej rozgrywki online lub, bez trybu online, przybliżoną datę ostatniego zdobycia monet. W razie wątpliwości przed usunięciem prosimy o dodatkowe dane. Usunięcie przez e-mail podlega tym samym zasadom co przycisk, w tym wyjątkowi dotyczącemu zakupów z ostatnich 180 dni. Po potwierdzeniu żądania serwer usuwa konto w ciągu 5 minut. Kod konta pozostaje na liście żądań usunięcia przez kolejne 30 dni, wyłącznie w celu odnotowania, że żądanie zostało zrealizowane, a następnie jest z niej usuwany.
+**Przez e-mail:** jeśli nie możesz użyć przycisku, postępuj zgodnie z instrukcjami na [stronie usuwania konta](../delete-account/). Strona prosi o 8-znakowy KOD KONTA, widoczny w oknie PROFIL, obok przycisku USUŃ MOJE DANE Z SERWERA. Bez kodu prosi o pseudonim i przybliżoną datę ostatniej rozgrywki online lub, bez trybu online, przybliżoną datę ostatniego zdobycia monet. W razie wątpliwości przed usunięciem prosimy o dodatkowe dane. Usunięcie przez e-mail podlega tym samym zasadom co przycisk, w tym wyjątkowi dotyczącemu zakupów z ostatnich 180 dni. Po potwierdzeniu żądania serwer usuwa konto w ciągu 5 minut. Kod konta pozostaje na liście żądań usunięcia przez kolejne 30 dni, wyłącznie w celu odnotowania, że żądanie zostało zrealizowane, a następnie jest z niej usuwany.
 
 **Inne żądania przewidziane w Lei Geral de Proteção de Dados (brazylijska ogólna ustawa o ochronie danych osobowych, Lei 13.709/2018, art. 18):** napisz na adres contact@singledropgames.com.
 
@@ -245,7 +244,7 @@ Z Flip Atlas mogą korzystać dzieci, a gra uczestniczy w programie Google Play 
 **Rodzice i opiekunowie mogą:**
 - zatwierdzać lub odrzucać w Family Link tryb online i zakupy za prawdziwe pieniądze;
 - prosić o zwrot za to, co zostało kupione i nie zostało wykorzystane;
-- usunąć dane przyciskiem w oknie KONTO ONLINE lub, bez trybu online, przyciskiem w menu OPCJE;
+- usunąć dane przyciskiem w oknie PROFIL;
 - zadawać pytania pod adresem e-mail do kontaktu.
 
 ## Usługi podmiotów trzecich

@@ -138,7 +138,7 @@ El contenido que pueda indicar una violación de los derechos de niños y adoles
 
 ## 9. Cerrar la cuenta
 
-Puedes borrar tu cuenta cuando quieras: en el modo en línea, con el botón **BORRAR MIS DATOS EN LÍNEA** en la CUENTA EN LÍNEA; sin modo en línea, con **BORRAR MIS DATOS DEL SERVIDOR** en OPCIONES; o en la [página de eliminación de cuenta](../delete-account/). Una cuenta que pasa 12 meses sin ninguna actividad en línea (partida en línea o uso de la billetera) se borra automáticamente. En todos los casos, lo comprado desaparece con ella (§8).
+Puedes borrar tu cuenta cuando quieras: con el botón **BORRAR MIS DATOS DEL SERVIDOR** en el PERFIL; o en la [página de eliminación de cuenta](../delete-account/). Una cuenta que pasa 12 meses sin ninguna actividad en línea (partida en línea o uso de la billetera) se borra automáticamente. En todos los casos, lo comprado desaparece con ella (§8).
 
 ## 10. Cambios en estos términos
 

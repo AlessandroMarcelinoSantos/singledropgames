@@ -138,7 +138,7 @@ Inhalte, die auf eine Verletzung der Rechte von Kindern und Jugendlichen hindeut
 
 ## 9. Das Konto schließen
 
-Du kannst dein Konto jederzeit löschen: online über den Button **MEINE ONLINE-DATEN LÖSCHEN** im ONLINE-KONTO; ohne Online-Modus über **MEINE SERVERDATEN LÖSCHEN** in den OPTIONEN; oder über die [Seite zur Kontolöschung](../delete-account/). Ein Konto, das 12 Monate lang keinerlei Online-Aktivität hat (Online-Partie oder Nutzung der Wallet), wird automatisch gelöscht. In allen Fällen verschwindet das Gekaufte mit (§8).
+Du kannst dein Konto jederzeit löschen: über den Button **MEINE SERVERDATEN LÖSCHEN** im PROFIL; oder über die [Seite zur Kontolöschung](../delete-account/). Ein Konto, das 12 Monate lang keinerlei Online-Aktivität hat (Online-Partie oder Nutzung der Wallet), wird automatisch gelöscht. In allen Fällen verschwindet das Gekaufte mit (§8).
 
 ## 10. Änderungen dieser Nutzungsbedingungen
 

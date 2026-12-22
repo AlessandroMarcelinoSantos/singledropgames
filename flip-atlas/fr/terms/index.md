@@ -138,7 +138,7 @@ Tout contenu pouvant indiquer une atteinte aux droits des enfants et des adolesc
 
 ## 9. Fermer le compte
 
-Vous pouvez supprimer votre compte quand vous le souhaitez : en ligne, avec le bouton **SUPPRIMER MES DONNÉES EN LIGNE** dans le COMPTE EN LIGNE ; sans jeu en ligne, avec **SUPPRIMER MES DONNÉES DU SERVEUR** dans les OPTIONS ; ou via la [page de suppression de compte](../delete-account/). Un compte qui reste 12 mois sans aucune activité en ligne (partie en ligne ou utilisation du portefeuille) est supprimé automatiquement. Dans tous les cas, ce qui a été acheté disparaît avec lui (§8).
+Vous pouvez supprimer votre compte quand vous le souhaitez : avec le bouton **SUPPRIMER MES DONNÉES DU SERVEUR** dans le PROFIL ; ou via la [page de suppression de compte](../delete-account/). Un compte qui reste 12 mois sans aucune activité en ligne (partie en ligne ou utilisation du portefeuille) est supprimé automatiquement. Dans tous les cas, ce qui a été acheté disparaît avec lui (§8).
 
 ## 10. Modifications de ces conditions
 

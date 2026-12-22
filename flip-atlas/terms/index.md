@@ -136,7 +136,7 @@ Content that may indicate a violation of children's and teens' rights is reporte
 
 ## 9. Closing your account
 
-You can delete your account at any time: online, with the **DELETE MY ONLINE DATA** button in ONLINE ACCOUNT; without online, with **DELETE MY SERVER DATA** in OPTIONS; or through the [account deletion page](../delete-account/). An account with no online activity (online matches or wallet use) for 12 months is deleted automatically. In every case, purchases are removed with it (§8).
+You can delete your account at any time: with the **DELETE MY SERVER DATA** button on PROFILE; or through the [account deletion page](../delete-account/). An account with no online activity (online matches or wallet use) for 12 months is deleted automatically. In every case, purchases are removed with it (§8).
 
 ## 10. Changes to these terms
 

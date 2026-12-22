@@ -104,7 +104,7 @@ Cuando entras al VERSUS en línea, el juego se conecta al servidor de Single Dro
 - Nuestro servidor guarda solo el código de jugador que Play Juegos crea para Flip Atlas. No guardamos tu nombre, correo electrónico ni foto de perfil, y nada de tu perfil de Play Juegos aparece para otros jugadores.
 - El inicio de sesión y el perfil son de Google y siguen la [política de privacidad de Google](https://policies.google.com/privacy).
 - En las cuentas supervisadas de niños, el perfil de Play Juegos depende de la aprobación del responsable en Family Link.
-- BORRAR MIS DATOS EN LÍNEA borra la cuenta y el código de jugador de nuestro servidor, sin dejar registro. La autorización que le diste a Flip Atlas queda en tu Cuenta de Google, y puedes revocarla en la configuración de la Cuenta de Google, en "Apps y servicios de terceros".
+- BORRAR MIS DATOS DEL SERVIDOR borra la cuenta y el código de jugador de nuestro servidor, sin dejar registro. La autorización que le diste a Flip Atlas queda en tu Cuenta de Google, y puedes revocarla en la configuración de la Cuenta de Google, en "Apps y servicios de terceros".
 
 **Lo que ve tu rival:**
 - tu apodo (generado al azar o, si eres adulto y lo deseas, escrito);
@@ -118,7 +118,7 @@ Su dispositivo también recibe un código técnico de tu cuenta en línea, cread
 - Cada partida en línea da puntos según el resultado. Cada temporada comienza a las 0:00 UTC (21:00 del sábado, hora de Brasilia) del primer domingo del mes y dura 28 o 35 días, hasta el primer domingo del mes siguiente.
 - Para que el botón DENUNCIAR señale a la persona correcta, el dispositivo recibe, en la partida y en la tabla, un código técnico de cada jugador, creado por el servidor. Este código no aparece en la pantalla, no identifica a nadie fuera del servidor, no da acceso a ningún otro dato y cambia en cada temporada.
 - La tabla muestra a los primeros 1000 de la temporada a todos los jugadores en línea, con la posición, el apodo, el avatar, el banner y los puntos. Quien todavía no jugó en la temporada no aparece. Los menores de 18 años aparecen siempre con el apodo generado al azar.
-- Siempre ves tu propia posición. No hay opción para quedar fuera de la tabla, porque solo muestra el apodo, y un apodo escrito no puede contener datos personales (consulta los [términos de uso](../terms/)). Para salir de ella, usa BORRAR MIS DATOS EN LÍNEA.
+- Siempre ves tu propia posición. No hay opción para quedar fuera de la tabla, porque solo muestra el apodo, y un apodo escrito no puede contener datos personales (consulta los [términos de uso](../terms/)). Para salir de ella, usa BORRAR MIS DATOS DEL SERVIDOR.
 - Tus resultados (victorias, empates, derrotas, últimas partidas, racha) y el gráfico de tu evolución solo los ves tú.
 - El juego muestra cuántas personas están jugando ahora. Es solo un conteo, sin datos de nadie.
 
@@ -181,8 +181,7 @@ Como en el VERSUS, su dispositivo también recibe un código técnico de tu cuen
 ## Borrar tus datos
 
 **Con el botón:**
-- **Si ya entraste al modo en línea:** en **VERSUS › EN LÍNEA**, toca tu apodo para abrir la **CUENTA EN LÍNEA**, usa **BORRAR MIS DATOS EN LÍNEA** y confirma.
-- **Si nunca entraste al modo en línea, pero ya ganaste monedas:** en **OPCIONES**, usa **BORRAR MIS DATOS DEL SERVIDOR** y confirma. El botón solo aparece cuando el juego ya creó tu cuenta.
+- En el menú, toca tu avatar en la esquina superior izquierda para abrir el **PERFIL**, usa **BORRAR MIS DATOS DEL SERVIDOR** y confirma. Si el PERFIL muestra "Sin cuenta en línea", no hay nada tuyo en el servidor, y el botón no aparece.
 - El servidor borra tu cuenta con todo lo que está vinculado a ella: **las monedas, el inventario de potenciadores, su registro y los bonos de lugar ya pagados** y, si juegas en línea, también el apodo escrito, el avatar, el banner, los puntos, la posición en la tabla, las medallas, los resultados, las jugadas, las denuncias, los bloqueos derivados de ellas, los análisis del juego limpio y la vinculación con Play Juegos. Sales de la tabla en el momento.
 - **La excepción de las compras con dinero:** si compraste algo en los últimos 180 días, el registro de esas compras se guarda durante 180 días después de cada compra, para el reembolso. Se conservan el código de la cuenta, la fecha, el producto, el número de pedido, lo que se entregó, el reembolso y cuánto de lo comprado todavía no se había usado cuando se borró la cuenta. Este registro no tiene apodo, dispositivo ni el identificador de tu Cuenta de Google, y se borra solo al final del plazo, en la limpieza diaria. Las monedas y los potenciadores comprados desaparecen con la cuenta.
 - La otra excepción es una denuncia todavía en análisis. Sigue hasta el final guardando solo el apodo denunciado, el motivo y la decisión, sin vínculo con tu cuenta borrada:
@@ -200,7 +199,7 @@ Como en el VERSUS, su dispositivo también recibe un código técnico de tu cuen
 - esta se borra sola después de 12 meses, con las monedas que tenía.
 - Para borrarla antes, usa el botón antes de desinstalar.
 
-**Por correo electrónico:** si no puedes usar el botón, sigue la [página de eliminación de cuenta](../delete-account/). Pide el CÓDIGO DE LA CUENTA, de 8 caracteres, que aparece justo debajo del botón, en la CUENTA EN LÍNEA o en la ventana de BORRAR MIS DATOS DEL SERVIDOR. Sin el código, pide el apodo y la fecha aproximada de la última partida en línea o, sin modo en línea, la fecha aproximada en que ganaste monedas por última vez. Si hay dudas, pedimos más datos antes de borrar. La eliminación por correo electrónico sigue las mismas reglas del botón, incluida la excepción de las compras de los últimos 180 días. Una vez confirmada la solicitud, el servidor borra la cuenta en un máximo de 5 minutos. El código de la cuenta queda en la lista de solicitudes de eliminación durante 30 días más, solo para registrar que la solicitud fue atendida, y después se quita.
+**Por correo electrónico:** si no puedes usar el botón, sigue la [página de eliminación de cuenta](../delete-account/). Pide el CÓDIGO DE LA CUENTA, de 8 caracteres, que aparece en el PERFIL, junto al botón BORRAR MIS DATOS DEL SERVIDOR. Sin el código, pide el apodo y la fecha aproximada de la última partida en línea o, sin modo en línea, la fecha aproximada en que ganaste monedas por última vez. Si hay dudas, pedimos más datos antes de borrar. La eliminación por correo electrónico sigue las mismas reglas del botón, incluida la excepción de las compras de los últimos 180 días. Una vez confirmada la solicitud, el servidor borra la cuenta en un máximo de 5 minutos. El código de la cuenta queda en la lista de solicitudes de eliminación durante 30 días más, solo para registrar que la solicitud fue atendida, y después se quita.
 
 **Otras solicitudes previstas en la Lei Geral de Proteção de Dados (Ley General de Protección de Datos de Brasil; Lei 13.709/2018, art. 18):** escribe a contact@singledropgames.com.
 
@@ -244,7 +243,7 @@ Flip Atlas puede ser jugado por niños y participa en el programa Familias de Go
 **Los padres y responsables pueden:**
 - aprobar o rechazar, en Family Link, el modo en línea y las compras con dinero;
 - solicitar el reembolso de lo que se compró y no se usó;
-- borrar los datos con el botón de la CUENTA EN LÍNEA o, sin modo en línea, con el de OPCIONES;
+- borrar los datos con el botón del PERFIL;
 - resolver dudas por el correo electrónico de contacto.
 
 ## Servicios de terceros

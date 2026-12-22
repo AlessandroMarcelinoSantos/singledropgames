@@ -105,7 +105,7 @@ Saat Anda masuk ke VERSUS online, game terhubung ke server Single Drop Games. Ko
 - Server kami hanya menyimpan kode pemain yang dibuat Play Game untuk Flip Atlas. Kami tidak menyimpan nama, e-mail, maupun foto profil Anda, dan tidak ada apa pun dari profil Play Game Anda yang terlihat oleh pemain lain.
 - Login dan profil adalah milik Google dan mengikuti [kebijakan privasi Google](https://policies.google.com/privacy).
 - Pada akun anak yang diawasi, profil Play Game bergantung pada persetujuan orang tua atau wali di Family Link.
-- HAPUS DATA ONLINE SAYA menghapus akun dan kode pemain dari server kami, tanpa meninggalkan catatan. Izin yang Anda berikan kepada Flip Atlas tetap ada di Akun Google Anda, dan Anda dapat mencabutnya di setelan Akun Google, pada "Aplikasi dan layanan pihak ketiga".
+- HAPUS DATA SAYA DI SERVER menghapus akun dan kode pemain dari server kami, tanpa meninggalkan catatan. Izin yang Anda berikan kepada Flip Atlas tetap ada di Akun Google Anda, dan Anda dapat mencabutnya di setelan Akun Google, pada "Aplikasi dan layanan pihak ketiga".
 
 **Yang dilihat lawan Anda:**
 - nama panggilan Anda (acak atau, jika Anda dewasa dan menginginkannya, yang diketik);
@@ -119,7 +119,7 @@ Perangkat lawan juga menerima kode teknis akun online Anda, yang dibuat oleh ser
 - Setiap pertandingan online memberi poin berdasarkan hasilnya. Setiap musim dimulai pukul 0.00 UTC (pukul 21.00 hari Sabtu waktu Brasília) pada hari Minggu pertama setiap bulan dan berlangsung 28 atau 35 hari, hingga hari Minggu pertama bulan berikutnya.
 - Agar tombol LAPORKAN menunjuk orang yang tepat, perangkat menerima, di pertandingan dan di tabel, kode teknis setiap pemain, yang dibuat oleh server. Kode ini tidak muncul di layar, tidak mengidentifikasi siapa pun di luar server, tidak memberi akses ke data lain apa pun, dan berganti setiap musim.
 - Tabel menampilkan 1000 pemain teratas musim itu kepada semua pemain online, dengan peringkat, nama panggilan, avatar, banner, dan poin. Yang belum bermain di musim itu tidak muncul. Pengguna di bawah 18 tahun selalu muncul dengan nama panggilan acak.
-- Anda selalu melihat peringkat Anda sendiri. Tidak ada opsi untuk keluar dari tabel, karena tabel hanya menampilkan nama panggilan, dan nama panggilan yang diketik tidak boleh berisi data pribadi (lihat [ketentuan penggunaan](../terms/)). Untuk keluar dari tabel, gunakan HAPUS DATA ONLINE SAYA.
+- Anda selalu melihat peringkat Anda sendiri. Tidak ada opsi untuk keluar dari tabel, karena tabel hanya menampilkan nama panggilan, dan nama panggilan yang diketik tidak boleh berisi data pribadi (lihat [ketentuan penggunaan](../terms/)). Untuk keluar dari tabel, gunakan HAPUS DATA SAYA DI SERVER.
 - Hasil Anda (kemenangan, seri, kekalahan, pertandingan terakhir, rangkaian) dan grafik perkembangan Anda hanya terlihat oleh Anda.
 - Game menampilkan berapa orang yang sedang bermain saat ini. Ini hanya hitungan, tanpa data siapa pun.
 
@@ -182,8 +182,7 @@ Seperti di VERSUS, perangkat partner juga menerima kode teknis akun Anda, yang t
 ## Menghapus data Anda
 
 **Melalui tombol:**
-- **Jika Anda pernah masuk ke online:** di **VERSUS › ONLINE**, ketuk nama panggilan Anda untuk membuka **AKUN ONLINE**, gunakan **HAPUS DATA ONLINE SAYA**, lalu konfirmasi.
-- **Jika Anda belum pernah masuk ke online, tetapi sudah mendapatkan koin:** di **OPSI**, gunakan **HAPUS DATA SAYA DI SERVER**, lalu konfirmasi. Tombol ini hanya muncul jika game sudah membuat akun Anda.
+- Di menu, ketuk avatar Anda di pojok kiri atas untuk membuka **PROFIL**, gunakan **HAPUS DATA SAYA DI SERVER**, lalu konfirmasi. Jika PROFIL menampilkan "Belum ada akun online", tidak ada data Anda di server, dan tombol ini tidak muncul.
 - Server menghapus akun Anda beserta semua yang terkait dengannya: **koin, stok power-up, catatannya, dan bonus tempat yang sudah dibayarkan** dan, jika Anda bermain online, juga nama panggilan yang diketik, avatar, banner, poin, peringkat di tabel, medali, hasil, langkah-langkah, laporan, pemblokiran yang berasal dari laporan tersebut, pemeriksaan permainan adil, dan tautan dengan Play Game. Anda langsung keluar dari tabel.
 - **Pengecualian untuk pembelian dengan uang:** jika Anda membeli sesuatu dalam 180 hari terakhir, catatan pembelian tersebut disimpan selama 180 hari setelah setiap pembelian, untuk keperluan pengembalian dana. Yang disimpan adalah kode akun, tanggal, produk, nomor pesanan, apa yang telah diserahkan, pengembalian dana, dan berapa banyak dari yang dibeli yang belum digunakan saat akun dihapus. Catatan ini tidak berisi nama panggilan, perangkat, maupun pengenal Akun Google Anda, dan terhapus dengan sendirinya di akhir jangka waktu tersebut, pada pembersihan harian. Koin dan power-up yang dibeli hilang bersama akun.
 - Pengecualian lainnya adalah laporan yang masih diperiksa. Laporan itu berjalan sampai selesai dengan hanya menyimpan nama panggilan yang dilaporkan, alasan, dan keputusan, tanpa kaitan dengan akun Anda yang telah dihapus:
@@ -201,7 +200,7 @@ Seperti di VERSUS, perangkat partner juga menerima kode teknis akun Anda, yang t
 - akun itu terhapus dengan sendirinya setelah 12 bulan, beserta koin yang ada di dalamnya.
 - Untuk menghapusnya lebih awal, gunakan tombol tersebut sebelum menghapus instalan.
 
-**Melalui e-mail:** jika Anda tidak dapat menggunakan tombol, ikuti [halaman penghapusan akun](../delete-account/). Halaman itu meminta KODE AKUN, sepanjang 8 karakter, yang muncul tepat di bawah tombol, di AKUN ONLINE atau di jendela HAPUS DATA SAYA DI SERVER. Tanpa kode, halaman itu meminta nama panggilan dan perkiraan tanggal pertandingan online terakhir atau, tanpa online, perkiraan tanggal terakhir kali Anda mendapatkan koin. Jika ada keraguan, kami meminta data tambahan sebelum menghapus. Penghapusan melalui e-mail mengikuti aturan yang sama dengan tombol, termasuk pengecualian untuk pembelian dalam 180 hari terakhir. Setelah permintaan dikonfirmasi, server menghapus akun dalam waktu paling lama 5 menit. Kode akun tetap berada dalam daftar permintaan penghapusan selama 30 hari lagi, hanya untuk mencatat bahwa permintaan telah dipenuhi, lalu dihapus.
+**Melalui e-mail:** jika Anda tidak dapat menggunakan tombol, ikuti [halaman penghapusan akun](../delete-account/). Halaman itu meminta KODE AKUN, sepanjang 8 karakter, yang muncul di PROFIL, di samping tombol HAPUS DATA SAYA DI SERVER. Tanpa kode, halaman itu meminta nama panggilan dan perkiraan tanggal pertandingan online terakhir atau, tanpa online, perkiraan tanggal terakhir kali Anda mendapatkan koin. Jika ada keraguan, kami meminta data tambahan sebelum menghapus. Penghapusan melalui e-mail mengikuti aturan yang sama dengan tombol, termasuk pengecualian untuk pembelian dalam 180 hari terakhir. Setelah permintaan dikonfirmasi, server menghapus akun dalam waktu paling lama 5 menit. Kode akun tetap berada dalam daftar permintaan penghapusan selama 30 hari lagi, hanya untuk mencatat bahwa permintaan telah dipenuhi, lalu dihapus.
 
 **Permintaan lain yang diatur dalam Lei Geral de Proteção de Dados (Undang-Undang Umum Pelindungan Data Brasil; Lei 13.709/2018, art. 18):** tulis ke contact@singledropgames.com.
 
@@ -245,7 +244,7 @@ Flip Atlas dapat dimainkan oleh anak-anak dan berpartisipasi dalam program Kelua
 **Orang tua dan wali dapat:**
 - menyetujui atau menolak, di Family Link, fitur online dan pembelian dengan uang;
 - meminta pengembalian dana atas apa yang telah dibeli dan belum digunakan;
-- menghapus data melalui tombol di AKUN ONLINE atau, tanpa online, melalui tombol di OPSI;
+- menghapus data melalui tombol di PROFIL;
 - mengajukan pertanyaan melalui e-mail kontak.
 
 ## Layanan pihak ketiga

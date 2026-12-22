@@ -136,7 +136,7 @@ Conteúdo que possa indicar violação de direitos de crianças e adolescentes �
 
 ## 9. Encerrar a conta
 
-Você pode apagar a sua conta quando quiser: no online, pelo botão **APAGAR MEUS DADOS DO ONLINE** na CONTA ONLINE; sem online, pelo **APAGAR MEUS DADOS DO SERVIDOR** nas OPÇÕES; ou pela [página de exclusão de conta](../excluir-conta/). Uma conta que fica 12 meses sem nenhuma atividade online (partida online ou uso da carteira) é apagada automaticamente. Em todos os casos, o comprado some junto (§8).
+Você pode apagar a sua conta quando quiser: pelo botão **APAGAR MEUS DADOS DO SERVIDOR**, no PERFIL; ou pela [página de exclusão de conta](../excluir-conta/). Uma conta que fica 12 meses sem nenhuma atividade online (partida online ou uso da carteira) é apagada automaticamente. Em todos os casos, o comprado some junto (§8).
 
 ## 10. Mudanças nestes termos
 

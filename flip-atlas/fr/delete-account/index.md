@@ -13,17 +13,17 @@ Flip Atlas crée un compte anonyme lorsque vous entrez dans le VERSUS en ligne o
 ## Dans le jeu (immédiatement)
 
 1. Ouvrez Flip Atlas.
-2. Allez dans **VERSUS › EN LIGNE** et touchez votre pseudo pour ouvrir le **COMPTE EN LIGNE**.
-3. Touchez **SUPPRIMER MES DONNÉES EN LIGNE** et confirmez.
+2. Dans le menu, touchez votre avatar en haut à gauche pour ouvrir le **PROFIL**. Votre pseudo dans le VERSUS ouvre le même PROFIL.
+3. Touchez **SUPPRIMER MES DONNÉES DU SERVEUR** et confirmez.
 
-Si vous n'êtes jamais entré dans le jeu en ligne, mais avez déjà gagné des pièces : dans **OPTIONS**, touchez **SUPPRIMER MES DONNÉES DU SERVEUR** et confirmez. Le bouton n'apparaît que si le jeu a déjà créé votre compte.
+Si le PROFIL affiche « Aucun compte en ligne », il n'y a rien à vous sur notre serveur à supprimer, et le bouton n'apparaît pas.
 
 Le compte est supprimé de notre serveur immédiatement.
 
 ## Par e-mail
 
 Si vous ne pouvez pas utiliser le bouton (par exemple, si le jeu n'est plus installé), écrivez à **contact@singledropgames.com** avec l'objet « Supprimer le compte Flip Atlas » et :
-- **le code du compte**, de 8 caractères (deux groupes de 4, comme K7Q2 M9XP), qui apparaît sous l'intitulé « CODE DU COMPTE » juste sous le bouton, dans le COMPTE EN LIGNE ou dans la fenêtre de SUPPRIMER MES DONNÉES DU SERVEUR ;
+- **le code du compte**, de 8 caractères (deux groupes de 4, comme K7Q2 M9XP), qui apparaît sous l'intitulé « CODE DU COMPTE » dans le PROFIL, à côté du bouton SUPPRIMER MES DONNÉES DU SERVEUR ;
 - si vous n'avez pas le code : votre pseudo en ligne et la date approximative de votre dernière partie en ligne ou, si vous n'avez jamais joué en ligne, la date approximative à laquelle vous avez gagné des pièces pour la dernière fois. Indiquez aussi si le compte était associé à Play Jeux.
 
 Si les informations ne suffisent pas pour retrouver le compte en toute sécurité, nous demandons des informations complémentaires avant de le supprimer. Ainsi, personne ne peut supprimer le compte de quelqu'un d'autre.

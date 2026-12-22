@@ -104,7 +104,7 @@ Bu politika, Single Drop Games'in **Flip Atlas** oyununun kişisel bilgileri nas
 - Sunucumuz yalnızca Play Oyunlar'ın Flip Atlas için oluşturduğu oyuncu kodunu saklar. Adınızı, e-postanızı veya profil fotoğrafınızı saklamayız ve Play Oyunlar profilinizden hiçbir şey diğer oyunculara görünmez.
 - Giriş ve profil Google'a aittir ve [Google gizlilik politikasına](https://policies.google.com/privacy) tabidir.
 - Çocukların denetlenen hesaplarında Play Oyunlar profili, ebeveynin veya vasinin Family Link'teki onayına bağlıdır.
-- ÇEVRİMİÇİ VERİLERİMİ SİL, hesabı ve oyuncu kodunu sunucumuzdan hiçbir kayıt bırakmadan siler. Flip Atlas'a verdiğiniz yetki Google Hesabınızda kalır ve bunu Google Hesabı ayarlarındaki "Üçüncü taraf uygulamalar ve hizmetler" bölümünden iptal edebilirsiniz.
+- SUNUCUDAKİ VERİLERİMİ SİL, hesabı ve oyuncu kodunu sunucumuzdan hiçbir kayıt bırakmadan siler. Flip Atlas'a verdiğiniz yetki Google Hesabınızda kalır ve bunu Google Hesabı ayarlarındaki "Üçüncü taraf uygulamalar ve hizmetler" bölümünden iptal edebilirsiniz.
 
 **Rakibinizin gördükleri:**
 - takma adınız (rastgele ya da yetişkinseniz ve isterseniz, yazdığınız);
@@ -118,7 +118,7 @@ Rakibinizin cihazı, maçın çalışabilmesi için sunucunun oluşturduğu, çe
 - Her çevrimiçi maç, sonuca göre puan kazandırır. Her sezon, ayın ilk pazar günü UTC 00.00'da (Brasília saatiyle cumartesi 21.00) başlar ve bir sonraki ayın ilk pazar gününe kadar 28 veya 35 gün sürer.
 - ŞİKAYET ET düğmesinin doğru kişiyi gösterebilmesi için cihaz, maçta ve tabloda, sunucunun oluşturduğu ve her oyuncuya ait teknik bir kod alır. Bu kod ekranda görünmez, sunucu dışında kimseyi tanımlamaz, başka hiçbir veriye erişim sağlamaz ve her sezon değişir.
 - Tablo, sezonun ilk 1000 oyuncusunu sıra, takma ad, avatar, banner ve puanlarla tüm çevrimiçi oyunculara gösterir. Sezonda henüz oynamamış olanlar görünmez. 18 yaşından küçükler her zaman rastgele takma adla görünür.
-- Kendi sıranızı her zaman görürsünüz. Tablonun dışında kalma seçeneği yoktur, çünkü tablo yalnızca takma adı gösterir ve yazılan bir takma ad kişisel veri içeremez (bkz. [kullanım koşulları](../terms/)). Tablodan çıkmak için ÇEVRİMİÇİ VERİLERİMİ SİL'i kullanın.
+- Kendi sıranızı her zaman görürsünüz. Tablonun dışında kalma seçeneği yoktur, çünkü tablo yalnızca takma adı gösterir ve yazılan bir takma ad kişisel veri içeremez (bkz. [kullanım koşulları](../terms/)). Tablodan çıkmak için SUNUCUDAKİ VERİLERİMİ SİL'i kullanın.
 - Sonuçlarınız (galibiyetler, beraberlikler, mağlubiyetler, son maçlar, seri) ve gelişim grafiğiniz yalnızca size görünür.
 - Oyun, şu anda kaç kişinin oynadığını gösterir. Bu yalnızca bir sayımdır; kimsenin verisini içermez.
 
@@ -181,8 +181,7 @@ VERSUS'ta olduğu gibi ortağınızın cihazı da hesabınıza ait, ekranda gör
 ## Verilerinizi silme
 
 **Düğmeyle:**
-- **Daha önce çevrimiçi moda girdiyseniz:** **VERSUS › ÇEVRİMİÇİ** bölümünde takma adınıza dokunarak **ÇEVRİMİÇİ HESAP**'ı açın, **ÇEVRİMİÇİ VERİLERİMİ SİL**'i kullanın ve onaylayın.
-- **Çevrimiçi moda hiç girmediyseniz ama jeton kazandıysanız:** **AYARLAR**'da **SUNUCUDAKİ VERİLERİMİ SİL**'i kullanın ve onaylayın. Düğme yalnızca oyun hesabınızı oluşturduktan sonra görünür.
+- Menüde, sol üst köşedeki avatarınıza dokunarak **PROFİL**'i açın, **SUNUCUDAKİ VERİLERİMİ SİL**'i kullanın ve onaylayın. PROFİL'de "Çevrimiçi hesap yok" görünüyorsa sunucuda hiçbir veriniz yoktur ve düğme görünmez.
 - Sunucu hesabınızı ona bağlı her şeyle birlikte siler: **jetonlar, güçlendirici stoku, bunların kaydı ve zaten ödenmiş yer bonusları**; çevrimiçi oynuyorsanız ayrıca yazılan takma ad, avatar, banner, puanlar, tablodaki sıra, madalyalar, sonuçlar, hamleler, şikayetler, bunlardan doğan engellemeler, adil oyun incelemeleri ve Play Oyunlar bağlantısı. Tablodan hemen çıkarsınız.
 - **Parayla satın almalar istisnası:** son 180 gün içinde bir şey satın aldıysanız, bu satın almaların kaydı iade için her satın almadan sonra 180 gün boyunca saklanır. Saklananlar şunlardır: hesap kodu, tarih, ürün, sipariş numarası, teslim edilenler, iade ve hesap silindiğinde satın alınanların ne kadarının henüz kullanılmamış olduğu. Bu kayıtta takma ad, cihaz veya Google Hesabınızın tanımlayıcısı bulunmaz ve süre sonunda günlük temizlikte kendiliğinden silinir. Satın alınan jetonlar ve güçlendiriciler hesapla birlikte kaybolur.
 - Diğer istisna, hâlâ incelenmekte olan bir şikayettir. Bu şikayet, silinen hesabınızla bağlantısı olmadan, yalnızca şikayet edilen takma adı, nedeni ve kararı saklayarak sonuna kadar devam eder:
@@ -200,7 +199,7 @@ VERSUS'ta olduğu gibi ortağınızın cihazı da hesabınıza ait, ekranda gör
 - bu hesap, içindeki jetonlarla birlikte 12 ay sonra kendiliğinden silinir.
 - Daha önce silmek için oyunu kaldırmadan önce düğmeyi kullanın.
 
-**E-postayla:** düğmeyi kullanamıyorsanız [hesap silme sayfasındaki](../delete-account/) adımları izleyin. Bu sayfa, düğmenin hemen altında, ÇEVRİMİÇİ HESAP'ta veya SUNUCUDAKİ VERİLERİMİ SİL penceresinde görünen 8 karakterlik HESAP KODU'nu ister. Kod yoksa takma adı ve son çevrimiçi maçın yaklaşık tarihini ya da çevrimiçi oynamadıysanız en son jeton kazandığınız yaklaşık tarihi ister. Şüphe olursa silmeden önce ek bilgi isteriz. E-postayla silme, son 180 gündeki satın almalar istisnası dahil, düğmeyle aynı kurallara tabidir. Talep onaylandıktan sonra sunucu hesabı 5 dakika içinde siler. Hesap kodu, yalnızca talebin karşılandığını kaydetmek için 30 gün daha silme talepleri listesinde kalır ve sonra listeden çıkarılır.
+**E-postayla:** düğmeyi kullanamıyorsanız [hesap silme sayfasındaki](../delete-account/) adımları izleyin. Bu sayfa, PROFİL'de, SUNUCUDAKİ VERİLERİMİ SİL düğmesinin yanında görünen 8 karakterlik HESAP KODU'nu ister. Kod yoksa takma adı ve son çevrimiçi maçın yaklaşık tarihini ya da çevrimiçi oynamadıysanız en son jeton kazandığınız yaklaşık tarihi ister. Şüphe olursa silmeden önce ek bilgi isteriz. E-postayla silme, son 180 gündeki satın almalar istisnası dahil, düğmeyle aynı kurallara tabidir. Talep onaylandıktan sonra sunucu hesabı 5 dakika içinde siler. Hesap kodu, yalnızca talebin karşılandığını kaydetmek için 30 gün daha silme talepleri listesinde kalır ve sonra listeden çıkarılır.
 
 **Lei Geral de Proteção de Dados (Brezilya Genel Veri Koruma Kanunu; Lei 13.709/2018, art. 18) kapsamındaki diğer talepler:** contact@singledropgames.com adresine yazın.
 
@@ -244,7 +243,7 @@ Flip Atlas çocuklar tarafından oynanabilir ve Google Play Aileler programına 
 **Ebeveynler ve vasiler şunları yapabilir:**
 - Family Link'te çevrimiçi oyunu ve parayla satın almaları onaylamak veya reddetmek;
 - satın alınan ve kullanılmamış olanların iadesini istemek;
-- verileri ÇEVRİMİÇİ HESAP'taki düğmeyle ya da çevrimiçi oyun yoksa AYARLAR'daki düğmeyle silmek;
+- verileri PROFİL'deki düğmeyle silmek;
 - sorularını iletişim e-posta adresine yazmak.
 
 ## Üçüncü taraf hizmetleri

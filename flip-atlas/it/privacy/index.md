@@ -105,7 +105,7 @@ Quando entri nel VERSUS online, il gioco si collega al server di Single Drop Gam
 - Il nostro server conserva solo il codice giocatore che Play Giochi crea per Flip Atlas. Non conserviamo il tuo nome, la tua e-mail né la foto del profilo, e nulla del tuo profilo Play Giochi è visibile agli altri giocatori.
 - L'accesso e il profilo sono di Google e seguono le [norme sulla privacy di Google](https://policies.google.com/privacy).
 - Negli account supervisionati dei bambini, il profilo Play Giochi dipende dall'approvazione del genitore o tutore in Family Link.
-- ELIMINA I MIEI DATI ONLINE cancella l'account e il codice giocatore dal nostro server, senza lasciare traccia. L'autorizzazione che hai dato a Flip Atlas resta nel tuo Account Google, e puoi revocarla nelle impostazioni dell'Account Google, in "App e servizi di terze parti".
+- ELIMINA I MIEI DATI DEL SERVER cancella l'account e il codice giocatore dal nostro server, senza lasciare traccia. L'autorizzazione che hai dato a Flip Atlas resta nel tuo Account Google, e puoi revocarla nelle impostazioni dell'Account Google, in "App e servizi di terze parti".
 
 **Cosa vede il tuo avversario:**
 - il tuo nickname (casuale o, se sei adulto e lo desideri, personalizzato);
@@ -119,7 +119,7 @@ Il suo dispositivo riceve anche un codice tecnico del tuo account online, creato
 - Ogni partita online vale punti in base al risultato. Ogni stagione inizia alle 00:00 UTC (le 21:00 del sabato, ora di Brasília) della prima domenica del mese e dura 28 o 35 giorni, fino alla prima domenica del mese successivo.
 - Perché il pulsante SEGNALA indichi la persona giusta, il dispositivo riceve, nella partita e nella classifica, un codice tecnico di ogni giocatore, creato dal server. Questo codice non compare sullo schermo, non identifica nessuno fuori dal server, non dà accesso a nessun altro dato e cambia a ogni stagione.
 - La classifica mostra i primi 1000 della stagione a tutti i giocatori online, con la posizione, il nickname, l'avatar, il banner e i punti. Chi non ha ancora giocato nella stagione non compare. I minori di 18 anni compaiono sempre con il nickname casuale.
-- Vedi sempre la tua posizione. Non c'è l'opzione di restare fuori dalla classifica, perché mostra solo il nickname, e un nickname personalizzato non può contenere dati personali (vedi i [termini d'uso](../terms/)). Per uscirne, usa ELIMINA I MIEI DATI ONLINE.
+- Vedi sempre la tua posizione. Non c'è l'opzione di restare fuori dalla classifica, perché mostra solo il nickname, e un nickname personalizzato non può contenere dati personali (vedi i [termini d'uso](../terms/)). Per uscirne, usa ELIMINA I MIEI DATI DEL SERVER.
 - I tuoi risultati (vittorie, pareggi, sconfitte, ultime partite, serie) e il grafico dei tuoi progressi sono visibili solo a te.
 - Il gioco mostra quante persone stanno giocando in questo momento. È solo un conteggio, senza dati di nessuno.
 
@@ -182,8 +182,7 @@ Come nel VERSUS, il suo dispositivo riceve anche un codice tecnico del tuo accou
 ## Cancellare i tuoi dati
 
 **Con il pulsante:**
-- **Se sei già entrato nell'online:** in **VERSUS › ONLINE**, tocca il tuo nickname per aprire **ACCOUNT ONLINE**, usa **ELIMINA I MIEI DATI ONLINE** e conferma.
-- **Se non sei mai entrato nell'online, ma hai già guadagnato monete:** in **OPZIONI**, usa **ELIMINA I MIEI DATI DEL SERVER** e conferma. Il pulsante compare solo quando il gioco ha già creato il tuo account.
+- Nel menu, tocca il tuo avatar nell'angolo in alto a sinistra per aprire il **PROFILO**, usa **ELIMINA I MIEI DATI DEL SERVER** e conferma. Se il PROFILO mostra "Nessun account online", sul server non c'è nulla di tuo, e il pulsante non compare.
 - Il server cancella il tuo account con tutto ciò che vi è collegato: **le monete, la scorta di potenziamenti, il loro registro e i bonus di luogo già pagati** e, se giochi online, anche il nickname personalizzato, l'avatar, il banner, i punti, la posizione in classifica, le medaglie, i risultati, le mosse, le segnalazioni, i blocchi che ne sono derivati, gli esami del fair play e il collegamento con Play Giochi. Esci subito dalla classifica.
 - **L'eccezione degli acquisti con denaro:** se hai acquistato qualcosa negli ultimi 180 giorni, il registro di questi acquisti resta conservato per 180 giorni dopo ogni acquisto, per il rimborso. Restano il codice dell'account, la data, il prodotto, il numero dell'ordine, ciò che è stato consegnato, il rimborso e quanta parte di ciò che era stato acquistato non era ancora stata usata quando l'account è stato cancellato. Questo registro non contiene nickname, dispositivo né l'identificativo del tuo Account Google, e viene cancellato automaticamente alla fine del periodo, nella pulizia giornaliera. Le monete e i potenziamenti acquistati spariscono con l'account.
 - L'altra eccezione è una segnalazione ancora in esame. Prosegue fino alla fine conservando solo il nickname segnalato, il motivo e la decisione, senza legame con il tuo account cancellato:
@@ -201,7 +200,7 @@ Come nel VERSUS, il suo dispositivo riceve anche un codice tecnico del tuo accou
 - questo viene cancellato automaticamente dopo 12 mesi, con le monete che conteneva.
 - Per cancellarlo prima, usa il pulsante prima di disinstallare.
 
-**Via e-mail:** se non puoi usare il pulsante, segui la [pagina di cancellazione dell'account](../delete-account/). Ti chiede il CODICE ACCOUNT, di 8 caratteri, che compare subito sotto il pulsante, in ACCOUNT ONLINE o nella finestra di ELIMINA I MIEI DATI DEL SERVER. Senza il codice, ti chiede il nickname e la data approssimativa dell'ultima partita online o, senza online, la data approssimativa in cui hai guadagnato monete l'ultima volta. In caso di dubbio, chiediamo altri dati prima di cancellare. La cancellazione via e-mail segue le stesse regole del pulsante, compresa l'eccezione degli acquisti degli ultimi 180 giorni. Dopo la conferma della richiesta, il server cancella l'account entro 5 minuti. Il codice dell'account resta nell'elenco delle richieste di cancellazione per altri 30 giorni, solo per registrare che la richiesta è stata evasa, e poi viene rimosso.
+**Via e-mail:** se non puoi usare il pulsante, segui la [pagina di cancellazione dell'account](../delete-account/). Ti chiede il CODICE ACCOUNT, di 8 caratteri, che compare nel PROFILO, accanto al pulsante ELIMINA I MIEI DATI DEL SERVER. Senza il codice, ti chiede il nickname e la data approssimativa dell'ultima partita online o, senza online, la data approssimativa in cui hai guadagnato monete l'ultima volta. In caso di dubbio, chiediamo altri dati prima di cancellare. La cancellazione via e-mail segue le stesse regole del pulsante, compresa l'eccezione degli acquisti degli ultimi 180 giorni. Dopo la conferma della richiesta, il server cancella l'account entro 5 minuti. Il codice dell'account resta nell'elenco delle richieste di cancellazione per altri 30 giorni, solo per registrare che la richiesta è stata evasa, e poi viene rimosso.
 
 **Altre richieste previste dalla Lei Geral de Proteção de Dados (legge generale brasiliana sulla protezione dei dati personali, Lei 13.709/2018, art. 18):** scrivi a contact@singledropgames.com.
 
@@ -245,7 +244,7 @@ Flip Atlas può essere giocato dai bambini e partecipa al programma Famiglie di 
 **I genitori e i tutori possono:**
 - approvare o rifiutare, in Family Link, l'online e gli acquisti con denaro;
 - chiedere il rimborso di ciò che è stato acquistato e non usato;
-- cancellare i dati con il pulsante di ACCOUNT ONLINE o, senza online, con quello delle OPZIONI;
+- cancellare i dati con il pulsante del PROFILO;
 - chiarire i propri dubbi tramite l'e-mail di contatto.
 
 ## Servizi di terze parti

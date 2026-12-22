@@ -13,17 +13,17 @@ Flip Atlas erstellt ein anonymes Konto, wenn du das Online-VERSUS oder das Onlin
 ## Im Spiel (sofort)
 
 1. Öffne Flip Atlas.
-2. Gehe zu **VERSUS › ONLINE** und tippe auf deinen Spitznamen, um das **ONLINE-KONTO** zu öffnen.
-3. Tippe auf **MEINE ONLINE-DATEN LÖSCHEN** und bestätige.
+2. Tippe im Menü oben links auf deinen Avatar, um das **PROFIL** zu öffnen. Dein Spitzname im VERSUS öffnet dasselbe PROFIL.
+3. Tippe auf **MEINE SERVERDATEN LÖSCHEN** und bestätige.
 
-Wenn du nie online warst, aber schon Münzen verdient hast: Tippe unter **OPTIONEN** auf **MEINE SERVERDATEN LÖSCHEN** und bestätige. Der Button erscheint erst, wenn das Spiel dein Konto bereits erstellt hat.
+Wenn das PROFIL „Kein Online-Konto“ zeigt, ist nichts von dir auf unserem Server, das gelöscht werden könnte, und der Button erscheint nicht.
 
 Das Konto wird sofort auf unserem Server gelöscht.
 
 ## Per E-Mail
 
 Wenn du den Button nicht nutzen kannst (zum Beispiel, weil das Spiel nicht mehr installiert ist), schreib an **contact@singledropgames.com** mit dem Betreff „Flip Atlas-Konto löschen“ und gib Folgendes an:
-- **den Kontocode** aus 8 Zeichen (zwei Gruppen zu je 4, etwa K7Q2 M9XP), der als „KONTOCODE“ direkt unter dem Button erscheint, im ONLINE-KONTO oder im Fenster von MEINE SERVERDATEN LÖSCHEN;
+- **den Kontocode** aus 8 Zeichen (zwei Gruppen zu je 4, etwa K7Q2 M9XP), der als „KONTOCODE“ im PROFIL neben dem Button MEINE SERVERDATEN LÖSCHEN erscheint;
 - wenn du den Code nicht hast: deinen Online-Spitznamen und das ungefähre Datum deiner letzten Online-Partie oder, wenn du nie online gespielt hast, das ungefähre Datum, an dem du zuletzt Münzen verdient hast. Gib außerdem an, ob das Konto mit Play Spiele verknüpft war.
 
 Wenn die Angaben nicht ausreichen, um das Konto sicher zu finden, bitten wir vor dem Löschen um weitere Informationen. So kann niemand das Konto einer anderen Person löschen.

@@ -102,7 +102,7 @@ When you enter online VERSUS, the game connects to the Single Drop Games server 
 - Our server stores only the player code that Play Games creates for Flip Atlas. We don't store your name, email, or profile picture, and nothing from your Play Games profile is shown to other players.
 - Sign-in and the profile belong to Google and follow the [Google privacy policy](https://policies.google.com/privacy).
 - On supervised child accounts, the Play Games profile requires a parent's approval in Family Link.
-- DELETE MY ONLINE DATA removes the account and the player code from our server, leaving no record. The permission you gave Flip Atlas stays in your Google Account, and you can revoke it in your Google Account settings, under "Third-party apps & services".
+- DELETE MY SERVER DATA removes the account and the player code from our server, leaving no record. The permission you gave Flip Atlas stays in your Google Account, and you can revoke it in your Google Account settings, under "Third-party apps & services".
 
 **What your opponent sees:**
 - your nickname (generated or, if you are an adult and want one, typed);
@@ -116,7 +116,7 @@ Their device also receives a technical code for your online account, created by 
 - Each online match earns points based on the result. Each season starts at 00:00 UTC on the first Sunday of the month and lasts 28 or 35 days, until the first Sunday of the next month.
 - So that the REPORT button points to the right player, the device receives, in the match and on the leaderboard, a technical code for each player, created by the server. This code is not shown on screen, identifies no one outside the server, gives access to no other data, and changes every season.
 - The leaderboard shows the season's top 1000 to all online players, with rank, nickname, avatar, banner, and points. Players who haven't played in the season don't appear. Players under 18 always appear with their generated nickname.
-- You always see your own rank. There is no option to stay off the leaderboard, because it only shows the nickname, and a typed nickname can't contain personal data (see the [terms of use](../terms/)). To leave it, use DELETE MY ONLINE DATA.
+- You always see your own rank. There is no option to stay off the leaderboard, because it only shows the nickname, and a typed nickname can't contain personal data (see the [terms of use](../terms/)). To leave it, use DELETE MY SERVER DATA.
 - Your results (wins, draws, losses, recent matches, streak) and your progress chart are shown only to you.
 - The game shows how many people are playing now. It is only a count, with no data about anyone.
 
@@ -179,8 +179,7 @@ As in VERSUS, their device also receives a technical code for your account, whic
 ## Deleting your data
 
 **With the button:**
-- **If you have played online:** in **VERSUS › ONLINE**, tap your nickname to open **ONLINE ACCOUNT**, tap **DELETE MY ONLINE DATA**, and confirm.
-- **If you have never played online but have earned coins:** in **OPTIONS**, tap **DELETE MY SERVER DATA** and confirm. The button only appears once the game has created your account.
+- In the menu, tap your avatar in the top-left corner to open **PROFILE**, tap **DELETE MY SERVER DATA**, and confirm. If PROFILE shows "No online account", there is nothing of yours on the server, and the button doesn't appear.
 - The server deletes your account and everything linked to it: **your coins, your power-up stock, their record, and the place bonuses already paid** and, if you play online, also your typed nickname, avatar, banner, points, leaderboard rank, medals, results, moves, reports, the match blocks that came from them, your fair play reviews, and the Play Games link. You leave the leaderboard right away.
 - **The exception for purchases with money:** if you bought anything in the last 180 days, the record of those purchases is kept for 180 days after each purchase, for refunds. It holds the account code, the date, the product, the order number, what was delivered, the refund, and how much of the purchase was still unused when the account was deleted. This record has no nickname, device, or Google Account identifier, and it's deleted automatically at the end of that period, by the daily cleanup. The purchased coins and power-ups are removed with the account.
 - The other exception is a report still under review. It runs to the end, keeping only the reported nickname, the reason, and the decision, with no link to your deleted account:
@@ -198,7 +197,7 @@ As in VERSUS, their device also receives a technical code for your account, whic
 - that account is deleted automatically after 12 months, along with the coins in it.
 - To delete it sooner, use the button before uninstalling.
 
-**By email:** if you can't use the button, follow the [account deletion page](../delete-account/). It asks for your 8-character ACCOUNT CODE, shown just below the button, on the ONLINE ACCOUNT screen or in the DELETE MY SERVER DATA window. Without the code, it asks for your nickname and the approximate date of your last online match or, without online play, the approximate date you last earned coins. If in doubt, we ask for more information before deleting. Deletion by email follows the same rules as the button, including the exception for purchases from the last 180 days. Once the request is confirmed, the server deletes the account within 5 minutes. The account code stays on the list of deletion requests for 30 more days, only to record that the request was handled, and is then removed.
+**By email:** if you can't use the button, follow the [account deletion page](../delete-account/). It asks for your 8-character ACCOUNT CODE, shown on PROFILE, next to the DELETE MY SERVER DATA button. Without the code, it asks for your nickname and the approximate date of your last online match or, without online play, the approximate date you last earned coins. If in doubt, we ask for more information before deleting. Deletion by email follows the same rules as the button, including the exception for purchases from the last 180 days. Once the request is confirmed, the server deletes the account within 5 minutes. The account code stays on the list of deletion requests for 30 more days, only to record that the request was handled, and is then removed.
 
 **Other requests under Brazil's General Data Protection Law (Law 13,709/2018, art. 18):** write to contact@singledropgames.com.
 
@@ -242,7 +241,7 @@ Flip Atlas can be played by children and is part of the Google Play Families pro
 **Parents and guardians can:**
 - approve or decline online play and purchases with money in Family Link;
 - ask for a refund of what was bought and not used;
-- delete the data with the button in ONLINE ACCOUNT or, without online, the one in OPTIONS;
+- delete the data with the button on PROFILE;
 - ask questions at the contact email.
 
 ## Third-party services

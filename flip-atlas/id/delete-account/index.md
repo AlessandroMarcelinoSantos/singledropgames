@@ -13,17 +13,17 @@ Flip Atlas membuat akun anonim saat Anda masuk ke VERSUS online atau CO-OP onlin
 ## Di dalam game (seketika)
 
 1. Buka Flip Atlas.
-2. Buka **VERSUS › ONLINE** dan ketuk nama panggilan Anda untuk membuka **AKUN ONLINE**.
-3. Ketuk **HAPUS DATA ONLINE SAYA** lalu konfirmasi.
+2. Di menu, ketuk avatar Anda di pojok kiri atas untuk membuka **PROFIL**. Nama panggilan Anda di VERSUS membuka PROFIL yang sama.
+3. Ketuk **HAPUS DATA SAYA DI SERVER** lalu konfirmasi.
 
-Jika Anda belum pernah masuk ke online, tetapi sudah mendapatkan koin: di **OPSI**, ketuk **HAPUS DATA SAYA DI SERVER** lalu konfirmasi. Tombol ini hanya muncul jika game sudah membuat akun Anda.
+Jika PROFIL menampilkan "Belum ada akun online", tidak ada data Anda di server kami yang perlu dihapus, dan tombol ini tidak muncul.
 
 Akun langsung dihapus dari server kami saat itu juga.
 
 ## Melalui e-mail
 
 Jika Anda tidak dapat menggunakan tombol tersebut (misalnya, game sudah tidak terpasang lagi), tulis ke **contact@singledropgames.com** dengan subjek "Hapus akun Flip Atlas" dan sertakan:
-- **kode akun**, sepanjang 8 karakter (dua kelompok berisi 4 karakter, seperti K7Q2 M9XP), yang muncul sebagai "KODE AKUN" tepat di bawah tombol, di AKUN ONLINE atau di jendela HAPUS DATA SAYA DI SERVER;
+- **kode akun**, sepanjang 8 karakter (dua kelompok berisi 4 karakter, seperti K7Q2 M9XP), yang muncul sebagai "KODE AKUN" di PROFIL, di samping tombol HAPUS DATA SAYA DI SERVER;
 - jika Anda tidak memiliki kode tersebut: nama panggilan Anda di online dan perkiraan tanggal pertandingan online terakhir Anda atau, jika Anda belum pernah bermain online, perkiraan tanggal terakhir kali Anda mendapatkan koin. Sebutkan juga apakah akun tersebut ditautkan ke Play Game.
 
 Jika data tersebut tidak cukup untuk menemukan akun dengan aman, kami akan meminta informasi tambahan sebelum menghapus. Dengan begitu, tidak ada yang dapat menghapus akun milik orang lain.

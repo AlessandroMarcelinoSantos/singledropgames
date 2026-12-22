@@ -9,17 +9,17 @@ Flip Atlas creates an anonymous account when you enter online VERSUS or online C
 ## In the game (right away)
 
 1. Open Flip Atlas.
-2. Go to **VERSUS › ONLINE** and tap your nickname to open **ONLINE ACCOUNT**.
-3. Tap **DELETE MY ONLINE DATA** and confirm.
+2. In the menu, tap your avatar in the top-left corner to open **PROFILE**. Your nickname in VERSUS opens the same PROFILE.
+3. Tap **DELETE MY SERVER DATA** and confirm.
 
-If you have never played online but have earned coins: in **OPTIONS**, tap **DELETE MY SERVER DATA** and confirm. The button only appears once the game has created your account.
+If PROFILE shows "No online account", there is nothing of yours on our server to delete, and the button doesn't appear.
 
 The account is deleted from our server immediately.
 
 ## By email
 
 If you can't use the button (for example, you no longer have the game installed), write to **contact@singledropgames.com** with the subject "Delete Flip Atlas account" and:
-- **your account code**, 8 characters long (two groups of 4, like K7Q2 M9XP), shown as "ACCOUNT CODE" just below the button, on the ONLINE ACCOUNT screen or in the DELETE MY SERVER DATA window;
+- **your account code**, 8 characters long (two groups of 4, like K7Q2 M9XP), shown as "ACCOUNT CODE" on PROFILE, next to the DELETE MY SERVER DATA button;
 - if you don't have the code: your online nickname and the approximate date of your last online match or, if you never played online, the approximate date you last earned coins. Also tell us whether the account was linked to Play Games.
 
 If this isn't enough to find the account safely, we will ask for more information before deleting it, so no one can delete someone else's account.

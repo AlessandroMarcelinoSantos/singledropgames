@@ -138,7 +138,7 @@ Bildirimin kendisi üzerinden, **30 gün** içinde bir kez itiraz edebilirsiniz.
 
 ## 9. Hesabı kapatma
 
-Hesabınızı istediğiniz zaman silebilirsiniz: çevrimiçi modda ÇEVRİMİÇİ HESAP'taki **ÇEVRİMİÇİ VERİLERİMİ SİL** düğmesiyle; çevrimiçi oyun yoksa AYARLAR'daki **SUNUCUDAKİ VERİLERİMİ SİL** ile; ya da [hesap silme sayfası](../delete-account/) üzerinden. 12 ay boyunca hiçbir çevrimiçi etkinlik (çevrimiçi maç veya cüzdan kullanımı) olmayan bir hesap otomatik olarak silinir. Her durumda satın alınanlar da birlikte kaybolur (§8).
+Hesabınızı istediğiniz zaman silebilirsiniz: PROFİL'deki **SUNUCUDAKİ VERİLERİMİ SİL** düğmesiyle; ya da [hesap silme sayfası](../delete-account/) üzerinden. 12 ay boyunca hiçbir çevrimiçi etkinlik (çevrimiçi maç veya cüzdan kullanımı) olmayan bir hesap otomatik olarak silinir. Her durumda satın alınanlar da birlikte kaybolur (§8).
 
 ## 10. Bu koşullardaki değişiklikler
 

@@ -13,17 +13,17 @@ Flip Atlas tworzy anonimowe konto, gdy wchodzisz do VERSUS online lub CO-OP onli
 ## W grze (natychmiast)
 
 1. Otwórz Flip Atlas.
-2. Przejdź do **VERSUS › ONLINE** i dotknij swojego pseudonimu, aby otworzyć okno **KONTO ONLINE**.
-3. Dotknij przycisku **USUŃ MOJE DANE ONLINE** i potwierdź.
+2. W menu dotknij swojego awatara w lewym górnym rogu, aby otworzyć okno **PROFIL**. Twój pseudonim w VERSUS otwiera to samo okno PROFIL.
+3. Dotknij przycisku **USUŃ MOJE DANE Z SERWERA** i potwierdź.
 
-Jeśli nigdy nie zdarzyło Ci się wejść do trybu online, ale masz już zdobyte monety: w menu **OPCJE** dotknij przycisku **USUŃ MOJE DANE Z SERWERA** i potwierdź. Przycisk pojawia się dopiero wtedy, gdy gra utworzy już Twoje konto.
+Jeśli w oknie PROFIL widać „Brak konta online”, na naszym serwerze nie ma żadnych Twoich danych do usunięcia, a przycisk się nie pojawia.
 
 Konto zostaje usunięte z naszego serwera w tej samej chwili.
 
 ## Przez e-mail
 
 Jeśli nie możesz użyć przycisku (na przykład gra nie jest już zainstalowana), napisz na adres **contact@singledropgames.com** z tematem „Usunięcie konta Flip Atlas” i podaj:
-- **kod konta**, składający się z 8 znaków (dwie grupy po 4, na przykład K7Q2 M9XP), widoczny jako „KOD KONTA” tuż pod przyciskiem, w oknie KONTO ONLINE lub w oknie USUŃ MOJE DANE Z SERWERA;
+- **kod konta**, składający się z 8 znaków (dwie grupy po 4, na przykład K7Q2 M9XP), widoczny jako „KOD KONTA” w oknie PROFIL, obok przycisku USUŃ MOJE DANE Z SERWERA;
 - jeśli nie masz kodu: swój pseudonim w trybie online i przybliżoną datę ostatniej rozgrywki online lub, jeśli nigdy nie zdarzyło Ci się grać online, przybliżoną datę ostatniego zdobycia monet. Napisz też, czy konto było połączone z Grami Play.
 
 Jeśli dane nie wystarczą, aby bezpiecznie odnaleźć konto, przed usunięciem poprosimy o dodatkowe informacje. Dzięki temu nikt nie może usunąć cudzego konta.
