@@ -1,6 +1,6 @@
 # Hapus akun Flip Atlas Anda
 
-Terakhir diperbarui: 21 Desember 2026
+Terakhir diperbarui: 23 Desember 2026
 
 *Jika terdapat perbedaan antara terjemahan ini dan versi bahasa Portugis, versi bahasa Portugis yang berlaku.*
 

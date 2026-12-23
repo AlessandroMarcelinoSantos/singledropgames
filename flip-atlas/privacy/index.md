@@ -1,6 +1,6 @@
 # Flip Atlas Privacy Policy
 
-Last updated: December 21, 2026
+Last updated: December 23, 2026
 
 [Português](../privacidade/) · **English** · [Español](../es/privacy/) · [Français](../fr/privacy/) · [Deutsch](../de/privacy/) · [Italiano](../it/privacy/) · [Русский](../ru/privacy/) · [Polski](../pl/privacy/) · [Türkçe](../tr/privacy/) · [Bahasa Indonesia](../id/privacy/) · [日本語](../ja/privacy/) · [한국어](../ko/privacy/) · [简体中文](../zh-hans/privacy/) · [繁體中文](../zh-hant/privacy/) · [हिन्दी](../hi/privacy/)
 

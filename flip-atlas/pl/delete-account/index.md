@@ -1,6 +1,6 @@
 # Usuwanie konta Flip Atlas
 
-Ostatnia aktualizacja: 21 grudnia 2026
+Ostatnia aktualizacja: 23 grudnia 2026
 
 *W przypadku jakichkolwiek rozbieżności między tym tłumaczeniem a wersją portugalską rozstrzygająca jest wersja portugalska.*
 
