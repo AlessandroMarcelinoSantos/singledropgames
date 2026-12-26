@@ -64,15 +64,16 @@ The first time you earn coins or open the SHOP, the game creates an anonymous ac
 - If no age is provided, the game takes the most protective option where age matters (the random nickname, for example), and online play and purchases follow the "13 to 17 and age not provided" rules (see "Children and teens").
 
 **On PC:**
-- PCs don't have Google Play. To type a nickname, you can tap SIGN IN WITH GOOGLE: your browser opens Google's sign-in page, and you allow Flip Atlas to see only the account's age range ("under 18", "18 to 20", or "21 or older"). The game doesn't ask for your name, email, or date of birth.
-- The PC reads the age range and keeps only whether the account is 18 or older. Google's authorization is discarded right after, and none of this goes to our server.
-- Without a Google Account, or if it shows as under 18, you can tap VERIFY AGE WITH KWS. Kids Web Services (KWS), a service from Epic Games, confirms whether you are 18 or older:
+- PCs don't have Google Play. To type a nickname, you can tap CONFIRM AGE WITH GOOGLE: your browser opens Google's sign-in page, and you allow Flip Atlas to see only the account's age range ("under 18", "18 to 20", or "21 or older"). The game doesn't ask for your name, email, or date of birth.
+- The PC reads the age range and keeps only the result (18 or older: yes or no) and the month of the check. Google's authorization is revoked and discarded right after, and none of this goes to our server.
+- A "yes" stays valid. A "no" lasts 12 months; before that, you can check again with "Confirm age again" in PROFILE.
+- Without a Google Account, or if it shows as under 18, you can tap "I don't have a Google Account or I'm under 18" and verify your age with Kids Web Services (KWS), a service from Epic Games, which confirms whether you are 18 or older:
   - you type your email; it passes through our server to KWS and is not saved by us;
   - KWS sends an email with a link, and the check is done on its page, with the method you choose (in Brazil, for example, CPF and date of birth, a card, a photo ID, or facial age estimation). That data goes only to KWS and its partners: the game and our server never see it;
   - KWS tells our server when the check succeeds. The server keeps only "18 or older", "verified by KWS", and the date, linked to your account's anonymous number, until you delete your data or after 12 months without any online activity;
   - KWS keeps a hash of your email in its AgeGraph, so you don't have to verify again in other games that use KWS. KWS's confirmation email has a link to leave the AgeGraph.
 - Without either, you keep the random nickname. On PC there is no parent's approval.
-- You can remove Flip Atlas's access in your Google Account, under "Third-party apps & services". To make the PC forget the result, tap SIGN OUT OF GOOGLE in PROFILE.
+- You can remove Flip Atlas's access in your Google Account, under "Third-party apps & services". The result kept on the PC is deleted along with DELETE MY SERVER DATA.
 
 **On iPhone and iPad:**
 - The game asks iOS for the Apple Account's age range (Apple's Declared Age Range). It only comes if the person chooses to share it; on children's accounts in Family Sharing, the parent decides.
@@ -268,7 +269,7 @@ Flip Atlas can be played by children and is part of the Google Play Families pro
 - The game includes no analytics, advertising, or tracking libraries.
 - The game is distributed through Google Play. Purchases are made through Google Play. Google's billing library, which comes inside the game, sends Google technical data about the device (such as model, language, country, and network type), under the Google privacy policy. The game doesn't see payment details. Google may collect technical data about installs, performance, and crashes under the [Google privacy policy](https://policies.google.com/privacy). That data is handled by Google, not by Single Drop Games.
 - The age range and the parent's approval come from Google Play's Play Age Signals API. They're read and used only on the device, as described in "Children and teens", and are never sent to our server.
-- On PC, the age range comes from your Google Account, through Google sign-in, only if you tap SIGN IN WITH GOOGLE. It is read and used only on the PC and is never sent to our server. Google handles the sign-in under the [Google privacy policy](https://policies.google.com/privacy).
+- On PC, the age range comes from your Google Account, through Google sign-in, only if you tap CONFIRM AGE WITH GOOGLE. It is read and used only on the PC and is never sent to our server. Google handles the sign-in under the [Google privacy policy](https://policies.google.com/privacy).
 - On PC, the optional age check is done by Kids Web Services Ltd (United Kingdom), an Epic Games company, under the [KWS privacy policy](https://www.kidswebservices.com/privacy-policy). KWS processes your email and the verification data in the United Kingdom, the United States, and other countries where it and its partners operate, with the safeguards required by data protection laws (international transfer). The email hash in the AgeGraph belongs to KWS, which is responsible for it as a controller. Our server receives only the result from KWS.
 - On iPhone and iPad, the age range and the parent's approval come from Apple (Declared Age Range). They're read and used only on the device and are never sent to our server.
 - The online connection goes through Cloudflare, as described above.

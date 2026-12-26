@@ -64,15 +64,16 @@ Na primeira vez que você ganha moedas ou abre a LOJA, o jogo cria uma conta an�
 - Sem a idade informada, o jogo fica com o mais protetivo onde a idade pesa (o apelido sorteado, por exemplo), e o online e as compras seguem as regras de "13 a 17 anos e idade não informada" (veja "Crianças e adolescentes").
 
 **No PC:**
-- O PC não tem o Google Play. Para digitar um apelido, você pode tocar em ENTRAR COM O GOOGLE: o navegador abre a página de login da Google, e você autoriza o Flip Atlas a ver só a faixa de idade da conta ("menor de 18", "18 a 20" ou "21 ou mais"). O jogo não pede nome, e-mail nem data de nascimento.
-- O PC lê a faixa e guarda só se a conta tem 18 anos ou mais. A autorização da Google é descartada logo depois, e nada disso vai ao nosso servidor.
-- Sem conta Google, ou se ela aparecer como menor de 18 anos, você pode tocar em VERIFICAR IDADE PELA KWS. A Kids Web Services (KWS), um serviço da Epic Games, confirma se você tem 18 anos ou mais:
+- O PC não tem o Google Play. Para digitar um apelido, você pode tocar em CONFIRMAR IDADE COM O GOOGLE: o navegador abre a página de login da Google, e você autoriza o Flip Atlas a ver só a faixa de idade da conta ("menor de 18", "18 a 20" ou "21 ou mais"). O jogo não pede nome, e-mail nem data de nascimento.
+- O PC lê a faixa e guarda só o resultado (18 anos ou mais: sim ou não) e o mês da consulta. A autorização da Google é revogada e descartada logo depois, e nada disso vai ao nosso servidor.
+- O "sim" continua valendo. O "não" vale por 12 meses; antes disso, você pode refazer a consulta em "Confirmar idade de novo", no PERFIL.
+- Sem conta Google, ou se ela aparecer como menor de 18 anos, você pode tocar em "Não tenho conta Google ou sou menor de idade" e verificar a idade pela Kids Web Services (KWS), um serviço da Epic Games, que confirma se você tem 18 anos ou mais:
   - você digita o seu e-mail; ele passa pelo nosso servidor até a KWS e não é gravado por nós;
   - a KWS manda um e-mail com um link, e a verificação é feita na página dela, pelo método que você escolher (no Brasil, por exemplo, CPF e data de nascimento, cartão, documento com foto ou estimativa pelo rosto). Esses dados vão só à KWS e aos parceiros dela: o jogo e o nosso servidor nunca os veem;
   - a KWS avisa o nosso servidor quando a verificação dá certo. O servidor guarda só "18 anos ou mais", "verificado pela KWS" e a data, ligados ao número anônimo da sua conta, até você apagar os seus dados ou depois de 12 meses sem nenhuma atividade online;
   - a KWS guarda um hash do seu e-mail no AgeGraph dela, para você não precisar se verificar de novo em outros jogos que usam a KWS. O e-mail de confirmação da KWS traz um link para sair do AgeGraph.
 - Sem nenhuma das duas, fica o apelido sorteado. No PC não há a aprovação do responsável.
-- Você pode retirar o acesso do Flip Atlas na sua Conta do Google, em "Apps e serviços de terceiros". Para o PC esquecer o resultado, toque em SAIR DO GOOGLE no PERFIL.
+- Você pode retirar o acesso do Flip Atlas na sua Conta do Google, em "Apps e serviços de terceiros". O resultado guardado no PC é apagado junto com APAGAR MEUS DADOS DO SERVIDOR.
 
 **No iPhone e no iPad:**
 - O jogo pede ao iOS a faixa de idade da conta Apple (a Declared Age Range da Apple). Ela só vem se a pessoa compartilhar; nas contas de crianças do Compartilhamento Familiar, quem decide é o responsável.
@@ -268,7 +269,7 @@ O Flip Atlas pode ser jogado por crianças e participa do programa Famílias do 
 - O jogo não inclui bibliotecas de análise, de publicidade nem de rastreamento.
 - O jogo é distribuído pelo Google Play. As compras são feitas pelo Google Play. A biblioteca de compras da Google, que vem dentro do jogo, envia ao Google dados técnicos do aparelho (como modelo, idioma, país e tipo de rede), de acordo com a política de privacidade do Google. O jogo não vê os dados de pagamento. O Google pode coletar dados técnicos de instalação, desempenho e falhas, de acordo com a [política de privacidade do Google](https://policies.google.com/privacy). Esses dados são tratados pelo Google, e não pela Single Drop Games.
 - A faixa de idade e a aprovação do responsável vêm da API Play Age Signals do Google Play. Elas são lidas e usadas só no aparelho, como descrito em "Crianças e adolescentes", e nunca são enviadas ao nosso servidor.
-- No PC, a faixa de idade vem da sua conta Google, pelo login da Google, só se você tocar em ENTRAR COM O GOOGLE. Ela é lida e usada só no PC e nunca é enviada ao nosso servidor. A Google trata o login de acordo com a [política de privacidade do Google](https://policies.google.com/privacy).
+- No PC, a faixa de idade vem da sua conta Google, pelo login da Google, só se você tocar em CONFIRMAR IDADE COM O GOOGLE. Ela é lida e usada só no PC e nunca é enviada ao nosso servidor. A Google trata o login de acordo com a [política de privacidade do Google](https://policies.google.com/privacy).
 - No PC, a verificação de idade opcional é feita pela Kids Web Services Ltd (Reino Unido), uma empresa da Epic Games, de acordo com a [política de privacidade da KWS](https://www.kidswebservices.com/privacy-policy). A KWS trata o seu e-mail e os dados da verificação no Reino Unido, nos Estados Unidos e em outros países onde ela e os parceiros dela operam, com as garantias exigidas pelas leis de proteção de dados (transferência internacional). O hash do e-mail no AgeGraph é da KWS, que responde por ele como controladora. O nosso servidor recebe da KWS só o resultado.
 - No iPhone e no iPad, a faixa de idade e a aprovação do responsável vêm da Apple (Declared Age Range). Elas são lidas e usadas só no aparelho e nunca são enviadas ao nosso servidor.
 - A conexão do online passa pela Cloudflare, como descrito acima.
