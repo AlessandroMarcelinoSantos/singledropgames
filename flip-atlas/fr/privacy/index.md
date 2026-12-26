@@ -14,11 +14,11 @@ Cette politique explique comment le jeu **Flip Atlas**, de Single Drop Games, tr
 - **En jouant seul ou contre le robot,** votre progression reste sur l'appareil. Quand vous gagnez ou dépensez des pièces, le jeu utilise un compte anonyme sur notre serveur pour les conserver (voir « Les pièces »).
 - **Dans le VERSUS et le CO-OP en ligne,** le jeu n'envoie à notre serveur que le strict nécessaire pour la partie :
   - un numéro anonyme tiré au sort par le jeu lui-même ;
-  - l'avatar et la bannière que vous choisissez et, si vous avez 18 ans ou plus et le souhaitez, le pseudo que vous saisissez ;
+  - l'avatar et la bannière que vous choisissez et, si vous le souhaitez, le pseudo que vous saisissez (pour les personnes de 18 ans ou plus, ou avec l'approbation du parent ou tuteur indiquée par Google Play) ;
   - les coups, les résultats et les points ;
   - si vous choisissez d'associer le compte à Play Jeux, son code de joueur.
 - **Le classement de la saison est public** pour ceux qui jouent en ligne : il affiche le pseudo, l'avatar, la bannière et les points, jamais le nom ni l'âge.
-- **Les moins de 18 ans ont toujours le pseudo tiré au sort.** Les adultes peuvent saisir un pseudo, qui passe par un filtre et peut être signalé.
+- **Les moins de 18 ans ont le pseudo tiré au sort, sauf si le parent ou tuteur approuve un pseudo saisi via Google Play.** Les pseudos saisis passent par un filtre et peuvent être signalés.
 - **Ce que le jeu ne demande pas :** ni nom, ni e-mail, ni téléphone, ni localisation, ni âge.
 - **Dans certains pays, le jeu n'utilise pas notre serveur :** tout reste sur l'appareil, sans jeu en ligne et sans achats avec de l'argent réel (voir « Le pays »).
 - **Nous ne vendons ni ne partageons** de données, et le jeu ne contient pas de publicité.
@@ -58,7 +58,7 @@ La première fois que vous gagnez des pièces ou ouvrez la BOUTIQUE, le jeu cré
 ## La tranche d'âge
 
 - À l'ouverture, le jeu demande à Google Play la tranche d'âge du compte (par exemple, « 18 ans ou plus »). La réponse n'arrive que si la personne ou son parent ou tuteur a choisi de la partager avec les applications.
-- Elle sert uniquement à adapter le jeu à l'âge : par exemple, seules les personnes de 18 ans ou plus peuvent saisir un pseudo, et les moins de 13 ans jouent sans le jeu en ligne et sans achats avec de l'argent réel (voir « Enfants et adolescents »). En même temps, Google Play indique si le parent ou tuteur a approuvé le jeu en ligne et les achats, sur les comptes supervisés.
+- Elle sert uniquement à adapter le jeu à l'âge : par exemple, seules les personnes de 18 ans ou plus, ou avec l'approbation du parent ou tuteur, peuvent saisir un pseudo, et les moins de 13 ans jouent sans le jeu en ligne et sans achats avec de l'argent réel (voir « Enfants et adolescents »). En même temps, Google Play indique si le parent ou tuteur a approuvé le jeu en ligne, les achats et un pseudo saisi, sur les comptes supervisés, dans les pays où cette approbation est indiquée.
 - **Ce qui n'arrive pas :**
   - la tranche n'est pas enregistrée ;
   - elle ne quitte pas l'appareil ;
@@ -88,7 +88,7 @@ Quand vous entrez dans le VERSUS en ligne, le jeu se connecte au serveur de Sing
 | Points, rang dans la saison et points de chaque jour | Le classement de la saison et le graphique de votre progression | Jusqu'à ce que vous supprimiez vos données, ou après 12 mois sans aucune activité en ligne. À la fin de chaque saison, le classement repart à zéro. Le classement clôturé (le rang et les points de chacun) est conservé jusqu'à la clôture suivante, pour la GALERIE de la saison précédente, qui arrivera dans une prochaine version, et il est supprimé lors du premier nettoyage qui suit cette clôture (le nettoyage s'exécute en même temps que les parties, au maximum une fois toutes les 6 heures). Votre compte conserve votre rang de la saison précédente et votre meilleur rang, avec la saison où vous l'avez atteint |
 | Résultats en ligne : victoires, matchs nuls, défaites, les 10 dernières parties, la série de victoires et le meilleur rang sur une saison | Vous montrer votre historique | Jusqu'à ce que vous supprimiez vos données, ou après 12 mois sans aucune activité en ligne |
 | Médailles : combien de fois vous avez gagné chacune d'elles, les mois qui vous ont déjà valu une médaille et, pour les 12 dernières saisons où vous avez gagné une médaille, le mois, le rang final et la médaille ; et le numéro de PIONNIER (l'ordre dans lequel le compte a été créé sur le serveur, pour la médaille des 1000 premiers comptes) | Afficher vos médailles et votre historique sur votre profil, dans une prochaine version. Vous seul voyez le profil ; les autres joueurs ne verront que les médailles que vous choisirez pour la bannière | Jusqu'à ce que vous supprimiez vos données, ou après 12 mois sans aucune activité en ligne. Quand arrive la 13e saison avec médaille, la plus ancienne sort de la liste. Si une triche est confirmée, la médaille de cette saison est retirée, et elle revient si l'appel est accepté |
-| Pseudo saisi (uniquement pour les plus de 18 ans, si vous le souhaitez) | Montrer qui vous êtes à l'adversaire et dans le classement | Jusqu'à ce que vous le changiez ou supprimiez vos données, ou après 12 mois sans aucune activité en ligne. S'il est retiré à la suite d'un signalement, il est conservé jusqu'à la fin de l'examen et de l'appel |
+| Pseudo saisi (pour les personnes de 18 ans ou plus, ou avec l'approbation du parent ou tuteur via Google Play, si vous le souhaitez) | Montrer qui vous êtes à l'adversaire et dans le classement | Jusqu'à ce que vous le changiez ou supprimiez vos données, ou après 12 mois sans aucune activité en ligne. S'il est retiré à la suite d'un signalement, il est conservé jusqu'à la fin de l'examen et de l'appel |
 | Signalements que vous faites ou recevez (qui a signalé, qui a été signalé, le pseudo, le motif choisi, les dates, la décision et l'appel, le cas échéant) | Modération des pseudos et réponse aux appels | 6 mois après la décision ; supprimés lors du premier nettoyage qui suit ce délai (le nettoyage s'exécute en même temps que les parties, au maximum une fois toutes les 6 heures). Un signalement en cours d'examen est conservé jusqu'à la fin de l'examen et de l'appel |
 | Blocage entre la personne qui a signalé et la personne signalée | Ne pas mettre les deux dans la même partie pendant l'examen du signalement et, s'il est fondé, plus jamais | Jusqu'à la décision, si le signalement n'est pas fondé ; s'il est fondé, jusqu'à ce que l'une des deux personnes supprime ses données |
 | Coups de chaque partie | Vérifier le résultat et empêcher la triche ; examiner un signalement | 30 jours après la partie ; ceux d'une partie en cours d'examen, ou d'une triche confirmée, sont conservés aussi longtemps que l'examen |
@@ -98,7 +98,7 @@ Quand vous entrez dans le VERSUS en ligne, le jeu se connecte au serveur de Sing
 
 **L'adresse IP :** comme pour toute connexion à Internet, le serveur reçoit l'adresse IP de l'appareil. Elle sert uniquement à maintenir la connexion et n'est pas conservée.
 
-**Le pseudo :** chaque joueur reçoit un pseudo tiré au sort par le jeu, formé de mots du jeu lui-même, qui n'identifie personne. Les personnes de 18 ans ou plus peuvent le remplacer par un pseudo saisi (voir « Pseudos et signalements »). Il n'y a pas de discussion entre joueurs : le pseudo est le seul texte qu'un joueur voit de l'autre.
+**Le pseudo :** chaque joueur reçoit un pseudo tiré au sort par le jeu, formé de mots du jeu lui-même, qui n'identifie personne. Les personnes de 18 ans ou plus, ou avec l'approbation du parent ou tuteur via Google Play, peuvent le remplacer par un pseudo saisi (voir « Pseudos et signalements »). Il n'y a pas de discussion entre joueurs : le pseudo est le seul texte qu'un joueur voit de l'autre.
 
 **Associer à Play Jeux (facultatif) :** pour récupérer votre compte en ligne sur un autre appareil, vous pouvez l'associer à votre profil Google Play Jeux. Sans cela, le compte reste anonyme.
 - Play Jeux n'est sollicité que lorsque vous touchez ASSOCIER À PLAY JEUX ou SE CONNECTER AVEC PLAY JEUX, jamais à l'ouverture du jeu.
@@ -108,7 +108,7 @@ Quand vous entrez dans le VERSUS en ligne, le jeu se connecte au serveur de Sing
 - SUPPRIMER MES DONNÉES DU SERVEUR supprime le compte et le code de joueur de notre serveur, sans laisser de trace. L'autorisation que vous avez donnée à Flip Atlas reste dans votre compte Google, et vous pouvez la révoquer dans les paramètres du compte Google, sous « Applications et services tiers ».
 
 **Ce que voit votre adversaire :**
-- votre pseudo (tiré au sort ou, si vous êtes adulte et le souhaitez, saisi) ;
+- votre pseudo (tiré au sort ou, si vous le pouvez et le souhaitez, saisi) ;
 - votre avatar et votre bannière ;
 - une barre indiquant votre progression dans la partie.
 
@@ -118,7 +118,7 @@ Son appareil reçoit aussi un code technique de votre compte en ligne, créé pa
 - La victoire qui rapporte des points donne aussi des pièces : 5 par victoire, jusqu'à 100 par jour (le jour change à 0 h UTC). Elles s'ajoutent au solde et à l'historique des pièces (voir « Les pièces »).
 - Chaque partie en ligne rapporte des points selon le résultat. Chaque saison commence à 0 h UTC (21 h le samedi, heure de Brasília) le premier dimanche du mois et dure 28 ou 35 jours, jusqu'au premier dimanche du mois suivant.
 - Pour que le bouton SIGNALER vise la bonne personne, l'appareil reçoit, dans la partie et dans le classement, un code technique de chaque joueur, créé par le serveur. Ce code n'apparaît pas à l'écran, n'identifie personne en dehors du serveur, ne donne accès à aucune autre donnée et change à chaque saison.
-- Le classement affiche les 1000 premiers de la saison à tous les joueurs en ligne, avec le rang, le pseudo, l'avatar, la bannière et les points. Ceux qui n'ont pas encore joué pendant la saison n'y apparaissent pas. Les moins de 18 ans y apparaissent toujours avec le pseudo tiré au sort.
+- Le classement affiche les 1000 premiers de la saison à tous les joueurs en ligne, avec le rang, le pseudo, l'avatar, la bannière et les points. Ceux qui n'ont pas encore joué pendant la saison n'y apparaissent pas. Les moins de 18 ans y apparaissent avec le pseudo tiré au sort, sauf si le parent ou tuteur a approuvé un pseudo saisi.
 - Vous voyez toujours votre propre rang. Il n'est pas possible de ne pas figurer au classement, car il n'affiche que le pseudo, et un pseudo saisi ne peut pas contenir de données personnelles (voir les [conditions d'utilisation](../terms/)). Pour en sortir, utilisez SUPPRIMER MES DONNÉES DU SERVEUR.
 - Vos résultats (victoires, matchs nuls, défaites, dernières parties, série) et le graphique de votre progression ne sont visibles que par vous.
 - Le jeu affiche combien de personnes jouent en ce moment. Il s'agit uniquement d'un décompte, sans aucune donnée sur quiconque.
@@ -153,7 +153,7 @@ Dans le CO-OP en ligne, deux personnes jouent ensemble la même scène, chacune 
 | Les étoiles que chacun a gagnées dans la scène | Les montrer au partenaire à la fin de la scène | Uniquement transmises au partenaire ; elles ne sont pas conservées |
 
 **Ce que voit votre partenaire :**
-- votre pseudo (tiré au sort ou, si vous êtes adulte et le souhaitez, saisi) ;
+- votre pseudo (tiré au sort ou, si vous le pouvez et le souhaitez, saisi) ;
 - votre avatar et votre bannière ;
 - votre pion qui se déplace dans la scène et, à la fin, les étoiles que vous avez gagnées.
 
@@ -164,7 +164,7 @@ Comme dans le VERSUS, son appareil reçoit aussi un code technique de votre comp
 ## Pseudos et signalements
 
 **Pseudo saisi :**
-- Le champ de saisie n'apparaît que lorsque Google Play indique que le compte a 18 ans ou plus. La vérification a lieu sur l'appareil : notre serveur reçoit uniquement le pseudo, jamais l'âge.
+- Le champ de saisie n'apparaît que lorsque Google Play indique que le compte a 18 ans ou plus, ou qu'il s'agit d'un compte supervisé, de 13 ans ou plus, dont le parent ou tuteur a approuvé un pseudo saisi. La vérification a lieu sur l'appareil : notre serveur reçoit uniquement le pseudo, jamais l'âge ni l'approbation.
 - Avant la saisie, vous acceptez les [conditions d'utilisation](../terms/). Elles interdisent notamment les insultes et les données personnelles (nom complet, téléphone, e-mail, @ ou liens).
 - Le serveur fait passer chaque pseudo saisi par un filtre de mots. Si le filtre le refuse, le pseudo n'est pas enregistré.
 - Vous pouvez changer de pseudo, y compris revenir au pseudo tiré au sort, 1 fois par saison. Un tirage au sort sans enregistrement ne compte pas.
@@ -216,13 +216,15 @@ Flip Atlas peut être joué par des enfants et participe au programme Familles d
 - les options en ligne apparaissent désactivées, avec le message « En ligne dès 13 ans » ;
 - si un compte existait déjà sur le serveur, les pièces sont rapatriées sur l'appareil, sans perte, et le compte est supprimé, comme avec SUPPRIMER MES DONNÉES (y compris l'exception des achats des 180 derniers jours, conservés pour le remboursement). L'appareil conserve le code du compte supprimé, pour que les parents puissent encore demander le remboursement via DEMANDER UN REMBOURSEMENT dans la fenêtre SOLDE ou à contact@singledropgames.com.
 
-**Comptes supervisés par Family Link :** si Google Play demande l'approbation du parent ou tuteur et qu'elle est en attente ou a été refusée, le jeu en ligne et les achats avec de l'argent réel restent fermés, avec un message invitant à demander au parent ou tuteur. Le reste du jeu reste accessible.
+**Comptes supervisés par Family Link :** si Google Play demande l'approbation du parent ou tuteur et qu'elle est en attente ou a été refusée, le jeu en ligne, les achats avec de l'argent réel et les pseudos saisis restent fermés, avec un message invitant à demander au parent ou tuteur. Le reste du jeu reste accessible.
+
+**Pseudo saisi avec l'approbation du parent ou tuteur :** dès 13 ans, sur un compte supervisé, le champ de saisie d'un pseudo apparaît lorsque Google Play indique que le parent ou tuteur l'a approuvé. Sans cela, le pseudo tiré au sort reste. Google Play n'indique pas encore cette approbation dans tous les pays ; là où il ne l'indique pas, les moins de 18 ans gardent le pseudo tiré au sort. Si le parent ou tuteur retire son approbation, le pseudo saisi est retiré et un pseudo tiré au sort revient.
 
 **13 à 17 ans et âge non indiqué :**
-- les moins de 18 ans et les personnes dont l'âge n'est pas indiqué ont toujours le pseudo tiré au sort : le champ de saisie ne s'affiche pas pour eux ;
+- les moins de 18 ans sans l'approbation du parent ou tuteur et les personnes dont l'âge n'est pas indiqué ont le pseudo tiré au sort : le champ de saisie ne s'affiche pas pour eux ;
 - il n'y a pas de discussion entre joueurs ;
-- tout pseudo saisi par un adulte passe par le filtre et peut être signalé, car les enfants le voient aussi ;
-- dans le classement de la saison, les moins de 18 ans apparaissent uniquement avec le pseudo tiré au sort, l'avatar et la bannière du jeu ;
+- tout pseudo saisi passe par le filtre et peut être signalé, car les enfants le voient aussi ;
+- dans le classement de la saison, les moins de 18 ans apparaissent avec le pseudo tiré au sort (ou le pseudo saisi, si le parent ou tuteur l'a approuvé), l'avatar et la bannière du jeu ;
 - les points proviennent uniquement du résultat des parties : il n'y a pas de récompense pour les jours consécutifs ni pour le temps de jeu ;
 - les achats avec de l'argent réel passent par les contrôles de Google Play lui-même : sur les comptes supervisés, uniquement avec l'approbation du parent ou tuteur.
 
@@ -232,7 +234,7 @@ Flip Atlas peut être joué par des enfants et participe au programme Familles d
 - les parents ou tuteurs peuvent demander le remboursement de ce qui a été acheté et n'a pas encore été utilisé, et demander quelle part n'a pas encore été utilisée, à contact@singledropgames.com (voir « Les achats avec de l'argent réel ») ;
 - l'historique des achats est conservé au moins 180 jours, même si le compte est supprimé.
 
-**Ce qui est traité** (pour les personnes qui ont un compte sur le serveur, c'est-à-dire celles qui n'ont pas moins de 13 ans selon Google Play) : le numéro anonyme, le solde et l'historique des pièces et des bonus, les primes de lieu déjà versées, les coups d'un lieu complet (vérifiés et supprimés aussitôt), l'avatar et la bannière choisis, les coups, les résultats et les points, les signalements effectués, la liste des lieux pendant la partie et, le cas échéant, le code de joueur Play Jeux, l'identifiant du compte Google et l'historique des achats. Ces données sont traitées dans l'intérêt supérieur de l'enfant et de l'adolescent, uniquement pour le fonctionnement des parties, des pièces et des achats, conformément à :
+**Ce qui est traité** (pour les personnes qui ont un compte sur le serveur, c'est-à-dire celles qui n'ont pas moins de 13 ans selon Google Play) : le numéro anonyme, le solde et l'historique des pièces et des bonus, les primes de lieu déjà versées, les coups d'un lieu complet (vérifiés et supprimés aussitôt), l'avatar et la bannière choisis, le pseudo saisi (si le parent ou tuteur l'a approuvé), les coups, les résultats et les points, les signalements effectués, la liste des lieux pendant la partie et, le cas échéant, le code de joueur Play Jeux, l'identifiant du compte Google et l'historique des achats. Ces données sont traitées dans l'intérêt supérieur de l'enfant et de l'adolescent, uniquement pour le fonctionnement des parties, des pièces et des achats, conformément à :
 - la Lei Geral de Proteção de Dados (art. 14) ;
 - l'Enunciado CD/ANPD nº 1/2023 (avis de l'autorité brésilienne de protection des données) ;
 - l'Estatuto Digital da Criança e do Adolescente (Lei 15.211/2025).

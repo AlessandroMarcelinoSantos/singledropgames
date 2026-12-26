@@ -14,11 +14,11 @@ Kebijakan ini menjelaskan cara game **Flip Atlas**, dari Single Drop Games, memp
 - **Saat bermain sendiri atau melawan robot,** progres Anda tetap di perangkat. Saat Anda mendapatkan atau membelanjakan koin, game menggunakan akun anonim di server kami untuk menyimpannya (lihat "Koin").
 - **Di VERSUS dan CO-OP online,** game hanya mengirimkan ke server kami apa yang diperlukan untuk pertandingan:
   - sebuah nomor anonim yang diundi oleh game itu sendiri;
-  - avatar dan banner yang Anda pilih dan, jika Anda berusia 18 tahun atau lebih dan menginginkannya, nama panggilan yang Anda ketik;
+  - avatar dan banner yang Anda pilih dan, jika Anda menginginkannya, nama panggilan yang Anda ketik (bagi yang berusia 18 tahun atau lebih, atau dengan persetujuan orang tua atau wali yang dilaporkan oleh Google Play);
   - langkah, hasil, dan poin;
   - jika Anda ingin menautkan akun ke Play Game, kode pemain dari Play Game.
 - **Tabel musim bersifat publik** bagi yang bermain online: tabel ini menampilkan nama panggilan, avatar, banner, dan poin, tidak pernah nama atau usia.
-- **Pengguna di bawah 18 tahun selalu memakai nama panggilan acak.** Orang dewasa dapat mengetik nama panggilan, yang melewati filter dan dapat dilaporkan.
+- **Pengguna di bawah 18 tahun memakai nama panggilan acak, kecuali orang tua atau wali menyetujui nama panggilan yang diketik melalui Google Play.** Nama panggilan yang diketik melewati filter dan dapat dilaporkan.
 - **Yang tidak diminta oleh game:** nama, e-mail, nomor telepon, lokasi, maupun usia.
 - **Di beberapa negara, game tidak menggunakan server kami:** semuanya tetap di perangkat, tanpa online dan tanpa pembelian dengan uang (lihat "Negara").
 - **Kami tidak menjual maupun membagikan** data, dan game ini tidak memiliki iklan.
@@ -58,7 +58,7 @@ Saat pertama kali Anda mendapatkan koin atau membuka TOKO, game membuat akun ano
 ## Kelompok usia
 
 - Saat dibuka, game menanyakan kepada Google Play kelompok usia akun (misalnya, "18 tahun atau lebih"). Jawaban hanya diberikan jika orang tersebut atau orang tua/walinya telah memilih untuk membagikannya kepada aplikasi.
-- Informasi ini hanya digunakan untuk menyesuaikan game dengan usia: misalnya, hanya yang berusia 18 tahun atau lebih yang dapat mengetik nama panggilan, dan pengguna di bawah 13 tahun bermain tanpa online dan tanpa pembelian dengan uang (lihat "Anak-anak dan remaja"). Bersama informasi itu, Google Play memberi tahu apakah orang tua atau wali telah menyetujui fitur online dan pembelian, pada akun yang diawasi.
+- Informasi ini hanya digunakan untuk menyesuaikan game dengan usia: misalnya, hanya yang berusia 18 tahun atau lebih, atau dengan persetujuan orang tua atau wali, yang dapat mengetik nama panggilan, dan pengguna di bawah 13 tahun bermain tanpa online dan tanpa pembelian dengan uang (lihat "Anak-anak dan remaja"). Bersama informasi itu, Google Play memberi tahu apakah orang tua atau wali telah menyetujui fitur online, pembelian, dan nama panggilan yang diketik, pada akun yang diawasi, di negara-negara tempat persetujuan ini dilaporkan.
 - **Yang tidak terjadi:**
   - kelompok usia tidak direkam;
   - informasi itu tidak keluar dari perangkat;
@@ -88,7 +88,7 @@ Saat Anda masuk ke VERSUS online, game terhubung ke server Single Drop Games. Ko
 | Poin, peringkat di musim, dan poin setiap hari | Tabel musim dan grafik perkembangan Anda | Sampai Anda menghapus data Anda, atau setelah 12 bulan tanpa aktivitas online apa pun. Di akhir setiap musim, tabel dimulai ulang. Tabel yang sudah ditutup (peringkat dan poin setiap pemain) disimpan hingga penutupan berikutnya, untuk GALERI JUARA musim sebelumnya, yang hadir pada versi berikutnya, lalu dihapus pada pembersihan pertama setelah penutupan itu (pembersihan berjalan bersamaan dengan pertandingan, paling sering sekali setiap 6 jam). Di akun Anda tersimpan peringkat Anda di musim sebelumnya dan peringkat terbaik Anda, beserta musim saat Anda mencapainya |
 | Hasil online: kemenangan, seri, kekalahan, 10 pertandingan terakhir, rangkaian kemenangan, dan peringkat terbaik dalam satu musim | Menampilkan riwayat Anda kepada Anda | Sampai Anda menghapus data Anda, atau setelah 12 bulan tanpa aktivitas online apa pun |
 | Medali: berapa kali Anda memenangkan masing-masing, bulan-bulan yang sudah memberikan medali dan, dari 12 musim terakhir saat Anda memenangkan medali, bulannya, peringkat akhir, dan medalinya; serta nomor PERINTIS (urutan pembuatan akun di server, untuk medali 1000 akun pertama) | Menampilkan medali dan riwayat Anda di profil Anda, pada versi berikutnya. Hanya Anda yang melihat profil; pemain lain hanya akan melihat medali yang Anda pilih untuk banner | Sampai Anda menghapus data Anda, atau setelah 12 bulan tanpa aktivitas online apa pun. Saat musim ke-13 dengan medali tiba, yang paling lama keluar dari daftar. Jika kecurangan dikonfirmasi, medali musim itu dicabut, dan dikembalikan jika banding diterima |
-| Nama panggilan yang diketik (hanya untuk yang berusia 18 tahun atau lebih, jika Anda menginginkannya) | Menunjukkan siapa Anda kepada lawan dan di tabel | Sampai Anda menggantinya atau menghapus data Anda, atau setelah 12 bulan tanpa aktivitas online apa pun. Jika dihapus karena laporan, nama panggilan disimpan sampai pemeriksaan dan banding selesai |
+| Nama panggilan yang diketik (untuk yang berusia 18 tahun atau lebih, atau dengan persetujuan orang tua atau wali melalui Google Play, jika Anda menginginkannya) | Menunjukkan siapa Anda kepada lawan dan di tabel | Sampai Anda menggantinya atau menghapus data Anda, atau setelah 12 bulan tanpa aktivitas online apa pun. Jika dihapus karena laporan, nama panggilan disimpan sampai pemeriksaan dan banding selesai |
 | Laporan yang Anda buat atau terima (siapa yang melapor, siapa yang dilaporkan, nama panggilan, alasan yang dipilih, tanggal, keputusan, dan banding, jika ada) | Moderasi nama panggilan dan tanggapan atas banding | 6 bulan setelah keputusan; dihapus pada pembersihan pertama setelah itu (pembersihan berjalan bersamaan dengan pertandingan, paling sering sekali setiap 6 jam). Laporan yang sedang diperiksa disimpan sampai pemeriksaan dan banding selesai |
 | Pemblokiran antara pelapor dan yang dilaporkan | Tidak menempatkan keduanya dalam pertandingan yang sama selama laporan diperiksa dan, jika laporan terbukti, tidak pernah lagi | Sampai keputusan, jika laporan tidak terbukti; jika terbukti, sampai salah satu dari keduanya menghapus datanya |
 | Langkah-langkah setiap pertandingan | Memeriksa hasil dan mencegah kecurangan; memeriksa laporan | 30 hari setelah pertandingan; langkah dari pertandingan yang sedang diperiksa, atau dari kecurangan yang dikonfirmasi, disimpan selama pemeriksaan itu disimpan |
@@ -98,7 +98,7 @@ Saat Anda masuk ke VERSUS online, game terhubung ke server Single Drop Games. Ko
 
 **Alamat IP:** seperti pada setiap koneksi internet, server menerima alamat IP perangkat. Alamat ini hanya digunakan untuk menjaga koneksi dan tidak disimpan.
 
-**Nama panggilan:** setiap pemain menerima nama panggilan yang diundi oleh game, terdiri dari kata-kata dari game itu sendiri, yang tidak mengidentifikasi siapa pun. Yang berusia 18 tahun atau lebih dapat menggantinya dengan nama panggilan yang diketik (lihat "Nama panggilan dan laporan"). Tidak ada percakapan antarpemain: nama panggilan adalah satu-satunya teks yang dilihat seorang pemain dari pemain lain.
+**Nama panggilan:** setiap pemain menerima nama panggilan yang diundi oleh game, terdiri dari kata-kata dari game itu sendiri, yang tidak mengidentifikasi siapa pun. Yang berusia 18 tahun atau lebih, atau dengan persetujuan orang tua atau wali melalui Google Play, dapat menggantinya dengan nama panggilan yang diketik (lihat "Nama panggilan dan laporan"). Tidak ada percakapan antarpemain: nama panggilan adalah satu-satunya teks yang dilihat seorang pemain dari pemain lain.
 
 **Menautkan ke Play Game (opsional):** untuk memulihkan akun online Anda di perangkat lain, Anda dapat menautkannya ke profil Google Play Game Anda. Tanpa itu, akun tetap anonim.
 - Play Game hanya dipanggil saat Anda mengetuk TAUTKAN KE PLAY GAME atau MASUK DENGAN PLAY GAME, tidak pernah saat membuka game.
@@ -108,7 +108,7 @@ Saat Anda masuk ke VERSUS online, game terhubung ke server Single Drop Games. Ko
 - HAPUS DATA SAYA DI SERVER menghapus akun dan kode pemain dari server kami, tanpa meninggalkan catatan. Izin yang Anda berikan kepada Flip Atlas tetap ada di Akun Google Anda, dan Anda dapat mencabutnya di setelan Akun Google, pada "Aplikasi dan layanan pihak ketiga".
 
 **Yang dilihat lawan Anda:**
-- nama panggilan Anda (acak atau, jika Anda dewasa dan menginginkannya, yang diketik);
+- nama panggilan Anda (acak atau, jika Anda boleh dan menginginkannya, yang diketik);
 - avatar dan banner Anda;
 - sebuah bilah yang menunjukkan progres Anda dalam pertandingan.
 
@@ -118,7 +118,7 @@ Perangkat lawan juga menerima kode teknis akun online Anda, yang dibuat oleh ser
 - Kemenangan yang memberi poin juga memberi koin: 5 per kemenangan, hingga 100 per hari (hari berganti pukul 0.00 UTC). Koin tersebut masuk ke saldo dan ke catatan koin (lihat "Koin").
 - Setiap pertandingan online memberi poin berdasarkan hasilnya. Setiap musim dimulai pukul 0.00 UTC (pukul 21.00 hari Sabtu waktu Brasília) pada hari Minggu pertama setiap bulan dan berlangsung 28 atau 35 hari, hingga hari Minggu pertama bulan berikutnya.
 - Agar tombol LAPORKAN menunjuk orang yang tepat, perangkat menerima, di pertandingan dan di tabel, kode teknis setiap pemain, yang dibuat oleh server. Kode ini tidak muncul di layar, tidak mengidentifikasi siapa pun di luar server, tidak memberi akses ke data lain apa pun, dan berganti setiap musim.
-- Tabel menampilkan 1000 pemain teratas musim itu kepada semua pemain online, dengan peringkat, nama panggilan, avatar, banner, dan poin. Yang belum bermain di musim itu tidak muncul. Pengguna di bawah 18 tahun selalu muncul dengan nama panggilan acak.
+- Tabel menampilkan 1000 pemain teratas musim itu kepada semua pemain online, dengan peringkat, nama panggilan, avatar, banner, dan poin. Yang belum bermain di musim itu tidak muncul. Pengguna di bawah 18 tahun muncul dengan nama panggilan acak, kecuali orang tua atau wali telah menyetujui nama panggilan yang diketik.
 - Anda selalu melihat peringkat Anda sendiri. Tidak ada opsi untuk keluar dari tabel, karena tabel hanya menampilkan nama panggilan, dan nama panggilan yang diketik tidak boleh berisi data pribadi (lihat [ketentuan penggunaan](../terms/)). Untuk keluar dari tabel, gunakan HAPUS DATA SAYA DI SERVER.
 - Hasil Anda (kemenangan, seri, kekalahan, pertandingan terakhir, rangkaian) dan grafik perkembangan Anda hanya terlihat oleh Anda.
 - Game menampilkan berapa orang yang sedang bermain saat ini. Ini hanya hitungan, tanpa data siapa pun.
@@ -153,7 +153,7 @@ Di CO-OP online, dua orang memainkan adegan yang sama bersama-sama, masing-masin
 | Bintang yang didapat masing-masing di adegan itu | Ditampilkan kepada partner di akhir adegan | Hanya diteruskan kepada partner; tidak disimpan |
 
 **Yang dilihat partner Anda:**
-- nama panggilan Anda (acak atau, jika Anda dewasa dan menginginkannya, yang diketik);
+- nama panggilan Anda (acak atau, jika Anda boleh dan menginginkannya, yang diketik);
 - avatar dan banner Anda;
 - bidak Anda yang bergerak di adegan dan, di akhir, bintang yang Anda dapatkan.
 
@@ -164,7 +164,7 @@ Seperti di VERSUS, perangkat partner juga menerima kode teknis akun Anda, yang t
 ## Nama panggilan dan laporan
 
 **Nama panggilan yang diketik:**
-- Kolom untuk mengetik hanya muncul jika Google Play memberi tahu bahwa akun berusia 18 tahun atau lebih. Verifikasi terjadi di perangkat: server kami hanya menerima nama panggilan, tidak pernah usia.
+- Kolom untuk mengetik hanya muncul jika Google Play memberi tahu bahwa akun berusia 18 tahun atau lebih, atau bahwa akun tersebut adalah akun yang diawasi, berusia 13 tahun atau lebih, yang orang tua atau walinya telah menyetujui nama panggilan yang diketik. Verifikasi terjadi di perangkat: server kami hanya menerima nama panggilan, tidak pernah usia atau persetujuan itu.
 - Sebelum mengetik, Anda menyetujui [ketentuan penggunaan](../terms/). Ketentuan tersebut melarang, antara lain, hinaan dan data pribadi (nama lengkap, nomor telepon, e-mail, @, atau tautan).
 - Server melewatkan setiap nama panggilan yang diketik melalui filter kata. Jika filter menolaknya, nama panggilan tidak disimpan.
 - Anda dapat mengganti nama panggilan, termasuk kembali ke nama panggilan acak, 1 kali per musim. Mengundi tanpa menyimpan tidak dihitung.
@@ -216,13 +216,15 @@ Flip Atlas dapat dimainkan oleh anak-anak dan berpartisipasi dalam program Kelua
 - opsi online tampil nonaktif, dengan pemberitahuan "Online mulai usia 13 tahun";
 - jika sudah ada akun di server, koin dipindahkan ke perangkat, tanpa kehilangan apa pun, dan akun dihapus, seperti pada HAPUS DATA SAYA (termasuk pengecualian untuk pembelian dalam 180 hari terakhir, yang disimpan untuk keperluan pengembalian dana). Perangkat menyimpan kode akun yang dihapus, agar orang tua masih dapat meminta pengembalian dana melalui MINTA PENGEMBALIAN DANA di jendela SALDO atau melalui contact@singledropgames.com.
 
-**Akun yang diawasi melalui Family Link:** jika Google Play meminta persetujuan orang tua atau wali dan persetujuan itu masih tertunda atau telah ditolak, fitur online dan pembelian dengan uang ditutup, dengan pemberitahuan untuk meminta izin kepada orang tua atau wali. Bagian lain game tetap berjalan.
+**Akun yang diawasi melalui Family Link:** jika Google Play meminta persetujuan orang tua atau wali dan persetujuan itu masih tertunda atau telah ditolak, fitur online, pembelian dengan uang, dan nama panggilan yang diketik ditutup, dengan pemberitahuan untuk meminta izin kepada orang tua atau wali. Bagian lain game tetap berjalan.
+
+**Nama panggilan yang diketik dengan persetujuan orang tua atau wali:** mulai usia 13 tahun, pada akun yang diawasi, kolom untuk mengetik nama panggilan muncul jika Google Play melaporkan bahwa orang tua atau wali telah menyetujuinya. Tanpa itu, nama panggilan acak tetap dipakai. Google Play belum melaporkan persetujuan ini di semua negara; di negara yang belum, pengguna di bawah 18 tahun tetap memakai nama panggilan acak. Jika orang tua atau wali mencabut persetujuan, nama panggilan yang diketik dihapus dan nama panggilan acak kembali.
 
 **13 hingga 17 tahun dan usia tidak diketahui:**
-- pengguna di bawah 18 tahun dan yang usianya tidak diketahui selalu memakai nama panggilan acak: kolom untuk mengetik tidak muncul bagi mereka;
+- pengguna di bawah 18 tahun tanpa persetujuan orang tua atau wali dan yang usianya tidak diketahui memakai nama panggilan acak: kolom untuk mengetik tidak muncul bagi mereka;
 - tidak ada percakapan antarpemain;
-- setiap nama panggilan yang diketik oleh orang dewasa melewati filter dan dapat dilaporkan, karena anak-anak juga melihatnya;
-- di tabel musim, pengguna di bawah 18 tahun hanya muncul dengan nama panggilan acak, avatar, dan banner dari game;
+- setiap nama panggilan yang diketik melewati filter dan dapat dilaporkan, karena anak-anak juga melihatnya;
+- di tabel musim, pengguna di bawah 18 tahun muncul dengan nama panggilan acak (atau yang diketik, jika orang tua atau wali menyetujuinya), avatar, dan banner dari game;
 - poin hanya berasal dari hasil pertandingan: tidak ada hadiah untuk hari berturut-turut maupun untuk lama bermain;
 - pembelian dengan uang melewati kontrol Google Play sendiri: pada akun yang diawasi, hanya dengan persetujuan orang tua atau wali.
 
@@ -232,7 +234,7 @@ Flip Atlas dapat dimainkan oleh anak-anak dan berpartisipasi dalam program Kelua
 - orang tua atau wali dapat meminta pengembalian dana atas apa yang telah dibeli dan belum digunakan, serta menanyakan berapa banyak yang belum digunakan, melalui contact@singledropgames.com (lihat "Pembelian dengan uang");
 - catatan pembelian disimpan setidaknya 180 hari, bahkan jika akun dihapus.
 
-**Yang diproses** (dari yang memiliki akun di server, yaitu yang tidak berusia di bawah 13 tahun menurut Google Play): nomor anonim, saldo dan catatan koin serta power-up, bonus tempat yang sudah dibayarkan, langkah-langkah dari tempat yang telah diselesaikan (diperiksa dan langsung dibuang), avatar dan banner yang dipilih, langkah-langkah, hasil, dan poin, laporan yang dibuat, daftar tempat selama pertandingan, dan, jika berlaku, kode pemain Play Game, pengenal Akun Google, dan catatan pembelian. Data ini diproses demi kepentingan terbaik anak dan remaja, hanya untuk berjalannya pertandingan, koin, dan pembelian, sesuai dengan:
+**Yang diproses** (dari yang memiliki akun di server, yaitu yang tidak berusia di bawah 13 tahun menurut Google Play): nomor anonim, saldo dan catatan koin serta power-up, bonus tempat yang sudah dibayarkan, langkah-langkah dari tempat yang telah diselesaikan (diperiksa dan langsung dibuang), avatar dan banner yang dipilih, nama panggilan yang diketik (jika orang tua atau wali menyetujuinya), langkah-langkah, hasil, dan poin, laporan yang dibuat, daftar tempat selama pertandingan, dan, jika berlaku, kode pemain Play Game, pengenal Akun Google, dan catatan pembelian. Data ini diproses demi kepentingan terbaik anak dan remaja, hanya untuk berjalannya pertandingan, koin, dan pembelian, sesuai dengan:
 - Lei Geral de Proteção de Dados (Undang-Undang Umum Pelindungan Data Brasil, art. 14);
 - Enunciado CD/ANPD nº 1/2023 (pernyataan ANPD, otoritas pelindungan data Brasil);
 - Estatuto Digital da Criança e do Adolescente (Statuta Digital Anak dan Remaja Brasil, Lei 15.211/2025).

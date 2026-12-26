@@ -14,11 +14,11 @@ Questa informativa spiega come il gioco **Flip Atlas**, di Single Drop Games, tr
 - **Se giochi da solo o contro il robot,** i tuoi progressi restano sul dispositivo. Quando guadagni o spendi monete, il gioco usa un account anonimo sul nostro server per conservarle (vedi "Le monete").
 - **Nel VERSUS e nel CO-OP online,** il gioco invia al nostro server solo ciò che serve per la partita:
   - un numero anonimo generato a caso dal gioco stesso;
-  - l'avatar e il banner che scegli e, se hai 18 anni o più e lo desideri, il nickname che scrivi;
+  - l'avatar e il banner che scegli e, se lo desideri, il nickname che scrivi (per chi ha 18 anni o più, o con l'approvazione del genitore o tutore comunicata da Google Play);
   - le mosse, i risultati e i punti;
   - se vuoi collegare l'account a Play Giochi, il relativo codice giocatore.
 - **La classifica della stagione è pubblica** per chi gioca online: mostra il nickname, l'avatar, il banner e i punti, mai il nome o l'età.
-- **I minori di 18 anni hanno sempre il nickname casuale.** Gli adulti possono scrivere un nickname, che passa per un filtro e può essere segnalato.
+- **I minori di 18 anni hanno il nickname casuale, a meno che il genitore o tutore non approvi un nickname personalizzato tramite Google Play.** I nickname personalizzati passano per un filtro e possono essere segnalati.
 - **Cosa il gioco non chiede:** nome, e-mail, telefono, posizione né età.
 - **In alcuni paesi il gioco non usa il nostro server:** tutto resta sul dispositivo, senza online e senza acquisti con denaro (vedi "Il paese").
 - **Non vendiamo né condividiamo** dati, e il gioco non ha pubblicità.
@@ -58,7 +58,7 @@ La prima volta che guadagni monete o apri il NEGOZIO, il gioco crea un account a
 ## La fascia d'età
 
 - All'apertura, il gioco chiede a Google Play la fascia d'età dell'account (per esempio, "18 anni o più"). La risposta arriva solo se la persona o il genitore o tutore ha scelto di condividerla con le app.
-- Serve solo ad adattare il gioco all'età: per esempio, solo chi ha 18 anni o più può scrivere un nickname, e i minori di 13 anni giocano senza online e senza acquisti con denaro (vedi "Bambini e adolescenti"). Insieme alla fascia, negli account supervisionati, Google Play comunica se il genitore o tutore ha approvato l'online e gli acquisti.
+- Serve solo ad adattare il gioco all'età: per esempio, solo chi ha 18 anni o più, o l'approvazione del genitore o tutore, può scrivere un nickname, e i minori di 13 anni giocano senza online e senza acquisti con denaro (vedi "Bambini e adolescenti"). Insieme alla fascia, negli account supervisionati, Google Play comunica se il genitore o tutore ha approvato l'online, gli acquisti e un nickname personalizzato, nei paesi in cui questa approvazione viene comunicata.
 - **Cosa non succede:**
   - la fascia non viene registrata;
   - non esce dal dispositivo;
@@ -88,7 +88,7 @@ Quando entri nel VERSUS online, il gioco si collega al server di Single Drop Gam
 | Punti, posizione nella stagione e i punti di ogni giorno | La classifica della stagione e il grafico dei tuoi progressi | Finché non cancelli i tuoi dati, o dopo 12 mesi senza alcuna attività online. Alla fine di ogni stagione la classifica riparte da capo. La classifica chiusa (la posizione e i punti di ciascuno) resta conservata fino alla chiusura successiva, per la GALLERIA della stagione precedente, che arriverà in una prossima versione, e viene cancellata alla prima pulizia dopo quella chiusura (la pulizia avviene insieme alle partite, al massimo una volta ogni 6 ore). Nel tuo account restano la tua posizione nella stagione precedente e la tua migliore posizione, con la stagione in cui l'hai raggiunta |
 | Risultati online: vittorie, pareggi, sconfitte, le ultime 10 partite, la serie di vittorie e la migliore posizione in una stagione | Mostrarti il tuo storico | Finché non cancelli i tuoi dati, o dopo 12 mesi senza alcuna attività online |
 | Medaglie: quante volte hai vinto ciascuna, i mesi che ti hanno già dato una medaglia e, delle ultime 12 stagioni in cui hai vinto una medaglia, il mese, la posizione finale e la medaglia; e il numero di PIONIERE (l'ordine in cui l'account è stato creato sul server, per la medaglia dei primi 1000 account) | Mostrare le tue medaglie e il tuo storico nel tuo profilo, in una prossima versione. Solo tu vedi il profilo; gli altri giocatori vedranno solo le medaglie che sceglierai per il banner | Finché non cancelli i tuoi dati, o dopo 12 mesi senza alcuna attività online. Quando arriva la 13ª stagione con una medaglia, la più vecchia esce dall'elenco. Se un imbroglio viene confermato, la medaglia di quella stagione viene ritirata, e torna se il ricorso viene accolto |
-| Nickname personalizzato (solo per i maggiorenni, se lo desideri) | Mostrare chi sei all'avversario e nella classifica | Finché non lo cambi o non cancelli i tuoi dati, o dopo 12 mesi senza alcuna attività online. Se viene rimosso a seguito di una segnalazione, resta conservato fino alla fine dell'esame e del ricorso |
+| Nickname personalizzato (per i maggiorenni, o con l'approvazione del genitore o tutore tramite Google Play, se lo desideri) | Mostrare chi sei all'avversario e nella classifica | Finché non lo cambi o non cancelli i tuoi dati, o dopo 12 mesi senza alcuna attività online. Se viene rimosso a seguito di una segnalazione, resta conservato fino alla fine dell'esame e del ricorso |
 | Segnalazioni che fai o ricevi (chi ha segnalato, chi è stato segnalato, il nickname, il motivo scelto, le date, la decisione e l'eventuale ricorso) | Moderazione dei nickname e risposta ai ricorsi | 6 mesi dopo la decisione; cancellate alla prima pulizia successiva (la pulizia avviene insieme alle partite, al massimo una volta ogni 6 ore). Una segnalazione in esame resta finché l'esame e il ricorso non terminano |
 | Blocco tra chi ha segnalato e chi è stato segnalato | Non mettere i due nella stessa partita mentre la segnalazione è in esame e, se risulta fondata, mai più | Fino alla decisione, se la segnalazione non è fondata; se è fondata, finché uno dei due non cancella i propri dati |
 | Mosse di ogni partita | Verificare il risultato e impedire gli imbrogli; esaminare una segnalazione | 30 giorni dopo la partita; quelle di una partita in esame, o di un imbroglio confermato, restano finché resta l'esame |
@@ -98,7 +98,7 @@ Quando entri nel VERSUS online, il gioco si collega al server di Single Drop Gam
 
 **L'indirizzo IP:** come in ogni connessione a internet, il server riceve l'indirizzo IP del dispositivo. Viene usato solo per mantenere la connessione e non viene conservato.
 
-**Il nickname:** ogni giocatore riceve un nickname casuale generato dal gioco, formato da parole del gioco stesso, che non identifica nessuno. Chi ha 18 anni o più può sostituirlo con un nickname personalizzato (vedi "Nickname e segnalazioni"). Non c'è chat tra giocatori: il nickname è l'unico testo che un giocatore vede dell'altro.
+**Il nickname:** ogni giocatore riceve un nickname casuale generato dal gioco, formato da parole del gioco stesso, che non identifica nessuno. Chi ha 18 anni o più, o l'approvazione del genitore o tutore tramite Google Play, può sostituirlo con un nickname personalizzato (vedi "Nickname e segnalazioni"). Non c'è chat tra giocatori: il nickname è l'unico testo che un giocatore vede dell'altro.
 
 **Collegare a Play Giochi (facoltativo):** per recuperare il tuo account online su un altro dispositivo, puoi collegarlo al tuo profilo Google Play Giochi. Altrimenti l'account resta anonimo.
 - Play Giochi viene attivato solo quando tocchi COLLEGA A PLAY GIOCHI o ACCEDI CON PLAY GIOCHI, mai all'apertura del gioco.
@@ -108,7 +108,7 @@ Quando entri nel VERSUS online, il gioco si collega al server di Single Drop Gam
 - ELIMINA I MIEI DATI DEL SERVER cancella l'account e il codice giocatore dal nostro server, senza lasciare traccia. L'autorizzazione che hai dato a Flip Atlas resta nel tuo Account Google, e puoi revocarla nelle impostazioni dell'Account Google, in "App e servizi di terze parti".
 
 **Cosa vede il tuo avversario:**
-- il tuo nickname (casuale o, se sei adulto e lo desideri, personalizzato);
+- il tuo nickname (casuale o, se puoi e lo desideri, personalizzato);
 - il tuo avatar e il tuo banner;
 - una barra con i tuoi progressi nella partita.
 
@@ -118,7 +118,7 @@ Il suo dispositivo riceve anche un codice tecnico del tuo account online, creato
 - La vittoria che vale punti dà anche monete: 5 per vittoria, fino a 100 al giorno (il giorno cambia alle 00:00 UTC). Entrano nel saldo e nel registro delle monete (vedi "Le monete").
 - Ogni partita online vale punti in base al risultato. Ogni stagione inizia alle 00:00 UTC (le 21:00 del sabato, ora di Brasília) della prima domenica del mese e dura 28 o 35 giorni, fino alla prima domenica del mese successivo.
 - Perché il pulsante SEGNALA indichi la persona giusta, il dispositivo riceve, nella partita e nella classifica, un codice tecnico di ogni giocatore, creato dal server. Questo codice non compare sullo schermo, non identifica nessuno fuori dal server, non dà accesso a nessun altro dato e cambia a ogni stagione.
-- La classifica mostra i primi 1000 della stagione a tutti i giocatori online, con la posizione, il nickname, l'avatar, il banner e i punti. Chi non ha ancora giocato nella stagione non compare. I minori di 18 anni compaiono sempre con il nickname casuale.
+- La classifica mostra i primi 1000 della stagione a tutti i giocatori online, con la posizione, il nickname, l'avatar, il banner e i punti. Chi non ha ancora giocato nella stagione non compare. I minori di 18 anni compaiono con il nickname casuale, a meno che il genitore o tutore non ne abbia approvato uno personalizzato.
 - Vedi sempre la tua posizione. Non c'è l'opzione di restare fuori dalla classifica, perché mostra solo il nickname, e un nickname personalizzato non può contenere dati personali (vedi i [termini d'uso](../terms/)). Per uscirne, usa ELIMINA I MIEI DATI DEL SERVER.
 - I tuoi risultati (vittorie, pareggi, sconfitte, ultime partite, serie) e il grafico dei tuoi progressi sono visibili solo a te.
 - Il gioco mostra quante persone stanno giocando in questo momento. È solo un conteggio, senza dati di nessuno.
@@ -153,7 +153,7 @@ Nel CO-OP online, due persone giocano insieme la stessa scena, ciascuna sul prop
 | Le stelle che ciascuno ha guadagnato nella scena | Mostrarle al compagno alla fine della scena | Vengono solo inoltrate al compagno; non vengono conservate |
 
 **Cosa vede il tuo compagno:**
-- il tuo nickname (casuale o, se sei adulto e lo desideri, personalizzato);
+- il tuo nickname (casuale o, se puoi e lo desideri, personalizzato);
 - il tuo avatar e il tuo banner;
 - la tua pedina che si muove nella scena e, alla fine, le stelle che hai guadagnato.
 
@@ -164,7 +164,7 @@ Come nel VERSUS, il suo dispositivo riceve anche un codice tecnico del tuo accou
 ## Nickname e segnalazioni
 
 **Nickname personalizzato:**
-- Il campo per scriverlo compare solo quando Google Play comunica che l'account ha 18 anni o più. La verifica avviene sul dispositivo: il nostro server riceve solo il nickname, mai l'età.
+- Il campo per scriverlo compare solo quando Google Play comunica che l'account ha 18 anni o più, o che è un account supervisionato, di 13 anni o più, il cui genitore o tutore ha approvato un nickname personalizzato. La verifica avviene sul dispositivo: il nostro server riceve solo il nickname, mai l'età né l'approvazione.
 - Prima di scriverlo, accetti i [termini d'uso](../terms/). Vietano, tra l'altro, offese e dati personali (nome completo, telefono, e-mail, @ o link).
 - Il server fa passare ogni nickname personalizzato per un filtro di parole. Se il filtro lo rifiuta, il nickname non viene salvato.
 - Puoi cambiare il nickname, anche tornando a quello casuale, 1 volta per stagione. Generarne uno a caso senza salvarlo non conta.
@@ -216,13 +216,15 @@ Flip Atlas può essere giocato dai bambini e partecipa al programma Famiglie di 
 - le opzioni online compaiono disattivate, con l'avviso "Online dai 13 anni";
 - se esisteva già un account sul server, le monete passano sul dispositivo, senza perdite, e l'account viene cancellato, come con ELIMINA I MIEI DATI (compresa l'eccezione degli acquisti degli ultimi 180 giorni, conservati per il rimborso). Il dispositivo conserva il codice dell'account cancellato, perché i genitori possano ancora chiedere il rimborso con RICHIEDI RIMBORSO della finestra SALDO o tramite contact@singledropgames.com.
 
-**Account supervisionati con Family Link:** se Google Play richiede l'approvazione del genitore o tutore e questa è in sospeso o è stata rifiutata, l'online e gli acquisti con denaro restano chiusi, con l'avviso di chiederla al genitore o tutore. Il resto del gioco continua.
+**Account supervisionati con Family Link:** se Google Play richiede l'approvazione del genitore o tutore e questa è in sospeso o è stata rifiutata, l'online, gli acquisti con denaro e i nickname personalizzati restano chiusi, con l'avviso di chiederla al genitore o tutore. Il resto del gioco continua.
+
+**Nickname personalizzato con l'approvazione del genitore o tutore:** dai 13 anni, in un account supervisionato, il campo per scrivere un nickname compare quando Google Play comunica che il genitore o tutore lo ha approvato. Senza questa approvazione, resta il nickname casuale. Google Play non comunica ancora questa approvazione in tutti i paesi; dove non la comunica, i minori di 18 anni mantengono il nickname casuale. Se il genitore o tutore ritira l'approvazione, il nickname personalizzato viene rimosso e torna uno casuale.
 
 **Da 13 a 17 anni ed età non comunicata:**
-- i minori di 18 anni e chi non ha l'età comunicata hanno sempre il nickname casuale: il campo per scriverne uno non compare per loro;
+- i minori di 18 anni senza l'approvazione del genitore o tutore e chi non ha l'età comunicata hanno il nickname casuale: il campo per scriverne uno non compare per loro;
 - non c'è chat tra giocatori;
-- ogni nickname scritto da un adulto passa per il filtro e può essere segnalato, perché lo vedono anche i bambini;
-- nella classifica della stagione, i minori di 18 anni compaiono solo con il nickname casuale, l'avatar e il banner del gioco;
+- ogni nickname personalizzato passa per il filtro e può essere segnalato, perché lo vedono anche i bambini;
+- nella classifica della stagione, i minori di 18 anni compaiono con il nickname casuale (o quello personalizzato, se il genitore o tutore lo ha approvato), l'avatar e il banner del gioco;
 - i punti derivano solo dal risultato delle partite: non ci sono premi per giorni consecutivi né per tempo di gioco;
 - gli acquisti con denaro passano per i controlli di Google Play stesso: negli account supervisionati, solo con l'approvazione del genitore o tutore.
 
@@ -232,7 +234,7 @@ Flip Atlas può essere giocato dai bambini e partecipa al programma Famiglie di 
 - i genitori o tutori possono chiedere il rimborso di ciò che è stato acquistato e non ancora usato, e chiedere quanto non è ancora stato usato, tramite contact@singledropgames.com (vedi "Gli acquisti con denaro");
 - il registro degli acquisti resta conservato almeno 180 giorni, anche se l'account viene cancellato.
 
-**Cosa viene trattato** (di chi ha un account sul server, cioè chi non ha meno di 13 anni secondo Google Play): il numero anonimo, il saldo e il registro delle monete e dei potenziamenti, i bonus di luogo già pagati, le mosse di un luogo completato (verificate e scartate subito), l'avatar e il banner scelti, le mosse, i risultati e i punti, le segnalazioni fatte, l'elenco dei luoghi durante la partita e, se del caso, il codice giocatore di Play Giochi, l'identificativo dell'Account Google e il registro degli acquisti. Questi dati sono trattati nel migliore interesse del bambino e dell'adolescente, solo per il funzionamento delle partite, delle monete e degli acquisti, in conformità a:
+**Cosa viene trattato** (di chi ha un account sul server, cioè chi non ha meno di 13 anni secondo Google Play): il numero anonimo, il saldo e il registro delle monete e dei potenziamenti, i bonus di luogo già pagati, le mosse di un luogo completato (verificate e scartate subito), l'avatar e il banner scelti, il nickname personalizzato (se il genitore o tutore lo ha approvato), le mosse, i risultati e i punti, le segnalazioni fatte, l'elenco dei luoghi durante la partita e, se del caso, il codice giocatore di Play Giochi, l'identificativo dell'Account Google e il registro degli acquisti. Questi dati sono trattati nel migliore interesse del bambino e dell'adolescente, solo per il funzionamento delle partite, delle monete e degli acquisti, in conformità a:
 - la Lei Geral de Proteção de Dados (art. 14);
 - l'Enunciado CD/ANPD nº 1/2023 (orientamento dell'autorità brasiliana per la protezione dei dati);
 - l'Estatuto Digital da Criança e do Adolescente (Lei 15.211/2025).

@@ -14,11 +14,11 @@ Niniejsza polityka wyjaśnia, w jaki sposób gra **Flip Atlas** od Single Drop G
 - **Gdy grasz w pojedynkę lub przeciwko robotowi,** Twój postęp pozostaje na urządzeniu. Gdy zdobywasz lub wydajesz monety, gra korzysta z anonimowego konta na naszym serwerze, aby je przechowywać (zob. „Monety”).
 - **W VERSUS i CO-OP online** gra wysyła na nasz serwer tylko to, co jest niezbędne do rozgrywki:
   - anonimowy numer wylosowany przez samą grę;
-  - wybrany przez Ciebie awatar i baner oraz, jeśli masz 18 lat lub więcej i tego chcesz, wpisany przez Ciebie pseudonim;
+  - wybrany przez Ciebie awatar i baner oraz, jeśli tego chcesz, wpisany przez Ciebie pseudonim (w przypadku osób, które mają 18 lat lub więcej, albo za zgodą opiekuna przekazaną przez Google Play);
   - ruchy, wyniki i punkty;
   - jeśli zechcesz połączyć konto z Grami Play, Twój kod gracza Gier Play.
 - **Tabela sezonu jest publiczna** dla osób grających online: pokazuje pseudonim, awatar, baner i punkty, nigdy imienia ani wieku.
-- **Osoby poniżej 18 lat zawsze mają losowy pseudonim.** Dorośli mogą wpisać własny pseudonim, który przechodzi przez filtr i może zostać zgłoszony.
+- **Osoby poniżej 18 lat mają losowy pseudonim, chyba że opiekun zatwierdzi wpisany pseudonim przez Google Play.** Wpisane pseudonimy przechodzą przez filtr i mogą zostać zgłoszone.
 - **Czego gra nie wymaga:** imienia, adresu e-mail, numeru telefonu, lokalizacji ani wieku.
 - **W niektórych krajach gra nie korzysta z naszego serwera:** wszystko pozostaje na urządzeniu, bez trybu online i bez zakupów za prawdziwe pieniądze (zob. „Kraj”).
 - **Nie sprzedajemy ani nie udostępniamy** danych, a gra nie zawiera reklam.
@@ -58,7 +58,7 @@ Gdy po raz pierwszy zdobędziesz monety lub otworzysz SKLEP, gra tworzy anonimow
 ## Przedział wiekowy
 
 - Po uruchomieniu gra pyta Google Play o przedział wiekowy konta (na przykład „18 lat lub więcej”). Odpowiedź przychodzi tylko wtedy, gdy dana osoba lub jej opiekun zdecydowali się udostępniać ją aplikacjom.
-- Przedział ten służy wyłącznie do dostosowania gry do wieku: na przykład tylko osoby, które mają 18 lat lub więcej, mogą wpisać pseudonim, a osoby poniżej 13 lat grają bez trybu online i bez zakupów za prawdziwe pieniądze (zob. „Dzieci i młodzież”). Wraz z nim Google Play informuje, czy na kontach nadzorowanych opiekun zatwierdził tryb online i zakupy.
+- Przedział ten służy wyłącznie do dostosowania gry do wieku: na przykład tylko osoby, które mają 18 lat lub więcej, albo mają zgodę opiekuna, mogą wpisać pseudonim, a osoby poniżej 13 lat grają bez trybu online i bez zakupów za prawdziwe pieniądze (zob. „Dzieci i młodzież”). Wraz z nim Google Play informuje, czy na kontach nadzorowanych opiekun zatwierdził tryb online, zakupy i wpisany pseudonim, w krajach, w których ta zgoda jest przekazywana.
 - **Co się nie dzieje:**
   - przedział nie jest zapisywany;
   - nie opuszcza urządzenia;
@@ -88,7 +88,7 @@ Gdy wchodzisz do VERSUS online, gra łączy się z serwerem Single Drop Games. P
 | Punkty, pozycja w sezonie i punkty z każdego dnia | Tabela sezonu i wykres Twoich postępów | Do czasu usunięcia przez Ciebie danych lub po 12 miesiącach bez żadnej aktywności online. Na koniec każdego sezonu tabela zaczyna się od nowa. Zamknięta tabela (pozycja i punkty każdego gracza) jest przechowywana do następnego zamknięcia, na potrzeby ekranu GALERIA poprzedniego sezonu, który pojawi się w przyszłej wersji, i jest usuwana przy pierwszym czyszczeniu po tym zamknięciu (czyszczenie odbywa się wraz z rozgrywkami, najwyżej raz na 6 godzin). Na Twoim koncie pozostają Twoja pozycja w poprzednim sezonie i Twoja najlepsza pozycja, wraz z sezonem, w którym została osiągnięta |
 | Wyniki online: zwycięstwa, remisy, porażki, ostatnie 10 rozgrywek, seria zwycięstw i najlepsza pozycja w sezonie | Pokazywanie Ci Twojej historii | Do czasu usunięcia przez Ciebie danych lub po 12 miesiącach bez żadnej aktywności online |
 | Medale: ile razy zdobyto każdy z nich, miesiące, które przyniosły już medal, a z ostatnich 12 sezonów, w których zdobyto medal: miesiąc, końcowa pozycja i medal; oraz numer PIONIER (kolejność utworzenia konta na serwerze, na potrzeby medalu dla pierwszych 1000 kont) | Pokazywanie Twoich medali i Twojej historii w Twoim profilu, w przyszłej wersji. Profil widzisz tylko Ty; inni gracze zobaczą tylko medale, które wybierzesz na swój baner | Do czasu usunięcia przez Ciebie danych lub po 12 miesiącach bez żadnej aktywności online. Gdy pojawi się 13. sezon z medalem, najstarszy zostaje usunięty z listy. Jeśli oszustwo zostanie potwierdzone, medal z tego sezonu zostaje odebrany i wraca, jeśli odwołanie zostanie uwzględnione |
-| Wpisany pseudonim (tylko dla osób powyżej 18 lat, jeśli zechcesz) | Pokazywanie przeciwnikowi i w tabeli, kim jesteś | Do czasu jego zmiany lub usunięcia przez Ciebie danych albo po 12 miesiącach bez żadnej aktywności online. Jeśli zostanie usunięty w wyniku zgłoszenia, jest przechowywany do zakończenia analizy i odwołania |
+| Wpisany pseudonim (dla osób powyżej 18 lat albo za zgodą opiekuna przez Google Play, jeśli zechcesz) | Pokazywanie przeciwnikowi i w tabeli, kim jesteś | Do czasu jego zmiany lub usunięcia przez Ciebie danych albo po 12 miesiącach bez żadnej aktywności online. Jeśli zostanie usunięty w wyniku zgłoszenia, jest przechowywany do zakończenia analizy i odwołania |
 | Zgłoszenia dokonane przez Ciebie lub dotyczące Ciebie (kto zgłosił, kto został zgłoszony, pseudonim, wybrany powód, daty, decyzja i ewentualne odwołanie) | Moderacja pseudonimów i rozpatrywanie odwołań | 6 miesięcy od decyzji; usuwane przy pierwszym czyszczeniu po tym terminie (czyszczenie odbywa się wraz z rozgrywkami, najwyżej raz na 6 godzin). Zgłoszenie w trakcie analizy jest przechowywane do zakończenia analizy i odwołania |
 | Blokada między osobą zgłaszającą a osobą zgłoszoną | Niełączenie tych dwóch osób w jednej rozgrywce w trakcie analizy zgłoszenia, a jeśli zgłoszenie okaże się zasadne, już nigdy | Do decyzji, jeśli zgłoszenie okaże się niezasadne; jeśli okaże się zasadne, do czasu usunięcia danych przez jedną z tych osób |
 | Ruchy z każdej rozgrywki | Weryfikacja wyniku i zapobieganie oszustwom; analiza zgłoszenia | 30 dni od rozgrywki; ruchy z rozgrywki objętej analizą lub z potwierdzonego oszustwa są przechowywane tak długo jak analiza |
@@ -98,7 +98,7 @@ Gdy wchodzisz do VERSUS online, gra łączy się z serwerem Single Drop Games. P
 
 **Adres IP:** jak przy każdym połączeniu z internetem, serwer otrzymuje adres IP urządzenia. Jest on używany wyłącznie do utrzymania połączenia i nie jest przechowywany.
 
-**Pseudonim:** każdy gracz otrzymuje pseudonim wylosowany przez grę, złożony ze słów pochodzących z samej gry, który nikogo nie identyfikuje. Osoby, które mają 18 lat lub więcej, mogą zamienić go na wpisany pseudonim (zob. „Pseudonimy i zgłoszenia”). Między graczami nie ma czatu: pseudonim jest jedynym tekstem, jaki jeden gracz widzi od drugiego.
+**Pseudonim:** każdy gracz otrzymuje pseudonim wylosowany przez grę, złożony ze słów pochodzących z samej gry, który nikogo nie identyfikuje. Osoby, które mają 18 lat lub więcej, albo mają zgodę opiekuna przez Google Play, mogą zamienić go na wpisany pseudonim (zob. „Pseudonimy i zgłoszenia”). Między graczami nie ma czatu: pseudonim jest jedynym tekstem, jaki jeden gracz widzi od drugiego.
 
 **Połączenie z Grami Play (opcjonalne):** aby móc odzyskać swoje konto online na innym urządzeniu, możesz połączyć je ze swoim profilem w Grach Google Play. Bez tego konto pozostaje anonimowe.
 - Gry Play są uruchamiane tylko po dotknięciu przycisku POŁĄCZ Z GRAMI PLAY lub ZALOGUJ SIĘ PRZEZ GRY PLAY, nigdy przy otwieraniu gry.
@@ -108,7 +108,7 @@ Gdy wchodzisz do VERSUS online, gra łączy się z serwerem Single Drop Games. P
 - Przycisk USUŃ MOJE DANE Z SERWERA usuwa konto i kod gracza z naszego serwera, nie pozostawiając żadnego zapisu. Uprawnienie przyznane przez Ciebie Flip Atlas pozostaje na Twoim koncie Google i możesz je cofnąć w ustawieniach konta Google, w sekcji „Aplikacje i usługi innych firm”.
 
 **Co widzi Twój przeciwnik:**
-- Twój pseudonim (losowy lub, jeśli jesteś osobą dorosłą i tego chcesz, wpisany);
+- Twój pseudonim (losowy lub, jeśli możesz i tego chcesz, wpisany);
 - Twój awatar i Twój baner;
 - pasek z Twoim postępem w rozgrywce.
 
@@ -118,7 +118,7 @@ Jego urządzenie otrzymuje też techniczny kod Twojego konta online, utworzony p
 - Zwycięstwo, które daje punkty, daje też monety: 5 za zwycięstwo, do 100 dziennie (doba zmienia się o 0:00 UTC). Trafiają one do salda i rejestru monet (zob. „Monety”).
 - Każda rozgrywka online daje punkty za wynik. Każdy sezon zaczyna się o 0:00 UTC (w sobotę o 21:00 czasu Brasílii) w pierwszą niedzielę miesiąca i trwa 28 lub 35 dni, do pierwszej niedzieli następnego miesiąca.
 - Aby przycisk ZGŁOŚ wskazywał właściwą osobę, urządzenie otrzymuje w rozgrywce i w tabeli techniczny kod każdego gracza, utworzony przez serwer. Kod ten nie pojawia się na ekranie, nie identyfikuje nikogo poza serwerem, nie daje dostępu do żadnych innych danych i zmienia się co sezon.
-- Tabela pokazuje 1000 pierwszych graczy sezonu wszystkim graczom online, z pozycją, pseudonimem, awatarem, banerem i punktami. Osoby, które jeszcze nie grały w danym sezonie, nie są w niej widoczne. Osoby poniżej 18 lat są w niej zawsze widoczne z losowym pseudonimem.
+- Tabela pokazuje 1000 pierwszych graczy sezonu wszystkim graczom online, z pozycją, pseudonimem, awatarem, banerem i punktami. Osoby, które jeszcze nie grały w danym sezonie, nie są w niej widoczne. Osoby poniżej 18 lat są w niej widoczne z losowym pseudonimem, chyba że opiekun zatwierdził wpisany pseudonim.
 - Zawsze widzisz swoją własną pozycję. Nie ma możliwości wyłączenia się z tabeli, ponieważ pokazuje ona tylko pseudonim, a wpisany pseudonim nie może zawierać danych osobowych (zob. [warunki korzystania](../terms/)). Aby z niej zniknąć, użyj przycisku USUŃ MOJE DANE Z SERWERA.
 - Twoje wyniki (zwycięstwa, remisy, porażki, ostatnie rozgrywki, seria) i wykres Twoich postępów widzisz tylko Ty.
 - Gra pokazuje, ile osób gra w tej chwili. To tylko licznik, bez niczyich danych.
@@ -153,7 +153,7 @@ W CO-OP online dwie osoby grają razem w tę samą scenę, każda na swoim urzą
 | Gwiazdki zdobyte przez każdego z graczy w scenie | Pokazanie ich partnerowi na koniec sceny | Tylko przekazywane partnerowi; nie są przechowywane |
 
 **Co widzi Twój partner:**
-- Twój pseudonim (losowy lub, jeśli jesteś osobą dorosłą i tego chcesz, wpisany);
+- Twój pseudonim (losowy lub, jeśli możesz i tego chcesz, wpisany);
 - Twój awatar i Twój baner;
 - Twój pionek poruszający się po scenie, a na koniec zdobyte przez Ciebie gwiazdki.
 
@@ -164,7 +164,7 @@ Tak jak w VERSUS, jego urządzenie otrzymuje też techniczny kod Twojego konta, 
 ## Pseudonimy i zgłoszenia
 
 **Wpisany pseudonim:**
-- Pole do wpisania pojawia się tylko wtedy, gdy Google Play poinformuje, że konto należy do osoby, która ma 18 lat lub więcej. Weryfikacja odbywa się na urządzeniu: nasz serwer otrzymuje tylko pseudonim, nigdy wiek.
+- Pole do wpisania pojawia się tylko wtedy, gdy Google Play poinformuje, że konto należy do osoby, która ma 18 lat lub więcej, albo że jest to konto nadzorowane osoby, która ma 13 lat lub więcej, której opiekun zatwierdził wpisany pseudonim. Weryfikacja odbywa się na urządzeniu: nasz serwer otrzymuje tylko pseudonim, nigdy wiek ani zgodę.
 - Przed wpisaniem akceptujesz [warunki korzystania](../terms/). Zabraniają one między innymi obraźliwych treści i danych osobowych (imienia i nazwiska, numeru telefonu, adresu e-mail, @ ani linków).
 - Serwer sprawdza każdy wpisany pseudonim filtrem słów. Jeśli filtr go odrzuci, pseudonim nie zostanie zapisany.
 - Pseudonim możesz zmienić, także wracając do losowego, 1 raz na sezon. Losowanie bez zapisania się nie liczy.
@@ -216,13 +216,15 @@ Z Flip Atlas mogą korzystać dzieci, a gra uczestniczy w programie Google Play 
 - opcje online są wyłączone i wyświetla się komunikat „Online od 13 lat”;
 - jeśli konto na serwerze już istniało, monety zostają przeniesione na urządzenie bez strat, a konto zostaje usunięte, tak jak przyciskiem USUŃ MOJE DANE (łącznie z wyjątkiem dotyczącym zakupów z ostatnich 180 dni, przechowywanych na potrzeby zwrotu). Urządzenie przechowuje kod usuniętego konta, aby rodzice nadal mogli poprosić o zwrot przyciskiem POPROŚ O ZWROT w oknie SALDO lub pod adresem contact@singledropgames.com.
 
-**Konta nadzorowane przez Family Link:** jeśli Google Play wymaga zgody opiekuna, a zgoda ta oczekuje na decyzję lub została odmówiona, tryb online i zakupy za prawdziwe pieniądze są zablokowane, z komunikatem, aby poprosić o nią opiekuna. Reszta gry działa dalej.
+**Konta nadzorowane przez Family Link:** jeśli Google Play wymaga zgody opiekuna, a zgoda ta oczekuje na decyzję lub została odmówiona, tryb online, zakupy za prawdziwe pieniądze i wpisane pseudonimy są zablokowane, z komunikatem, aby poprosić o nią opiekuna. Reszta gry działa dalej.
+
+**Wpisany pseudonim za zgodą opiekuna:** od 13 lat, na koncie nadzorowanym, pole do wpisania pseudonimu pojawia się, gdy Google Play poinformuje, że opiekun go zatwierdził. Bez tego pozostaje losowy pseudonim. Google Play nie przekazuje jeszcze tej zgody we wszystkich krajach; tam, gdzie jej nie przekazuje, osoby poniżej 18 lat zachowują losowy pseudonim. Jeśli opiekun wycofa zgodę, wpisany pseudonim zostaje usunięty i wraca losowy.
 
 **Od 13 do 17 lat i wiek niepodany:**
-- osoby poniżej 18 lat oraz osoby, których wiek nie został podany, zawsze mają losowy pseudonim: pole do wpisania nie jest dla nich wyświetlane;
+- osoby poniżej 18 lat bez zgody opiekuna oraz osoby, których wiek nie został podany, mają losowy pseudonim: pole do wpisania nie jest dla nich wyświetlane;
 - nie ma czatu między graczami;
-- każdy pseudonim wpisany przez osobę dorosłą przechodzi przez filtr i może zostać zgłoszony, ponieważ widzą go także dzieci;
-- w tabeli sezonu osoby poniżej 18 lat są widoczne tylko z losowym pseudonimem, awatarem i banerem z gry;
+- każdy wpisany pseudonim przechodzi przez filtr i może zostać zgłoszony, ponieważ widzą go także dzieci;
+- w tabeli sezonu osoby poniżej 18 lat są widoczne z losowym pseudonimem (lub wpisanym, jeśli opiekun go zatwierdził), awatarem i banerem z gry;
 - punkty pochodzą wyłącznie z wyników rozgrywek: nie ma nagród za kolejne dni gry ani za czas gry;
 - zakupy za prawdziwe pieniądze podlegają mechanizmom kontroli samego Google Play: na kontach nadzorowanych są możliwe tylko za zgodą opiekuna.
 
@@ -232,7 +234,7 @@ Z Flip Atlas mogą korzystać dzieci, a gra uczestniczy w programie Google Play 
 - rodzice lub opiekunowie mogą poprosić o zwrot za to, co zostało kupione i nie zostało jeszcze wykorzystane, oraz zapytać, ile jeszcze nie wykorzystano, pod adresem contact@singledropgames.com (zob. „Zakupy za prawdziwe pieniądze”);
 - rejestr zakupów jest przechowywany przez co najmniej 180 dni, nawet jeśli konto zostanie usunięte.
 
-**Co jest przetwarzane** (w przypadku osób, które mają konto na serwerze, czyli osób, które według Google Play nie są poniżej 13 lat): anonimowy numer, saldo i rejestr monet i wzmocnień, wypłacone już premie za miejsca, ruchy z ukończonego miejsca (weryfikowane i natychmiast odrzucane), wybrany awatar i baner, ruchy, wyniki i punkty, dokonane zgłoszenia, lista miejsc w trakcie rozgrywki oraz, w stosownych przypadkach, kod gracza Gier Play, identyfikator konta Google i rejestr zakupów. Dane te są przetwarzane w najlepszym interesie dziecka i nastolatka, wyłącznie na potrzeby działania rozgrywek, monet i zakupów, zgodnie z:
+**Co jest przetwarzane** (w przypadku osób, które mają konto na serwerze, czyli osób, które według Google Play nie są poniżej 13 lat): anonimowy numer, saldo i rejestr monet i wzmocnień, wypłacone już premie za miejsca, ruchy z ukończonego miejsca (weryfikowane i natychmiast odrzucane), wybrany awatar i baner, wpisany pseudonim (jeśli opiekun go zatwierdził), ruchy, wyniki i punkty, dokonane zgłoszenia, lista miejsc w trakcie rozgrywki oraz, w stosownych przypadkach, kod gracza Gier Play, identyfikator konta Google i rejestr zakupów. Dane te są przetwarzane w najlepszym interesie dziecka i nastolatka, wyłącznie na potrzeby działania rozgrywek, monet i zakupów, zgodnie z:
 - Lei Geral de Proteção de Dados (art. 14);
 - Enunciado CD/ANPD nº 1/2023 (stanowisko brazylijskiego organu ochrony danych);
 - Estatuto Digital da Criança e do Adolescente (Lei 15.211/2025).

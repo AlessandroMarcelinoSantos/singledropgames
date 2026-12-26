@@ -63,7 +63,7 @@ La anulación de una partida puede ser automática. La suspensión y el cierre s
 
 ## 4. El apodo escrito
 
-- Todo jugador tiene un apodo generado al azar. Solo quien tiene **18 años o más**, según Google Play, puede cambiarlo por un apodo escrito.
+- Todo jugador tiene un apodo generado al azar. Solo quien tiene **18 años o más**, según Google Play, o la **aprobación del responsable** informada por Google Play en una cuenta supervisada, puede cambiarlo por un apodo escrito.
 - El apodo aparece para tus rivales y en la tabla, incluso para niños. Por eso, **no está permitido** un apodo que:
   - ofenda, humille o amenace a alguien;
   - discrimine por raza, color, etnia, religión, origen, género, orientación sexual, discapacidad o edad;

@@ -14,11 +14,11 @@ Esta política explica cómo el juego **Flip Atlas**, de Single Drop Games, trat
 - **Si juegas solo o contra el robot,** tu progreso queda en el dispositivo. Cuando ganas o gastas monedas, el juego usa una cuenta anónima en nuestro servidor para guardarlas (consulta "Las monedas").
 - **En VERSUS y CO-OP en línea,** el juego envía a nuestro servidor solo lo necesario para la partida:
   - un número anónimo generado al azar por el propio juego;
-  - el avatar y el banner que elijas y, si tienes 18 años o más y lo deseas, el apodo que escribas;
+  - el avatar y el banner que elijas y, si lo deseas, el apodo que escribas (para quien tiene 18 años o más, o con la aprobación del responsable informada por Google Play);
   - las jugadas, los resultados y los puntos;
   - si quieres vincular la cuenta a Play Juegos, su código de jugador.
 - **La tabla de la temporada es pública** para quienes juegan en línea: muestra el apodo, el avatar, el banner y los puntos, nunca el nombre ni la edad.
-- **Los menores de 18 años siempre tienen el apodo generado al azar.** Los adultos pueden escribir un apodo, que pasa por un filtro y puede ser denunciado.
+- **Los menores de 18 años tienen el apodo generado al azar, salvo que el responsable apruebe un apodo escrito a través de Google Play.** Los apodos escritos pasan por un filtro y pueden ser denunciados.
 - **Lo que el juego no pide:** nombre, correo electrónico, teléfono, ubicación ni edad.
 - **En algunos países, el juego no usa nuestro servidor:** todo queda en el dispositivo, sin modo en línea y sin compras con dinero (consulta "El país").
 - **No vendemos ni compartimos** datos, y el juego no tiene anuncios.
@@ -57,7 +57,7 @@ La primera vez que ganas monedas o abres la TIENDA, el juego crea una cuenta an�
 ## El rango de edad
 
 - Al abrirse, el juego le pregunta a Google Play el rango de edad de la cuenta (por ejemplo, "18 años o más"). La respuesta solo llega si la persona o el responsable eligió compartirla con las apps.
-- Sirve solo para adaptar el juego a la edad: por ejemplo, solo quien tiene 18 años o más puede escribir un apodo, y los menores de 13 años juegan sin modo en línea y sin compras con dinero (consulta "Niños y adolescentes"). Junto con el rango, Google Play informa si el responsable aprobó el modo en línea y las compras, en las cuentas supervisadas.
+- Sirve solo para adaptar el juego a la edad: por ejemplo, solo quien tiene 18 años o más, o la aprobación del responsable, puede escribir un apodo, y los menores de 13 años juegan sin modo en línea y sin compras con dinero (consulta "Niños y adolescentes"). Junto con el rango, Google Play informa si el responsable aprobó el modo en línea, las compras y un apodo escrito, en las cuentas supervisadas, en los países donde se informa esta aprobación.
 - **Lo que no ocurre:**
   - el rango no se guarda;
   - no sale del dispositivo;
@@ -87,7 +87,7 @@ Cuando entras al VERSUS en línea, el juego se conecta al servidor de Single Dro
 | Puntos, posición en la temporada y los puntos de cada día | La tabla de la temporada y el gráfico de tu evolución | Hasta que borres tus datos, o después de 12 meses sin ninguna actividad en línea. Al final de cada temporada, la tabla se reinicia. La tabla que se cerró (la posición y los puntos de cada uno) se guarda hasta el cierre siguiente, para la GALERÍA de la temporada anterior, que llegará en una próxima versión, y se borra en la primera limpieza posterior a ese cierre (la limpieza se ejecuta junto con las partidas, como máximo una vez cada 6 horas). En tu cuenta quedan tu posición en la temporada anterior y tu mejor posición, con la temporada en la que la alcanzaste |
 | Resultados en línea: victorias, empates, derrotas, las últimas 10 partidas, la racha de victorias y la mejor posición en una temporada | Mostrarte tu historial | Hasta que borres tus datos, o después de 12 meses sin ninguna actividad en línea |
 | Medallas: cuántas veces ganaste cada una, los meses que ya dieron medalla y, de las últimas 12 temporadas en las que ganaste medalla, el mes, la posición final y la medalla; y el número de PIONERO (el orden en que se creó la cuenta en el servidor, para la medalla de las primeras 1000 cuentas) | Mostrar tus medallas y tu historial en tu perfil, en una próxima versión. Solo tú ves el perfil; los demás jugadores verán solo las medallas que elijas para el banner | Hasta que borres tus datos, o después de 12 meses sin ninguna actividad en línea. Cuando llega la 13.ª temporada con medalla, la más antigua sale de la lista. Si se confirma una trampa, la medalla de esa temporada se retira, y vuelve si se acepta la apelación |
-| Apodo escrito (solo para mayores de 18 años, si lo deseas) | Mostrar quién eres al rival y en la tabla | Hasta que lo cambies o borres tus datos, o después de 12 meses sin ninguna actividad en línea. Si se elimina por una denuncia, se guarda hasta el final del análisis y de la apelación |
+| Apodo escrito (para mayores de 18 años, o con la aprobación del responsable a través de Google Play, si lo deseas) | Mostrar quién eres al rival y en la tabla | Hasta que lo cambies o borres tus datos, o después de 12 meses sin ninguna actividad en línea. Si se elimina por una denuncia, se guarda hasta el final del análisis y de la apelación |
 | Denuncias que haces o recibes (quién denunció, a quién se denunció, el apodo, el motivo elegido, las fechas, la decisión y la apelación, si la hubo) | Moderación de los apodos y respuesta a las apelaciones | 6 meses después de la decisión; se borran en la primera limpieza posterior (la limpieza se ejecuta junto con las partidas, como máximo una vez cada 6 horas). Una denuncia en análisis se conserva hasta que terminen el análisis y la apelación |
 | Bloqueo entre quien denunció y quien fue denunciado | No poner a los dos en la misma partida mientras se analiza la denuncia y, si procede, nunca más | Hasta la decisión, si la denuncia no procede; si procede, hasta que uno de los dos borre sus datos |
 | Jugadas de cada partida | Verificar el resultado e impedir trampas; analizar una denuncia | 30 días después de la partida; las de una partida en análisis, o de una trampa confirmada, se conservan mientras dure el análisis |
@@ -97,7 +97,7 @@ Cuando entras al VERSUS en línea, el juego se conecta al servidor de Single Dro
 
 **La dirección IP:** como en toda conexión a internet, el servidor recibe la dirección IP del dispositivo. Se usa solo para mantener la conexión y no se guarda.
 
-**El apodo:** cada jugador recibe un apodo generado al azar por el juego, formado por palabras del propio juego, que no identifica a nadie. Quien tiene 18 años o más puede cambiarlo por un apodo escrito (consulta "Apodos y denuncias"). No hay chat entre jugadores: el apodo es el único texto que un jugador ve del otro.
+**El apodo:** cada jugador recibe un apodo generado al azar por el juego, formado por palabras del propio juego, que no identifica a nadie. Quien tiene 18 años o más, o la aprobación del responsable a través de Google Play, puede cambiarlo por un apodo escrito (consulta "Apodos y denuncias"). No hay chat entre jugadores: el apodo es el único texto que un jugador ve del otro.
 
 **Vincular a Play Juegos (opcional):** para recuperar tu cuenta en línea en otro dispositivo, puedes vincularla a tu perfil de Google Play Juegos. Sin esto, la cuenta sigue siendo anónima.
 - Play Juegos solo se activa cuando tocas VINCULAR A PLAY JUEGOS o ENTRAR CON PLAY JUEGOS, nunca al abrir el juego.
@@ -107,7 +107,7 @@ Cuando entras al VERSUS en línea, el juego se conecta al servidor de Single Dro
 - BORRAR MIS DATOS DEL SERVIDOR borra la cuenta y el código de jugador de nuestro servidor, sin dejar registro. La autorización que le diste a Flip Atlas queda en tu Cuenta de Google, y puedes revocarla en la configuración de la Cuenta de Google, en "Apps y servicios de terceros".
 
 **Lo que ve tu rival:**
-- tu apodo (generado al azar o, si eres adulto y lo deseas, escrito);
+- tu apodo (generado al azar o, si puedes y lo deseas, escrito);
 - tu avatar y tu banner;
 - una barra con tu progreso en la partida.
 
@@ -117,7 +117,7 @@ Su dispositivo también recibe un código técnico de tu cuenta en línea, cread
 - La victoria que da puntos también da monedas: 5 por victoria, hasta 100 por día (el día cambia a las 0:00 UTC). Entran en el saldo y en el registro de las monedas (consulta "Las monedas").
 - Cada partida en línea da puntos según el resultado. Cada temporada comienza a las 0:00 UTC (21:00 del sábado, hora de Brasilia) del primer domingo del mes y dura 28 o 35 días, hasta el primer domingo del mes siguiente.
 - Para que el botón DENUNCIAR señale a la persona correcta, el dispositivo recibe, en la partida y en la tabla, un código técnico de cada jugador, creado por el servidor. Este código no aparece en la pantalla, no identifica a nadie fuera del servidor, no da acceso a ningún otro dato y cambia en cada temporada.
-- La tabla muestra a los primeros 1000 de la temporada a todos los jugadores en línea, con la posición, el apodo, el avatar, el banner y los puntos. Quien todavía no jugó en la temporada no aparece. Los menores de 18 años aparecen siempre con el apodo generado al azar.
+- La tabla muestra a los primeros 1000 de la temporada a todos los jugadores en línea, con la posición, el apodo, el avatar, el banner y los puntos. Quien todavía no jugó en la temporada no aparece. Los menores de 18 años aparecen con el apodo generado al azar, salvo que el responsable haya aprobado uno escrito.
 - Siempre ves tu propia posición. No hay opción para quedar fuera de la tabla, porque solo muestra el apodo, y un apodo escrito no puede contener datos personales (consulta los [términos de uso](../terms/)). Para salir de ella, usa BORRAR MIS DATOS DEL SERVIDOR.
 - Tus resultados (victorias, empates, derrotas, últimas partidas, racha) y el gráfico de tu evolución solo los ves tú.
 - El juego muestra cuántas personas están jugando ahora. Es solo un conteo, sin datos de nadie.
@@ -152,7 +152,7 @@ En el CO-OP en línea, dos personas juegan juntas la misma escena, cada una en s
 | Las estrellas que ganó cada uno en la escena | Mostrarlas al compañero al final de la escena | Solo se transmiten al compañero; no se guardan |
 
 **Lo que ve tu compañero:**
-- tu apodo (generado al azar o, si eres adulto y lo deseas, escrito);
+- tu apodo (generado al azar o, si puedes y lo deseas, escrito);
 - tu avatar y tu banner;
 - tu pieza moviéndose en la escena y, al final, las estrellas que ganaste.
 
@@ -163,7 +163,7 @@ Como en el VERSUS, su dispositivo también recibe un código técnico de tu cuen
 ## Apodos y denuncias
 
 **Apodo escrito:**
-- El campo para escribir solo aparece cuando Google Play informa que la cuenta tiene 18 años o más. La verificación se hace en el dispositivo: nuestro servidor recibe solo el apodo, nunca la edad.
+- El campo para escribir solo aparece cuando Google Play informa que la cuenta tiene 18 años o más, o que es una cuenta supervisada, de 13 años o más, cuyo responsable aprobó un apodo escrito. La verificación se hace en el dispositivo: nuestro servidor recibe solo el apodo, nunca la edad ni la aprobación.
 - Antes de escribir, aceptas los [términos de uso](../terms/). Prohíben, entre otras cosas, las ofensas y los datos personales (nombre completo, teléfono, correo electrónico, @ o enlaces).
 - El servidor pasa todo apodo escrito por un filtro de palabras. Si el filtro lo rechaza, el apodo no se guarda.
 - Puedes cambiar el apodo, incluso volver al generado al azar, 1 vez por temporada. Generar uno al azar sin guardarlo no cuenta.
@@ -215,13 +215,15 @@ Flip Atlas puede ser jugado por niños y participa en el programa Familias de Go
 - las opciones en línea aparecen desactivadas, con el aviso "En línea a partir de los 13 años";
 - si ya existía una cuenta en el servidor, las monedas pasan al dispositivo, sin pérdida, y la cuenta se borra, como en BORRAR MIS DATOS (incluida la excepción de las compras de los últimos 180 días, guardadas para el reembolso). El dispositivo guarda el código de la cuenta borrada, para que los padres todavía puedan solicitar el reembolso con SOLICITAR REEMBOLSO en la ventana SALDO o en contact@singledropgames.com.
 
-**Cuentas supervisadas por Family Link:** si Google Play pide la aprobación del responsable y está pendiente o fue rechazada, el modo en línea y las compras con dinero quedan bloqueados, con el aviso para pedírsela al responsable. El resto del juego sigue disponible.
+**Cuentas supervisadas por Family Link:** si Google Play pide la aprobación del responsable y está pendiente o fue rechazada, el modo en línea, las compras con dinero y los apodos escritos quedan bloqueados, con el aviso para pedírsela al responsable. El resto del juego sigue disponible.
+
+**Apodo escrito con la aprobación del responsable:** desde los 13 años, en una cuenta supervisada, el campo para escribir un apodo aparece cuando Google Play informa que el responsable lo aprobó. Sin eso, se mantiene el apodo generado al azar. Google Play todavía no informa esta aprobación en todos los países; donde no la informa, los menores de 18 años mantienen el apodo generado al azar. Si el responsable retira la aprobación, el apodo escrito se elimina y vuelve uno generado al azar.
 
 **13 a 17 años y edad no informada:**
-- los menores de 18 años y quienes no tienen la edad informada tienen siempre el apodo generado al azar: el campo para escribir no les aparece;
+- los menores de 18 años sin la aprobación del responsable y quienes no tienen la edad informada tienen el apodo generado al azar: el campo para escribir no les aparece;
 - no hay chat entre jugadores;
-- todo apodo escrito por un adulto pasa por el filtro y puede ser denunciado, porque los niños también lo ven;
-- en la tabla de la temporada, los menores de 18 años aparecen solo con el apodo generado al azar, el avatar y el banner del juego;
+- todo apodo escrito pasa por el filtro y puede ser denunciado, porque los niños también lo ven;
+- en la tabla de la temporada, los menores de 18 años aparecen con el apodo generado al azar (o el escrito, si el responsable lo aprobó), el avatar y el banner del juego;
 - los puntos vienen solo del resultado de las partidas: no hay premio por días seguidos ni por tiempo de juego;
 - las compras con dinero pasan por los controles del propio Google Play: en las cuentas supervisadas, solo con la aprobación del responsable.
 
@@ -231,7 +233,7 @@ Flip Atlas puede ser jugado por niños y participa en el programa Familias de Go
 - los padres o responsables pueden solicitar el reembolso de lo que se compró y todavía no se usó, y preguntar cuánto queda sin usar, en contact@singledropgames.com (consulta "Las compras con dinero");
 - el registro de las compras se guarda al menos 180 días, incluso si la cuenta se borra.
 
-**Lo que se trata** (de quienes tienen cuenta en el servidor, es decir, quienes no son menores de 13 según Google Play): el número anónimo, el saldo y el registro de las monedas y de los potenciadores, los bonos de lugar ya pagados, las jugadas de un lugar completo (verificadas y descartadas en el momento), el avatar y el banner elegidos, las jugadas, los resultados y los puntos, las denuncias que haga, la lista de lugares durante la partida y, si corresponde, el código de jugador de Play Juegos, el identificador de la Cuenta de Google y el registro de las compras. Estos datos se tratan en el mejor interés del niño y del adolescente, solo para el funcionamiento de las partidas, de las monedas y de las compras, conforme a:
+**Lo que se trata** (de quienes tienen cuenta en el servidor, es decir, quienes no son menores de 13 según Google Play): el número anónimo, el saldo y el registro de las monedas y de los potenciadores, los bonos de lugar ya pagados, las jugadas de un lugar completo (verificadas y descartadas en el momento), el avatar y el banner elegidos, el apodo escrito (si el responsable lo aprobó), las jugadas, los resultados y los puntos, las denuncias que haga, la lista de lugares durante la partida y, si corresponde, el código de jugador de Play Juegos, el identificador de la Cuenta de Google y el registro de las compras. Estos datos se tratan en el mejor interés del niño y del adolescente, solo para el funcionamiento de las partidas, de las monedas y de las compras, conforme a:
 - la Lei Geral de Proteção de Dados (Ley General de Protección de Datos de Brasil, art. 14);
 - el Enunciado CD/ANPD nº 1/2023;
 - el Estatuto Digital da Criança e do Adolescente (Estatuto Digital del Niño y del Adolescente de Brasil; Lei 15.211/2025).

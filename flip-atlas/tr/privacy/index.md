@@ -14,11 +14,11 @@ Bu politika, Single Drop Games'in **Flip Atlas** oyununun kişisel bilgileri nas
 - **Tek başınıza veya robota karşı oynarken,** ilerlemeniz cihazda kalır. Jeton kazandığınızda veya harcadığınızda oyun, bunları saklamak için sunucumuzda anonim bir hesap kullanır (bkz. "Jetonlar").
 - **Çevrimiçi VERSUS'ta ve CO-OP'ta,** oyun sunucumuza yalnızca maç için gerekli olanı gönderir:
   - oyunun kendisinin rastgele belirlediği anonim bir numara;
-  - seçtiğiniz avatar ve banner ile, 18 yaşında veya daha büyükseniz ve isterseniz, yazdığınız takma ad;
+  - seçtiğiniz avatar ve banner ile, isterseniz, yazdığınız takma ad (18 yaşında veya daha büyük olanlar ya da Google Play'in bildirdiği ebeveyn veya vasi onayına sahip olanlar için);
   - hamleler, sonuçlar ve puanlar;
   - hesabı Play Oyunlar'a bağlamak isterseniz, Play Oyunlar oyuncu kodunuz.
 - **Sezon tablosu, çevrimiçi oynayanlara açıktır:** takma adı, avatarı, bannerı ve puanları gösterir; adı veya yaşı asla göstermez.
-- **18 yaşından küçükler her zaman rastgele takma ad kullanır.** Yetişkinler bir takma ad yazabilir; bu takma ad filtreden geçer ve şikayet edilebilir.
+- **18 yaşından küçükler, ebeveyn veya vasi Google Play üzerinden yazılan bir takma adı onaylamadıkça rastgele takma ad kullanır.** Yazılan takma adlar filtreden geçer ve şikayet edilebilir.
 - **Oyunun istemedikleri:** ad, e-posta, telefon, konum ve yaş.
 - **Bazı ülkelerde oyun sunucumuzu kullanmaz:** her şey cihazda kalır; çevrimiçi oyun ve parayla satın alma yoktur (bkz. "Ülke").
 - **Verileri satmayız ve paylaşmayız**; oyunda reklam da yoktur.
@@ -57,7 +57,7 @@ Bu politika, Single Drop Games'in **Flip Atlas** oyununun kişisel bilgileri nas
 ## Yaş aralığı
 
 - Oyun açılırken Google Play'e hesabın yaş aralığını sorar (örneğin "18 yaş ve üzeri"). Yanıt yalnızca kişi veya ebeveyni ya da vasisi bunu uygulamalarla paylaşmayı seçmişse gelir.
-- Bu bilgi yalnızca oyunu yaşa uygun hâle getirmek için kullanılır: örneğin yalnızca 18 yaşında veya daha büyük olanlar takma ad yazabilir ve 13 yaşından küçükler çevrimiçi oyun ve parayla satın alma olmadan oynar (bkz. "Çocuklar ve ergenler"). Google Play bununla birlikte, denetlenen hesaplarda ebeveynin veya vasinin çevrimiçi oyunu ve satın almaları onaylayıp onaylamadığını da bildirir.
+- Bu bilgi yalnızca oyunu yaşa uygun hâle getirmek için kullanılır: örneğin yalnızca 18 yaşında veya daha büyük olanlar ya da ebeveyn veya vasi onayına sahip olanlar takma ad yazabilir ve 13 yaşından küçükler çevrimiçi oyun ve parayla satın alma olmadan oynar (bkz. "Çocuklar ve ergenler"). Google Play bununla birlikte, denetlenen hesaplarda ebeveynin veya vasinin çevrimiçi oyunu, satın almaları ve yazılan bir takma adı onaylayıp onaylamadığını da, bu onayın bildirildiği ülkelerde, bildirir.
 - **Olmayanlar:**
   - yaş aralığı kaydedilmez;
   - cihazdan çıkmaz;
@@ -87,7 +87,7 @@ Bu politika, Single Drop Games'in **Flip Atlas** oyununun kişisel bilgileri nas
 | Puanlar, sezondaki sıra ve her günün puanları | Sezon tablosu ve gelişim grafiğiniz | Verilerinizi silene kadar veya hiçbir çevrimiçi etkinlik olmadan 12 ay geçtikten sonra. Her sezonun sonunda tablo yeniden başlar. Kapanan tablo (herkesin sırası ve puanları), gelecek bir sürümde gelecek olan önceki sezonun ŞAMPİYONLAR GALERİSİ için bir sonraki kapanışa kadar saklanır ve bu kapanıştan sonraki ilk temizlikte silinir (temizlik maçlarla birlikte, en fazla 6 saatte bir çalışır). Hesabınızda önceki sezondaki sıranız ile en iyi sıranız ve bu sıraya ulaştığınız sezon kalır |
 | Çevrimiçi sonuçlar: galibiyetler, beraberlikler, mağlubiyetler, son 10 maç, galibiyet serisi ve bir sezondaki en iyi sıra | Geçmişinizi size göstermek | Verilerinizi silene kadar veya hiçbir çevrimiçi etkinlik olmadan 12 ay geçtikten sonra |
 | Madalyalar: her birini kaç kez kazandığınız, size madalya kazandırmış aylar ve madalya kazandığınız son 12 sezonun her biri için ay, final sırası ve madalya; ayrıca ÖNCÜ numarası (ilk 1000 hesaba verilen madalya için, hesabın sunucuda oluşturulma sırası) | Gelecek bir sürümde madalyalarınızı ve geçmişinizi profilinizde göstermek. Profili yalnızca siz görürsünüz; diğer oyuncular yalnızca bannerınız için seçtiğiniz madalyaları görecek | Verilerinizi silene kadar veya hiçbir çevrimiçi etkinlik olmadan 12 ay geçtikten sonra. Madalyalı 13. sezon geldiğinde en eskisi listeden çıkar. Bir hile onaylanırsa o sezonun madalyası geri alınır ve itiraz kabul edilirse geri verilir |
-| Yazılan takma ad (yalnızca 18 yaşını doldurmuş olanlar için, isterseniz) | Kim olduğunuzu rakibe ve tabloda göstermek | Siz onu değiştirene veya verilerinizi silene kadar ya da hiçbir çevrimiçi etkinlik olmadan 12 ay geçtikten sonra. Bir şikayet nedeniyle kaldırılırsa inceleme ve itiraz sona erene kadar saklanır |
+| Yazılan takma ad (18 yaşını doldurmuş olanlar ya da Google Play üzerinden ebeveyn veya vasi onayına sahip olanlar için, isterseniz) | Kim olduğunuzu rakibe ve tabloda göstermek | Siz onu değiştirene veya verilerinizi silene kadar ya da hiçbir çevrimiçi etkinlik olmadan 12 ay geçtikten sonra. Bir şikayet nedeniyle kaldırılırsa inceleme ve itiraz sona erene kadar saklanır |
 | Yaptığınız veya hakkınızda yapılan şikayetler (şikayet eden, şikayet edilen, takma ad, seçilen neden, tarihler, karar ve varsa itiraz) | Takma adların moderasyonu ve itirazların yanıtlanması | Karardan 6 ay sonrasına kadar; bundan sonraki ilk temizlikte silinir (temizlik maçlarla birlikte, en fazla 6 saatte bir çalışır). İncelenmekte olan bir şikayet, inceleme ve itiraz sona erene kadar saklanır |
 | Şikayet eden ile şikayet edilen arasındaki engelleme | Şikayet incelenirken ikisini aynı maça koymamak ve şikayet haklı bulunursa bir daha asla koymamak | Şikayet haklı bulunmazsa karara kadar; haklı bulunursa ikisinden biri verilerini silene kadar |
 | Her maçın hamleleri | Sonucu doğrulamak ve hileyi önlemek; bir şikayeti incelemek | Maçtan 30 gün sonrasına kadar; incelenen bir maçın veya onaylanmış bir hilenin hamleleri inceleme sürdüğü sürece saklanır |
@@ -97,7 +97,7 @@ Bu politika, Single Drop Games'in **Flip Atlas** oyununun kişisel bilgileri nas
 
 **IP adresi:** her internet bağlantısında olduğu gibi sunucu, cihazın IP adresini alır. Bu adres yalnızca bağlantıyı sürdürmek için kullanılır ve saklanmaz.
 
-**Takma ad:** her oyuncu, oyunun kendi kelimelerinden oluşan, kimseyi tanımlamayan ve oyunun rastgele belirlediği bir takma ad alır. 18 yaşında veya daha büyük olanlar bunu kendi yazdıkları bir takma adla değiştirebilir (bkz. "Takma adlar ve şikayetler"). Oyuncular arasında sohbet yoktur: takma ad, bir oyuncunun diğerinden gördüğü tek metindir.
+**Takma ad:** her oyuncu, oyunun kendi kelimelerinden oluşan, kimseyi tanımlamayan ve oyunun rastgele belirlediği bir takma ad alır. 18 yaşında veya daha büyük olanlar ya da Google Play üzerinden ebeveyn veya vasi onayına sahip olanlar bunu kendi yazdıkları bir takma adla değiştirebilir (bkz. "Takma adlar ve şikayetler"). Oyuncular arasında sohbet yoktur: takma ad, bir oyuncunun diğerinden gördüğü tek metindir.
 
 **Play Oyunlar'a bağlama (isteğe bağlı):** çevrimiçi hesabınızı başka bir cihazda geri yükleyebilmek için onu Google Play Oyunlar profilinize bağlayabilirsiniz. Bağlamazsanız hesap anonim kalmaya devam eder.
 - Play Oyunlar yalnızca PLAY OYUNLAR'A BAĞLA veya PLAY OYUNLAR İLE GİRİŞ YAP düğmesine dokunduğunuzda devreye girer; oyunu açtığınızda asla devreye girmez.
@@ -107,7 +107,7 @@ Bu politika, Single Drop Games'in **Flip Atlas** oyununun kişisel bilgileri nas
 - SUNUCUDAKİ VERİLERİMİ SİL, hesabı ve oyuncu kodunu sunucumuzdan hiçbir kayıt bırakmadan siler. Flip Atlas'a verdiğiniz yetki Google Hesabınızda kalır ve bunu Google Hesabı ayarlarındaki "Üçüncü taraf uygulamalar ve hizmetler" bölümünden iptal edebilirsiniz.
 
 **Rakibinizin gördükleri:**
-- takma adınız (rastgele ya da yetişkinseniz ve isterseniz, yazdığınız);
+- takma adınız (rastgele ya da yazabiliyorsanız ve isterseniz, yazdığınız);
 - avatarınız ve bannerınız;
 - maçtaki ilerlemenizi gösteren bir çubuk.
 
@@ -117,7 +117,7 @@ Rakibinizin cihazı, maçın çalışabilmesi için sunucunun oluşturduğu, çe
 - Puan kazandıran galibiyet jeton da kazandırır: galibiyet başına 5, günde en fazla 100 (gün UTC 00.00'da değişir). Bu jetonlar bakiyeye ve jeton kaydına eklenir (bkz. "Jetonlar").
 - Her çevrimiçi maç, sonuca göre puan kazandırır. Her sezon, ayın ilk pazar günü UTC 00.00'da (Brasília saatiyle cumartesi 21.00) başlar ve bir sonraki ayın ilk pazar gününe kadar 28 veya 35 gün sürer.
 - ŞİKAYET ET düğmesinin doğru kişiyi gösterebilmesi için cihaz, maçta ve tabloda, sunucunun oluşturduğu ve her oyuncuya ait teknik bir kod alır. Bu kod ekranda görünmez, sunucu dışında kimseyi tanımlamaz, başka hiçbir veriye erişim sağlamaz ve her sezon değişir.
-- Tablo, sezonun ilk 1000 oyuncusunu sıra, takma ad, avatar, banner ve puanlarla tüm çevrimiçi oyunculara gösterir. Sezonda henüz oynamamış olanlar görünmez. 18 yaşından küçükler her zaman rastgele takma adla görünür.
+- Tablo, sezonun ilk 1000 oyuncusunu sıra, takma ad, avatar, banner ve puanlarla tüm çevrimiçi oyunculara gösterir. Sezonda henüz oynamamış olanlar görünmez. 18 yaşından küçükler, ebeveyn veya vasi yazılan bir takma adı onaylamadıkça rastgele takma adla görünür.
 - Kendi sıranızı her zaman görürsünüz. Tablonun dışında kalma seçeneği yoktur, çünkü tablo yalnızca takma adı gösterir ve yazılan bir takma ad kişisel veri içeremez (bkz. [kullanım koşulları](../terms/)). Tablodan çıkmak için SUNUCUDAKİ VERİLERİMİ SİL'i kullanın.
 - Sonuçlarınız (galibiyetler, beraberlikler, mağlubiyetler, son maçlar, seri) ve gelişim grafiğiniz yalnızca size görünür.
 - Oyun, şu anda kaç kişinin oynadığını gösterir. Bu yalnızca bir sayımdır; kimsenin verisini içermez.
@@ -152,7 +152,7 @@ Rakibinizin cihazı, maçın çalışabilmesi için sunucunun oluşturduğu, çe
 | Her birinin sahnede kazandığı yıldızlar | Sahnenin sonunda ortağa göstermek | Yalnızca ortağa iletilir; saklanmaz |
 
 **Ortağınızın gördükleri:**
-- takma adınız (rastgele ya da yetişkinseniz ve isterseniz, yazdığınız);
+- takma adınız (rastgele ya da yazabiliyorsanız ve isterseniz, yazdığınız);
 - avatarınız ve bannerınız;
 - sahnede ilerleyen taşınız ve sonunda kazandığınız yıldızlar.
 
@@ -163,7 +163,7 @@ VERSUS'ta olduğu gibi ortağınızın cihazı da hesabınıza ait, ekranda gör
 ## Takma adlar ve şikayetler
 
 **Yazılan takma ad:**
-- Yazma alanı yalnızca Google Play, hesabın 18 yaşında veya daha büyük olduğunu bildirdiğinde görünür. Doğrulama cihazda yapılır: sunucumuz yalnızca takma adı alır, yaşı asla almaz.
+- Yazma alanı yalnızca Google Play, hesabın 18 yaşında veya daha büyük olduğunu ya da ebeveyninin veya vasisinin yazılan bir takma adı onayladığı, 13 yaşında veya daha büyük, denetlenen bir hesap olduğunu bildirdiğinde görünür. Doğrulama cihazda yapılır: sunucumuz yalnızca takma adı alır, yaşı veya onayı asla almaz.
 - Yazmadan önce [kullanım koşullarını](../terms/) kabul edersiniz. Bu koşullar, diğerlerinin yanı sıra hakaretleri ve kişisel verileri (tam ad, telefon, e-posta, @ veya bağlantılar) yasaklar.
 - Sunucu, yazılan her takma adı bir kelime filtresinden geçirir. Filtre reddederse takma ad kaydedilmez.
 - Takma adınızı, rastgele olana geri dönmek de dahil, sezon başına 1 kez değiştirebilirsiniz. Kaydetmeden rastgele üretmek sayılmaz.
@@ -215,13 +215,15 @@ Flip Atlas çocuklar tarafından oynanabilir ve Google Play Aileler programına 
 - çevrimiçi seçenekler "Çevrimiçi 13 yaşından itibaren" uyarısıyla kapalı görünür;
 - sunucuda zaten bir hesap varsa jetonlar kayıpsız olarak cihaza aktarılır ve hesap VERİLERİMİ SİL'de olduğu gibi silinir (iade için saklanan son 180 gündeki satın almalar istisnası dahil). Ebeveynlerin BAKİYE penceresindeki İADE İSTE ile veya contact@singledropgames.com üzerinden yine de iade isteyebilmesi için cihaz, silinen hesabın kodunu saklar.
 
-**Family Link ile denetlenen hesaplar:** Google Play ebeveyn veya vasi onayı ister ve bu onay beklemedeyse ya da reddedilmişse, çevrimiçi oyun ve parayla satın almalar, ebeveyninizden veya vasinizden izin istemenizi söyleyen bir uyarıyla kapalı kalır. Oyunun geri kalanı devam eder.
+**Family Link ile denetlenen hesaplar:** Google Play ebeveyn veya vasi onayı ister ve bu onay beklemedeyse ya da reddedilmişse, çevrimiçi oyun, parayla satın almalar ve yazılan takma adlar, ebeveyninizden veya vasinizden izin istemenizi söyleyen bir uyarıyla kapalı kalır. Oyunun geri kalanı devam eder.
+
+**Ebeveyn veya vasi onayıyla yazılan takma ad:** 13 yaşından itibaren, denetlenen bir hesapta, takma ad yazma alanı Google Play bir ebeveynin veya vasinin bunu onayladığını bildirdiğinde görünür. Bu olmadan rastgele takma ad kalır. Google Play bu onayı henüz her ülkede bildirmiyor; bildirmediği yerlerde 18 yaşından küçükler rastgele takma adı korur. Ebeveyn veya vasi onayı geri çekerse yazılan takma ad kaldırılır ve rastgele bir takma ad geri gelir.
 
 **13–17 yaş ve yaşı bildirilmeyenler:**
-- 18 yaşından küçükler ve yaşı bildirilmemiş olanlar her zaman rastgele takma ad kullanır: yazma alanı onlara görünmez;
+- ebeveyn veya vasi onayı olmayan 18 yaşından küçükler ve yaşı bildirilmemiş olanlar rastgele takma ad kullanır: yazma alanı onlara görünmez;
 - oyuncular arasında sohbet yoktur;
-- bir yetişkinin yazdığı her takma ad filtreden geçer ve şikayet edilebilir, çünkü çocuklar da onu görür;
-- sezon tablosunda 18 yaşından küçükler yalnızca rastgele takma ad, oyunun avatarı ve bannerıyla görünür;
+- yazılan her takma ad filtreden geçer ve şikayet edilebilir, çünkü çocuklar da onu görür;
+- sezon tablosunda 18 yaşından küçükler rastgele takma ad (ya da ebeveyn veya vasi onayladıysa yazılan takma ad), oyunun avatarı ve bannerıyla görünür;
 - puanlar yalnızca maç sonuçlarından gelir: art arda oynanan günler veya oynama süresi için ödül yoktur;
 - parayla satın almalar Google Play'in kendi kontrollerinden geçer: denetlenen hesaplarda yalnızca ebeveyn veya vasi onayıyla.
 
@@ -231,7 +233,7 @@ Flip Atlas çocuklar tarafından oynanabilir ve Google Play Aileler programına 
 - ebeveynler veya vasiler, satın alınan ve henüz kullanılmamış olanların iadesini isteyebilir ve ne kadarının henüz kullanılmadığını contact@singledropgames.com üzerinden sorabilir (bkz. "Parayla satın almalar");
 - satın alma kaydı, hesap silinse bile en az 180 gün saklanır.
 
-**İşlenenler** (sunucuda hesabı olanların, yani Google Play'e göre 13 yaşından küçük olmayanların): anonim numara, jetonların ve güçlendiricilerin bakiyesi ve kaydı, zaten ödenmiş yer bonusları, tamamlanan bir yerin hamleleri (hemen doğrulanır ve silinir), seçilen avatar ve banner, hamleler, sonuçlar ve puanlar, yapılan şikayetler, maç süresince yer listesi ve varsa Play Oyunlar oyuncu kodu, Google Hesabı tanımlayıcısı ve satın alma kaydı. Bu veriler, çocuğun ve ergenin üstün yararı gözetilerek, yalnızca maçların, jetonların ve satın almaların işleyişi için ve aşağıdakilere uygun olarak işlenir:
+**İşlenenler** (sunucuda hesabı olanların, yani Google Play'e göre 13 yaşından küçük olmayanların): anonim numara, jetonların ve güçlendiricilerin bakiyesi ve kaydı, zaten ödenmiş yer bonusları, tamamlanan bir yerin hamleleri (hemen doğrulanır ve silinir), seçilen avatar ve banner, yazılan takma ad (ebeveyn veya vasi onayladıysa), hamleler, sonuçlar ve puanlar, yapılan şikayetler, maç süresince yer listesi ve varsa Play Oyunlar oyuncu kodu, Google Hesabı tanımlayıcısı ve satın alma kaydı. Bu veriler, çocuğun ve ergenin üstün yararı gözetilerek, yalnızca maçların, jetonların ve satın almaların işleyişi için ve aşağıdakilere uygun olarak işlenir:
 - Lei Geral de Proteção de Dados (art. 14);
 - Enunciado CD/ANPD nº 1/2023 (Brezilya Ulusal Veri Koruma Kurumu ilke kararı);
 - Estatuto Digital da Criança e do Adolescente (Lei 15.211/2025).

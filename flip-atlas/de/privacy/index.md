@@ -14,11 +14,11 @@ Diese Datenschutzerklärung erläutert, wie das Spiel **Flip Atlas** von Single 
 - **Wenn du allein oder gegen den Roboter spielst,** bleibt dein Fortschritt auf dem Gerät. Wenn du Münzen verdienst oder ausgibst, nutzt das Spiel ein anonymes Konto auf unserem Server, um sie aufzubewahren (siehe „Die Münzen“).
 - **Im Online-VERSUS und im Online-CO-OP** sendet das Spiel nur das an unseren Server, was für die Partie nötig ist:
   - eine anonyme Nummer, die das Spiel selbst zufällig erzeugt;
-  - den Avatar und das Banner, die du auswählst, und, wenn du 18 Jahre oder älter bist und es möchtest, den Spitznamen, den du eingibst;
+  - den Avatar und das Banner, die du auswählst, und, wenn du es möchtest, den Spitznamen, den du eingibst (für Personen ab 18 Jahren oder mit einer von Google Play mitgeteilten Genehmigung der erziehungsberechtigten Person);
   - die Züge, die Ergebnisse und die Punkte;
   - wenn du das Konto mit Play Spiele verknüpfen möchtest, deren Spielercode.
 - **Die Saisontabelle ist öffentlich** für alle, die online spielen: Sie zeigt Spitzname, Avatar, Banner und Punkte, niemals Namen oder Alter.
-- **Unter 18-Jährige haben immer den zufällig erzeugten Spitznamen.** Erwachsene können einen Spitznamen eingeben, der einen Filter durchläuft und gemeldet werden kann.
+- **Unter 18-Jährige haben den zufällig erzeugten Spitznamen, es sei denn, die erziehungsberechtigte Person genehmigt über Google Play einen eingegebenen Spitznamen.** Eingegebene Spitznamen durchlaufen einen Filter und können gemeldet werden.
 - **Was das Spiel nicht abfragt:** Name, E-Mail-Adresse, Telefonnummer, Standort und Alter.
 - **In einigen Ländern nutzt das Spiel unseren Server nicht:** Alles bleibt auf dem Gerät, ohne Online-Modus und ohne Käufe mit Echtgeld (siehe „Das Land“).
 - **Wir verkaufen und teilen keine** Daten, und das Spiel enthält keine Werbung.
@@ -58,7 +58,7 @@ Wenn du zum ersten Mal Münzen verdienst oder den SHOP öffnest, erstellt das Sp
 ## Die Altersgruppe
 
 - Beim Start fragt das Spiel bei Google Play die Altersgruppe des Kontos ab (zum Beispiel „18 Jahre oder älter“). Eine Antwort kommt nur, wenn die Person oder die erziehungsberechtigte Person entschieden hat, sie mit Apps zu teilen.
-- Sie dient nur dazu, das Spiel an das Alter anzupassen: Zum Beispiel darf nur, wer 18 Jahre oder älter ist, einen Spitznamen eingeben, und Kinder unter 13 Jahren spielen ohne Online-Modus und ohne Käufe mit Echtgeld (siehe „Kinder und Jugendliche“). Zusammen mit ihr teilt Google Play bei beaufsichtigten Konten mit, ob die erziehungsberechtigte Person den Online-Modus und die Käufe genehmigt hat.
+- Sie dient nur dazu, das Spiel an das Alter anzupassen: Zum Beispiel darf nur, wer 18 Jahre oder älter ist oder die Genehmigung der erziehungsberechtigten Person hat, einen Spitznamen eingeben, und Kinder unter 13 Jahren spielen ohne Online-Modus und ohne Käufe mit Echtgeld (siehe „Kinder und Jugendliche“). Zusammen mit ihr teilt Google Play bei beaufsichtigten Konten mit, ob die erziehungsberechtigte Person den Online-Modus, die Käufe und einen eingegebenen Spitznamen genehmigt hat, in den Ländern, in denen diese Genehmigung mitgeteilt wird.
 - **Was nicht passiert:**
   - die Altersgruppe wird nicht gespeichert;
   - sie verlässt das Gerät nicht;
@@ -88,7 +88,7 @@ Wenn du das Online-VERSUS betrittst, verbindet sich das Spiel mit dem Server von
 | Punkte, Platz in der Saison und die Punkte jedes Tages | Die Saisontabelle und das Diagramm deiner Entwicklung | Bis du deine Daten löschst oder nach 12 Monaten ohne jede Online-Aktivität. Am Ende jeder Saison beginnt die Tabelle von vorn. Die abgeschlossene Tabelle (Platz und Punkte aller Spieler) bleibt bis zum nächsten Saisonabschluss gespeichert, für die HALLE DER CHAMPIONS der vorherigen Saison, die in einer künftigen Version kommt, und wird bei der ersten Bereinigung danach gelöscht (die Bereinigung läuft zusammen mit den Partien, höchstens einmal alle 6 Stunden). In deinem Konto bleiben dein Platz in der vorherigen Saison und dein bester Platz gespeichert, zusammen mit der Saison, in der du ihn erreicht hast |
 | Online-Ergebnisse: Siege, Unentschieden, Niederlagen, die letzten 10 Partien, die Siegesserie und der beste Platz in einer Saison | Dir deinen Verlauf anzeigen | Bis du deine Daten löschst oder nach 12 Monaten ohne jede Online-Aktivität |
 | Medaillen: wie oft du jede gewonnen hast, die Monate, die bereits eine Medaille gebracht haben, und für die letzten 12 Saisons, in denen du eine Medaille gewonnen hast, der Monat, der Endplatz und die Medaille; außerdem die PIONIER-Nummer (die Reihenfolge, in der das Konto auf dem Server erstellt wurde, für die Medaille der ersten 1000 Konten) | Deine Medaillen und deinen Verlauf in deinem Profil anzeigen, in einer künftigen Version. Nur du siehst das Profil; die anderen Spieler werden nur die Medaillen sehen, die du für das Banner auswählst | Bis du deine Daten löschst oder nach 12 Monaten ohne jede Online-Aktivität. Wenn die 13. Saison mit Medaille hinzukommt, fällt die älteste aus der Liste. Wird Schummeln bestätigt, wird die Medaille dieser Saison entzogen; sie kommt zurück, wenn dem Einspruch stattgegeben wird |
-| Eingegebener Spitzname (nur für Personen ab 18 Jahren, wenn du möchtest) | Dem Gegner und in der Tabelle zeigen, wer du bist | Bis du ihn änderst oder deine Daten löschst oder nach 12 Monaten ohne jede Online-Aktivität. Wird er aufgrund einer Meldung entfernt, bleibt er bis zum Abschluss der Prüfung und des Einspruchs gespeichert |
+| Eingegebener Spitzname (für Personen ab 18 Jahren oder mit Genehmigung der erziehungsberechtigten Person über Google Play, wenn du möchtest) | Dem Gegner und in der Tabelle zeigen, wer du bist | Bis du ihn änderst oder deine Daten löschst oder nach 12 Monaten ohne jede Online-Aktivität. Wird er aufgrund einer Meldung entfernt, bleibt er bis zum Abschluss der Prüfung und des Einspruchs gespeichert |
 | Meldungen, die du machst oder erhältst (wer gemeldet hat, wer gemeldet wurde, der Spitzname, der gewählte Grund, die Datumsangaben, die Entscheidung und der Einspruch, falls es einen gab) | Moderation der Spitznamen und Beantwortung von Einsprüchen | 6 Monate nach der Entscheidung; gelöscht bei der ersten Bereinigung danach (die Bereinigung läuft zusammen mit den Partien, höchstens einmal alle 6 Stunden). Eine Meldung in Prüfung bleibt gespeichert, bis Prüfung und Einspruch abgeschlossen sind |
 | Sperre zwischen der meldenden und der gemeldeten Person | Die beiden nicht in dieselbe Partie bringen, solange die Meldung geprüft wird, und, wenn sie begründet ist, nie wieder | Bis zur Entscheidung, wenn die Meldung unbegründet ist; wenn sie begründet ist, bis eine der beiden Personen ihre Daten löscht |
 | Züge jeder Partie | Das Ergebnis prüfen und Schummeln verhindern; eine Meldung prüfen | 30 Tage nach der Partie; die Züge einer Partie in Prüfung oder eines bestätigten Schummelns bleiben so lange gespeichert wie die Prüfung |
@@ -98,7 +98,7 @@ Wenn du das Online-VERSUS betrittst, verbindet sich das Spiel mit dem Server von
 
 **Die IP-Adresse:** Wie bei jeder Internetverbindung erhält der Server die IP-Adresse des Geräts. Sie wird nur zur Aufrechterhaltung der Verbindung verwendet und nicht gespeichert.
 
-**Der Spitzname:** Jeder Spieler erhält einen vom Spiel zufällig erzeugten Spitznamen aus Wörtern des Spiels selbst, der niemanden identifiziert. Wer 18 Jahre oder älter ist, kann ihn durch einen eingegebenen Spitznamen ersetzen (siehe „Spitznamen und Meldungen“). Es gibt keinen Chat zwischen Spielern: Der Spitzname ist der einzige Text, den ein Spieler vom anderen sieht.
+**Der Spitzname:** Jeder Spieler erhält einen vom Spiel zufällig erzeugten Spitznamen aus Wörtern des Spiels selbst, der niemanden identifiziert. Wer 18 Jahre oder älter ist oder die Genehmigung der erziehungsberechtigten Person über Google Play hat, kann ihn durch einen eingegebenen Spitznamen ersetzen (siehe „Spitznamen und Meldungen“). Es gibt keinen Chat zwischen Spielern: Der Spitzname ist der einzige Text, den ein Spieler vom anderen sieht.
 
 **Mit Play Spiele verknüpfen (optional):** Um dein Online-Konto auf einem anderen Gerät wiederherzustellen, kannst du es mit deinem Google Play Spiele-Profil verknüpfen. Ohne Verknüpfung bleibt das Konto anonym.
 - Play Spiele wird nur aufgerufen, wenn du auf MIT PLAY SPIELE VERKNÜPFEN oder MIT PLAY SPIELE ANMELDEN tippst, nie beim Öffnen des Spiels.
@@ -108,7 +108,7 @@ Wenn du das Online-VERSUS betrittst, verbindet sich das Spiel mit dem Server von
 - MEINE SERVERDATEN LÖSCHEN löscht das Konto und den Spielercode von unserem Server, ohne eine Aufzeichnung zu hinterlassen. Die Berechtigung, die du Flip Atlas erteilt hast, bleibt in deinem Google-Konto, und du kannst sie in den Einstellungen des Google-Kontos unter „Drittanbieter-Apps und -Dienste“ widerrufen.
 
 **Was dein Gegner sieht:**
-- deinen Spitznamen (zufällig erzeugt oder, wenn du erwachsen bist und es möchtest, eingegeben);
+- deinen Spitznamen (zufällig erzeugt oder, wenn du darfst und es möchtest, eingegeben);
 - deinen Avatar und dein Banner;
 - eine Leiste mit deinem Fortschritt in der Partie.
 
@@ -118,7 +118,7 @@ Sein Gerät erhält außerdem einen technischen Code deines Online-Kontos, den d
 - Ein Sieg, der Punkte bringt, bringt auch Münzen: 5 pro Sieg, bis zu 100 pro Tag (der Tag wechselt um 0:00 Uhr UTC). Sie fließen in das Guthaben und in die Aufzeichnung der Münzen ein (siehe „Die Münzen“).
 - Jede Online-Partie bringt Punkte je nach Ergebnis. Jede Saison beginnt am ersten Sonntag des Monats um 0:00 Uhr UTC (Samstag, 21:00 Uhr Brasília-Zeit) und dauert 28 oder 35 Tage, bis zum ersten Sonntag des Folgemonats.
 - Damit der Button MELDEN auf die richtige Person zielt, erhält das Gerät in der Partie und in der Tabelle einen technischen Code jedes Spielers, den der Server erstellt. Dieser Code erscheint nicht auf dem Bildschirm, identifiziert niemanden außerhalb des Servers, gibt keinen Zugriff auf andere Daten und ändert sich jede Saison.
-- Die Tabelle zeigt allen Online-Spielern die ersten 1000 der Saison, mit Platz, Spitzname, Avatar, Banner und Punkten. Wer in der Saison noch nicht gespielt hat, erscheint nicht. Unter 18-Jährige erscheinen immer mit dem zufällig erzeugten Spitznamen.
+- Die Tabelle zeigt allen Online-Spielern die ersten 1000 der Saison, mit Platz, Spitzname, Avatar, Banner und Punkten. Wer in der Saison noch nicht gespielt hat, erscheint nicht. Unter 18-Jährige erscheinen mit dem zufällig erzeugten Spitznamen, es sei denn, die erziehungsberechtigte Person hat einen eingegebenen genehmigt.
 - Du siehst immer deinen eigenen Platz. Es gibt keine Möglichkeit, aus der Tabelle herausgehalten zu werden, weil sie nur den Spitznamen zeigt und ein eingegebener Spitzname keine personenbezogenen Daten enthalten darf (siehe die [Nutzungsbedingungen](../terms/)). Um sie zu verlassen, nutze MEINE SERVERDATEN LÖSCHEN.
 - Deine Ergebnisse (Siege, Unentschieden, Niederlagen, letzte Partien, Serie) und das Diagramm deiner Entwicklung siehst nur du.
 - Das Spiel zeigt, wie viele Personen gerade spielen. Das ist nur eine Zählung, ohne Daten über irgendjemanden.
@@ -153,7 +153,7 @@ Im Online-CO-OP spielen zwei Personen gemeinsam dieselbe Szene, jede auf ihrem e
 | Die Sterne, die jeder in der Szene gewonnen hat | Sie dem Partner am Ende der Szene anzeigen | Werden nur an den Partner weitergegeben; werden nicht gespeichert |
 
 **Was dein Partner sieht:**
-- deinen Spitznamen (zufällig erzeugt oder, wenn du erwachsen bist und es möchtest, eingegeben);
+- deinen Spitznamen (zufällig erzeugt oder, wenn du darfst und es möchtest, eingegeben);
 - deinen Avatar und dein Banner;
 - deine Spielfigur, wie sie sich durch die Szene bewegt, und am Ende die Sterne, die du gewonnen hast.
 
@@ -164,7 +164,7 @@ Wie im VERSUS erhält sein Gerät außerdem einen technischen Code deines Kontos
 ## Spitznamen und Meldungen
 
 **Eingegebener Spitzname:**
-- Das Eingabefeld erscheint nur, wenn Google Play mitteilt, dass das Konto 18 Jahre oder älter ist. Die Prüfung erfolgt auf dem Gerät: Unser Server erhält nur den Spitznamen, nie das Alter.
+- Das Eingabefeld erscheint nur, wenn Google Play mitteilt, dass das Konto 18 Jahre oder älter ist oder dass es ein beaufsichtigtes Konto ab 13 Jahren ist, dessen erziehungsberechtigte Person einen eingegebenen Spitznamen genehmigt hat. Die Prüfung erfolgt auf dem Gerät: Unser Server erhält nur den Spitznamen, nie das Alter oder die Genehmigung.
 - Vor der Eingabe akzeptierst du die [Nutzungsbedingungen](../terms/). Sie verbieten unter anderem Beleidigungen und personenbezogene Daten (vollständiger Name, Telefonnummer, E-Mail-Adresse, @ oder Links).
 - Der Server lässt jeden eingegebenen Spitznamen durch einen Wortfilter laufen. Lehnt der Filter ihn ab, wird der Spitzname nicht gespeichert.
 - Du kannst den Spitznamen 1-mal pro Saison ändern, auch zurück zum zufällig erzeugten. Ein Auslosen ohne Speichern zählt nicht.
@@ -216,13 +216,15 @@ Flip Atlas kann von Kindern gespielt werden und nimmt am Familienprogramm von Go
 - die Online-Optionen erscheinen deaktiviert, mit dem Hinweis „Online ab 13 Jahren“;
 - wenn bereits ein Konto auf dem Server existierte, kommen die Münzen ohne Verlust auf das Gerät, und das Konto wird gelöscht, wie bei MEINE DATEN LÖSCHEN (einschließlich der Ausnahme für die Käufe der letzten 180 Tage, die für die Erstattung aufbewahrt werden). Das Gerät speichert den Code des gelöschten Kontos, damit die Eltern die Erstattung weiterhin über ERSTATTUNG ANFORDERN im Fenster GUTHABEN oder über contact@singledropgames.com anfordern können.
 
-**Mit Family Link beaufsichtigte Konten:** Wenn Google Play die Genehmigung der erziehungsberechtigten Person verlangt und diese aussteht oder verweigert wurde, sind der Online-Modus und die Käufe mit Echtgeld gesperrt, mit dem Hinweis, die erziehungsberechtigte Person zu fragen. Der Rest des Spiels funktioniert weiter.
+**Mit Family Link beaufsichtigte Konten:** Wenn Google Play die Genehmigung der erziehungsberechtigten Person verlangt und diese aussteht oder verweigert wurde, sind der Online-Modus, die Käufe mit Echtgeld und eingegebene Spitznamen gesperrt, mit dem Hinweis, die erziehungsberechtigte Person zu fragen. Der Rest des Spiels funktioniert weiter.
+
+**Eingegebener Spitzname mit Genehmigung der erziehungsberechtigten Person:** Ab 13 Jahren erscheint bei einem beaufsichtigten Konto das Eingabefeld für einen Spitznamen, wenn Google Play mitteilt, dass die erziehungsberechtigte Person ihn genehmigt hat. Ohne diese Genehmigung bleibt der zufällig erzeugte Spitzname. Google Play teilt diese Genehmigung noch nicht in allen Ländern mit; wo das nicht geschieht, behalten unter 18-Jährige den zufällig erzeugten Spitznamen. Zieht die erziehungsberechtigte Person die Genehmigung zurück, wird der eingegebene Spitzname entfernt und ein zufällig erzeugter kehrt zurück.
 
 **13 bis 17 Jahre und Alter nicht angegeben:**
-- unter 18-Jährige und Personen ohne Altersangabe behalten immer den zufällig erzeugten Spitznamen: Das Eingabefeld erscheint für sie nicht;
+- unter 18-Jährige ohne Genehmigung der erziehungsberechtigten Person und Personen ohne Altersangabe behalten den zufällig erzeugten Spitznamen: Das Eingabefeld erscheint für sie nicht;
 - es gibt keinen Chat zwischen Spielern;
-- jeder von einem Erwachsenen eingegebene Spitzname durchläuft den Filter und kann gemeldet werden, weil auch Kinder ihn sehen;
-- in der Saisontabelle erscheinen unter 18-Jährige nur mit dem zufällig erzeugten Spitznamen, dem Avatar und dem Banner des Spiels;
+- jeder eingegebene Spitzname durchläuft den Filter und kann gemeldet werden, weil auch Kinder ihn sehen;
+- in der Saisontabelle erscheinen unter 18-Jährige mit dem zufällig erzeugten Spitznamen (oder dem eingegebenen, wenn die erziehungsberechtigte Person ihn genehmigt hat), dem Avatar und dem Banner des Spiels;
 - die Punkte kommen nur aus den Ergebnissen der Partien: Es gibt keine Belohnung für aufeinanderfolgende Tage oder für Spielzeit;
 - Käufe mit Echtgeld laufen über die Kontrollen von Google Play selbst: bei beaufsichtigten Konten nur mit Genehmigung der erziehungsberechtigten Person.
 
@@ -232,7 +234,7 @@ Flip Atlas kann von Kindern gespielt werden und nimmt am Familienprogramm von Go
 - Eltern oder Erziehungsberechtigte können die Erstattung des Gekauften und noch nicht Verbrauchten anfordern und fragen, wie viel noch nicht verbraucht ist, über contact@singledropgames.com (siehe „Käufe mit Echtgeld“);
 - die Aufzeichnung der Käufe bleibt mindestens 180 Tage gespeichert, auch wenn das Konto gelöscht wird.
 
-**Was verarbeitet wird** (bei Personen mit einem Konto auf dem Server, also allen, die laut Google Play nicht unter 13 sind): die anonyme Nummer, das Guthaben und die Aufzeichnung der Münzen und Power-ups, die bereits ausgezahlten Ortsboni, die Züge eines abgeschlossenen Ortes (sofort geprüft und verworfen), der gewählte Avatar und das gewählte Banner, die Züge, die Ergebnisse und die Punkte, die Meldungen, die die Person macht, die Liste der Orte während der Partie und gegebenenfalls der Spielercode von Play Spiele, die Kennung des Google-Kontos und die Aufzeichnung der Käufe. Diese Daten werden im besten Interesse des Kindes und des Jugendlichen verarbeitet, ausschließlich für den Betrieb der Partien, der Münzen und der Käufe, gemäß:
+**Was verarbeitet wird** (bei Personen mit einem Konto auf dem Server, also allen, die laut Google Play nicht unter 13 sind): die anonyme Nummer, das Guthaben und die Aufzeichnung der Münzen und Power-ups, die bereits ausgezahlten Ortsboni, die Züge eines abgeschlossenen Ortes (sofort geprüft und verworfen), der gewählte Avatar und das gewählte Banner, der eingegebene Spitzname (wenn die erziehungsberechtigte Person ihn genehmigt hat), die Züge, die Ergebnisse und die Punkte, die Meldungen, die die Person macht, die Liste der Orte während der Partie und gegebenenfalls der Spielercode von Play Spiele, die Kennung des Google-Kontos und die Aufzeichnung der Käufe. Diese Daten werden im besten Interesse des Kindes und des Jugendlichen verarbeitet, ausschließlich für den Betrieb der Partien, der Münzen und der Käufe, gemäß:
 - der Lei Geral de Proteção de Dados (brasilianisches Datenschutzgesetz, art. 14);
 - dem Enunciado CD/ANPD nº 1/2023 (Stellungnahme der brasilianischen Datenschutzbehörde ANPD);
 - dem Estatuto Digital da Criança e do Adolescente (brasilianisches Digitalstatut für Kinder und Jugendliche, Lei 15.211/2025).
