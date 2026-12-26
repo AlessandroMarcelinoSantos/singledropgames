@@ -68,7 +68,7 @@ Bu politika, Single Drop Games'in **Flip Atlas** oyununun kişisel bilgileri nas
 **PC'de:**
 - PC'lerde Google Play yoktur. Takma ad yazmak için YAŞI GOOGLE İLE ONAYLA düğmesine dokunabilirsiniz: tarayıcınız Google'ın giriş sayfasını açar ve Flip Atlas'ın hesabın yalnızca yaş aralığını ("18 yaşından küçük", "18–20 yaş" veya "21 yaş ve üzeri") görmesine izin verirsiniz. Oyun adınızı, e-postanızı veya doğum tarihinizi istemez.
 - PC yaş aralığını okur ve yalnızca sonucu (18 yaş ve üzeri: evet veya hayır) ve kontrolün yapıldığı ayı saklar. Google'ın verdiği yetki hemen ardından iptal edilip silinir ve bunların hiçbiri sunucumuza gitmez.
-- "Evet" sonucu geçerli kalır. "Hayır" sonucu 12 ay geçerlidir; bu süre dolmadan PROFİL'deki "Yaşı yeniden onayla" ile yeniden kontrol edebilirsiniz.
+- "Evet" sonucu geçerli kalır. "Hayır" sonucu 12 ay geçerlidir; bu süre dolmadan PROFİL'deki YAŞI YENİDEN ONAYLA ile yeniden kontrol edebilirsiniz.
 - Google Hesabınız yoksa veya hesap 18 yaşından küçük görünüyorsa "Google Hesabım yok veya 18 yaşından küçüğüm" bağlantısına dokunup yaşınızı, 18 yaşında veya daha büyük olup olmadığınızı doğrulayan bir Epic Games hizmeti olan Kids Web Services (KWS) ile doğrulayabilirsiniz:
   - e-postanızı yazarsınız; e-posta sunucumuz üzerinden KWS'ye iletilir ve tarafımızdan kaydedilmez;
   - KWS bağlantı içeren bir e-posta gönderir ve doğrulama, seçtiğiniz yöntemle KWS'nin sayfasında yapılır (örneğin Brezilya'da CPF ve doğum tarihi, kart, fotoğraflı kimlik belgesi veya yüzden yaş tahmini). Bu veriler yalnızca KWS'ye ve iş ortaklarına gider: oyun ve sunucumuz bunları asla görmez;

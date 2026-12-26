@@ -69,7 +69,7 @@ Gdy po raz pierwszy zdobędziesz monety lub otworzysz SKLEP, gra tworzy anonimow
 **Na PC:**
 - Na PC nie ma Google Play. Aby wpisać pseudonim, możesz dotknąć przycisku POTWIERDŹ WIEK PRZEZ GOOGLE: przeglądarka otworzy stronę logowania Google, a Ty zezwolisz Flip Atlas na dostęp wyłącznie do przedziału wiekowego konta („poniżej 18 lat”, „od 18 do 20 lat” lub „21 lat lub więcej”). Gra nie pyta o imię, adres e-mail ani datę urodzenia.
 - PC odczytuje przedział wiekowy i zapisuje tylko wynik (18 lat lub więcej: tak lub nie) oraz miesiąc sprawdzenia. Autoryzacja Google jest zaraz potem cofana i odrzucana, a nic z tego nie trafia na nasz serwer.
-- Odpowiedź „tak” pozostaje ważna. Odpowiedź „nie” jest ważna przez 12 miesięcy; wcześniej możesz sprawdzić ponownie, używając opcji „Potwierdź wiek ponownie” w oknie PROFIL.
+- Odpowiedź „tak” pozostaje ważna. Odpowiedź „nie” jest ważna przez 12 miesięcy; wcześniej możesz sprawdzić ponownie, używając opcji POTWIERDŹ WIEK PONOWNIE w oknie PROFIL.
 - Jeśli nie masz konta Google lub jeśli według niego masz mniej niż 18 lat, możesz dotknąć linku „Nie mam konta Google lub mam mniej niż 18 lat” i zweryfikować wiek przez Kids Web Services (KWS), usługę firmy Epic Games, która potwierdza, czy masz 18 lat lub więcej:
   - wpisujesz swój adres e-mail; przechodzi on przez nasz serwer do KWS i nie jest przez nas zapisywany;
   - KWS wysyła e-mail z linkiem, a weryfikacja odbywa się na stronie KWS, metodą, którą wybierzesz (w Brazylii na przykład CPF i data urodzenia, karta płatnicza, dokument ze zdjęciem lub szacowanie wieku na podstawie twarzy). Te dane trafiają wyłącznie do KWS i jej partnerów: gra i nasz serwer nigdy ich nie widzą;

@@ -66,7 +66,7 @@ Na primeira vez que você ganha moedas ou abre a LOJA, o jogo cria uma conta an�
 **No PC:**
 - O PC não tem o Google Play. Para digitar um apelido, você pode tocar em CONFIRMAR IDADE COM O GOOGLE: o navegador abre a página de login da Google, e você autoriza o Flip Atlas a ver só a faixa de idade da conta ("menor de 18", "18 a 20" ou "21 ou mais"). O jogo não pede nome, e-mail nem data de nascimento.
 - O PC lê a faixa e guarda só o resultado (18 anos ou mais: sim ou não) e o mês da consulta. A autorização da Google é revogada e descartada logo depois, e nada disso vai ao nosso servidor.
-- O "sim" continua valendo. O "não" vale por 12 meses; antes disso, você pode refazer a consulta em "Confirmar idade de novo", no PERFIL.
+- O "sim" continua valendo. O "não" vale por 12 meses; antes disso, você pode refazer a consulta em CONFIRMAR IDADE DE NOVO, no PERFIL.
 - Sem conta Google, ou se ela aparecer como menor de 18 anos, você pode tocar em "Não tenho conta Google ou sou menor de idade" e verificar a idade pela Kids Web Services (KWS), um serviço da Epic Games, que confirma se você tem 18 anos ou mais:
   - você digita o seu e-mail; ele passa pelo nosso servidor até a KWS e não é gravado por nós;
   - a KWS manda um e-mail com um link, e a verificação é feita na página dela, pelo método que você escolher (no Brasil, por exemplo, CPF e data de nascimento, cartão, documento com foto ou estimativa pelo rosto). Esses dados vão só à KWS e aos parceiros dela: o jogo e o nosso servidor nunca os veem;

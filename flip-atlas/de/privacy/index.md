@@ -69,7 +69,7 @@ Wenn du zum ersten Mal Münzen verdienst oder den SHOP öffnest, erstellt das Sp
 **Am PC:**
 - PCs haben kein Google Play. Um einen Spitznamen einzugeben, kannst du auf ALTER ÜBER GOOGLE BESTÄTIGEN tippen: Dein Browser öffnet die Anmeldeseite von Google, und du erlaubst Flip Atlas, nur die Altersgruppe des Kontos zu sehen („unter 18 Jahren“, „18 bis 20 Jahre“ oder „21 Jahre oder älter“). Das Spiel fragt weder deinen Namen noch deine E-Mail-Adresse noch dein Geburtsdatum ab.
 - Der PC liest die Altersgruppe aus und speichert nur das Ergebnis (18 Jahre oder älter: ja oder nein) und den Monat der Prüfung. Die Autorisierung von Google wird direkt danach widerrufen und verworfen, und nichts davon geht an unseren Server.
-- Ein „Ja“ bleibt gültig. Ein „Nein“ gilt 12 Monate; vorher kannst du über „Alter erneut bestätigen“ im PROFIL erneut prüfen.
+- Ein „Ja“ bleibt gültig. Ein „Nein“ gilt 12 Monate; vorher kannst du über ALTER ERNEUT BESTÄTIGEN im PROFIL erneut prüfen.
 - Ohne Google-Konto oder wenn es als unter 18 Jahren angezeigt wird, kannst du auf „Ich habe kein Google-Konto oder bin unter 18“ tippen und dein Alter über Kids Web Services (KWS) prüfen lassen, einen Dienst von Epic Games, der bestätigt, ob du 18 Jahre oder älter bist:
   - du gibst deine E-Mail-Adresse ein; sie läuft über unseren Server an KWS und wird von uns nicht gespeichert;
   - KWS sendet eine E-Mail mit einem Link, und die Prüfung erfolgt auf der Seite von KWS, mit der Methode, die du wählst (in Brasilien zum Beispiel CPF und Geburtsdatum, eine Zahlungskarte, ein Lichtbildausweis oder eine Altersschätzung anhand des Gesichts). Diese Daten gehen nur an KWS und seine Partner: Das Spiel und unser Server sehen sie nie;

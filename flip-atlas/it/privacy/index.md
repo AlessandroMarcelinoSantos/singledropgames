@@ -69,7 +69,7 @@ La prima volta che guadagni monete o apri il NEGOZIO, il gioco crea un account a
 **Su PC:**
 - I PC non hanno Google Play. Per scrivere un nickname, puoi toccare CONFERMA L'ETÀ CON GOOGLE: il browser apre la pagina di accesso di Google, e tu permetti a Flip Atlas di vedere solo la fascia d'età dell'account ("meno di 18 anni", "da 18 a 20 anni" o "21 anni o più"). Il gioco non chiede il tuo nome, la tua e-mail né la tua data di nascita.
 - Il PC legge la fascia d'età e conserva solo il risultato (18 anni o più: sì o no) e il mese della verifica. L'autorizzazione di Google viene revocata e scartata subito dopo, e niente di tutto questo va al nostro server.
-- Un "sì" resta valido. Un "no" vale 12 mesi; prima di allora, puoi verificare di nuovo con "Conferma di nuovo l'età" nel PROFILO.
+- Un "sì" resta valido. Un "no" vale 12 mesi; prima di allora, puoi verificare di nuovo con CONFERMA DI NUOVO L'ETÀ nel PROFILO.
 - Senza account Google, o se risulta di meno di 18 anni, puoi toccare "Non ho un Account Google o ho meno di 18 anni" e verificare la tua età con Kids Web Services (KWS), un servizio di Epic Games, che conferma se hai 18 anni o più:
   - scrivi la tua e-mail; passa per il nostro server fino a KWS e non viene registrata da noi;
   - KWS invia un'e-mail con un link, e la verifica avviene sulla sua pagina, con il metodo che scegli (in Brasile, per esempio, CPF e data di nascita, una carta di pagamento, un documento con foto o la stima dell'età dal volto). Questi dati vanno solo a KWS e ai suoi partner: il gioco e il nostro server non li vedono mai;

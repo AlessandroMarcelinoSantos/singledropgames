@@ -69,7 +69,7 @@ La première fois que vous gagnez des pièces ou ouvrez la BOUTIQUE, le jeu cré
 **Sur PC :**
 - Les PC n'ont pas Google Play. Pour saisir un pseudo, vous pouvez toucher CONFIRMER L'ÂGE AVEC GOOGLE : votre navigateur ouvre la page de connexion de Google, et vous autorisez Flip Atlas à voir uniquement la tranche d'âge du compte (« moins de 18 ans », « 18 à 20 ans » ou « 21 ans ou plus »). Le jeu ne demande ni votre nom, ni votre e-mail, ni votre date de naissance.
 - Le PC lit la tranche d'âge et ne conserve que le résultat (18 ans ou plus : oui ou non) et le mois de la vérification. L'autorisation de Google est révoquée et supprimée aussitôt après, et rien de tout cela ne va à notre serveur.
-- Un « oui » reste valable. Un « non » dure 12 mois ; avant cela, vous pouvez vérifier à nouveau avec « Confirmer à nouveau l'âge », dans le PROFIL.
+- Un « oui » reste valable. Un « non » dure 12 mois ; avant cela, vous pouvez vérifier à nouveau avec CONFIRMER À NOUVEAU L'ÂGE, dans le PROFIL.
 - Sans compte Google, ou s'il apparaît comme ayant moins de 18 ans, vous pouvez toucher « Je n'ai pas de compte Google ou j'ai moins de 18 ans » et vérifier votre âge avec Kids Web Services (KWS), un service d'Epic Games, qui confirme si vous avez 18 ans ou plus :
   - vous saisissez votre e-mail ; il passe par notre serveur jusqu'à KWS et n'est pas enregistré par nous ;
   - KWS envoie un e-mail avec un lien, et la vérification se fait sur sa page, avec la méthode de votre choix (au Brésil, par exemple, CPF et date de naissance, une carte bancaire, une pièce d'identité avec photo ou l'estimation de l'âge par le visage). Ces données vont uniquement à KWS et à ses partenaires : le jeu et notre serveur ne les voient jamais ;

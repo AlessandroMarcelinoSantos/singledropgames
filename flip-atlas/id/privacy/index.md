@@ -69,7 +69,7 @@ Saat pertama kali Anda mendapatkan koin atau membuka TOKO, game membuat akun ano
 **Di PC:**
 - PC tidak memiliki Google Play. Untuk mengetik nama panggilan, Anda dapat mengetuk KONFIRMASI USIA DENGAN GOOGLE: browser membuka halaman login Google, dan Anda mengizinkan Flip Atlas melihat hanya kelompok usia akun ("di bawah 18 tahun", "18 hingga 20 tahun", atau "21 tahun atau lebih"). Game tidak meminta nama, e-mail, maupun tanggal lahir Anda.
 - PC membaca kelompok usia dan hanya menyimpan hasilnya (18 tahun atau lebih: ya atau tidak) dan bulan pemeriksaannya. Otorisasi dari Google langsung dicabut dan dibuang setelahnya, dan tidak ada satu pun dari informasi ini yang dikirim ke server kami.
-- Hasil "ya" tetap berlaku. Hasil "tidak" berlaku selama 12 bulan; sebelum itu, Anda dapat memeriksa lagi dengan "Konfirmasi usia lagi" di PROFIL.
+- Hasil "ya" tetap berlaku. Hasil "tidak" berlaku selama 12 bulan; sebelum itu, Anda dapat memeriksa lagi dengan KONFIRMASI USIA LAGI di PROFIL.
 - Tanpa Akun Google, atau jika akun tersebut tercatat di bawah 18 tahun, Anda dapat mengetuk "Aku tidak punya Akun Google atau usiaku di bawah 18 tahun" dan memverifikasi usia Anda dengan Kids Web Services (KWS), layanan dari Epic Games, yang memastikan apakah Anda berusia 18 tahun atau lebih:
   - Anda mengetik e-mail Anda; e-mail itu melewati server kami menuju KWS dan tidak kami simpan;
   - KWS mengirim e-mail berisi tautan, dan verifikasi dilakukan di halaman KWS, dengan metode yang Anda pilih (di Brasil, misalnya, CPF dan tanggal lahir, kartu, dokumen identitas berfoto, atau estimasi usia dari wajah). Data tersebut hanya diterima oleh KWS dan mitranya: game dan server kami tidak pernah melihatnya;
