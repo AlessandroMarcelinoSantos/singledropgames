@@ -61,7 +61,7 @@ A anulação de uma partida pode ser automática. A suspensão e o encerramento 
 
 ## 4. O apelido digitado
 
-- Todo jogador tem um apelido sorteado. Só quem tem **18 anos ou mais**, segundo o Google Play, ou tem a **aprovação do responsável** informada pelo Google Play numa conta supervisionada, pode trocá-lo por um apelido digitado.
+- Todo jogador tem um apelido sorteado. Só quem tem **18 anos ou mais**, segundo o Google Play ou, no PC, segundo a conta Google com que entrou no jogo, ou tem a **aprovação do responsável** informada pelo Google Play numa conta supervisionada, pode trocá-lo por um apelido digitado.
 - O apelido aparece para os seus adversários e na tabela, inclusive para crianças. Por isso, **não é permitido** um apelido que:
   - ofenda, humilhe ou ameace alguém;
   - discrimine por raça, cor, etnia, religião, origem, gênero, orientação sexual, deficiência ou idade;

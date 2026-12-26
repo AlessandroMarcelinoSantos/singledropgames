@@ -12,12 +12,12 @@ Esta política explica como o jogo **Flip Atlas**, da Single Drop Games, trata i
 - **Jogando sozinho ou contra o robô,** o seu progresso fica no aparelho. Quando você ganha ou gasta moedas, o jogo usa uma conta anônima no nosso servidor para guardá-las (veja "As moedas").
 - **No VERSUS e no CO-OP online,** o jogo envia ao nosso servidor só o necessário para a partida:
   - um número anônimo sorteado pelo próprio jogo;
-  - o avatar e o banner que você escolher e, se quiser, o apelido que digitar (para quem tem 18 anos ou mais, ou tem a aprovação do responsável informada pelo Google Play);
+  - o avatar e o banner que você escolher e, se quiser, o apelido que digitar (para quem tem 18 anos ou mais, ou tem a aprovação do responsável informada pelo Google Play; no PC, para quem entra com uma conta Google de 18 anos ou mais, veja "A faixa de idade");
   - as jogadas, os resultados e os pontos;
   - se você quiser ligar a conta à Play Games, o código de jogador dela.
 - **A tabela da temporada é pública** para quem joga o online: mostra o apelido, o avatar, o banner e os pontos, nunca nome ou idade.
-- **Menores de 18 anos têm o apelido sorteado, a não ser que o responsável aprove o apelido digitado pelo Google Play.** O apelido digitado passa por filtro e pode ser denunciado.
-- **O que o jogo não pede:** nome, e-mail, telefone, localização nem idade.
+- **Menores de 18 anos têm o apelido sorteado, a não ser que o responsável aprove o apelido digitado pelo Google Play. No PC, o apelido digitado fica para quem entra com uma conta Google de 18 anos ou mais.** O apelido digitado passa por filtro e pode ser denunciado.
+- **O que o jogo não pede:** nome, e-mail, telefone, localização nem idade. No PC, para digitar um apelido, você pode entrar com a sua conta Google, e o jogo lê dela só a faixa de idade (veja "A faixa de idade").
 - **Em alguns países, o jogo não usa o nosso servidor:** tudo fica no aparelho, sem online e sem compras com dinheiro (veja "O país").
 - **Não vendemos nem compartilhamos** dados, e o jogo não tem anúncios.
 
@@ -62,6 +62,12 @@ Na primeira vez que você ganha moedas ou abre a LOJA, o jogo cria uma conta an�
   - ela não é enviada ao nosso servidor.
 - Sem a idade informada, o jogo fica com o mais protetivo onde a idade pesa (o apelido sorteado, por exemplo), e o online e as compras seguem as regras de "13 a 17 anos e idade não informada" (veja "Crianças e adolescentes").
 
+**No PC:**
+- O PC não tem o Google Play. Para digitar um apelido, você pode tocar em ENTRAR COM O GOOGLE: o navegador abre a página de login da Google, e você autoriza o Flip Atlas a ver só a faixa de idade da conta ("menor de 18", "18 a 20" ou "21 ou mais"). O jogo não pede nome, e-mail nem data de nascimento.
+- O PC lê a faixa e guarda só se a conta tem 18 anos ou mais. A autorização da Google é descartada logo depois, e nada disso vai ao nosso servidor.
+- Sem o login, ou com uma conta de menor de 18 anos, fica o apelido sorteado. No PC não há a aprovação do responsável.
+- Você pode retirar o acesso do Flip Atlas na sua Conta do Google, em "Apps e serviços de terceiros". Para o PC esquecer o resultado, toque em SAIR DO GOOGLE no PERFIL.
+
 ## O país
 
 - O jogo lê no aparelho o país da sua conta do Google Play. Se a loja não informar, ele usa a região do idioma do aparelho (por exemplo, "português do Brasil" dá Brasil). O país não é gravado e não é enviado ao nosso servidor.
@@ -85,7 +91,7 @@ Quando você entra no VERSUS online, o jogo se conecta ao servidor da Single Dro
 | Pontos, posição na temporada e os pontos de cada dia | A tabela da temporada e o gráfico da sua evolução | Até você apagar os seus dados, ou depois de 12 meses sem nenhuma atividade online. No fim de cada temporada, a tabela recomeça. A tabela que fechou (a posição e os pontos de cada um) fica guardada até o fechamento seguinte, para a GALERIA da temporada anterior, que chega numa próxima versão, e é apagada na primeira limpeza depois dele (a limpeza roda junto das partidas, no máximo uma vez a cada 6 horas). Na sua conta ficam a sua posição na temporada anterior e a sua melhor posição, com a temporada em que você a alcançou |
 | Resultados online: vitórias, empates, derrotas, as últimas 10 partidas, a sequência de vitórias e a melhor posição numa temporada | Mostrar o seu histórico a você | Até você apagar os seus dados, ou depois de 12 meses sem nenhuma atividade online |
 | Medalhas: quantas vezes você ganhou cada uma, os meses que já deram medalha e, das últimas 12 temporadas em que você ganhou medalha, o mês, a posição final e a medalha; e o número de PIONEIRO (a ordem em que a conta foi criada no servidor, para a medalha das 1000 primeiras contas) | Mostrar as suas medalhas e o seu histórico no seu perfil, numa próxima versão. Só você vê o perfil; os outros jogadores vão ver só as medalhas que você escolher para o banner | Até você apagar os seus dados, ou depois de 12 meses sem nenhuma atividade online. Quando chega a 13ª temporada com medalha, a mais antiga sai da lista. Se uma trapaça for confirmada, a medalha daquela temporada é retirada, e volta se o recurso for aceito |
-| Apelido digitado (para maiores de 18 anos ou com a aprovação do responsável pelo Google Play, se você quiser) | Mostrar quem é você ao adversário e na tabela | Até você trocá-lo ou apagar os seus dados, ou depois de 12 meses sem nenhuma atividade online. Se for removido por uma denúncia, fica guardado até o fim da análise e do recurso |
+| Apelido digitado (para maiores de 18 anos, pelo Google Play ou, no PC, pela conta Google, ou com a aprovação do responsável pelo Google Play, se você quiser) | Mostrar quem é você ao adversário e na tabela | Até você trocá-lo ou apagar os seus dados, ou depois de 12 meses sem nenhuma atividade online. Se for removido por uma denúncia, fica guardado até o fim da análise e do recurso |
 | Denúncias que você faz ou recebe (quem denunciou, quem foi denunciado, o apelido, o motivo escolhido, as datas, a decisão e o recurso, se houver) | Moderação dos apelidos e resposta aos recursos | 6 meses depois da decisão; apagadas na primeira limpeza depois disso (a limpeza roda junto das partidas, no máximo uma vez a cada 6 horas). Uma denúncia em análise fica até a análise e o recurso terminarem |
 | Bloqueio entre quem denunciou e quem foi denunciado | Não colocar os dois na mesma partida enquanto a denúncia é analisada e, se ela proceder, nunca mais | Até a decisão, se a denúncia não proceder; se proceder, até um dos dois apagar os seus dados |
 | Jogadas de cada partida | Conferir o resultado e impedir trapaça; analisar uma denúncia | 30 dias depois da partida; as de uma partida em análise, ou de uma trapaça confirmada, ficam enquanto a análise fica |
@@ -251,6 +257,7 @@ O Flip Atlas pode ser jogado por crianças e participa do programa Famílias do 
 - O jogo não inclui bibliotecas de análise, de publicidade nem de rastreamento.
 - O jogo é distribuído pelo Google Play. As compras são feitas pelo Google Play. A biblioteca de compras da Google, que vem dentro do jogo, envia ao Google dados técnicos do aparelho (como modelo, idioma, país e tipo de rede), de acordo com a política de privacidade do Google. O jogo não vê os dados de pagamento. O Google pode coletar dados técnicos de instalação, desempenho e falhas, de acordo com a [política de privacidade do Google](https://policies.google.com/privacy). Esses dados são tratados pelo Google, e não pela Single Drop Games.
 - A faixa de idade e a aprovação do responsável vêm da API Play Age Signals do Google Play. Elas são lidas e usadas só no aparelho, como descrito em "Crianças e adolescentes", e nunca são enviadas ao nosso servidor.
+- No PC, a faixa de idade vem da sua conta Google, pelo login da Google, só se você tocar em ENTRAR COM O GOOGLE. Ela é lida e usada só no PC e nunca é enviada ao nosso servidor. A Google trata o login de acordo com a [política de privacidade do Google](https://policies.google.com/privacy).
 - A conexão do online passa pela Cloudflare, como descrito acima.
 - A ligação opcional usa a Google Play Games, como descrito acima.
 
