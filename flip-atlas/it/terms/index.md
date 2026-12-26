@@ -63,7 +63,7 @@ L'annullamento di una partita può essere automatico. La sospensione e la chiusu
 
 ## 4. Il nickname personalizzato
 
-- Ogni giocatore ha un nickname casuale. Solo chi ha **18 anni o più**, secondo Google Play, o l'**approvazione del genitore o tutore** comunicata da Google Play in un account supervisionato, può sostituirlo con un nickname personalizzato.
+- Ogni giocatore ha un nickname casuale. Solo chi ha **18 anni o più**, secondo Google Play, Apple o, su PC, secondo l'account Google con cui ha effettuato l'accesso o la verifica dell'età di KWS, o l'**approvazione del genitore o tutore** comunicata da Google Play o Apple in un account supervisionato, può sostituirlo con un nickname personalizzato.
 - Il nickname è visibile ai tuoi avversari e nella classifica, anche ai bambini. Per questo **non è consentito** un nickname che:
   - offenda, umili o minacci qualcuno;
   - discrimini per razza, colore, etnia, religione, origine, genere, orientamento sessuale, disabilità o età;

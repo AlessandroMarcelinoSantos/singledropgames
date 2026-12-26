@@ -63,7 +63,7 @@ Die Annullierung einer Partie kann automatisch erfolgen. Sperrung und Schließun
 
 ## 4. Der eingegebene Spitzname
 
-- Jeder Spieler hat einen zufällig erzeugten Spitznamen. Nur wer laut Google Play **18 Jahre oder älter** ist oder bei einem beaufsichtigten Konto eine von Google Play mitgeteilte **Genehmigung der erziehungsberechtigten Person** hat, kann ihn durch einen eingegebenen Spitznamen ersetzen.
+- Jeder Spieler hat einen zufällig erzeugten Spitznamen. Nur wer laut Google Play, Apple oder am PC laut dem Google-Konto, mit dem er sich angemeldet hat, oder laut der Altersprüfung durch KWS **18 Jahre oder älter** ist oder bei einem beaufsichtigten Konto eine von Google Play oder Apple mitgeteilte **Genehmigung der erziehungsberechtigten Person** hat, kann ihn durch einen eingegebenen Spitznamen ersetzen.
 - Der Spitzname wird deinen Gegnern und in der Tabelle angezeigt, auch Kindern. Deshalb ist ein Spitzname **nicht erlaubt**, der:
   - jemanden beleidigt, demütigt oder bedroht;
   - wegen Rasse, Hautfarbe, ethnischer Zugehörigkeit, Religion, Herkunft, Geschlecht, sexueller Orientierung, Behinderung oder Alter diskriminiert;

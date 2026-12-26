@@ -14,12 +14,13 @@ Bu politika, Single Drop Games'in **Flip Atlas** oyununun kişisel bilgileri nas
 - **Tek başınıza veya robota karşı oynarken,** ilerlemeniz cihazda kalır. Jeton kazandığınızda veya harcadığınızda oyun, bunları saklamak için sunucumuzda anonim bir hesap kullanır (bkz. "Jetonlar").
 - **Çevrimiçi VERSUS'ta ve CO-OP'ta,** oyun sunucumuza yalnızca maç için gerekli olanı gönderir:
   - oyunun kendisinin rastgele belirlediği anonim bir numara;
-  - seçtiğiniz avatar ve banner ile, isterseniz, yazdığınız takma ad (18 yaşında veya daha büyük olanlar ya da Google Play'in bildirdiği ebeveyn veya vasi onayına sahip olanlar için);
+  - seçtiğiniz avatar ve banner ile, isterseniz, yazdığınız takma ad (18 yaşında veya daha büyük olanlar ya da Google Play'in veya Apple'ın bildirdiği ebeveyn veya vasi onayına sahip olanlar için; PC'de, 18 yaşında veya daha büyük birine ait bir Google Hesabıyla giriş yapanlar için, bkz. "Yaş aralığı");
+  - PC'de yaşınızı KWS ile doğrularsanız, yalnızca sonuç (18 yaş ve üzeri) ve tarih;
   - hamleler, sonuçlar ve puanlar;
   - hesabı Play Oyunlar'a bağlamak isterseniz, Play Oyunlar oyuncu kodunuz.
 - **Sezon tablosu, çevrimiçi oynayanlara açıktır:** takma adı, avatarı, bannerı ve puanları gösterir; adı veya yaşı asla göstermez.
-- **18 yaşından küçükler, ebeveyn veya vasi Google Play üzerinden yazılan bir takma adı onaylamadıkça rastgele takma ad kullanır.** Yazılan takma adlar filtreden geçer ve şikayet edilebilir.
-- **Oyunun istemedikleri:** ad, e-posta, telefon, konum ve yaş.
+- **18 yaşından küçükler, ebeveyn veya vasi Google Play veya Apple üzerinden yazılan bir takma adı onaylamadıkça rastgele takma ad kullanır. PC'de yazılan takma ad, 18 yaşında veya daha büyük birine ait bir Google Hesabıyla giriş yapanlar içindir.** Yazılan takma adlar filtreden geçer ve şikayet edilebilir.
+- **Oyunun istemedikleri:** ad, e-posta, telefon, konum ve yaş. PC'de takma ad yazmak için Google Hesabınızla giriş yapabilirsiniz; oyun bu hesaptan yalnızca yaş aralığını okur; dilerseniz oyun, e-postanızı yalnızca KWS yaş doğrulaması için ister (bkz. "Yaş aralığı").
 - **Bazı ülkelerde oyun sunucumuzu kullanmaz:** her şey cihazda kalır; çevrimiçi oyun ve parayla satın alma yoktur (bkz. "Ülke").
 - **Verileri satmayız ve paylaşmayız**; oyunda reklam da yoktur.
 
@@ -64,6 +65,21 @@ Bu politika, Single Drop Games'in **Flip Atlas** oyununun kişisel bilgileri nas
   - sunucumuza gönderilmez.
 - Yaş bildirilmezse oyun, yaşın önemli olduğu yerlerde en koruyucu seçeneği uygular (örneğin rastgele takma ad); çevrimiçi oyun ve satın almalar ise "13–17 yaş ve yaşı bildirilmeyenler" kurallarına uyar (bkz. "Çocuklar ve ergenler").
 
+**PC'de:**
+- PC'lerde Google Play yoktur. Takma ad yazmak için GOOGLE İLE GİRİŞ YAP düğmesine dokunabilirsiniz: tarayıcınız Google'ın giriş sayfasını açar ve Flip Atlas'ın hesabın yalnızca yaş aralığını ("18 yaşından küçük", "18–20 yaş" veya "21 yaş ve üzeri") görmesine izin verirsiniz. Oyun adınızı, e-postanızı veya doğum tarihinizi istemez.
+- PC yaş aralığını okur ve yalnızca hesabın 18 yaşında veya daha büyük birine ait olup olmadığını saklar. Google'ın verdiği yetki hemen ardından silinir ve bunların hiçbiri sunucumuza gitmez.
+- Google Hesabınız yoksa veya hesap 18 yaşından küçük görünüyorsa KWS İLE YAŞI DOĞRULA düğmesine dokunabilirsiniz. Epic Games'in bir hizmeti olan Kids Web Services (KWS), 18 yaşında veya daha büyük olup olmadığınızı doğrular:
+  - e-postanızı yazarsınız; e-posta sunucumuz üzerinden KWS'ye iletilir ve tarafımızdan kaydedilmez;
+  - KWS bağlantı içeren bir e-posta gönderir ve doğrulama, seçtiğiniz yöntemle KWS'nin sayfasında yapılır (örneğin Brezilya'da CPF ve doğum tarihi, kart, fotoğraflı kimlik belgesi veya yüzden yaş tahmini). Bu veriler yalnızca KWS'ye ve iş ortaklarına gider: oyun ve sunucumuz bunları asla görmez;
+  - doğrulama başarılı olduğunda KWS sunucumuza bildirir. Sunucu yalnızca "18 yaş ve üzeri", "KWS tarafından doğrulandı" bilgisini ve tarihi, hesabınızın anonim numarasına bağlı olarak saklar; bunlar verilerinizi silene kadar veya hiçbir çevrimiçi etkinlik olmadan 12 ay geçene kadar tutulur;
+  - KWS, KWS kullanan diğer oyunlarda yeniden doğrulama yapmanız gerekmemesi için e-postanızın bir hash'ini kendi AgeGraph'ında saklar. KWS'nin onay e-postasında AgeGraph'tan çıkmak için bir bağlantı bulunur.
+- İkisi de yoksa rastgele takma ad kalır. PC'de ebeveyn veya vasi onayı yoktur.
+- Flip Atlas'ın erişimini Google Hesabınızda, "Üçüncü taraf uygulamalar ve hizmetler" bölümünden kaldırabilirsiniz. PC'nin sonucu unutması için PROFİL'de GOOGLE'DAN ÇIKIŞ YAP düğmesine dokunun.
+
+**iPhone ve iPad'de:**
+- Oyun, iOS'tan Apple Hesabının yaş aralığını ister (Apple'ın Declared Age Range özelliği). Bu bilgi yalnızca kişi paylaşmayı seçerse gelir; Aile Paylaşımı'ndaki çocuk hesaplarında kararı ebeveyn veya vasi verir.
+- Android'deki gibi çalışır: yaş aralığı yalnızca cihazda okunur ve kullanılır, kaydedilmez ve sunucumuza gitmez. Takma adı yalnızca 18 yaşında veya daha büyük olanlar ya da Apple üzerinden ebeveyn veya vasi onayına sahip olanlar yazabilir; yaş aralığı yoksa rastgele takma ad kalır.
+
 ## Ülke
 
 - Oyun, Google Play hesabınızın ülkesini cihazda okur. Mağaza bunu bildirmezse cihaz dilinin bölgesini kullanır (örneğin "Brezilya Portekizcesi" Brezilya anlamına gelir). Ülke kaydedilmez ve sunucumuza gönderilmez.
@@ -87,7 +103,8 @@ Bu politika, Single Drop Games'in **Flip Atlas** oyununun kişisel bilgileri nas
 | Puanlar, sezondaki sıra ve her günün puanları | Sezon tablosu ve gelişim grafiğiniz | Verilerinizi silene kadar veya hiçbir çevrimiçi etkinlik olmadan 12 ay geçtikten sonra. Her sezonun sonunda tablo yeniden başlar. Kapanan tablo (herkesin sırası ve puanları), gelecek bir sürümde gelecek olan önceki sezonun ŞAMPİYONLAR GALERİSİ için bir sonraki kapanışa kadar saklanır ve bu kapanıştan sonraki ilk temizlikte silinir (temizlik maçlarla birlikte, en fazla 6 saatte bir çalışır). Hesabınızda önceki sezondaki sıranız ile en iyi sıranız ve bu sıraya ulaştığınız sezon kalır |
 | Çevrimiçi sonuçlar: galibiyetler, beraberlikler, mağlubiyetler, son 10 maç, galibiyet serisi ve bir sezondaki en iyi sıra | Geçmişinizi size göstermek | Verilerinizi silene kadar veya hiçbir çevrimiçi etkinlik olmadan 12 ay geçtikten sonra |
 | Madalyalar: her birini kaç kez kazandığınız, size madalya kazandırmış aylar ve madalya kazandığınız son 12 sezonun her biri için ay, final sırası ve madalya; ayrıca ÖNCÜ numarası (ilk 1000 hesaba verilen madalya için, hesabın sunucuda oluşturulma sırası) | Gelecek bir sürümde madalyalarınızı ve geçmişinizi profilinizde göstermek. Profili yalnızca siz görürsünüz; diğer oyuncular yalnızca bannerınız için seçtiğiniz madalyaları görecek | Verilerinizi silene kadar veya hiçbir çevrimiçi etkinlik olmadan 12 ay geçtikten sonra. Madalyalı 13. sezon geldiğinde en eskisi listeden çıkar. Bir hile onaylanırsa o sezonun madalyası geri alınır ve itiraz kabul edilirse geri verilir |
-| Yazılan takma ad (18 yaşını doldurmuş olanlar ya da Google Play üzerinden ebeveyn veya vasi onayına sahip olanlar için, isterseniz) | Kim olduğunuzu rakibe ve tabloda göstermek | Siz onu değiştirene veya verilerinizi silene kadar ya da hiçbir çevrimiçi etkinlik olmadan 12 ay geçtikten sonra. Bir şikayet nedeniyle kaldırılırsa inceleme ve itiraz sona erene kadar saklanır |
+| Yazılan takma ad (Google Play'e, Apple'a ya da PC'de Google Hesabına göre 18 yaşını doldurmuş olanlar ya da Google Play veya Apple üzerinden ebeveyn veya vasi onayına sahip olanlar için, isterseniz) | Kim olduğunuzu rakibe ve tabloda göstermek | Siz onu değiştirene veya verilerinizi silene kadar ya da hiçbir çevrimiçi etkinlik olmadan 12 ay geçtikten sonra. Bir şikayet nedeniyle kaldırılırsa inceleme ve itiraz sona erene kadar saklanır |
+| KWS yaş doğrulaması, yalnızca PC'de ("18 yaş ve üzeri" sonucu, bunun KWS'den geldiği ve tarih) | PC'de yazılan takma adın kilidini açmak | Verilerinizi silene kadar veya hiçbir çevrimiçi etkinlik olmadan 12 ay geçtikten sonra |
 | Yaptığınız veya hakkınızda yapılan şikayetler (şikayet eden, şikayet edilen, takma ad, seçilen neden, tarihler, karar ve varsa itiraz) | Takma adların moderasyonu ve itirazların yanıtlanması | Karardan 6 ay sonrasına kadar; bundan sonraki ilk temizlikte silinir (temizlik maçlarla birlikte, en fazla 6 saatte bir çalışır). İncelenmekte olan bir şikayet, inceleme ve itiraz sona erene kadar saklanır |
 | Şikayet eden ile şikayet edilen arasındaki engelleme | Şikayet incelenirken ikisini aynı maça koymamak ve şikayet haklı bulunursa bir daha asla koymamak | Şikayet haklı bulunmazsa karara kadar; haklı bulunursa ikisinden biri verilerini silene kadar |
 | Her maçın hamleleri | Sonucu doğrulamak ve hileyi önlemek; bir şikayeti incelemek | Maçtan 30 gün sonrasına kadar; incelenen bir maçın veya onaylanmış bir hilenin hamleleri inceleme sürdüğü sürece saklanır |
@@ -182,7 +199,7 @@ VERSUS'ta olduğu gibi ortağınızın cihazı da hesabınıza ait, ekranda gör
 
 **Düğmeyle:**
 - Menüde, sol üst köşedeki avatarınıza dokunarak **PROFİL**'i açın, **SUNUCUDAKİ VERİLERİMİ SİL**'i kullanın ve onaylayın. PROFİL'de "Çevrimiçi hesap yok" görünüyorsa sunucuda hiçbir veriniz yoktur ve düğme görünmez.
-- Sunucu hesabınızı ona bağlı her şeyle birlikte siler: **jetonlar, güçlendirici stoku, bunların kaydı ve zaten ödenmiş yer bonusları**; çevrimiçi oynuyorsanız ayrıca yazılan takma ad, avatar, banner, puanlar, tablodaki sıra, madalyalar, sonuçlar, hamleler, şikayetler, bunlardan doğan engellemeler, adil oyun incelemeleri ve Play Oyunlar bağlantısı. Tablodan hemen çıkarsınız.
+- Sunucu hesabınızı ona bağlı her şeyle birlikte siler: **jetonlar, güçlendirici stoku, bunların kaydı ve zaten ödenmiş yer bonusları**; çevrimiçi oynuyorsanız ayrıca yazılan takma ad, KWS yaş doğrulamanız, avatar, banner, puanlar, tablodaki sıra, madalyalar, sonuçlar, hamleler, şikayetler, bunlardan doğan engellemeler, adil oyun incelemeleri ve Play Oyunlar bağlantısı. Tablodan hemen çıkarsınız.
 - **Parayla satın almalar istisnası:** son 180 gün içinde bir şey satın aldıysanız, bu satın almaların kaydı iade için her satın almadan sonra 180 gün boyunca saklanır. Saklananlar şunlardır: hesap kodu, tarih, ürün, sipariş numarası, teslim edilenler, iade ve hesap silindiğinde satın alınanların ne kadarının henüz kullanılmamış olduğu. Bu kayıtta takma ad, cihaz veya Google Hesabınızın tanımlayıcısı bulunmaz ve süre sonunda günlük temizlikte kendiliğinden silinir. Satın alınan jetonlar ve güçlendiriciler hesapla birlikte kaybolur.
 - Diğer istisna, hâlâ incelenmekte olan bir şikayettir. Bu şikayet, silinen hesabınızla bağlantısı olmadan, yalnızca şikayet edilen takma adı, nedeni ve kararı saklayarak sonuna kadar devam eder:
   - şikayet size karşıysa, hesap artık var olmadığı için bildirim veya itiraz olmaz;
@@ -253,6 +270,9 @@ Flip Atlas çocuklar tarafından oynanabilir ve Google Play Aileler programına 
 - Oyun analiz, reklam veya izleme kütüphaneleri içermez.
 - Oyun Google Play üzerinden dağıtılır. Satın almalar Google Play üzerinden yapılır. Oyunun içinde gelen Google satın alma kütüphanesi, Google gizlilik politikasına uygun olarak Google'a cihaza ait teknik veriler (model, dil, ülke ve ağ türü gibi) gönderir. Oyun ödeme verilerini görmez. Google, [Google gizlilik politikasına](https://policies.google.com/privacy) uygun olarak kurulum, performans ve hatalarla ilgili teknik veriler toplayabilir. Bu veriler Single Drop Games tarafından değil, Google tarafından işlenir.
 - Yaş aralığı ve ebeveyn veya vasi onayı, Google Play'in Play Age Signals API'sinden gelir. Bunlar, "Çocuklar ve ergenler" bölümünde açıklandığı gibi yalnızca cihazda okunur ve kullanılır ve asla sunucumuza gönderilmez.
+- PC'de yaş aralığı, yalnızca GOOGLE İLE GİRİŞ YAP düğmesine dokunursanız, Google ile giriş aracılığıyla Google Hesabınızdan gelir. Yalnızca PC'de okunur ve kullanılır ve asla sunucumuza gönderilmez. Google, girişi [Google gizlilik politikasına](https://policies.google.com/privacy) uygun olarak işler.
+- PC'de isteğe bağlı yaş doğrulaması, bir Epic Games şirketi olan Kids Web Services Ltd (Birleşik Krallık) tarafından [KWS gizlilik politikasına](https://www.kidswebservices.com/privacy-policy) uygun olarak yapılır. KWS, e-postanızı ve doğrulama verilerini Birleşik Krallık'ta, Amerika Birleşik Devletleri'nde ve kendisinin ve iş ortaklarının faaliyet gösterdiği diğer ülkelerde, veri koruma yasalarının gerektirdiği güvencelerle (yurt dışına aktarım) işler. AgeGraph'taki e-posta hash'i KWS'ye aittir; KWS bundan veri sorumlusu olarak sorumludur. Sunucumuz KWS'den yalnızca sonucu alır.
+- iPhone ve iPad'de yaş aralığı ve ebeveyn veya vasi onayı Apple'dan (Declared Age Range) gelir. Bunlar yalnızca cihazda okunur ve kullanılır ve asla sunucumuza gönderilmez.
 - Çevrimiçi bağlantı, yukarıda açıklandığı gibi Cloudflare üzerinden geçer.
 - İsteğe bağlı bağlama, yukarıda açıklandığı gibi Google Play Oyunlar'ı kullanır.
 

@@ -63,7 +63,7 @@ Anulowanie rozgrywki może być automatyczne. Zawieszenie i zamknięcie zawsze p
 
 ## 4. Wpisany pseudonim
 
-- Każdy gracz ma losowy pseudonim. Tylko osoby, które według Google Play mają **18 lat lub więcej**, albo mają na koncie nadzorowanym **zgodę opiekuna** przekazaną przez Google Play, mogą zamienić go na wpisany pseudonim.
+- Każdy gracz ma losowy pseudonim. Tylko osoby, które według Google Play, Apple lub, na PC, według konta Google, na które się zalogowały, lub weryfikacji wieku przez KWS, mają **18 lat lub więcej**, albo mają na koncie nadzorowanym **zgodę opiekuna** przekazaną przez Google Play lub Apple, mogą zamienić go na wpisany pseudonim.
 - Pseudonim jest widoczny dla Twoich przeciwników i w tabeli, także dla dzieci. Dlatego **niedozwolony jest** pseudonim, który:
   - obraża, poniża lub komuś grozi;
   - dyskryminuje ze względu na rasę, kolor skóry, pochodzenie etniczne, religię, pochodzenie, płeć, orientację seksualną, niepełnosprawność lub wiek;

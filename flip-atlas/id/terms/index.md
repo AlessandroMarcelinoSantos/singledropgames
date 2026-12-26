@@ -63,7 +63,7 @@ Pembatalan pertandingan dapat dilakukan secara otomatis. Penangguhan dan penutup
 
 ## 4. Nama panggilan yang diketik
 
-- Setiap pemain memiliki nama panggilan acak. Hanya yang berusia **18 tahun atau lebih**, menurut Google Play, atau yang memiliki **persetujuan orang tua atau wali** yang dilaporkan oleh Google Play pada akun yang diawasi, yang dapat menggantinya dengan nama panggilan yang diketik.
+- Setiap pemain memiliki nama panggilan acak. Hanya yang berusia **18 tahun atau lebih**, menurut Google Play, Apple, atau, di PC, menurut Akun Google yang mereka gunakan untuk masuk atau verifikasi usia KWS, atau yang memiliki **persetujuan orang tua atau wali** yang dilaporkan oleh Google Play atau Apple pada akun yang diawasi, yang dapat menggantinya dengan nama panggilan yang diketik.
 - Nama panggilan terlihat oleh lawan-lawan Anda dan di tabel, termasuk oleh anak-anak. Karena itu, **tidak diperbolehkan** nama panggilan yang:
   - menghina, merendahkan, atau mengancam seseorang;
   - mendiskriminasi berdasarkan ras, warna kulit, etnis, agama, asal-usul, gender, orientasi seksual, disabilitas, atau usia;

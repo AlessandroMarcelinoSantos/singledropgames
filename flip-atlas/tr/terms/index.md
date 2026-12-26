@@ -63,7 +63,7 @@ Bir maçın geçersiz sayılması otomatik olabilir. Askıya alma ve kapatma kar
 
 ## 4. Yazılan takma ad
 
-- Her oyuncunun rastgele belirlenmiş bir takma adı vardır. Bunu yazılmış bir takma adla yalnızca Google Play'e göre **18 yaşında veya daha büyük** olanlar ya da denetlenen bir hesapta Google Play'in bildirdiği **ebeveyn veya vasi onayına** sahip olanlar değiştirebilir.
+- Her oyuncunun rastgele belirlenmiş bir takma adı vardır. Bunu yazılmış bir takma adla yalnızca Google Play'e, Apple'a ya da PC'de giriş yaptıkları Google Hesabına veya KWS yaş doğrulamasına göre **18 yaşında veya daha büyük** olanlar ya da denetlenen bir hesapta Google Play'in veya Apple'ın bildirdiği **ebeveyn veya vasi onayına** sahip olanlar değiştirebilir.
 - Takma ad rakiplerinize ve tabloda görünür; çocuklar da onu görür. Bu nedenle şu özellikleri taşıyan bir takma ada **izin verilmez**:
   - birine hakaret eden, onu küçük düşüren veya tehdit eden;
   - ırk, renk, etnik köken, din, köken, cinsiyet, cinsel yönelim, engellilik veya yaş temelinde ayrımcılık yapan;

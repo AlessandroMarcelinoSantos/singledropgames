@@ -63,7 +63,7 @@ L'annulation d'une partie peut être automatique. La suspension et la fermeture 
 
 ## 4. Le pseudo saisi
 
-- Chaque joueur a un pseudo tiré au sort. Seules les personnes de **18 ans ou plus**, selon Google Play, ou qui ont l'**approbation du parent ou tuteur** indiquée par Google Play sur un compte supervisé, peuvent le remplacer par un pseudo saisi.
+- Chaque joueur a un pseudo tiré au sort. Seules les personnes de **18 ans ou plus**, selon Google Play, Apple ou, sur PC, selon le compte Google avec lequel elles se sont connectées ou la vérification de l'âge par KWS, ou qui ont l'**approbation du parent ou tuteur** indiquée par Google Play ou Apple sur un compte supervisé, peuvent le remplacer par un pseudo saisi.
 - Le pseudo est visible par vos adversaires et dans le classement, y compris par des enfants. C'est pourquoi **est interdit** tout pseudo qui :
   - offense, humilie ou menace quelqu'un ;
   - discrimine en raison de la race, de la couleur, de l'origine ethnique, de la religion, de l'origine, du genre, de l'orientation sexuelle, du handicap ou de l'âge ;
