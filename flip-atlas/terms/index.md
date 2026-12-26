@@ -61,7 +61,7 @@ A match may be voided automatically. Suspensions and account closures are always
 
 ## 4. Typed nicknames
 
-- Every player has a generated nickname. Only players who are **18 or older**, according to Google Play, Apple or, on PC, according to the Google Account they signed in with, or who have a **parent's approval** reported by Google Play or Apple on a supervised account, can replace it with a typed nickname.
+- Every player has a generated nickname. Only players who are **18 or older**, according to Google Play, Apple or, on PC, according to the Google Account they signed in with or the KWS age check, or who have a **parent's approval** reported by Google Play or Apple on a supervised account, can replace it with a typed nickname.
 - Your nickname is shown to your opponents and on the leaderboard, including to children. That's why a nickname **may not**:
   - insult, humiliate, or threaten anyone;
   - discriminate based on race, color, ethnicity, religion, origin, gender, sexual orientation, disability, or age;
