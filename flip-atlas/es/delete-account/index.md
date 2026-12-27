@@ -41,6 +41,8 @@ Respondemos y borramos la cuenta en un plazo máximo de 30 días, con una confir
 - El avatar y el banner elegidos.
 - Los puntos, la posición en la tabla de la temporada (sales de ella en el momento), las medallas, la evolución, los resultados en línea y los análisis del juego limpio.
 - La vinculación con Play Juegos, si existe: el código de jugador guardado en nuestro servidor.
+- La copia de tu progreso guardada en el servidor (las campañas, las estrellas y lo que ya viste en el juego).
+- El código cifrado de tu Cuenta de Google, si iniciaste sesión con Google o vinculaste Play Juegos, y el registro de los dispositivos de la cuenta.
 - Las jugadas de las partidas.
 
 **La otra excepción son las compras con dinero de los últimos 180 días.** Su registro se guarda durante 180 días después de cada compra, para el reembolso: el código de la cuenta, la fecha, el producto, el número de pedido, lo que se entregó, el reembolso y cuánto de lo comprado todavía no se había usado. No tiene apodo, dispositivo ni el identificador de la Cuenta de Google, y se borra solo al final del plazo.
@@ -49,10 +51,10 @@ Aparte de estas excepciones, no se guarda nada de la cuenta después de la elimi
 
 ## Lo que no se borra
 
-- **El progreso guardado en tu dispositivo** (niveles, estrellas y opciones). Queda solo en el dispositivo y desaparece cuando se desinstala el juego.
+- **El progreso guardado en tu dispositivo** (niveles, estrellas y opciones). Queda en el dispositivo y desaparece cuando se desinstala el juego.
 - **La autorización que le diste a Flip Atlas en tu Cuenta de Google.** Revócala en Cuenta de Google › Seguridad › Apps y servicios de terceros.
 - **Tu perfil de Google Play Juegos.** Es de Google. Para borrarlo, o borrar los datos de Flip Atlas guardados en él, usa el [perfil de Play Juegos](https://play.google.com/games/profile) o [Mi Cuenta de Google](https://myaccount.google.com).
 
-Una cuenta que pasa 12 meses sin ninguna actividad en línea (partida en línea o uso de la billetera: sincronizar las monedas, comprar o gastar) también se borra automáticamente, con las monedas. Las compras de los últimos 180 días se guardan como se describe arriba.
+Una cuenta que pasa 12 meses sin ninguna actividad en línea (partida en línea, sincronización del progreso o uso de la billetera: sincronizar las monedas, comprar o gastar) también se borra automáticamente, con las monedas. Las compras de los últimos 180 días se guardan como se describe arriba.
 
 Más detalles en la [política de privacidad](../privacy/).

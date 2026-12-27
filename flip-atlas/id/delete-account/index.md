@@ -41,6 +41,8 @@ Kami akan menjawab dan menghapus akun dalam waktu paling lama 30 hari, dengan ko
 - Avatar dan banner yang dipilih.
 - Poin, peringkat di tabel musim (Anda langsung keluar dari tabel), medali, perkembangan, hasil online, dan pemeriksaan permainan adil.
 - Tautan dengan Play Game, jika ada: kode pemain yang tersimpan di server kami.
+- Salinan progres game Anda yang disimpan di server (kampanye Anda, bintang Anda, dan apa yang sudah Anda lihat di dalam game).
+- Kode terenkripsi Akun Google Anda, jika Anda masuk dengan Google atau menautkan Play Game, dan catatan perangkat akun Anda.
 - Langkah-langkah dari pertandingan.
 
 **Pengecualian lainnya adalah pembelian dengan uang dalam 180 hari terakhir.** Catatan pembelian tersebut disimpan selama 180 hari setelah setiap pembelian, untuk keperluan pengembalian dana: kode akun, tanggal, produk, nomor pesanan, apa yang telah diserahkan, pengembalian dana, dan berapa banyak dari yang dibeli yang belum digunakan. Catatan ini tidak berisi nama panggilan, perangkat, maupun pengenal Akun Google, dan terhapus dengan sendirinya di akhir jangka waktu tersebut.
@@ -49,10 +51,10 @@ Di luar pengecualian tersebut, tidak ada data akun yang disimpan setelah penghap
 
 ## Yang tidak dihapus
 
-- **Progres yang tersimpan di perangkat Anda** (level, bintang, dan opsi). Progres ini hanya ada di perangkat dan hilang saat game dihapus instalannya.
+- **Progres yang tersimpan di perangkat Anda** (level, bintang, dan opsi). Progres ini ada di perangkat dan hilang saat game dihapus instalannya.
 - **Izin yang diberikan kepada Flip Atlas di Akun Google Anda.** Cabut izin tersebut di Akun Google › Keamanan › Aplikasi dan layanan pihak ketiga.
 - **Profil Google Play Game Anda.** Profil itu milik Google. Untuk menghapusnya, atau menghapus data Flip Atlas yang tersimpan di dalamnya, gunakan [profil Play Game](https://play.google.com/games/profile) atau [Akun Google Saya](https://myaccount.google.com).
 
-Akun yang tidak memiliki aktivitas online apa pun selama 12 bulan (pertandingan online atau penggunaan dompet: menyinkronkan koin, membeli, atau membelanjakan) juga dihapus secara otomatis, beserta koinnya. Pembelian dalam 180 hari terakhir tetap disimpan seperti dijelaskan di atas.
+Akun yang tidak memiliki aktivitas online apa pun selama 12 bulan (pertandingan online, sinkronisasi progres, atau penggunaan dompet: menyinkronkan koin, membeli, atau membelanjakan) juga dihapus secara otomatis, beserta koinnya. Pembelian dalam 180 hari terakhir tetap disimpan seperti dijelaskan di atas.
 
 Detail selengkapnya dalam [kebijakan privasi](../privacy/).

@@ -41,6 +41,8 @@ Bu bilgiler hesabı güvenli bir şekilde bulmaya yetmezse silmeden önce ek bil
 - Seçilen avatar ve banner.
 - Puanlar, sezon tablosundaki sıra (tablodan hemen çıkarsınız), madalyalar, gelişim, çevrimiçi sonuçlar ve adil oyun incelemeleri.
 - Varsa Play Oyunlar bağlantısı: sunucumuzda saklanan oyuncu kodu.
+- Sunucuda saklanan oyun ilerlemenizin kopyası (kampanyalarınız, yıldızlarınız ve oyunda zaten gördükleriniz).
+- Google ile giriş yaptıysanız veya Play Oyunlar'ı bağladıysanız Google Hesabınızın şifrelenmiş kodu ve hesabınızın cihazlarının kaydı.
 - Maçların hamleleri.
 
 **Diğer istisna, son 180 gündeki parayla yapılan satın almalardır.** Bunların kaydı iade için her satın almadan sonra 180 gün boyunca saklanır: hesap kodu, tarih, ürün, sipariş numarası, teslim edilenler, iade ve satın alınanların ne kadarının henüz kullanılmamış olduğu. Bu kayıtta takma ad, cihaz veya Google Hesabı tanımlayıcısı bulunmaz ve süre sonunda kendiliğinden silinir.
@@ -49,10 +51,10 @@ Bu istisnalar dışında, silme işleminden sonra hesaptan hiçbir şey saklanma
 
 ## Silinmeyenler
 
-- **Cihazınızda kayıtlı ilerleme** (bölümler, yıldızlar ve ayarlar). Bu ilerleme yalnızca cihazda kalır ve oyun kaldırıldığında kaybolur.
+- **Cihazınızda kayıtlı ilerleme** (bölümler, yıldızlar ve ayarlar). Bu ilerleme cihazda kalır ve oyun kaldırıldığında kaybolur.
 - **Google Hesabınızda Flip Atlas'a verilen yetki.** Google Hesabı › Güvenlik › Üçüncü taraf uygulamalar ve hizmetler bölümünden iptal edin.
 - **Google Play Oyunlar profiliniz.** Bu profil Google'a aittir. Profili veya içinde saklanan Flip Atlas verilerini silmek için [Play Oyunlar profilini](https://play.google.com/games/profile) ya da [Google Hesabım](https://myaccount.google.com) sayfasını kullanın.
 
-12 ay boyunca hiçbir çevrimiçi etkinlik (çevrimiçi maç veya cüzdan kullanımı: jetonları senkronize etmek, satın almak veya harcamak) olmayan bir hesap da jetonlarıyla birlikte otomatik olarak silinir. Son 180 gündeki satın almalar yukarıda açıklandığı şekilde saklanır.
+12 ay boyunca hiçbir çevrimiçi etkinlik (çevrimiçi maç, ilerleme senkronizasyonu veya cüzdan kullanımı: jetonları senkronize etmek, satın almak veya harcamak) olmayan bir hesap da jetonlarıyla birlikte otomatik olarak silinir. Son 180 gündeki satın almalar yukarıda açıklandığı şekilde saklanır.
 
 Daha fazla ayrıntı [gizlilik politikasında](../privacy/).

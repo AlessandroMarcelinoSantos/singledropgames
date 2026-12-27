@@ -11,7 +11,7 @@ Diese Datenschutzerklärung erläutert, wie das Spiel **Flip Atlas** von Single 
 **Verantwortlicher:** Single Drop Games LTDA (CNPJ 70.804.189/0001-50), R. Olegário Paiva, 670, sala 02, Centro, 08780-040 Mogi das Cruzes/SP, Brasilien. contact@singledropgames.com
 
 **Zusammenfassung:**
-- **Wenn du allein oder gegen den Roboter spielst,** bleibt dein Fortschritt auf dem Gerät. Wenn du Münzen verdienst oder ausgibst, nutzt das Spiel ein anonymes Konto auf unserem Server, um sie aufzubewahren (siehe „Die Münzen“).
+- **Wenn du allein oder gegen den Roboter spielst,** bleibt dein Fortschritt auf dem Gerät. Wenn du Münzen verdienst oder ausgibst, nutzt das Spiel ein anonymes Konto auf unserem Server, um sie aufzubewahren, und dieses Konto erhält auch eine Kopie deines Fortschritts, damit du auf einem anderen Gerät mit demselben Konto weiterspielen kannst (siehe „Die Münzen“ und „Dasselbe Konto am PC und auf dem Smartphone“).
 - **Im Online-VERSUS und im Online-CO-OP** sendet das Spiel nur das an unseren Server, was für die Partie nötig ist:
   - eine anonyme Nummer, die das Spiel selbst zufällig erzeugt;
   - den Avatar und das Banner, die du auswählst, und, wenn du es möchtest, den Spitznamen, den du eingibst (für Personen ab 18 Jahren oder mit einer von Google Play oder Apple mitgeteilten Genehmigung der erziehungsberechtigten Person; am PC für Personen, die sich mit einem Google-Konto ab 18 Jahren anmelden, siehe „Die Altersgruppe“);
@@ -26,10 +26,10 @@ Diese Datenschutzerklärung erläutert, wie das Spiel **Flip Atlas** von Single 
 
 ## Allein spielen
 
-- Der Fortschritt (geschaffte Level, Sterne und gewählte Optionen) wird nur im internen Speicher deines Geräts gespeichert, im privaten Bereich der App.
+- Der Fortschritt (geschaffte Level, Sterne und gewählte Optionen) wird im internen Speicher deines Geräts gespeichert, im privaten Bereich der App. Sobald das Spiel das anonyme Konto auf unserem Server hat (siehe „Die Münzen“), geht auch eine Kopie des Fortschritts dorthin; die gewählten Optionen nicht.
 - Auch die Partien gegen den Roboter nutzen kein Internet.
 - Die Münzen und die Power-ups sind die Ausnahme: siehe „Die Münzen“ weiter unten.
-- Wenn du das Spiel deinstallierst, werden diese Daten gelöscht.
+- Wenn du das Spiel deinstallierst, werden diese Daten von deinem Gerät gelöscht. Die Kopie auf dem Server folgt der Speicherfrist des Kontos (siehe „Die Münzen“).
 
 ## Die Münzen
 
@@ -40,13 +40,32 @@ Wenn du zum ersten Mal Münzen verdienst oder den SHOP öffnest, erstellt das Sp
 | Die anonyme Installationsnummer, vom Spiel zufällig erzeugt (dieselbe wie im Online-Modus), und der kurze Kontocode | Wissen, wem die Münzen gehören, ohne Namen oder E-Mail-Adresse, und eine Löschanfrage per E-Mail ermöglichen | Bis du deine Daten löschst oder nach 12 Monaten ohne jede Online-Aktivität |
 | Das Münzguthaben, der Bestand an Power-ups und die Aufzeichnung jedes Gewinns und jeder Ausgabe (wie viel, wofür und wann) | Die Münzen und Power-ups aufbewahren und verhindern, dass sie außerhalb des Spiels kopiert oder erzeugt werden | Dieselbe Frist wie das Konto |
 | Welche Orte den Bonus für den abgeschlossenen Ort bereits ausgezahlt haben | Denselben Bonus nicht zweimal auszahlen | Dieselbe Frist wie das Konto |
+| Der Fortschritt jeder Kampagne (ihr Name, die Daten ihrer Erstellung und des letzten Spielens, geschaffte Level und Szenen, Sterne, die Nutzung von Rückgängig und Neustart in jeder Szene, freigeschaltete Orte und der Tausch von Münzen gegen Sterne, mit einer Zufallsnummer pro Gerät nur zum Zusammenzählen) und was du im Spiel bereits gesehen oder akzeptiert hast: Dialogzeilen, Angebote, Tutorials und Fairplay | Eine Kopie deines Fortschritts aufbewahren und auf einem anderen Gerät mit demselben Konto dort weitermachen, wo du aufgehört hast | Dieselbe Frist wie das Konto |
 | Die Züge, mit denen die Szenen eines Ortes gewonnen wurden (nur die Tasten und die beim TELEPORTIEREN gewählten Felder) | Der Server spielt die Züge nach, um die Münzen dieses Ortes zu prüfen | Werden nicht auf dem Server gespeichert: Er prüft sie und verwirft sie sofort |
 | Die Kennung deines Google-Kontos, nur wenn du etwas kaufst | Speichern, was du gekauft hast, und es auf einem anderen Gerät wiederherstellen | Dieselbe Frist wie das Konto |
 | Jeder Kauf: das Datum, das Produkt, die Bestellnummer bei Google Play, was geliefert wurde, und die Erstattung, falls es eine gab | Das Gekaufte liefern, die Zahlung mit Google Play abgleichen und Erstattungsanfragen bearbeiten | Dieselbe Frist wie das Konto. **Wird das Konto gelöscht, bleiben sie bis 180 Tage nach jedem Kauf gespeichert** (siehe „Deine Daten löschen“) |
 
 - **Auf dem Gerät:** Das Spiel speichert die kürzeste Zugfolge, mit der jede Szene gewonnen wurde, um sie zu senden, wenn du den Ort abschließt. Ohne Internet wartet sie und wird bei der nächsten Verbindung gesendet. Sobald der Server den Ort ausgezahlt hat, löscht das Gerät diese Züge.
-- Der Server erhält weder die Sterne noch die gewählten Optionen: Sie bleiben nur auf dem Gerät.
-- **Wenn du das Spiel deinstallierst:** Die anonyme Nummer verschwindet vom Gerät, und die Münzen bleiben an das alte Konto gebunden, das nach 12 Monaten ohne Nutzung gelöscht wird. Um es früher zu löschen, nutze den Button vor dem Deinstallieren.
+- Der Server erhält weder die gewählten Optionen noch die Einstellungen, die Aufnahmen oder die Reihenfolge der Galerie: Sie bleiben nur auf dem Gerät. Ohne Internet wartet der Fortschritt auf dem Gerät und wird bei der nächsten Verbindung hochgeladen.
+- **Wenn du das Spiel deinstallierst:** Die anonyme Nummer verschwindet vom Gerät, und die Münzen und die Kopie des Fortschritts bleiben an das alte Konto gebunden, das nach 12 Monaten ohne Nutzung gelöscht wird. Um es früher zu löschen, nutze den Button vor dem Deinstallieren.
+
+## Dasselbe Konto am PC und auf dem Smartphone
+
+Du kannst dasselbe Spielkonto am PC und auf deinem Smartphone nutzen, mit deinen Münzen, deinen Käufen und der Kopie deines Fortschritts. Das ist optional: Ohne Anmeldung behält jedes Gerät sein eigenes anonymes Konto.
+- **Auf dem Smartphone** meldet sich das Konto über Play Spiele an, mit MIT PLAY SPIELE VERKNÜPFEN oder MIT PLAY SPIELE ANMELDEN (siehe „Mit Play Spiele verknüpfen“).
+- **Am PC** mit dem Button MIT GOOGLE ANMELDEN im PROFIL. Dein Browser öffnet die Anmeldeseite von Google, und Flip Atlas fragt nur die Kennung deines Google-Kontos und deine Altersgruppe ab, ohne E-Mail-Adresse, Namen oder Foto. Die Altersgruppe bleibt nur auf dem PC (siehe „Die Altersgruppe“).
+
+| Was | Wofür | Wie lange |
+|---|---|---|
+| Ein verschlüsselter Code der Kennung deines Google-Kontos (ein Hash, also ein mit einem geheimen Schlüssel des Servers berechneter Fingerabdruck, aus dem sich die Kennung nicht zurückgewinnen lässt) und das Datum der Verknüpfung | Dasselbe Spielkonto am PC und auf dem Smartphone finden | Bis du deine Daten löschst oder nach 12 Monaten ohne jede Online-Aktivität |
+
+- **Was wir nicht speichern:** Deine E-Mail-Adresse, deinen Namen, dein Foto und die Autorisierung von Google. Der Server prüft bei Google nur, ob die Anmeldung gültig ist, und verwirft die Antwort, ohne sie aufzuzeichnen.
+- **Die Geräte deines Kontos:** Für jedes Gerät, das sich anmeldet, speichert der Server einen Hash (Fingerabdruck) der anonymen Nummer des Geräts, nicht die Nummer selbst, seinen Typ (Smartphone, PC oder iPhone) und das Datum sowie, welches Gerät gerade online ist. So kann ein Konto gleichzeitig ein Smartphone und einen PC haben, wobei immer nur eines online ist. Das wird mit dem Konto gelöscht.
+
+**Konten vereinen:** Wenn das Gerät bereits Fortschritt in einem eigenen Konto hatte, zeigt der Bildschirm KONTEN VEREINEN beide an, und du wählst, wohin jede Kampagne geht. Nichts wird vereint, bevor du auf VEREINEN tippst.
+- Das Google-Konto behält den Fortschritt, die Käufe und die Medaillen beider Konten; Spitzname, Avatar und Banner sind die des Google-Kontos.
+- Gekaufte und noch nicht genutzte Münzen und Power-ups werden zusammengezählt. Kostenlose Münzen und Power-ups des Geräts nicht; übernommen werden nur Level-Belohnungen, die das Google-Konto noch nicht erhalten hat.
+- Beim Konto, das wegfällt, wird die Verknüpfung aufgehoben, und sein verschlüsselter Code wird sofort gelöscht. Der Rest bleibt 30 Tage auf dem Server, nur damit der Support einen Fehler rückgängig machen kann, und wird dann gelöscht.
 
 ## Käufe mit Echtgeld
 
@@ -123,7 +142,8 @@ Wenn du das Online-VERSUS betrittst, verbindet sich das Spiel mit dem Server von
 - Unser Server speichert nur den Spielercode, den Play Spiele für Flip Atlas erstellt. Wir speichern weder deinen Namen noch deine E-Mail-Adresse noch dein Profilbild, und nichts aus deinem Play Spiele-Profil wird anderen Spielern angezeigt.
 - Anmeldung und Profil gehören Google und unterliegen der [Datenschutzerklärung von Google](https://policies.google.com/privacy).
 - Bei beaufsichtigten Konten von Kindern hängt das Play Spiele-Profil von der Genehmigung der erziehungsberechtigten Person in Family Link ab.
-- MEINE SERVERDATEN LÖSCHEN löscht das Konto und den Spielercode von unserem Server, ohne eine Aufzeichnung zu hinterlassen. Die Berechtigung, die du Flip Atlas erteilt hast, bleibt in deinem Google-Konto, und du kannst sie in den Einstellungen des Google-Kontos unter „Drittanbieter-Apps und -Dienste“ widerrufen.
+- Beim Verknüpfen speichert der Server auch den verschlüsselten Code deines Google-Kontos, damit dasselbe Konto am PC funktioniert (siehe „Dasselbe Konto am PC und auf dem Smartphone“).
+- MEINE SERVERDATEN LÖSCHEN löscht das Konto, den Spielercode und den verschlüsselten Code von unserem Server, ohne eine Aufzeichnung zu hinterlassen. Die Berechtigung, die du Flip Atlas erteilt hast, bleibt in deinem Google-Konto, und du kannst sie in den Einstellungen des Google-Kontos unter „Drittanbieter-Apps und -Dienste“ widerrufen.
 
 **Was dein Gegner sieht:**
 - deinen Spitznamen (zufällig erzeugt oder, wenn du darfst und es möchtest, eingegeben);
@@ -177,7 +197,7 @@ Im Online-CO-OP spielen zwei Personen gemeinsam dieselbe Szene, jede auf ihrem e
 
 Wie im VERSUS erhält sein Gerät außerdem einen technischen Code deines Kontos, der nicht auf dem Bildschirm erscheint und nur für den Button MELDEN dient.
 
-**Was es nicht gibt:** Es gibt keinen Chat, keine Reaktionen und keinen freien Text zwischen den beiden. Das Online-CO-OP bringt keine Punkte und zählt nicht für die Saisontabelle. Die Sterne bleiben auf deinem Gerät gespeichert, wie beim Spielen allein. Der Server vermerkt nur die Szene und die Farbe, die das Duo gemeinsam gewonnen hat, in beiden Konten, damit dies als Nachweis für diese Szene bei den Münzen für den abgeschlossenen Ort gilt; das bleibt gespeichert, bis das Konto gelöscht wird.
+**Was es nicht gibt:** Es gibt keinen Chat, keine Reaktionen und keinen freien Text zwischen den beiden. Das Online-CO-OP bringt keine Punkte und zählt nicht für die Saisontabelle. Die Sterne bleiben auf deinem Gerät und in der Kopie des Fortschritts deines Kontos gespeichert, wie beim Spielen allein. Der Server vermerkt nur die Szene und die Farbe, die das Duo gemeinsam gewonnen hat, in beiden Konten, damit dies als Nachweis für diese Szene bei den Münzen für den abgeschlossenen Ort gilt; das bleibt gespeichert, bis das Konto gelöscht wird.
 
 ## Spitznamen und Meldungen
 
@@ -209,9 +229,9 @@ Wie im VERSUS erhält sein Gerät außerdem einen technischen Code deines Kontos
   Wenn Prüfung und Einspruch abgeschlossen sind, wird der Rest deines Kontos gelöscht. Nach den Fristen der [Nutzungsbedingungen](../terms/) dauert das höchstens 7 Tage, wenn die Meldung gegen dich gerichtet war, und bis zu 44 Tage, wenn du gemeldet hast, wegen der Einspruchsfrist der anderen Person.
 - Das Spiel erzeugt eine neue Nummer. Wenn du wieder online gehst, beginnst du bei null.
 - **Was gelöscht wurde, kommt nicht zurück** (auch die gekauften Münzen nicht; siehe die [Nutzungsbedingungen](../terms/)), und das Spiel weist dich darauf hin, bevor du bestätigst.
-- Der auf dem Gerät gespeicherte Fortschritt (Level und Sterne) ist nicht betroffen.
+- Der auf dem Gerät gespeicherte Fortschritt (Level und Sterne) ist nicht betroffen. Der auf dem Server gespeicherte Fortschritt und der verschlüsselte Code deines Google-Kontos werden gelöscht.
 
-**Automatische Löschung:** Ein Konto, das 12 Monate lang keinerlei Online-Aktivität hat, wird ebenfalls gelöscht, mitsamt den Münzen. Als Aktivität zählen das Spielen einer Online-Partie und die Nutzung der Wallet: Münzen synchronisieren, kaufen oder ausgeben. Auch hier bleiben die Käufe der letzten 180 Tage wie oben beschrieben gespeichert.
+**Automatische Löschung:** Ein Konto, das 12 Monate lang keinerlei Online-Aktivität hat, wird ebenfalls gelöscht, mitsamt den Münzen. Als Aktivität zählen das Spielen einer Online-Partie, das Synchronisieren des Fortschritts und die Nutzung der Wallet: Münzen synchronisieren, kaufen oder ausgeben. Auch hier bleiben die Käufe der letzten 180 Tage wie oben beschrieben gespeichert.
 
 **Wenn du das Spiel deinstallierst:**
 - verschwindet die anonyme Nummer vom Gerät, und das Spiel kann das alte Konto nicht mehr löschen;
@@ -273,6 +293,7 @@ Flip Atlas kann von Kindern gespielt werden und nimmt am Familienprogramm von Go
 - Das Spiel wird über Google Play vertrieben. Die Käufe erfolgen über Google Play. Die Kaufbibliothek von Google, die im Spiel enthalten ist, sendet technische Daten des Geräts an Google (wie Modell, Sprache, Land und Netzwerktyp), gemäß der Datenschutzerklärung von Google. Das Spiel sieht die Zahlungsdaten nicht. Google kann technische Daten zu Installation, Leistung und Abstürzen erheben, gemäß der [Datenschutzerklärung von Google](https://policies.google.com/privacy). Diese Daten werden von Google verarbeitet und nicht von Single Drop Games.
 - Die Altersgruppe und die Genehmigung der erziehungsberechtigten Person stammen aus der API Play Age Signals von Google Play. Sie werden nur auf dem Gerät gelesen und verwendet, wie unter „Kinder und Jugendliche“ beschrieben, und nie an unseren Server gesendet.
 - Am PC stammt die Altersgruppe aus deinem Google-Konto, über die Google-Anmeldung, nur wenn du auf ALTER ÜBER GOOGLE BESTÄTIGEN tippst. Sie wird nur auf dem PC gelesen und verwendet und nie an unseren Server gesendet. Google wickelt die Anmeldung gemäß der [Datenschutzerklärung von Google](https://policies.google.com/privacy) ab.
+- Am PC übermittelt die Google-Anmeldung über den Button MIT GOOGLE ANMELDEN unserem Server nur die Kennung des Kontos, die bei Google geprüft und verschlüsselt gespeichert wird (siehe „Dasselbe Konto am PC und auf dem Smartphone“).
 - Am PC wird die optionale Altersprüfung von Kids Web Services Ltd (Vereinigtes Königreich), einem Unternehmen von Epic Games, gemäß der [Datenschutzerklärung von KWS](https://www.kidswebservices.com/privacy-policy) durchgeführt. KWS verarbeitet deine E-Mail-Adresse und die Prüfungsdaten im Vereinigten Königreich, in den Vereinigten Staaten und in anderen Ländern, in denen KWS und seine Partner tätig sind, mit den von den Datenschutzgesetzen geforderten Garantien (internationale Übermittlung). Der Hash der E-Mail-Adresse im AgeGraph gehört KWS, das dafür als Verantwortlicher zuständig ist. Unser Server erhält von KWS nur das Ergebnis.
 - Auf iPhone und iPad stammen die Altersgruppe und die Genehmigung der erziehungsberechtigten Person von Apple (Declared Age Range). Sie werden nur auf dem Gerät gelesen und verwendet und nie an unseren Server gesendet.
 - Die Online-Verbindung läuft über Cloudflare, wie oben beschrieben.

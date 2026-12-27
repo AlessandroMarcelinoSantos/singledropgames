@@ -41,6 +41,8 @@ Odpowiadamy i usuwamy konto w ciągu 30 dni, z potwierdzeniem przesłanym e-mail
 - Wybrany awatar i baner.
 - Punkty, pozycja w tabeli sezonu (znikasz z niej natychmiast), medale, postępy, wyniki online i analizy fair play.
 - Połączenie z Grami Play, jeśli istnieje: kod gracza przechowywany na naszym serwerze.
+- Kopia Twojego postępu przechowywana na serwerze (kampanie, gwiazdki i to, co zostało już wyświetlone w grze).
+- Zaszyfrowany kod Twojego konta Google, jeśli logowano się przez Google lub połączono Gry Play, oraz rejestr urządzeń konta.
 - Ruchy z rozgrywek.
 
 **Drugim wyjątkiem są zakupy za prawdziwe pieniądze z ostatnich 180 dni.** Ich rejestr jest przechowywany przez 180 dni od każdego zakupu, na potrzeby zwrotu: kod konta, data, produkt, numer zamówienia, co zostało dostarczone, zwrot oraz jaka część zakupionych produktów nie została jeszcze wykorzystana. Rejestr ten nie zawiera pseudonimu, urządzenia ani identyfikatora konta Google i jest automatycznie usuwany po upływie terminu.
@@ -49,10 +51,10 @@ Poza tymi wyjątkami po usunięciu nic z konta nie jest przechowywane.
 
 ## Co nie jest usuwane
 
-- **Postęp zapisany na Twoim urządzeniu** (poziomy, gwiazdki i opcje). Pozostaje on tylko na urządzeniu i znika po odinstalowaniu gry.
+- **Postęp zapisany na Twoim urządzeniu** (poziomy, gwiazdki i opcje). Pozostaje on na urządzeniu i znika po odinstalowaniu gry.
 - **Uprawnienie przyznane Flip Atlas na Twoim koncie Google.** Cofnij je w: Konto Google › Bezpieczeństwo › Aplikacje i usługi innych firm.
 - **Twój profil w Grach Google Play.** Należy on do Google. Aby go usunąć lub usunąć zapisane w nim dane Flip Atlas, użyj [profilu Gier Play](https://play.google.com/games/profile) lub strony [Moje konto Google](https://myaccount.google.com).
 
-Konto, które przez 12 miesięcy nie wykazuje żadnej aktywności online (rozgrywki online ani korzystania z portfela: synchronizacji monet, zakupów lub wydawania), również jest usuwane automatycznie, razem z monetami. Zakupy z ostatnich 180 dni są przechowywane w sposób opisany powyżej.
+Konto, które przez 12 miesięcy nie wykazuje żadnej aktywności online (rozgrywki online, synchronizacji postępu ani korzystania z portfela: synchronizacji monet, zakupów lub wydawania), również jest usuwane automatycznie, razem z monetami. Zakupy z ostatnich 180 dni są przechowywane w sposób opisany powyżej.
 
 Więcej szczegółów w [polityce prywatności](../privacy/).

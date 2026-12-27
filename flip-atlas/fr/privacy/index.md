@@ -11,7 +11,7 @@ Cette politique explique comment le jeu **Flip Atlas**, de Single Drop Games, tr
 **Responsable du traitement:** Single Drop Games LTDA (CNPJ 70.804.189/0001-50), R. Olegário Paiva, 670, sala 02, Centro, 08780-040 Mogi das Cruzes/SP, Brésil. contact@singledropgames.com
 
 **Résumé :**
-- **En jouant seul ou contre le robot,** votre progression reste sur l'appareil. Quand vous gagnez ou dépensez des pièces, le jeu utilise un compte anonyme sur notre serveur pour les conserver (voir « Les pièces »).
+- **En jouant seul ou contre le robot,** votre progression reste sur l'appareil. Quand vous gagnez ou dépensez des pièces, le jeu utilise un compte anonyme sur notre serveur pour les conserver, et ce compte reçoit aussi une copie de votre progression, pour que vous puissiez continuer sur un autre appareil avec le même compte (voir « Les pièces » et « Le même compte sur PC et sur téléphone »).
 - **Dans le VERSUS et le CO-OP en ligne,** le jeu n'envoie à notre serveur que le strict nécessaire pour la partie :
   - un numéro anonyme tiré au sort par le jeu lui-même ;
   - l'avatar et la bannière que vous choisissez et, si vous le souhaitez, le pseudo que vous saisissez (pour les personnes de 18 ans ou plus, ou avec l'approbation du parent ou tuteur indiquée par Google Play ou Apple ; sur PC, pour les personnes qui se connectent avec un compte Google de 18 ans ou plus, voir « La tranche d'âge ») ;
@@ -26,10 +26,10 @@ Cette politique explique comment le jeu **Flip Atlas**, de Single Drop Games, tr
 
 ## Jouer seul
 
-- La progression (niveaux réussis, étoiles et options choisies) est enregistrée uniquement dans la mémoire interne de votre appareil, dans la zone privée de l'application.
+- La progression (niveaux réussis, étoiles et options choisies) est enregistrée dans la mémoire interne de votre appareil, dans la zone privée de l'application. Lorsque le jeu a le compte anonyme sur notre serveur (voir « Les pièces »), une copie de la progression y est aussi envoyée ; les options choisies, non.
 - Les parties contre le robot n'utilisent pas non plus Internet.
 - Les pièces et les bonus sont l'exception : voir « Les pièces », ci-dessous.
-- Si vous désinstallez le jeu, ces données sont effacées.
+- Si vous désinstallez le jeu, ces données sont effacées de l'appareil. La copie sur le serveur suit la durée de conservation du compte (voir « Les pièces »).
 
 ## Les pièces
 
@@ -40,13 +40,32 @@ La première fois que vous gagnez des pièces ou ouvrez la BOUTIQUE, le jeu cré
 | Le numéro anonyme de l'installation, tiré au sort par le jeu (le même que pour le jeu en ligne), et le code court du compte | Savoir à qui appartiennent les pièces, sans nom ni e-mail, et permettre de demander la suppression par e-mail | Jusqu'à ce que vous supprimiez vos données, ou après 12 mois sans aucune activité en ligne |
 | Le solde de pièces, le stock de bonus et l'historique de chaque gain ou dépense (combien, pourquoi et quand) | Conserver les pièces et les bonus et empêcher qu'ils soient copiés ou créés en dehors du jeu | La même durée que le compte |
 | Les lieux pour lesquels la prime de lieu complet a déjà été versée | Ne pas verser deux fois la même prime | La même durée que le compte |
+| La progression de chaque campagne (son nom, les dates de sa création et de la dernière partie, les niveaux et les scènes réussis, les étoiles, l'utilisation de l'annulation et du redémarrage dans chaque scène, les lieux débloqués et les échanges de pièces contre des étoiles, avec un numéro aléatoire pour chaque appareil uniquement pour les additionner) et ce que vous avez déjà vu ou accepté dans le jeu : les répliques, les offres, les tutoriels et le fair-play | Conserver une copie de la progression et reprendre là où vous en étiez sur un autre appareil avec le même compte | La même durée que le compte |
 | Les coups qui ont réussi les scènes d'un lieu (uniquement les touches et les cases choisies avec TÉLÉPORTER) | Le serveur rejoue les coups pour vérifier les pièces de ce lieu | Ils ne sont pas conservés sur le serveur : il les vérifie et les supprime aussitôt |
 | L'identifiant de votre compte Google, uniquement si vous faites un achat | Conserver ce que vous avez acheté et le récupérer sur un autre appareil | La même durée que le compte |
 | Chaque achat : la date, le produit, le numéro de commande Google Play, ce qui a été livré et le remboursement, le cas échéant | Livrer ce qui a été acheté, vérifier le paiement auprès de Google Play et traiter les demandes de remboursement | La même durée que le compte. **Si le compte est supprimé, ces données sont conservées jusqu'à 180 jours après chaque achat** (voir « Supprimer vos données ») |
 
 - **Sur l'appareil :** le jeu conserve la suite de coups la plus courte qui a réussi chaque scène, pour l'envoyer quand vous complétez le lieu. Sans Internet, elle attend et part à la prochaine connexion. Une fois le lieu payé par le serveur, l'appareil efface ces coups.
-- Le serveur ne reçoit ni les étoiles ni les options choisies : elles restent uniquement sur l'appareil.
-- **Si vous désinstallez le jeu :** le numéro anonyme disparaît de l'appareil, et les pièces restent liées à l'ancien compte, qui est supprimé après 12 mois sans utilisation. Pour le supprimer plus tôt, utilisez le bouton avant de désinstaller.
+- Le serveur ne reçoit ni les options choisies, ni les réglages, ni les enregistrements, ni l'ordre de la galerie : ils restent uniquement sur l'appareil. Sans Internet, la progression attend sur l'appareil et part à la prochaine connexion.
+- **Si vous désinstallez le jeu :** le numéro anonyme disparaît de l'appareil, et les pièces et la copie de la progression restent liées à l'ancien compte, qui est supprimé après 12 mois sans utilisation. Pour le supprimer plus tôt, utilisez le bouton avant de désinstaller.
+
+## Le même compte sur PC et sur téléphone
+
+Vous pouvez utiliser le même compte de jeu sur PC et sur votre téléphone, avec vos pièces, vos achats et la copie de votre progression. C'est facultatif : sans connexion, chaque appareil garde son propre compte anonyme.
+- **Sur votre téléphone,** le compte se connecte via Play Jeux, avec ASSOCIER À PLAY JEUX ou SE CONNECTER AVEC PLAY JEUX (voir « Associer à Play Jeux »).
+- **Sur PC,** avec le bouton SE CONNECTER AVEC GOOGLE, dans le PROFIL. Le navigateur ouvre la page de connexion de Google, et Flip Atlas ne demande que l'identifiant de votre compte Google et votre tranche d'âge, sans e-mail, ni nom, ni photo. La tranche d'âge reste uniquement sur le PC (voir « La tranche d'âge »).
+
+| Quoi | Pour quoi faire | Pendant combien de temps |
+|---|---|---|
+| Un code chiffré de l'identifiant de votre compte Google (un hachage, c'est-à-dire une empreinte calculée avec une clé secrète du serveur, à partir de laquelle on ne peut pas retrouver l'identifiant) et la date de l'association | Retrouver le même compte de jeu sur PC et sur téléphone | Jusqu'à ce que vous supprimiez vos données, ou après 12 mois sans aucune activité en ligne |
+
+- **Ce que nous ne conservons pas :** l'e-mail, le nom, la photo et l'autorisation de Google. Le serveur vérifie seulement auprès de Google que la connexion est valide et supprime la réponse sans l'enregistrer.
+- **Les appareils du compte :** pour chaque appareil qui se connecte, le serveur conserve une empreinte (hachage) du numéro anonyme de l'appareil, sans le numéro lui-même, son type (téléphone, PC ou iPhone) et la date, ainsi que l'appareil qui est en ligne en ce moment. Cela permet à un compte d'avoir un téléphone et un PC en même temps, avec un seul en ligne à la fois. Ces données sont supprimées avec le compte.
+
+**Fusionner les comptes :** si l'appareil avait déjà une progression sur son propre compte, l'écran FUSIONNER LES COMPTES affiche les deux, et vous choisissez où va chaque campagne. Rien n'est fusionné tant que vous ne touchez pas FUSIONNER.
+- Le compte Google conserve la progression, les achats et les médailles des deux comptes ; le pseudo, l'avatar et la bannière sont ceux du compte Google.
+- Les pièces et les bonus achetés et pas encore utilisés s'additionnent. Les pièces et les bonus gratuits de l'appareil ne s'additionnent pas ; seules les récompenses de niveau que le compte Google n'a pas encore reçues sont transférées.
+- Le compte qui part est dissocié, et son code chiffré est supprimé immédiatement. Le reste est conservé 30 jours sur le serveur, uniquement pour que l'assistance puisse annuler une erreur, puis il est supprimé.
 
 ## Les achats avec de l'argent réel
 
@@ -123,7 +142,8 @@ Quand vous entrez dans le VERSUS en ligne, le jeu se connecte au serveur de Sing
 - Notre serveur conserve uniquement le code de joueur que Play Jeux crée pour Flip Atlas. Nous ne conservons ni votre nom, ni votre e-mail, ni votre photo de profil, et rien de votre profil Play Jeux n'est visible par les autres joueurs.
 - La connexion et le profil relèvent de Google et suivent les [règles de confidentialité de Google](https://policies.google.com/privacy).
 - Sur les comptes supervisés d'enfants, le profil Play Jeux dépend de l'approbation du parent ou tuteur dans Family Link.
-- SUPPRIMER MES DONNÉES DU SERVEUR supprime le compte et le code de joueur de notre serveur, sans laisser de trace. L'autorisation que vous avez donnée à Flip Atlas reste dans votre compte Google, et vous pouvez la révoquer dans les paramètres du compte Google, sous « Applications et services tiers ».
+- Lors de l'association, le serveur conserve aussi le code chiffré de votre compte Google, pour que le même compte fonctionne sur PC (voir « Le même compte sur PC et sur téléphone »).
+- SUPPRIMER MES DONNÉES DU SERVEUR supprime le compte, le code de joueur et le code chiffré de notre serveur, sans laisser de trace. L'autorisation que vous avez donnée à Flip Atlas reste dans votre compte Google, et vous pouvez la révoquer dans les paramètres du compte Google, sous « Applications et services tiers ».
 
 **Ce que voit votre adversaire :**
 - votre pseudo (tiré au sort ou, si vous le pouvez et le souhaitez, saisi) ;
@@ -177,7 +197,7 @@ Dans le CO-OP en ligne, deux personnes jouent ensemble la même scène, chacune 
 
 Comme dans le VERSUS, son appareil reçoit aussi un code technique de votre compte, qui n'apparaît pas à l'écran et sert uniquement au bouton SIGNALER.
 
-**Ce qui n'existe pas :** il n'y a ni discussion, ni réactions, ni texte libre entre les deux joueurs. Le CO-OP en ligne ne rapporte pas de points et ne compte pas pour le classement de la saison. Les étoiles sont enregistrées sur votre appareil, comme en jeu solo. Le serveur note uniquement la scène et la couleur que le duo a réussies ensemble, sur les comptes des deux joueurs, pour qu'elles comptent comme preuve de cette scène pour les pièces de lieu complet ; cette information est conservée jusqu'à la suppression du compte.
+**Ce qui n'existe pas :** il n'y a ni discussion, ni réactions, ni texte libre entre les deux joueurs. Le CO-OP en ligne ne rapporte pas de points et ne compte pas pour le classement de la saison. Les étoiles sont enregistrées sur votre appareil et dans la copie de la progression de votre compte, comme en jeu solo. Le serveur note uniquement la scène et la couleur que le duo a réussies ensemble, sur les comptes des deux joueurs, pour qu'elles comptent comme preuve de cette scène pour les pièces de lieu complet ; cette information est conservée jusqu'à la suppression du compte.
 
 ## Pseudos et signalements
 
@@ -209,9 +229,9 @@ Comme dans le VERSUS, son appareil reçoit aussi un code technique de votre comp
   Quand l'examen et l'appel sont terminés, ce qui restait de votre compte est supprimé. Selon les délais des [conditions d'utilisation](../terms/), cela prend au maximum 7 jours si le signalement vous visait, et jusqu'à 44 jours si c'est vous qui avez signalé, en raison du délai d'appel de l'autre personne.
 - Le jeu tire au sort un nouveau numéro. Si vous revenez en ligne, vous repartez de zéro.
 - **Ce qui a été supprimé ne revient pas** (les pièces achetées non plus ; voir les [conditions d'utilisation](../terms/)), et le jeu vous en avertit avant que vous ne confirmiez.
-- La progression enregistrée sur l'appareil (niveaux et étoiles) n'est pas affectée.
+- La progression enregistrée sur l'appareil (niveaux et étoiles) n'est pas affectée. La progression conservée sur le serveur et le code chiffré de votre compte Google sont supprimés.
 
-**Suppression automatique :** un compte qui reste 12 mois sans aucune activité en ligne est également supprimé, avec les pièces. Comptent comme activité le fait de jouer une partie en ligne et d'utiliser le portefeuille : synchroniser les pièces, acheter ou dépenser. Ici aussi, les achats des 180 derniers jours sont conservés comme décrit ci-dessus.
+**Suppression automatique :** un compte qui reste 12 mois sans aucune activité en ligne est également supprimé, avec les pièces. Comptent comme activité le fait de jouer une partie en ligne, de synchroniser la progression et d'utiliser le portefeuille : synchroniser les pièces, acheter ou dépenser. Ici aussi, les achats des 180 derniers jours sont conservés comme décrit ci-dessus.
 
 **Si vous désinstallez le jeu :**
 - le numéro anonyme disparaît de l'appareil, et le jeu ne peut plus supprimer l'ancien compte ;
@@ -273,6 +293,7 @@ Flip Atlas peut être joué par des enfants et participe au programme Familles d
 - Le jeu est distribué par Google Play. Les achats sont effectués via Google Play. La bibliothèque d'achats de Google, intégrée au jeu, envoie à Google des données techniques de l'appareil (comme le modèle, la langue, le pays et le type de réseau), conformément aux règles de confidentialité de Google. Le jeu ne voit pas les données de paiement. Google peut collecter des données techniques d'installation, de performances et de plantages, conformément aux [règles de confidentialité de Google](https://policies.google.com/privacy). Ces données sont traitées par Google, et non par Single Drop Games.
 - La tranche d'âge et l'approbation du parent ou tuteur proviennent de l'API Play Age Signals de Google Play. Elles sont lues et utilisées uniquement sur l'appareil, comme décrit dans « Enfants et adolescents », et ne sont jamais envoyées à notre serveur.
 - Sur PC, la tranche d'âge provient de votre compte Google, via la connexion Google, uniquement si vous touchez CONFIRMER L'ÂGE AVEC GOOGLE. Elle est lue et utilisée uniquement sur le PC et n'est jamais envoyée à notre serveur. Google gère la connexion conformément aux [règles de confidentialité de Google](https://policies.google.com/privacy).
+- Sur PC, la connexion Google du bouton SE CONNECTER AVEC GOOGLE ne transmet à notre serveur que l'identifiant du compte, qui est vérifié auprès de Google et conservé chiffré (voir « Le même compte sur PC et sur téléphone »).
 - Sur PC, la vérification facultative de l'âge est effectuée par Kids Web Services Ltd (Royaume-Uni), une société d'Epic Games, conformément à la [politique de confidentialité de KWS](https://www.kidswebservices.com/privacy-policy). KWS traite votre e-mail et les données de vérification au Royaume-Uni, aux États-Unis et dans d'autres pays où elle et ses partenaires opèrent, avec les garanties exigées par les lois sur la protection des données (transfert international). Le hachage de l'e-mail dans l'AgeGraph appartient à KWS, qui en répond en tant que responsable du traitement. Notre serveur ne reçoit de KWS que le résultat.
 - Sur iPhone et iPad, la tranche d'âge et l'approbation du parent ou tuteur proviennent d'Apple (Declared Age Range). Elles sont lues et utilisées uniquement sur l'appareil et ne sont jamais envoyées à notre serveur.
 - La connexion en ligne passe par Cloudflare, comme décrit ci-dessus.

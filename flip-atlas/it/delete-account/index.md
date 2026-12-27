@@ -41,6 +41,8 @@ Rispondiamo e cancelliamo l'account entro 30 giorni, con una conferma via e-mail
 - L'avatar e il banner scelti.
 - I punti, la posizione nella classifica della stagione (ne esci subito), le medaglie, i progressi, i risultati online e gli esami del fair play.
 - Il collegamento con Play Giochi, se presente: il codice giocatore conservato sul nostro server.
+- La copia dei tuoi progressi conservata sul server (le campagne, le stelle e ciò che hai già visto nel gioco).
+- Il codice cifrato del tuo Account Google, se hai effettuato l'accesso con Google o collegato Play Giochi, e il registro dei dispositivi dell'account.
 - Le mosse delle partite.
 
 **L'altra eccezione sono gli acquisti con denaro degli ultimi 180 giorni.** Il loro registro resta conservato per 180 giorni dopo ogni acquisto, per il rimborso: il codice dell'account, la data, il prodotto, il numero dell'ordine, ciò che è stato consegnato, il rimborso e quanta parte di ciò che era stato acquistato non era ancora stata usata. Non contiene nickname, dispositivo né l'identificativo dell'Account Google, e viene cancellato automaticamente alla fine del periodo.
@@ -49,10 +51,10 @@ A parte queste eccezioni, nulla dell'account resta conservato dopo la cancellazi
 
 ## Cosa non viene cancellato
 
-- **I progressi salvati sul tuo dispositivo** (livelli, stelle e opzioni). Restano solo sul dispositivo e spariscono quando il gioco viene disinstallato.
+- **I progressi salvati sul tuo dispositivo** (livelli, stelle e opzioni). Restano sul dispositivo e spariscono quando il gioco viene disinstallato.
 - **L'autorizzazione data a Flip Atlas nel tuo Account Google.** Revocala in Account Google › Sicurezza › App e servizi di terze parti.
 - **Il tuo profilo Google Play Giochi.** Appartiene a Google. Per cancellarlo, o cancellare i dati di Flip Atlas conservati al suo interno, usa il [profilo Play Giochi](https://play.google.com/games/profile) o il tuo [Account Google](https://myaccount.google.com).
 
-Anche un account che resta 12 mesi senza alcuna attività online (partita online o uso del portafoglio: sincronizzare le monete, acquistare o spendere) viene cancellato automaticamente, con le monete. Gli acquisti degli ultimi 180 giorni restano conservati come descritto sopra.
+Anche un account che resta 12 mesi senza alcuna attività online (partita online, sincronizzazione dei progressi o uso del portafoglio: sincronizzare le monete, acquistare o spendere) viene cancellato automaticamente, con le monete. Gli acquisti degli ultimi 180 giorni restano conservati come descritto sopra.
 
 Maggiori dettagli nell'[informativa sulla privacy](../privacy/).

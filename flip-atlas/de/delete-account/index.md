@@ -41,6 +41,8 @@ Wir antworten und löschen das Konto innerhalb von 30 Tagen, mit einer Bestätig
 - Der gewählte Avatar und das gewählte Banner.
 - Die Punkte, der Platz in der Saisontabelle (du verschwindest sofort aus ihr), die Medaillen, die Entwicklung, die Online-Ergebnisse und die Fairplay-Prüfungen.
 - Die Verknüpfung mit Play Spiele, falls vorhanden: der auf unserem Server gespeicherte Spielercode.
+- Die auf dem Server gespeicherte Kopie deines Spielfortschritts (deine Kampagnen, deine Sterne und was du im Spiel bereits gesehen hast).
+- Der verschlüsselte Code deines Google-Kontos, wenn du dich mit Google angemeldet oder Play Spiele verknüpft hast, und die Aufzeichnung der Geräte deines Kontos.
 - Die Züge der Partien.
 
 **Die andere Ausnahme sind die Käufe mit Echtgeld der letzten 180 Tage.** Ihre Aufzeichnung bleibt 180 Tage nach jedem Kauf für die Erstattung gespeichert: der Kontocode, das Datum, das Produkt, die Bestellnummer, was geliefert wurde, die Erstattung und wie viel vom Gekauften noch nicht verbraucht war. Sie enthält weder einen Spitznamen noch ein Gerät noch die Kennung des Google-Kontos und wird am Ende der Frist automatisch gelöscht.
@@ -49,10 +51,10 @@ Abgesehen von diesen Ausnahmen bleibt nach der Löschung nichts vom Konto gespei
 
 ## Was nicht gelöscht wird
 
-- **Der auf deinem Gerät gespeicherte Fortschritt** (Level, Sterne und Optionen). Er bleibt nur auf dem Gerät und verschwindet, wenn das Spiel deinstalliert wird.
+- **Der auf deinem Gerät gespeicherte Fortschritt** (Level, Sterne und Optionen). Er bleibt auf dem Gerät und verschwindet, wenn das Spiel deinstalliert wird.
 - **Die Berechtigung, die Flip Atlas in deinem Google-Konto erteilt wurde.** Widerrufe sie unter Google-Konto › Sicherheit › Drittanbieter-Apps und -Dienste.
 - **Dein Google Play Spiele-Profil.** Es gehört Google. Um es zu löschen oder die darin gespeicherten Daten von Flip Atlas zu löschen, nutze das [Play Spiele-Profil](https://play.google.com/games/profile) oder [Mein Google-Konto](https://myaccount.google.com).
 
-Ein Konto, das 12 Monate lang keinerlei Online-Aktivität hat (Online-Partie oder Nutzung der Wallet: Münzen synchronisieren, kaufen oder ausgeben), wird ebenfalls automatisch gelöscht, mitsamt den Münzen. Die Käufe der letzten 180 Tage bleiben wie oben beschrieben gespeichert.
+Ein Konto, das 12 Monate lang keinerlei Online-Aktivität hat (Online-Partie, Synchronisieren des Fortschritts oder Nutzung der Wallet: Münzen synchronisieren, kaufen oder ausgeben), wird ebenfalls automatisch gelöscht, mitsamt den Münzen. Die Käufe der letzten 180 Tage bleiben wie oben beschrieben gespeichert.
 
 Weitere Details in der [Datenschutzerklärung](../privacy/).

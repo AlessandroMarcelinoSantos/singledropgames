@@ -11,7 +11,7 @@ Bu politika, Single Drop Games'in **Flip Atlas** oyununun kişisel bilgileri nas
 **Veri sorumlusu:** Single Drop Games LTDA (CNPJ 70.804.189/0001-50), R. Olegário Paiva, 670, sala 02, Centro, 08780-040 Mogi das Cruzes/SP, Brezilya. contact@singledropgames.com
 
 **Özet:**
-- **Tek başınıza veya robota karşı oynarken,** ilerlemeniz cihazda kalır. Jeton kazandığınızda veya harcadığınızda oyun, bunları saklamak için sunucumuzda anonim bir hesap kullanır (bkz. "Jetonlar").
+- **Tek başınıza veya robota karşı oynarken,** ilerlemeniz cihazda kalır. Jeton kazandığınızda veya harcadığınızda oyun, bunları saklamak için sunucumuzda anonim bir hesap kullanır; bu hesap ilerlemenizin bir kopyasını da alır, böylece aynı hesapla başka bir cihazda devam edebilirsiniz (bkz. "Jetonlar" ve "PC'de ve telefonda aynı hesap").
 - **Çevrimiçi VERSUS'ta ve CO-OP'ta,** oyun sunucumuza yalnızca maç için gerekli olanı gönderir:
   - oyunun kendisinin rastgele belirlediği anonim bir numara;
   - seçtiğiniz avatar ve banner ile, isterseniz, yazdığınız takma ad (18 yaşında veya daha büyük olanlar ya da Google Play'in veya Apple'ın bildirdiği ebeveyn veya vasi onayına sahip olanlar için; PC'de, 18 yaşında veya daha büyük birine ait bir Google Hesabıyla giriş yapanlar için, bkz. "Yaş aralığı");
@@ -26,10 +26,10 @@ Bu politika, Single Drop Games'in **Flip Atlas** oyununun kişisel bilgileri nas
 
 ## Tek başına oynama
 
-- İlerleme (kazanılan bölümler, yıldızlar ve seçilen ayarlar) yalnızca cihazınızın dahili belleğinde, uygulamanın özel alanında kayıtlı kalır.
+- İlerleme (kazanılan bölümler, yıldızlar ve seçilen ayarlar) cihazınızın dahili belleğinde, uygulamanın özel alanında kayıtlı kalır. Oyunun sunucumuzda anonim hesabı olduğunda (bkz. "Jetonlar"), ilerlemenizin bir kopyası da bu hesaba gider; seçilen ayarlar gitmez.
 - Robota karşı maçlar da internet kullanmaz.
 - Jetonlar ve güçlendiriciler bunun istisnasıdır: aşağıdaki "Jetonlar" bölümüne bakın.
-- Oyunu kaldırırsanız bu veriler silinir.
+- Oyunu kaldırırsanız bu veriler cihazdan silinir. Sunucudaki kopya, hesabın saklama süresine tabidir (bkz. "Jetonlar").
 
 ## Jetonlar
 
@@ -40,13 +40,32 @@ Bu politika, Single Drop Games'in **Flip Atlas** oyununun kişisel bilgileri nas
 | Oyunun rastgele belirlediği anonim kurulum numarası (çevrimiçi oyundakiyle aynı) ve kısa hesap kodu | Jetonların kime ait olduğunu ad veya e-posta olmadan bilmek ve e-postayla silme talebinde bulunmayı mümkün kılmak | Verilerinizi silene kadar veya hiçbir çevrimiçi etkinlik olmadan 12 ay geçtikten sonra |
 | Jeton bakiyesi, güçlendirici stoku ve her kazanç ya da harcamanın kaydı (ne kadar, neden ve ne zaman) | Jetonları ve güçlendiricileri saklamak ve bunların kopyalanmasını veya oyun dışında oluşturulmasını önlemek | Hesapla aynı süre |
 | Hangi yerler için yer tamamlama bonusunun zaten ödendiği | Aynı bonusu iki kez ödememek | Hesapla aynı süre |
+| Her kampanyanın ilerlemesi (adı, oluşturulduğu ve en son oynandığı tarihler, kazanılan bölümler ve sahneler, yıldızlar, her sahnede geri alma ve baştan başlatma kullanımı, açılan yerler ve jetonların yıldızlara çevrilmesi; bunları yalnızca toplamak için her cihaza ait rastgele bir numarayla) ve oyunda zaten gördükleriniz veya kabul ettikleriniz: konuşmalar, teklifler, eğitimler ve adil oyun | İlerlemenizin bir kopyasını saklamak ve aynı hesapla başka bir cihazda kaldığınız yerden devam etmek | Hesapla aynı süre |
 | Bir yerin sahnelerini kazanan hamleler (yalnızca tuşlar ve IŞINLAN'da seçilen kareler) | Sunucu, o yerin jetonlarını doğrulamak için hamleleri yeniden oynatır | Sunucuda saklanmaz: sunucu onları doğrular ve hemen siler |
 | Google Hesabınızın tanımlayıcısı, yalnızca satın alma yaparsanız | Satın aldıklarınızı saklamak ve başka bir cihazda geri yüklemek | Hesapla aynı süre |
 | Her satın alma: tarih, ürün, Google Play sipariş numarası, teslim edilenler ve varsa iade | Satın alınanı teslim etmek, ödemeyi Google Play ile doğrulamak ve iade taleplerini karşılamak | Hesapla aynı süre. **Hesap silinirse, her satın almadan sonra 180 güne kadar saklanır** (bkz. "Verilerinizi silme") |
 
 - **Cihazda:** oyun, yeri tamamladığınızda göndermek üzere her sahneyi kazanan en kısa hamle dizisini saklar. İnternet yoksa bu hamleler bekler ve bir sonraki bağlantıda gönderilir. Sunucu yerin ödemesini yaptıktan sonra cihaz bu hamleleri siler.
-- Sunucu yıldızları veya seçilen ayarları almaz: bunlar yalnızca cihazda kalmaya devam eder.
-- **Oyunu kaldırırsanız:** anonim numara cihazdan kaybolur ve jetonlar eski hesaba bağlı kalır; bu hesap 12 ay kullanılmadığında silinir. Daha önce silmek için oyunu kaldırmadan önce düğmeyi kullanın.
+- Sunucu seçilen ayarları, yapılandırmaları, kayıtları veya galeri sırasını almaz: bunlar yalnızca cihazda kalır. İnternet yoksa ilerleme cihazda bekler ve bir sonraki bağlantıda gönderilir.
+- **Oyunu kaldırırsanız:** anonim numara cihazdan kaybolur ve jetonlar ile ilerlemenizin kopyası eski hesaba bağlı kalır; bu hesap 12 ay kullanılmadığında silinir. Daha önce silmek için oyunu kaldırmadan önce düğmeyi kullanın.
+## PC'de ve telefonda aynı hesap
+
+Aynı oyun hesabını PC'de ve telefonunuzda, jetonlarınız, satın aldıklarınız ve ilerlemenizin kopyasıyla birlikte kullanabilirsiniz. Bu isteğe bağlıdır: giriş yapmazsanız her cihaz kendi anonim hesabıyla devam eder.
+- **Telefonda** hesaba Play Oyunlar üzerinden, PLAY OYUNLAR'A BAĞLA veya PLAY OYUNLAR İLE GİRİŞ YAP ile giriş yapılır (bkz. "Play Oyunlar'a bağlama").
+- **PC'de** PROFİL'deki GOOGLE İLE GİRİŞ YAP düğmesiyle. Tarayıcınız Google'ın giriş sayfasını açar ve Flip Atlas yalnızca Google Hesabınızın tanımlayıcısını ve yaş aralığınızı ister; e-posta, ad veya fotoğraf istemez. Yaş aralığınız PC'nizde kalır (bkz. "Yaş aralığı").
+
+| Ne | Ne için | Ne kadar süreyle |
+|---|---|---|
+| Google Hesabınızın tanımlayıcısının şifrelenmiş bir kodu (sunucunun gizli bir anahtarıyla oluşturulan bir hash; bundan tanımlayıcı geri elde edilemez) ve bağlandığı tarih | PC'de ve telefonda aynı oyun hesabını bulmak | Verilerinizi silene kadar veya hiçbir çevrimiçi etkinlik olmadan 12 ay geçtikten sonra |
+
+- **Saklamadıklarımız:** e-postanız, adınız, fotoğrafınız ve Google'ın yetkilendirmesi. Sunucu yalnızca girişin geçerli olduğunu Google ile doğrular ve yanıtı kaydetmeden siler.
+- **Hesabınızın cihazları:** giriş yapan her cihaz için sunucu, cihazın anonim numarasının bir hash'ini (numaranın kendisini değil), türünü (telefon, PC veya iPhone) ve tarihi, ayrıca şu anda hangi cihazın çevrimiçi olduğunu saklar. Bu, bir hesabın aynı anda bir telefona ve bir PC'ye sahip olmasını, ancak aynı anda yalnızca birinin çevrimiçi olmasını sağlar. Bu bilgiler hesapla birlikte silinir.
+
+**Hesapları birleştirme:** cihazda kendi hesabında zaten ilerleme varsa HESAPLARI BİRLEŞTİR ekranı iki hesabı da gösterir ve her kampanyanın nereye gideceğini siz seçersiniz. Siz BİRLEŞTİR'e dokunmadan hiçbir şey birleştirilmez.
+- Google hesabında iki hesabın ilerlemesi, satın almaları ve madalyaları kalır; takma ad, avatar ve banner Google hesabınınkilerdir.
+- Satın alınan ve henüz kullanılmamış jetonlar ve güçlendiriciler toplanır. Cihazdaki ücretsiz jetonlar ve güçlendiriciler toplanmaz; yalnızca Google hesabının henüz almadığı bölüm ödülleri aktarılır.
+- Ayrılan hesabın bağlantısı kaldırılır ve şifrelenmiş kodu hemen silinir. Geri kalanı, yalnızca destek ekibinin bir hatayı geri alabilmesi için 30 gün sunucuda kalır ve sonra silinir.
+
 ## Parayla satın almalar
 
 - MAĞAZA'da Google Play üzerinden parayla jeton ve güçlendirici satın alabilirsiniz. Ödeme Google Play'de yapılır: oyun ve sunucumuz kartınızı veya diğer ödeme bilgilerinizi hiçbir zaman görmez.
@@ -122,7 +141,8 @@ Bu politika, Single Drop Games'in **Flip Atlas** oyununun kişisel bilgileri nas
 - Sunucumuz yalnızca Play Oyunlar'ın Flip Atlas için oluşturduğu oyuncu kodunu saklar. Adınızı, e-postanızı veya profil fotoğrafınızı saklamayız ve Play Oyunlar profilinizden hiçbir şey diğer oyunculara görünmez.
 - Giriş ve profil Google'a aittir ve [Google gizlilik politikasına](https://policies.google.com/privacy) tabidir.
 - Çocukların denetlenen hesaplarında Play Oyunlar profili, ebeveynin veya vasinin Family Link'teki onayına bağlıdır.
-- SUNUCUDAKİ VERİLERİMİ SİL, hesabı ve oyuncu kodunu sunucumuzdan hiçbir kayıt bırakmadan siler. Flip Atlas'a verdiğiniz yetki Google Hesabınızda kalır ve bunu Google Hesabı ayarlarındaki "Üçüncü taraf uygulamalar ve hizmetler" bölümünden iptal edebilirsiniz.
+- Bağladığınızda sunucu, aynı hesabın PC'de de geçerli olması için Google Hesabınızın şifrelenmiş kodunu da saklar (bkz. "PC'de ve telefonda aynı hesap").
+- SUNUCUDAKİ VERİLERİMİ SİL, hesabı, oyuncu kodunu ve şifrelenmiş kodu sunucumuzdan hiçbir kayıt bırakmadan siler. Flip Atlas'a verdiğiniz yetki Google Hesabınızda kalır ve bunu Google Hesabı ayarlarındaki "Üçüncü taraf uygulamalar ve hizmetler" bölümünden iptal edebilirsiniz.
 
 **Rakibinizin gördükleri:**
 - takma adınız (rastgele ya da yazabiliyorsanız ve isterseniz, yazdığınız);
@@ -176,7 +196,7 @@ Rakibinizin cihazı, maçın çalışabilmesi için sunucunun oluşturduğu, çe
 
 VERSUS'ta olduğu gibi ortağınızın cihazı da hesabınıza ait, ekranda görünmeyen ve yalnızca ŞİKAYET ET düğmesi için kullanılan teknik bir kod alır.
 
-**Olmayanlar:** ikisi arasında sohbet, tepki veya serbest metin yoktur. Çevrimiçi CO-OP puan kazandırmaz ve sezon tablosuna girmez. Yıldızlar, tek başına oyunda olduğu gibi cihazınızda kayıtlı kalır. Sunucu, yer tamamlama jetonlarında o sahnenin kanıtı sayılması için yalnızca ikilinin birlikte kazandığı sahneyi ve rengi, iki oyuncunun hesabına not eder; bu bilgi hesap silinene kadar saklanır.
+**Olmayanlar:** ikisi arasında sohbet, tepki veya serbest metin yoktur. Çevrimiçi CO-OP puan kazandırmaz ve sezon tablosuna girmez. Yıldızlar, tek başına oyunda olduğu gibi cihazınızda ve hesabınızdaki ilerleme kopyasında kayıtlı kalır. Sunucu, yer tamamlama jetonlarında o sahnenin kanıtı sayılması için yalnızca ikilinin birlikte kazandığı sahneyi ve rengi, iki oyuncunun hesabına not eder; bu bilgi hesap silinene kadar saklanır.
 
 ## Takma adlar ve şikayetler
 
@@ -208,9 +228,9 @@ VERSUS'ta olduğu gibi ortağınızın cihazı da hesabınıza ait, ekranda gör
   İnceleme ve itiraz sona erdiğinde hesabınızdan kalanlar silinir. [Kullanım koşullarındaki](../terms/) sürelere göre bu, şikayet size karşıysa en fazla 7 gün, şikayet eden sizseniz diğer kişinin itiraz süresi nedeniyle en fazla 44 gün sürer.
 - Oyun yeni bir numara belirler. Çevrimiçi moda dönerseniz sıfırdan başlarsınız.
 - **Silinenler geri gelmez** (satın alınan jetonlar da; bkz. [kullanım koşulları](../terms/)) ve oyun bunu onaylamanızdan önce size bildirir.
-- Cihazda kayıtlı ilerleme (bölümler ve yıldızlar) etkilenmez.
+- Cihazda kayıtlı ilerleme (bölümler ve yıldızlar) etkilenmez. Sunucuda saklanan ilerleme ve Google Hesabınızın şifrelenmiş kodu silinir.
 
-**Otomatik silme:** 12 ay boyunca hiçbir çevrimiçi etkinlik olmayan bir hesap da jetonlarıyla birlikte silinir. Çevrimiçi maç oynamak ve cüzdanı kullanmak (jetonları senkronize etmek, satın almak veya harcamak) etkinlik sayılır. Burada da son 180 gündeki satın almalar yukarıda açıklandığı şekilde saklanır.
+**Otomatik silme:** 12 ay boyunca hiçbir çevrimiçi etkinlik olmayan bir hesap da jetonlarıyla birlikte silinir. Çevrimiçi maç oynamak, ilerlemeyi senkronize etmek ve cüzdanı kullanmak (jetonları senkronize etmek, satın almak veya harcamak) etkinlik sayılır. Burada da son 180 gündeki satın almalar yukarıda açıklandığı şekilde saklanır.
 
 **Oyunu kaldırırsanız:**
 - anonim numara cihazdan kaybolur ve oyun eski hesabı artık silemez;
@@ -272,6 +292,7 @@ Flip Atlas çocuklar tarafından oynanabilir ve Google Play Aileler programına 
 - Oyun Google Play üzerinden dağıtılır. Satın almalar Google Play üzerinden yapılır. Oyunun içinde gelen Google satın alma kütüphanesi, Google gizlilik politikasına uygun olarak Google'a cihaza ait teknik veriler (model, dil, ülke ve ağ türü gibi) gönderir. Oyun ödeme verilerini görmez. Google, [Google gizlilik politikasına](https://policies.google.com/privacy) uygun olarak kurulum, performans ve hatalarla ilgili teknik veriler toplayabilir. Bu veriler Single Drop Games tarafından değil, Google tarafından işlenir.
 - Yaş aralığı ve ebeveyn veya vasi onayı, Google Play'in Play Age Signals API'sinden gelir. Bunlar, "Çocuklar ve ergenler" bölümünde açıklandığı gibi yalnızca cihazda okunur ve kullanılır ve asla sunucumuza gönderilmez.
 - PC'de yaş aralığı, yalnızca YAŞI GOOGLE İLE ONAYLA düğmesine dokunursanız, Google ile giriş aracılığıyla Google Hesabınızdan gelir. Yalnızca PC'de okunur ve kullanılır ve asla sunucumuza gönderilmez. Google, girişi [Google gizlilik politikasına](https://policies.google.com/privacy) uygun olarak işler.
+- PC'de, GOOGLE İLE GİRİŞ YAP düğmesiyle yapılan Google girişi sunucumuza yalnızca hesabın tanımlayıcısını verir; bu tanımlayıcı Google ile doğrulanır ve şifrelenmiş olarak saklanır (bkz. "PC'de ve telefonda aynı hesap").
 - PC'de isteğe bağlı yaş doğrulaması, bir Epic Games şirketi olan Kids Web Services Ltd (Birleşik Krallık) tarafından [KWS gizlilik politikasına](https://www.kidswebservices.com/privacy-policy) uygun olarak yapılır. KWS, e-postanızı ve doğrulama verilerini Birleşik Krallık'ta, Amerika Birleşik Devletleri'nde ve kendisinin ve iş ortaklarının faaliyet gösterdiği diğer ülkelerde, veri koruma yasalarının gerektirdiği güvencelerle (yurt dışına aktarım) işler. AgeGraph'taki e-posta hash'i KWS'ye aittir; KWS bundan veri sorumlusu olarak sorumludur. Sunucumuz KWS'den yalnızca sonucu alır.
 - iPhone ve iPad'de yaş aralığı ve ebeveyn veya vasi onayı Apple'dan (Declared Age Range) gelir. Bunlar yalnızca cihazda okunur ve kullanılır ve asla sunucumuza gönderilmez.
 - Çevrimiçi bağlantı, yukarıda açıklandığı gibi Cloudflare üzerinden geçer.

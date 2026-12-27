@@ -11,7 +11,7 @@ Niniejsza polityka wyjaśnia, w jaki sposób gra **Flip Atlas** od Single Drop G
 **Administrator danych:** Single Drop Games LTDA (CNPJ 70.804.189/0001-50), R. Olegário Paiva, 670, sala 02, Centro, 08780-040 Mogi das Cruzes/SP, Brazylia. contact@singledropgames.com
 
 **Podsumowanie:**
-- **Gdy grasz w pojedynkę lub przeciwko robotowi,** Twój postęp pozostaje na urządzeniu. Gdy zdobywasz lub wydajesz monety, gra korzysta z anonimowego konta na naszym serwerze, aby je przechowywać (zob. „Monety”).
+- **Gdy grasz w pojedynkę lub przeciwko robotowi,** Twój postęp pozostaje na urządzeniu. Gdy zdobywasz lub wydajesz monety, gra korzysta z anonimowego konta na naszym serwerze, aby je przechowywać, a konto to otrzymuje też kopię Twojego postępu, aby można było kontynuować grę na innym urządzeniu z tym samym kontem (zob. „Monety” i „To samo konto na PC i telefonie”).
 - **W VERSUS i CO-OP online** gra wysyła na nasz serwer tylko to, co jest niezbędne do rozgrywki:
   - anonimowy numer wylosowany przez samą grę;
   - wybrany przez Ciebie awatar i baner oraz, jeśli tego chcesz, wpisany przez Ciebie pseudonim (w przypadku osób, które mają 18 lat lub więcej, albo za zgodą opiekuna przekazaną przez Google Play lub Apple; na PC w przypadku osób, które logują się na konto Google, według którego mają 18 lat lub więcej, zob. „Przedział wiekowy”);
@@ -26,10 +26,10 @@ Niniejsza polityka wyjaśnia, w jaki sposób gra **Flip Atlas** od Single Drop G
 
 ## Gra w pojedynkę
 
-- Postęp (ukończone poziomy, gwiazdki i wybrane opcje) jest zapisywany wyłącznie w pamięci wewnętrznej Twojego urządzenia, w prywatnym obszarze aplikacji.
+- Postęp (ukończone poziomy, gwiazdki i wybrane opcje) jest zapisywany w pamięci wewnętrznej Twojego urządzenia, w prywatnym obszarze aplikacji. Gdy gra ma już anonimowe konto na naszym serwerze (zob. „Monety”), trafia na nie również kopia postępu, ale bez wybranych opcji.
 - Rozgrywki przeciwko robotowi również nie korzystają z internetu.
 - Wyjątkiem są monety i wzmocnienia: zob. „Monety” poniżej.
-- Jeśli odinstalujesz grę, te dane zostaną usunięte.
+- Jeśli odinstalujesz grę, te dane zostaną usunięte z urządzenia. Kopia na serwerze podlega okresowi przechowywania konta (zob. „Monety”).
 
 ## Monety
 
@@ -40,13 +40,32 @@ Gdy po raz pierwszy zdobędziesz monety lub otworzysz SKLEP, gra tworzy anonimow
 | Anonimowy numer instalacji, wylosowany przez grę (ten sam co w trybie online), oraz krótki kod konta | Ustalenie, do kogo należą monety, bez imienia i adresu e-mail, oraz umożliwienie złożenia żądania usunięcia przez e-mail | Do czasu usunięcia przez Ciebie danych lub po 12 miesiącach bez żadnej aktywności online |
 | Saldo monet, zapas wzmocnień i rejestr każdego zdobycia lub wydania (ile, dlaczego i kiedy) | Przechowywanie monet i wzmocnień oraz zapobieganie ich kopiowaniu lub tworzeniu poza grą | Tak długo jak konto |
 | Miejsca, za które wypłacono już premię za ukończenie miejsca | Niewypłacanie tej samej premii dwa razy | Tak długo jak konto |
+| Postęp każdej kampanii (jej nazwa, daty utworzenia i ostatniej gry, ukończone poziomy i sceny, gwiazdki, użycie cofania i restartu w każdej scenie, odblokowane miejsca oraz wymiany monet na gwiazdki, z losowym numerem każdego urządzenia służącym tylko do ich zsumowania) oraz to, co zostało już wyświetlone lub zaakceptowane w grze: kwestie, oferty, samouczki i fair play | Przechowywanie kopii postępu i kontynuowanie gry od miejsca, w którym ją przerwano, na innym urządzeniu z tym samym kontem | Tak długo jak konto |
 | Ruchy, którymi wygrano sceny danego miejsca (tylko klawisze i pola wybrane we wzmocnieniu TELEPORT) | Serwer odtwarza ruchy, aby zweryfikować monety za to miejsce | Nie są przechowywane na serwerze: serwer je weryfikuje i natychmiast odrzuca |
 | Identyfikator Twojego konta Google, tylko jeśli dokonasz zakupu | Przechowywanie Twoich zakupów i ich odzyskanie na innym urządzeniu | Tak długo jak konto |
 | Każdy zakup: data, produkt, numer zamówienia w Google Play, co zostało dostarczone oraz ewentualny zwrot | Dostarczenie zakupionych produktów, weryfikacja płatności w Google Play i obsługa wniosków o zwrot | Tak długo jak konto. **Jeśli konto zostanie usunięte, dane te są przechowywane do upływu 180 dni od każdego zakupu** (zob. „Usuwanie Twoich danych”) |
 
 - **Na urządzeniu:** gra zapisuje najkrótszą serię ruchów, która wygrała każdą scenę, aby wysłać ją, gdy ukończysz miejsce. Bez internetu seria ta czeka i zostaje wysłana przy następnym połączeniu. Gdy serwer wypłaci nagrodę za miejsce, urządzenie usuwa te ruchy.
-- Serwer nie otrzymuje gwiazdek ani wybranych opcji: pozostają one wyłącznie na urządzeniu.
-- **Jeśli odinstalujesz grę:** anonimowy numer znika z urządzenia, a monety pozostają przypisane do starego konta, które zostanie usunięte po 12 miesiącach nieużywania. Aby usunąć je wcześniej, użyj przycisku przed odinstalowaniem.
+- Serwer nie otrzymuje wybranych opcji, ustawień, nagrań ani kolejności w galerii: pozostają one wyłącznie na urządzeniu. Bez internetu postęp czeka na urządzeniu i zostaje wysłany przy następnym połączeniu.
+- **Jeśli odinstalujesz grę:** anonimowy numer znika z urządzenia, a monety i kopia postępu pozostają przypisane do starego konta, które zostanie usunięte po 12 miesiącach nieużywania. Aby usunąć je wcześniej, użyj przycisku przed odinstalowaniem.
+
+## To samo konto na PC i telefonie
+
+Możesz używać tego samego konta gry na PC i na telefonie, z monetami, zakupami i kopią postępu. Jest to opcjonalne: bez zalogowania każde urządzenie zachowuje własne anonimowe konto.
+- **Na telefonie** konto loguje się przez Gry Play, przyciskiem POŁĄCZ Z GRAMI PLAY lub ZALOGUJ SIĘ PRZEZ GRY PLAY (zob. „Połączenie z Grami Play”).
+- **Na PC** przyciskiem ZALOGUJ SIĘ PRZEZ GOOGLE w oknie PROFIL. Przeglądarka otwiera stronę logowania Google, a Flip Atlas prosi tylko o identyfikator Twojego konta Google i przedział wiekowy, bez adresu e-mail, imienia ani zdjęcia. Przedział wiekowy pozostaje wyłącznie na PC (zob. „Przedział wiekowy”).
+
+| Co | W jakim celu | Jak długo |
+|---|---|---|
+| Zaszyfrowany kod identyfikatora Twojego konta Google (hash, czyli skrót obliczony z użyciem tajnego klucza serwera, z którego nie da się odtworzyć identyfikatora) oraz data połączenia | Odnalezienie tego samego konta gry na PC i na telefonie | Do czasu usunięcia przez Ciebie danych lub po 12 miesiącach bez żadnej aktywności online |
+
+- **Czego nie przechowujemy:** adresu e-mail, imienia, zdjęcia ani autoryzacji Google. Serwer jedynie sprawdza w Google, czy logowanie jest ważne, i odrzuca odpowiedź bez jej zapisywania.
+- **Urządzenia konta:** dla każdego urządzenia, które się loguje, serwer przechowuje skrót (hash) anonimowego numeru urządzenia, bez samego numeru, jego typ (telefon, PC lub iPhone) i datę, a także informację, które urządzenie jest teraz online. Dzięki temu konto może mieć jednocześnie telefon i PC, przy czym online może być tylko jedno z nich naraz. Dane te są usuwane razem z kontem.
+
+**Łączenie kont:** jeśli urządzenie miało już postęp na własnym koncie, ekran POŁĄCZ KONTA pokazuje oba konta, a Ty wybierasz, dokąd trafi każda kampania. Nic nie zostanie połączone, dopóki nie dotkniesz przycisku POŁĄCZ.
+- Na koncie Google pozostają postęp, zakupy i medale obu kont; pseudonim, awatar i baner pochodzą z konta Google.
+- Kupione i jeszcze niewykorzystane monety oraz wzmocnienia sumują się. Darmowe monety i wzmocnienia z urządzenia się nie sumują; przechodzą tylko nagrody za poziomy, których konto Google jeszcze nie otrzymało.
+- Opuszczane konto zostaje odłączone, a jego zaszyfrowany kod jest natychmiast usuwany. Reszta pozostaje na serwerze przez 30 dni, wyłącznie po to, aby pomoc techniczna mogła cofnąć błąd, a następnie jest usuwana.
 
 ## Zakupy za prawdziwe pieniądze
 
@@ -123,7 +142,8 @@ Gdy wchodzisz do VERSUS online, gra łączy się z serwerem Single Drop Games. P
 - Nasz serwer przechowuje tylko kod gracza, który tworzą Gry Play dla Flip Atlas. Nie przechowujemy Twojego imienia, adresu e-mail ani zdjęcia profilowego, a nic z Twojego profilu Gier Play nie jest widoczne dla innych graczy.
 - Logowanie i profil należą do Google i podlegają [polityce prywatności Google](https://policies.google.com/privacy).
 - Na nadzorowanych kontach dzieci profil Gier Play wymaga zgody opiekuna w Family Link.
-- Przycisk USUŃ MOJE DANE Z SERWERA usuwa konto i kod gracza z naszego serwera, nie pozostawiając żadnego zapisu. Uprawnienie przyznane przez Ciebie Flip Atlas pozostaje na Twoim koncie Google i możesz je cofnąć w ustawieniach konta Google, w sekcji „Aplikacje i usługi innych firm”.
+- Przy połączeniu serwer przechowuje też zaszyfrowany kod Twojego konta Google, aby to samo konto działało na PC (zob. „To samo konto na PC i telefonie”).
+- Przycisk USUŃ MOJE DANE Z SERWERA usuwa konto, kod gracza i zaszyfrowany kod z naszego serwera, nie pozostawiając żadnego zapisu. Uprawnienie przyznane przez Ciebie Flip Atlas pozostaje na Twoim koncie Google i możesz je cofnąć w ustawieniach konta Google, w sekcji „Aplikacje i usługi innych firm”.
 
 **Co widzi Twój przeciwnik:**
 - Twój pseudonim (losowy lub, jeśli możesz i tego chcesz, wpisany);
@@ -177,7 +197,7 @@ W CO-OP online dwie osoby grają razem w tę samą scenę, każda na swoim urzą
 
 Tak jak w VERSUS, jego urządzenie otrzymuje też techniczny kod Twojego konta, który nie pojawia się na ekranie i służy wyłącznie do działania przycisku ZGŁOŚ.
 
-**Czego nie ma:** nie ma czatu, reakcji ani dowolnego tekstu między graczami. CO-OP online nie daje punktów i nie jest uwzględniany w tabeli sezonu. Gwiazdki są zapisywane na Twoim urządzeniu, tak jak w grze w pojedynkę. Serwer zapisuje na kontach obu graczy tylko scenę i kolor, w którym para wygrała razem, aby liczyło się to jako dowód ukończenia tej sceny przy monetach za ukończenie miejsca; zapis ten jest przechowywany do usunięcia konta.
+**Czego nie ma:** nie ma czatu, reakcji ani dowolnego tekstu między graczami. CO-OP online nie daje punktów i nie jest uwzględniany w tabeli sezonu. Gwiazdki są zapisywane na Twoim urządzeniu i w kopii postępu Twojego konta, tak jak w grze w pojedynkę. Serwer zapisuje na kontach obu graczy tylko scenę i kolor, w którym para wygrała razem, aby liczyło się to jako dowód ukończenia tej sceny przy monetach za ukończenie miejsca; zapis ten jest przechowywany do usunięcia konta.
 
 ## Pseudonimy i zgłoszenia
 
@@ -209,9 +229,9 @@ Tak jak w VERSUS, jego urządzenie otrzymuje też techniczny kod Twojego konta, 
   Gdy analiza i odwołanie się zakończą, to, co pozostało z Twojego konta, zostaje usunięte. Zgodnie z terminami z [warunków korzystania](../terms/) trwa to maksymalnie 7 dni, jeśli zgłoszenie dotyczyło Ciebie, i do 44 dni, jeśli zgłoszenie pochodziło od Ciebie, ze względu na termin na odwołanie przysługujący drugiej osobie.
 - Gra losuje nowy numer. Jeśli wrócisz do trybu online, zaczniesz od zera.
 - **Tego, co zostało usunięte, nie można przywrócić** (dotyczy to również kupionych monet; zob. [warunki korzystania](../terms/)), a gra ostrzega o tym przed potwierdzeniem.
-- Postęp zapisany na urządzeniu (poziomy i gwiazdki) pozostaje nienaruszony.
+- Postęp zapisany na urządzeniu (poziomy i gwiazdki) pozostaje nienaruszony. Postęp przechowywany na serwerze i zaszyfrowany kod Twojego konta Google są usuwane.
 
-**Automatyczne usuwanie:** konto, które przez 12 miesięcy nie wykazuje żadnej aktywności online, również zostaje usunięte, razem z monetami. Za aktywność uznaje się udział w rozgrywce online i korzystanie z portfela: synchronizację monet, zakup lub wydawanie. Również w tym przypadku zakupy z ostatnich 180 dni są przechowywane w sposób opisany powyżej.
+**Automatyczne usuwanie:** konto, które przez 12 miesięcy nie wykazuje żadnej aktywności online, również zostaje usunięte, razem z monetami. Za aktywność uznaje się udział w rozgrywce online, synchronizację postępu i korzystanie z portfela: synchronizację monet, zakup lub wydawanie. Również w tym przypadku zakupy z ostatnich 180 dni są przechowywane w sposób opisany powyżej.
 
 **Jeśli odinstalujesz grę:**
 - anonimowy numer znika z urządzenia, a gra nie może już usunąć starego konta;
@@ -273,6 +293,7 @@ Z Flip Atlas mogą korzystać dzieci, a gra uczestniczy w programie Google Play 
 - Gra jest dystrybuowana przez Google Play. Zakupy są realizowane przez Google Play. Biblioteka zakupów Google, wbudowana w grę, wysyła do Google dane techniczne urządzenia (takie jak model, język, kraj i typ sieci), zgodnie z polityką prywatności Google. Gra nie widzi danych płatniczych. Google może zbierać dane techniczne dotyczące instalacji, wydajności i awarii zgodnie z [polityką prywatności Google](https://policies.google.com/privacy). Dane te przetwarza Google, a nie Single Drop Games.
 - Przedział wiekowy i zgoda opiekuna pochodzą z API Play Age Signals Google Play. Są odczytywane i wykorzystywane wyłącznie na urządzeniu, jak opisano w sekcji „Dzieci i młodzież”, i nigdy nie są wysyłane na nasz serwer.
 - Na PC przedział wiekowy pochodzi z Twojego konta Google, przez logowanie Google, tylko jeśli dotkniesz przycisku POTWIERDŹ WIEK PRZEZ GOOGLE. Jest odczytywany i wykorzystywany wyłącznie na PC i nigdy nie jest wysyłany na nasz serwer. Google obsługuje logowanie zgodnie z [polityką prywatności Google](https://policies.google.com/privacy).
+- Na PC logowanie Google przyciskiem ZALOGUJ SIĘ PRZEZ GOOGLE przekazuje naszemu serwerowi tylko identyfikator konta, który jest weryfikowany w Google i przechowywany w postaci zaszyfrowanej (zob. „To samo konto na PC i telefonie”).
 - Na PC opcjonalną weryfikację wieku przeprowadza Kids Web Services Ltd (Zjednoczone Królestwo), spółka Epic Games, zgodnie z [polityką prywatności KWS](https://www.kidswebservices.com/privacy-policy). KWS przetwarza Twój adres e-mail i dane weryfikacyjne w Zjednoczonym Królestwie, Stanach Zjednoczonych i innych krajach, w których działają KWS i jej partnerzy, z zabezpieczeniami wymaganymi przez przepisy o ochronie danych (przekazywanie międzynarodowe). Hash adresu e-mail w AgeGraph należy do KWS, która odpowiada za niego jako administrator. Nasz serwer otrzymuje od KWS tylko wynik.
 - Na iPhonie i iPadzie przedział wiekowy i zgoda opiekuna pochodzą od Apple (Declared Age Range). Są odczytywane i wykorzystywane wyłącznie na urządzeniu i nigdy nie są wysyłane na nasz serwer.
 - Połączenie online przechodzi przez Cloudflare, jak opisano powyżej.

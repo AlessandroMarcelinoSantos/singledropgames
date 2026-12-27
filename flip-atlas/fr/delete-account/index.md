@@ -41,6 +41,8 @@ Nous répondons et supprimons le compte dans un délai de 30 jours, avec une con
 - L'avatar et la bannière choisis.
 - Les points, le rang dans le classement de la saison (vous en sortez immédiatement), les médailles, la progression, les résultats en ligne et les examens de fair-play.
 - L'association avec Play Jeux, le cas échéant : le code de joueur conservé sur notre serveur.
+- La copie de votre progression conservée sur le serveur (vos campagnes, vos étoiles et ce que vous avez déjà vu dans le jeu).
+- Le code chiffré de votre compte Google, en cas de connexion avec Google ou d'association à Play Jeux, et le registre des appareils du compte.
 - Les coups des parties.
 
 **L'autre exception concerne les achats avec de l'argent réel des 180 derniers jours.** Leur historique est conservé pendant 180 jours après chaque achat, pour le remboursement : le code du compte, la date, le produit, le numéro de commande, ce qui a été livré, le remboursement et la part de l'achat qui n'avait pas encore été utilisée. Il ne contient ni pseudo, ni appareil, ni l'identifiant du compte Google, et il est supprimé automatiquement à la fin du délai.
@@ -49,10 +51,10 @@ En dehors de ces exceptions, rien du compte n'est conservé après la suppressio
 
 ## Ce qui n'est pas supprimé
 
-- **La progression enregistrée sur votre appareil** (niveaux, étoiles et options). Elle reste uniquement sur l'appareil et disparaît quand le jeu est désinstallé.
+- **La progression enregistrée sur votre appareil** (niveaux, étoiles et options). Elle reste sur l'appareil et disparaît quand le jeu est désinstallé.
 - **L'autorisation donnée à Flip Atlas dans votre compte Google.** Révoquez-la dans Compte Google › Sécurité › Applications et services tiers.
 - **Votre profil Google Play Jeux.** Il appartient à Google. Pour le supprimer, ou pour supprimer les données de Flip Atlas qui y sont conservées, utilisez le [profil Play Jeux](https://play.google.com/games/profile) ou [Mon compte Google](https://myaccount.google.com).
 
-Un compte qui reste 12 mois sans aucune activité en ligne (partie en ligne ou utilisation du portefeuille : synchroniser les pièces, acheter ou dépenser) est également supprimé automatiquement, avec les pièces. Les achats des 180 derniers jours sont conservés comme décrit ci-dessus.
+Un compte qui reste 12 mois sans aucune activité en ligne (partie en ligne, synchronisation de la progression ou utilisation du portefeuille : synchroniser les pièces, acheter ou dépenser) est également supprimé automatiquement, avec les pièces. Les achats des 180 derniers jours sont conservés comme décrit ci-dessus.
 
 Plus de détails dans la [politique de confidentialité](../privacy/).

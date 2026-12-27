@@ -11,7 +11,7 @@ Esta política explica cómo el juego **Flip Atlas**, de Single Drop Games, trat
 **Responsable del tratamiento:** Single Drop Games LTDA (CNPJ 70.804.189/0001-50), R. Olegário Paiva, 670, sala 02, Centro, 08780-040 Mogi das Cruzes/SP, Brasil. contact@singledropgames.com
 
 **Resumen:**
-- **Si juegas solo o contra el robot,** tu progreso queda en el dispositivo. Cuando ganas o gastas monedas, el juego usa una cuenta anónima en nuestro servidor para guardarlas (consulta "Las monedas").
+- **Si juegas solo o contra el robot,** tu progreso queda en el dispositivo. Cuando ganas o gastas monedas, el juego usa una cuenta anónima en nuestro servidor para guardarlas, y esa cuenta también recibe una copia de tu progreso, para que puedas continuar en otro dispositivo con la misma cuenta (consulta "Las monedas" y "La misma cuenta en PC y en el teléfono").
 - **En VERSUS y CO-OP en línea,** el juego envía a nuestro servidor solo lo necesario para la partida:
   - un número anónimo generado al azar por el propio juego;
   - el avatar y el banner que elijas y, si lo deseas, el apodo que escribas (para quien tiene 18 años o más, o con la aprobación del responsable informada por Google Play o Apple; en PC, para quien inicia sesión con una cuenta de Google de 18 años o más, consulta "El rango de edad");
@@ -26,10 +26,10 @@ Esta política explica cómo el juego **Flip Atlas**, de Single Drop Games, trat
 
 ## Jugar solo
 
-- El progreso (niveles superados, estrellas y opciones elegidas) se guarda solo en la memoria interna de tu dispositivo, en el área privada de la aplicación.
+- El progreso (niveles superados, estrellas y opciones elegidas) se guarda en la memoria interna de tu dispositivo, en el área privada de la aplicación. Cuando el juego tiene la cuenta anónima en nuestro servidor (consulta "Las monedas"), una copia del progreso también va a ella; las opciones elegidas, no.
 - Las partidas contra el robot tampoco usan internet.
 - Las monedas y los potenciadores son la excepción: consulta "Las monedas", más abajo.
-- Si desinstalas el juego, estos datos se borran.
+- Si desinstalas el juego, estos datos se borran del dispositivo. La copia en el servidor sigue el plazo de la cuenta (consulta "Las monedas").
 
 ## Las monedas
 
@@ -40,13 +40,32 @@ La primera vez que ganas monedas o abres la TIENDA, el juego crea una cuenta an�
 | El número anónimo de la instalación, generado al azar por el juego (el mismo del modo en línea), y el código corto de la cuenta | Saber de quién son las monedas, sin nombre ni correo electrónico, y permitir solicitar la eliminación por correo electrónico | Hasta que borres tus datos, o después de 12 meses sin ninguna actividad en línea |
 | El saldo de monedas, el inventario de potenciadores y el registro de cada ganancia o gasto (cuánto, por qué y cuándo) | Guardar las monedas y los potenciadores e impedir que se copien o se creen fuera del juego | El mismo plazo de la cuenta |
 | Qué lugares ya pagaron el bono de lugar completo | No pagar el mismo bono dos veces | El mismo plazo de la cuenta |
+| El progreso de cada campaña (el nombre, las fechas en que se creó y en que se jugó por última vez, los niveles y las escenas superados, las estrellas, el uso de deshacer y de reiniciar en cada escena, los lugares desbloqueados y los canjes de monedas por estrellas, con un número aleatorio de cada dispositivo solo para sumarlos) y lo que ya viste o aceptaste en el juego: los diálogos, las ofertas, los tutoriales y el juego limpio | Guardar una copia del progreso y continuar donde lo dejaste en otro dispositivo con la misma cuenta | El mismo plazo de la cuenta |
 | Las jugadas que ganaron las escenas de un lugar (solo las teclas y las casillas elegidas en TELETRANSPORTAR) | El servidor repite las jugadas para verificar las monedas de ese lugar | No se guardan en el servidor: las verifica y las descarta en el momento |
 | El identificador de tu Cuenta de Google, solo si compras | Guardar lo que compraste y recuperarlo en otro dispositivo | El mismo plazo de la cuenta |
 | Cada compra: la fecha, el producto, el número de pedido en Google Play, lo que se entregó y el reembolso, si lo hubo | Entregar lo que se compró, verificar el pago con Google Play y atender las solicitudes de reembolso | El mismo plazo de la cuenta. **Si la cuenta se borra, se conservan hasta 180 días después de cada compra** (consulta "Borrar tus datos") |
 
 - **En el dispositivo:** el juego guarda la jugada más corta que ganó cada escena, para enviarla cuando completes el lugar. Sin internet, espera y se envía en la siguiente conexión. Después de que el servidor paga el lugar, el dispositivo borra esas jugadas.
-- El servidor no recibe las estrellas ni las opciones elegidas: siguen solo en el dispositivo.
-- **Si desinstalas el juego:** el número anónimo desaparece del dispositivo, y las monedas quedan atadas a la cuenta anterior, que se borra después de 12 meses sin uso. Para borrarla antes, usa el botón antes de desinstalar.
+- El servidor no recibe las opciones elegidas, la configuración, las grabaciones ni el orden de la galería: siguen solo en el dispositivo. Sin internet, el progreso espera en el dispositivo y se envía en la siguiente conexión.
+- **Si desinstalas el juego:** el número anónimo desaparece del dispositivo, y las monedas y la copia del progreso quedan atadas a la cuenta anterior, que se borra después de 12 meses sin uso. Para borrarla antes, usa el botón antes de desinstalar.
+## La misma cuenta en PC y en el teléfono
+
+Puedes usar la misma cuenta del juego en PC y en el teléfono, con las monedas, las compras y la copia del progreso. Es opcional: si no inicias sesión, cada dispositivo sigue con su propia cuenta anónima.
+- **En el teléfono,** la cuenta inicia sesión a través de Play Juegos, con VINCULAR A PLAY JUEGOS o ENTRAR CON PLAY JUEGOS (consulta "Vincular a Play Juegos").
+- **En PC,** con el botón ENTRAR CON GOOGLE, en el PERFIL. El navegador abre la página de inicio de sesión de Google, y Flip Atlas solo pide el identificador de tu Cuenta de Google y el rango de edad, sin correo electrónico, nombre ni foto. El rango de edad queda solo en el PC (consulta "El rango de edad").
+
+| Qué | Para qué | Por cuánto tiempo |
+|---|---|---|
+| Un código cifrado del identificador de tu Cuenta de Google (un hash, es decir, un resumen calculado con una clave secreta del servidor, del que no se puede recuperar el identificador) y la fecha en que se vinculó | Encontrar la misma cuenta del juego en PC y en el teléfono | Hasta que borres tus datos, o después de 12 meses sin ninguna actividad en línea |
+
+- **Lo que no guardamos:** el correo electrónico, el nombre, la foto y la autorización de Google. El servidor solo comprueba con Google que el inicio de sesión es válido y descarta la respuesta sin registrarla.
+- **Los dispositivos de la cuenta:** por cada dispositivo que inicia sesión, el servidor guarda un resumen (hash) del número anónimo del dispositivo, sin el número, su tipo (teléfono, PC o iPhone) y la fecha, además de qué dispositivo está en línea ahora. Sirve para que la cuenta tenga un teléfono y un PC al mismo tiempo, con solo uno en línea a la vez. Se borra junto con la cuenta.
+
+**Unir las cuentas:** si el dispositivo ya tenía progreso en una cuenta propia, la pantalla UNIR LAS CUENTAS muestra las dos, y tú eliges el destino de cada campaña. No se une nada hasta que tocas UNIR.
+- La cuenta de Google se queda con el progreso, las compras y las medallas de las dos cuentas; el apodo, el avatar y el banner son los de la cuenta de Google.
+- Las monedas y los potenciadores comprados y todavía no usados se suman. Las monedas y los potenciadores gratuitos del dispositivo no se suman; solo pasan los premios de nivel que la cuenta de Google todavía no recibió.
+- La cuenta que sale se desvincula, y su código cifrado se borra en el momento. El resto se queda 30 días en el servidor, solo para que el soporte pueda deshacer un error, y después se borra.
+
 ## Las compras con dinero
 
 - En la TIENDA, puedes comprar monedas y potenciadores con dinero, a través de Google Play. El pago se hace en Google Play: el juego y nuestro servidor nunca ven la tarjeta ni otros datos de pago.
@@ -122,7 +141,8 @@ Cuando entras al VERSUS en línea, el juego se conecta al servidor de Single Dro
 - Nuestro servidor guarda solo el código de jugador que Play Juegos crea para Flip Atlas. No guardamos tu nombre, correo electrónico ni foto de perfil, y nada de tu perfil de Play Juegos aparece para otros jugadores.
 - El inicio de sesión y el perfil son de Google y siguen la [política de privacidad de Google](https://policies.google.com/privacy).
 - En las cuentas supervisadas de niños, el perfil de Play Juegos depende de la aprobación del responsable en Family Link.
-- BORRAR MIS DATOS DEL SERVIDOR borra la cuenta y el código de jugador de nuestro servidor, sin dejar registro. La autorización que le diste a Flip Atlas queda en tu Cuenta de Google, y puedes revocarla en la configuración de la Cuenta de Google, en "Apps y servicios de terceros".
+- Al vincular, el servidor también guarda el código cifrado de tu Cuenta de Google, para que la misma cuenta funcione en PC (consulta "La misma cuenta en PC y en el teléfono").
+- BORRAR MIS DATOS DEL SERVIDOR borra la cuenta, el código de jugador y el código cifrado de nuestro servidor, sin dejar registro. La autorización que le diste a Flip Atlas queda en tu Cuenta de Google, y puedes revocarla en la configuración de la Cuenta de Google, en "Apps y servicios de terceros".
 
 **Lo que ve tu rival:**
 - tu apodo (generado al azar o, si puedes y lo deseas, escrito);
@@ -176,7 +196,7 @@ En el CO-OP en línea, dos personas juegan juntas la misma escena, cada una en s
 
 Como en el VERSUS, su dispositivo también recibe un código técnico de tu cuenta, que no aparece en la pantalla y solo sirve para el botón DENUNCIAR.
 
-**Lo que no existe:** no hay chat, reacciones ni texto libre entre los dos. El CO-OP en línea no da puntos y no entra en la tabla de la temporada. Las estrellas quedan guardadas en tu dispositivo, como en el juego individual. El servidor anota solo la escena y el color que la pareja ganó en conjunto, en las cuentas de ambos, para que valga como prueba de esa escena en las monedas de lugar completo; esto se conserva hasta que se borre la cuenta.
+**Lo que no existe:** no hay chat, reacciones ni texto libre entre los dos. El CO-OP en línea no da puntos y no entra en la tabla de la temporada. Las estrellas quedan guardadas en tu dispositivo y en la copia del progreso de tu cuenta, como en el juego individual. El servidor anota solo la escena y el color que la pareja ganó en conjunto, en las cuentas de ambos, para que valga como prueba de esa escena en las monedas de lugar completo; esto se conserva hasta que se borre la cuenta.
 
 ## Apodos y denuncias
 
@@ -208,9 +228,9 @@ Como en el VERSUS, su dispositivo también recibe un código técnico de tu cuen
   Cuando terminan el análisis y la apelación, lo que quedaba de tu cuenta se borra. Según los plazos de los [términos de uso](../terms/), esto tarda como máximo 7 días si la denuncia era contra ti, y hasta 44 días si fuiste tú quien denunció, por el plazo de apelación de la otra persona.
 - El juego genera al azar un número nuevo. Si vuelves al modo en línea, empiezas desde cero.
 - **Lo que se borró no vuelve** (tampoco las monedas compradas; consulta los [términos de uso](../terms/)), y el juego te lo advierte antes de que confirmes.
-- El progreso guardado en el dispositivo (niveles y estrellas) no se ve afectado.
+- El progreso guardado en el dispositivo (niveles y estrellas) no se ve afectado. El progreso guardado en el servidor y el código cifrado de tu Cuenta de Google se borran.
 
-**Borrado automático:** una cuenta que pasa 12 meses sin ninguna actividad en línea también se borra, con las monedas. Cuentan como actividad jugar una partida en línea y usar la billetera: sincronizar las monedas, comprar o gastar. También en este caso, las compras de los últimos 180 días se guardan como se describe arriba.
+**Borrado automático:** una cuenta que pasa 12 meses sin ninguna actividad en línea también se borra, con las monedas. Cuentan como actividad jugar una partida en línea, sincronizar el progreso y usar la billetera: sincronizar las monedas, comprar o gastar. También en este caso, las compras de los últimos 180 días se guardan como se describe arriba.
 
 **Si desinstalas el juego:**
 - el número anónimo desaparece del dispositivo, y el juego ya no puede borrar la cuenta anterior;
@@ -272,6 +292,7 @@ Flip Atlas puede ser jugado por niños y participa en el programa Familias de Go
 - El juego se distribuye a través de Google Play. Las compras se hacen a través de Google Play. La biblioteca de compras de Google, que viene dentro del juego, envía a Google datos técnicos del dispositivo (como modelo, idioma, país y tipo de red), de acuerdo con la política de privacidad de Google. El juego no ve los datos de pago. Google puede recopilar datos técnicos de instalación, rendimiento y fallas, de acuerdo con la [política de privacidad de Google](https://policies.google.com/privacy). Estos datos los trata Google, y no Single Drop Games.
 - El rango de edad y la aprobación del responsable vienen de la API Play Age Signals de Google Play. Se leen y se usan solo en el dispositivo, como se describe en "Niños y adolescentes", y nunca se envían a nuestro servidor.
 - En PC, el rango de edad viene de tu cuenta de Google, mediante el inicio de sesión de Google, solo si tocas CONFIRMAR EDAD CON GOOGLE. Se lee y se usa solo en el PC y nunca se envía a nuestro servidor. Google gestiona el inicio de sesión de acuerdo con la [política de privacidad de Google](https://policies.google.com/privacy).
+- En PC, el inicio de sesión de Google del botón ENTRAR CON GOOGLE solo le entrega a nuestro servidor el identificador de la cuenta, que se comprueba con Google y se guarda cifrado (consulta "La misma cuenta en PC y en el teléfono").
 - En PC, la verificación de edad opcional la hace Kids Web Services Ltd (Reino Unido), una empresa de Epic Games, de acuerdo con la [política de privacidad de KWS](https://www.kidswebservices.com/privacy-policy). KWS trata tu correo electrónico y los datos de la verificación en el Reino Unido, en los Estados Unidos y en otros países donde operan ella y sus socios, con las garantías que exigen las leyes de protección de datos (transferencia internacional). El hash del correo electrónico en el AgeGraph pertenece a KWS, que responde por él como responsable del tratamiento. Nuestro servidor recibe de KWS solo el resultado.
 - En iPhone y iPad, el rango de edad y la aprobación del responsable vienen de Apple (Declared Age Range). Se leen y se usan solo en el dispositivo y nunca se envían a nuestro servidor.
 - La conexión del modo en línea pasa por Cloudflare, como se describe arriba.

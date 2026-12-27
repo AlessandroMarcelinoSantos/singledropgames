@@ -11,7 +11,7 @@ Kebijakan ini menjelaskan cara game **Flip Atlas**, dari Single Drop Games, memp
 **Pengendali data:** Single Drop Games LTDA (CNPJ 70.804.189/0001-50), R. Olegário Paiva, 670, sala 02, Centro, 08780-040 Mogi das Cruzes/SP, Brasil. contact@singledropgames.com
 
 **Ringkasan:**
-- **Saat bermain sendiri atau melawan robot,** progres Anda tetap di perangkat. Saat Anda mendapatkan atau membelanjakan koin, game menggunakan akun anonim di server kami untuk menyimpannya (lihat "Koin").
+- **Saat bermain sendiri atau melawan robot,** progres Anda tetap di perangkat. Saat Anda mendapatkan atau membelanjakan koin, game menggunakan akun anonim di server kami untuk menyimpannya, dan akun itu juga menerima salinan progres Anda, sehingga Anda dapat melanjutkan di perangkat lain dengan akun yang sama (lihat "Koin" dan "Akun yang sama di PC dan ponsel").
 - **Di VERSUS dan CO-OP online,** game hanya mengirimkan ke server kami apa yang diperlukan untuk pertandingan:
   - sebuah nomor anonim yang diundi oleh game itu sendiri;
   - avatar dan banner yang Anda pilih dan, jika Anda menginginkannya, nama panggilan yang Anda ketik (bagi yang berusia 18 tahun atau lebih, atau dengan persetujuan orang tua atau wali yang dilaporkan oleh Google Play atau Apple; di PC, bagi yang masuk dengan Akun Google milik pengguna berusia 18 tahun atau lebih, lihat "Kelompok usia");
@@ -26,10 +26,10 @@ Kebijakan ini menjelaskan cara game **Flip Atlas**, dari Single Drop Games, memp
 
 ## Bermain sendiri
 
-- Progres (level yang telah dimenangkan, bintang, dan opsi yang dipilih) hanya tersimpan di memori internal perangkat Anda, di area privat aplikasi.
+- Progres (level yang telah dimenangkan, bintang, dan opsi yang dipilih) tersimpan di memori internal perangkat Anda, di area privat aplikasi. Setelah game memiliki akun anonim di server kami (lihat "Koin"), salinan progres Anda juga dikirim ke akun tersebut; opsi yang dipilih tidak.
 - Pertandingan melawan robot juga tidak menggunakan internet.
 - Koin dan power-up adalah pengecualian: lihat "Koin", di bawah.
-- Jika Anda menghapus instalan game, data ini akan terhapus.
+- Jika Anda menghapus instalan game, data ini akan terhapus dari perangkat. Salinan di server mengikuti jangka waktu penyimpanan akun (lihat "Koin").
 
 ## Koin
 
@@ -40,13 +40,32 @@ Saat pertama kali Anda mendapatkan koin atau membuka TOKO, game membuat akun ano
 | Nomor anonim instalasi, yang diundi oleh game (sama dengan yang dipakai di online), dan kode singkat akun | Mengetahui milik siapa koin tersebut, tanpa nama atau e-mail, dan memungkinkan permintaan penghapusan melalui e-mail | Sampai Anda menghapus data Anda, atau setelah 12 bulan tanpa aktivitas online apa pun |
 | Saldo koin, stok power-up, dan catatan setiap perolehan atau pembelanjaan (berapa, mengapa, dan kapan) | Menyimpan koin dan power-up serta mencegahnya disalin atau dibuat di luar game | Jangka waktu yang sama dengan akun |
 | Tempat mana saja yang sudah membayarkan bonus tempat lengkap | Tidak membayarkan bonus yang sama dua kali | Jangka waktu yang sama dengan akun |
+| Progres setiap kampanye (namanya, tanggal dibuat dan terakhir dimainkan, level dan adegan yang telah dimenangkan, bintang, penggunaan urungkan dan mulai ulang di setiap adegan, tempat yang telah terbuka, dan penukaran koin dengan bintang, dengan nomor acak untuk setiap perangkat hanya untuk menjumlahkannya) dan apa yang sudah Anda lihat atau terima di dalam game: dialog, penawaran, tutorial, dan permainan adil | Menyimpan salinan progres Anda dan melanjutkan dari titik terakhir di perangkat lain dengan akun yang sama | Jangka waktu yang sama dengan akun |
 | Langkah-langkah yang memenangkan adegan-adegan suatu tempat (hanya tombol dan petak yang dipilih pada TELEPORTASI) | Server mengulang langkah-langkah tersebut untuk memeriksa koin tempat itu | Tidak disimpan di server: server memeriksanya lalu langsung membuangnya |
 | Pengenal Akun Google Anda, hanya jika Anda melakukan pembelian | Menyimpan apa yang Anda beli dan memulihkannya di perangkat lain | Jangka waktu yang sama dengan akun |
 | Setiap pembelian: tanggal, produk, nomor pesanan di Google Play, apa yang telah diserahkan, dan pengembalian dana, jika ada | Menyerahkan apa yang dibeli, memeriksa pembayaran dengan Google Play, dan menangani permintaan pengembalian dana | Jangka waktu yang sama dengan akun. **Jika akun dihapus, data ini disimpan hingga 180 hari setelah setiap pembelian** (lihat "Menghapus data Anda") |
 
 - **Di perangkat:** game menyimpan langkah terpendek yang memenangkan setiap adegan, untuk dikirim saat Anda menyelesaikan tempat tersebut. Tanpa internet, langkah itu menunggu dan dikirim pada koneksi berikutnya. Setelah server membayarkan tempat tersebut, perangkat menghapus langkah-langkah itu.
-- Server tidak menerima bintang maupun opsi yang dipilih: semuanya tetap hanya di perangkat.
-- **Jika Anda menghapus instalan game:** nomor anonim hilang dari perangkat, dan koin tetap terikat pada akun lama, yang dihapus setelah 12 bulan tidak digunakan. Untuk menghapusnya lebih awal, gunakan tombol tersebut sebelum menghapus instalan.
+- Server tidak menerima opsi yang dipilih, setelan, rekaman, maupun urutan galeri: semuanya tetap hanya di perangkat. Tanpa internet, progres Anda menunggu di perangkat dan dikirim pada koneksi berikutnya.
+- **Jika Anda menghapus instalan game:** nomor anonim hilang dari perangkat, dan koin serta salinan progres Anda tetap terikat pada akun lama, yang dihapus setelah 12 bulan tidak digunakan. Untuk menghapusnya lebih awal, gunakan tombol tersebut sebelum menghapus instalan.
+
+## Akun yang sama di PC dan ponsel
+
+Anda dapat menggunakan akun game yang sama di PC dan di ponsel, beserta koin, pembelian, dan salinan progres Anda. Ini opsional: jika Anda tidak masuk, setiap perangkat tetap memakai akun anonimnya sendiri.
+- **Di ponsel,** akun masuk melalui Play Game, dengan TAUTKAN KE PLAY GAME atau MASUK DENGAN PLAY GAME (lihat "Menautkan ke Play Game").
+- **Di PC,** melalui tombol MASUK DENGAN GOOGLE di PROFIL. Browser Anda membuka halaman login Google, dan Flip Atlas hanya meminta pengenal Akun Google Anda dan kelompok usia Anda, tanpa e-mail, nama, maupun foto. Kelompok usia Anda tetap di PC Anda (lihat "Kelompok usia").
+
+| Apa | Untuk apa | Berapa lama |
+|---|---|---|
+| Kode terenkripsi dari pengenal Akun Google Anda (hash dengan kunci rahasia server; pengenal tidak dapat dipulihkan dari hash ini) dan tanggal penautannya | Menemukan akun game yang sama di PC dan ponsel | Sampai Anda menghapus data Anda, atau setelah 12 bulan tanpa aktivitas online apa pun |
+
+- **Yang tidak kami simpan:** e-mail, nama, foto, dan otorisasi Google Anda. Server hanya memeriksa ke Google bahwa login tersebut valid, lalu membuang jawabannya tanpa mencatatnya.
+- **Perangkat akun Anda:** untuk setiap perangkat yang masuk, server menyimpan hash dari nomor anonim perangkat (bukan nomornya itu sendiri), jenisnya (ponsel, PC, atau iPhone), dan tanggalnya, serta perangkat mana yang sedang online saat ini. Hal ini memungkinkan satu akun memiliki ponsel dan PC sekaligus, dengan hanya satu yang online pada satu waktu. Data ini dihapus bersama akun.
+
+**Menggabungkan akun:** jika perangkat sudah memiliki progres di akunnya sendiri, layar GABUNGKAN AKUN menampilkan kedua akun, dan Anda memilih ke mana setiap kampanye dipindahkan. Tidak ada yang digabungkan sampai Anda mengetuk GABUNGKAN.
+- Progres, pembelian, dan medali dari kedua akun tetap di akun Google; nama panggilan, avatar, dan banner adalah milik akun Google.
+- Koin dan power-up yang dibeli dan belum digunakan dijumlahkan. Koin dan power-up gratis dari perangkat tidak dijumlahkan; hanya hadiah level yang belum diterima akun Google yang ikut masuk.
+- Akun yang ditinggalkan dilepas tautannya, dan kode terenkripsinya langsung dihapus. Sisanya tetap di server selama 30 hari, hanya agar tim dukungan dapat membatalkan kesalahan, lalu dihapus.
 
 ## Pembelian dengan uang
 
@@ -123,7 +142,8 @@ Saat Anda masuk ke VERSUS online, game terhubung ke server Single Drop Games. Ko
 - Server kami hanya menyimpan kode pemain yang dibuat Play Game untuk Flip Atlas. Kami tidak menyimpan nama, e-mail, maupun foto profil Anda, dan tidak ada apa pun dari profil Play Game Anda yang terlihat oleh pemain lain.
 - Login dan profil adalah milik Google dan mengikuti [kebijakan privasi Google](https://policies.google.com/privacy).
 - Pada akun anak yang diawasi, profil Play Game bergantung pada persetujuan orang tua atau wali di Family Link.
-- HAPUS DATA SAYA DI SERVER menghapus akun dan kode pemain dari server kami, tanpa meninggalkan catatan. Izin yang Anda berikan kepada Flip Atlas tetap ada di Akun Google Anda, dan Anda dapat mencabutnya di setelan Akun Google, pada "Aplikasi dan layanan pihak ketiga".
+- Saat Anda menautkan, server juga menyimpan kode terenkripsi Akun Google Anda, agar akun yang sama berlaku di PC (lihat "Akun yang sama di PC dan ponsel").
+- HAPUS DATA SAYA DI SERVER menghapus akun, kode pemain, dan kode terenkripsi dari server kami, tanpa meninggalkan catatan. Izin yang Anda berikan kepada Flip Atlas tetap ada di Akun Google Anda, dan Anda dapat mencabutnya di setelan Akun Google, pada "Aplikasi dan layanan pihak ketiga".
 
 **Yang dilihat lawan Anda:**
 - nama panggilan Anda (acak atau, jika Anda boleh dan menginginkannya, yang diketik);
@@ -177,7 +197,7 @@ Di CO-OP online, dua orang memainkan adegan yang sama bersama-sama, masing-masin
 
 Seperti di VERSUS, perangkat partner juga menerima kode teknis akun Anda, yang tidak muncul di layar dan hanya digunakan untuk tombol LAPORKAN.
 
-**Yang tidak ada:** tidak ada percakapan, reaksi, maupun teks bebas antara keduanya. CO-OP online tidak memberi poin dan tidak masuk ke tabel musim. Bintang tersimpan di perangkat Anda, seperti saat bermain sendiri. Server hanya mencatat adegan dan warna yang dimenangkan pasangan itu bersama-sama, di akun keduanya, agar berlaku sebagai bukti adegan tersebut untuk koin tempat lengkap; catatan ini disimpan sampai akun dihapus.
+**Yang tidak ada:** tidak ada percakapan, reaksi, maupun teks bebas antara keduanya. CO-OP online tidak memberi poin dan tidak masuk ke tabel musim. Bintang tersimpan di perangkat Anda dan di salinan progres akun Anda, seperti saat bermain sendiri. Server hanya mencatat adegan dan warna yang dimenangkan pasangan itu bersama-sama, di akun keduanya, agar berlaku sebagai bukti adegan tersebut untuk koin tempat lengkap; catatan ini disimpan sampai akun dihapus.
 
 ## Nama panggilan dan laporan
 
@@ -209,9 +229,9 @@ Seperti di VERSUS, perangkat partner juga menerima kode teknis akun Anda, yang t
   Setelah pemeriksaan dan banding selesai, sisa data akun Anda dihapus. Berdasarkan batas waktu dalam [ketentuan penggunaan](../terms/), hal ini memakan waktu paling lama 7 hari jika laporan ditujukan kepada Anda, dan hingga 44 hari jika Anda yang melapor, karena batas waktu banding orang lain tersebut.
 - Game mengundi nomor baru. Jika Anda kembali ke online, Anda mulai dari nol.
 - **Yang sudah dihapus tidak dapat dikembalikan** (termasuk koin yang dibeli; lihat [ketentuan penggunaan](../terms/)), dan game memperingatkan hal ini sebelum Anda mengonfirmasi.
-- Progres yang tersimpan di perangkat (level dan bintang) tidak terpengaruh.
+- Progres yang tersimpan di perangkat (level dan bintang) tidak terpengaruh. Progres yang disimpan di server dan kode terenkripsi Akun Google Anda dihapus.
 
-**Penghapusan otomatis:** akun yang tidak memiliki aktivitas online apa pun selama 12 bulan juga dihapus, beserta koinnya. Yang dihitung sebagai aktivitas adalah memainkan pertandingan online dan menggunakan dompet: menyinkronkan koin, membeli, atau membelanjakan. Di sini pun, pembelian dalam 180 hari terakhir tetap disimpan seperti dijelaskan di atas.
+**Penghapusan otomatis:** akun yang tidak memiliki aktivitas online apa pun selama 12 bulan juga dihapus, beserta koinnya. Yang dihitung sebagai aktivitas adalah memainkan pertandingan online, menyinkronkan progres, dan menggunakan dompet: menyinkronkan koin, membeli, atau membelanjakan. Di sini pun, pembelian dalam 180 hari terakhir tetap disimpan seperti dijelaskan di atas.
 
 **Jika Anda menghapus instalan game:**
 - nomor anonim hilang dari perangkat, dan game tidak dapat lagi menghapus akun lama;
@@ -273,6 +293,7 @@ Flip Atlas dapat dimainkan oleh anak-anak dan berpartisipasi dalam program Kelua
 - Game didistribusikan melalui Google Play. Pembelian dilakukan melalui Google Play. Pustaka pembelian Google, yang disertakan di dalam game, mengirimkan kepada Google data teknis perangkat (seperti model, bahasa, negara, dan jenis jaringan), sesuai dengan kebijakan privasi Google. Game tidak melihat data pembayaran. Google dapat mengumpulkan data teknis instalasi, kinerja, dan error, sesuai dengan [kebijakan privasi Google](https://policies.google.com/privacy). Data ini diproses oleh Google, bukan oleh Single Drop Games.
 - Kelompok usia dan persetujuan orang tua atau wali berasal dari API Play Age Signals milik Google Play. Informasi tersebut dibaca dan digunakan hanya di perangkat, seperti dijelaskan dalam "Anak-anak dan remaja", dan tidak pernah dikirim ke server kami.
 - Di PC, kelompok usia berasal dari Akun Google Anda, melalui login Google, hanya jika Anda mengetuk KONFIRMASI USIA DENGAN GOOGLE. Informasi tersebut dibaca dan digunakan hanya di PC dan tidak pernah dikirim ke server kami. Google memproses login sesuai dengan [kebijakan privasi Google](https://policies.google.com/privacy).
+- Di PC, login Google dari tombol MASUK DENGAN GOOGLE hanya memberikan pengenal akun kepada server kami, yang diperiksa ke Google dan disimpan dalam bentuk terenkripsi (lihat "Akun yang sama di PC dan ponsel").
 - Di PC, verifikasi usia opsional dilakukan oleh Kids Web Services Ltd (Britania Raya), perusahaan Epic Games, sesuai dengan [kebijakan privasi KWS](https://www.kidswebservices.com/privacy-policy). KWS memproses e-mail Anda dan data verifikasi di Britania Raya, Amerika Serikat, dan negara lain tempat KWS dan mitranya beroperasi, dengan perlindungan yang diwajibkan oleh undang-undang pelindungan data (transfer internasional). Hash e-mail di AgeGraph adalah milik KWS, yang bertanggung jawab atasnya sebagai pengendali data. Server kami hanya menerima hasilnya dari KWS.
 - Di iPhone dan iPad, kelompok usia dan persetujuan orang tua atau wali berasal dari Apple (Declared Age Range). Informasi tersebut dibaca dan digunakan hanya di perangkat dan tidak pernah dikirim ke server kami.
 - Koneksi online melewati Cloudflare, seperti dijelaskan di atas.
