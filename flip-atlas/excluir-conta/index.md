@@ -50,7 +50,7 @@ Fora essas exceções, nada da conta fica guardado depois da exclusão.
 
 - **O progresso salvo no seu aparelho** (fases, estrelas e opções). Ele fica no aparelho e some quando o jogo é desinstalado.
 - **A autorização dada ao Flip Atlas na sua Conta do Google.** Revogue em Conta do Google › Segurança › Apps e serviços de terceiros.
-- **A autorização dada ao Flip Atlas na sua conta Apple.** Revogue em Ajustes › [o seu nome] › Iniciar sessão com a Apple (no iPhone e no iPad) ou em account.apple.com.
+- **A autorização dada ao Flip Atlas na sua conta Apple.** Revogue nos ajustes da sua conta Apple, em "Iniciar sessão com a Apple", ou em account.apple.com.
 - **A sua conta Steam.** Ela é da Valve; o Flip Atlas não guarda nada nela.
 - **O seu perfil da Google Play Games.** Ele é da Google. Para apagá-lo, ou apagar os dados do Flip Atlas guardados nele, use o [perfil da Play Games](https://play.google.com/games/profile) ou a [Minha Conta do Google](https://myaccount.google.com).
 

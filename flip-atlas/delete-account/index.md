@@ -50,7 +50,7 @@ Apart from these exceptions, nothing from the account is kept after deletion.
 
 - **Progress saved on your device** (levels, stars, and options). It stays on your device and is removed when you uninstall the game.
 - **The permission given to Flip Atlas in your Google Account.** Revoke it in Google Account › Security › Third-party apps & services.
-- **The permission given to Flip Atlas in your Apple Account.** Revoke it in Settings › [your name] › Sign in with Apple (on iPhone and iPad) or at account.apple.com.
+- **The permission given to Flip Atlas in your Apple Account.** Revoke it in your Apple Account settings, under "Sign in with Apple", or at account.apple.com.
 - **Your Steam account.** It belongs to Valve; Flip Atlas doesn't store anything in it.
 - **Your Google Play Games profile.** It belongs to Google. To delete it, or the Flip Atlas data stored in it, use your [Play Games profile](https://play.google.com/games/profile) or your [Google Account](https://myaccount.google.com).
 
