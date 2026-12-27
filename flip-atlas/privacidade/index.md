@@ -41,7 +41,7 @@ Na primeira vez que você ganha moedas ou abre a LOJA, o jogo cria uma conta an�
 | O progresso de cada campanha (o nome, as datas em que foi criada e jogada, as fases e as cenas vencidas, as estrelas, o uso do desfazer e do recomeçar em cada cena, os locais abertos e as trocas de moedas por estrelas, com um número aleatório de cada aparelho só para somá-las) e o que você já viu ou aceitou no jogo: as falas, as ofertas, os tutoriais e o fair play | Guardar uma cópia do progresso e continuar de onde parou em outro aparelho com a mesma conta | O mesmo prazo da conta |
 | As jogadas que venceram as cenas de um local (só as teclas e as casas escolhidas no TELEPORTAR) | O servidor refaz as jogadas para conferir as moedas daquele local | Não são guardadas no servidor: ele as confere e descarta na hora |
 | O identificador da sua Conta do Google, só se você comprar | Guardar o que você comprou e recuperá-lo em outro aparelho | O mesmo prazo da conta |
-| Cada compra: a data, o produto, o número do pedido na loja (no Google Play, na App Store ou na Steam), o que foi entregue e o reembolso, se houver | Entregar o que foi comprado, conferir o pagamento com a loja e atender aos pedidos de reembolso | O mesmo prazo da conta. **Se a conta for apagada, ficam até 180 dias depois de cada compra** (veja "Apagar os seus dados") |
+| Cada compra: a data, o produto, o número do pedido na loja (no Google Play, na App Store ou no Steam), o que foi entregue e o reembolso, se houver | Entregar o que foi comprado, conferir o pagamento com a loja e atender aos pedidos de reembolso | O mesmo prazo da conta. **Se a conta for apagada, ficam até 180 dias depois de cada compra** (veja "Apagar os seus dados") |
 
 - **No aparelho:** o jogo guarda a jogada mais curta que venceu cada cena, para enviar quando você completar o local. Sem internet, ela espera e vai na próxima conexão. Depois que o servidor paga o local, o aparelho apaga essas jogadas.
 - O servidor não recebe as opções escolhidas, as configurações, as gravações nem a ordem da galeria: elas ficam só no aparelho. Sem internet, o progresso espera no aparelho e sobe na próxima conexão.
@@ -50,20 +50,20 @@ Na primeira vez que você ganha moedas ou abre a LOJA, o jogo cria uma conta an�
 
 Você pode usar a mesma conta do jogo no PC e no celular, com as moedas, as compras e a cópia do progresso. Isso é opcional: sem entrar, cada aparelho segue com a sua conta anônima.
 
-A conta pode ter um login de cada tipo: um da Google (pela Play Games ou pelo ENTRAR COM O GOOGLE), um da Apple e um da Steam. Com qualquer um deles você entra na mesma conta, com a mesma carteira de moedas e power-ups. Um login ligado fica na conta e não pode ser desligado; ele só sai quando a conta é apagada.
-- **No celular,** a conta entra pela Play Games, com LIGAR À PLAY GAMES ou ENTRAR COM A PLAY GAMES (veja "Ligar à Play Games").
-- **No PC,** pelo botão ENTRAR COM O GOOGLE, no PERFIL. O navegador abre a página de login da Google, e o Flip Atlas pede só o identificador da sua Conta do Google e a faixa de idade, sem e-mail, nome nem foto. A faixa de idade fica só no PC (veja "A faixa de idade").
-- **Com a Apple,** pelo botão ENTRAR COM A APPLE. A Apple confirma o login e entrega só um identificador que ela cria para o Flip Atlas (diferente em cada app). Não pedimos o seu e-mail nem o seu nome.
-- **Na Steam,** na versão do jogo para a Steam no PC, pelo botão ENTRAR COM A STEAM. A Steam entrega o número da sua conta Steam (SteamID). Não usamos o nome do perfil nem a lista de amigos.
+A conta pode ter um login de cada tipo: um da Google, um da Apple e um do Steam. Todos ficam no botão LOGIN, no PERFIL. Com qualquer um deles você entra na mesma conta, com a mesma carteira de moedas e power-ups. Um login ligado fica na conta e não pode ser desligado; ele só sai quando a conta é apagada.
+- **No celular,** o "Fazer login com o Google" entra pela Play Games (veja "Ligar à Play Games").
+- **No PC,** pelo "Fazer login com o Google". O navegador abre a página de login da Google, e o Flip Atlas pede só o identificador da sua Conta do Google e a faixa de idade, sem e-mail, nome nem foto. A faixa de idade fica só no PC (veja "A faixa de idade").
+- **Com a Apple,** no celular e no PC, pelo "Iniciar sessão com a Apple". A Apple confirma o login e entrega só um identificador que ela cria para o Flip Atlas (diferente em cada app). Não pedimos o seu e-mail nem o seu nome.
+- **No Steam,** só na versão do jogo para o Steam, no PC, pelo "Iniciar sessão com o Steam". O Steam entrega o número da sua conta Steam (SteamID). Não usamos o nome do perfil nem a lista de amigos.
 
 | O quê | Para quê | Por quanto tempo |
 |---|---|---|
 | Um código cifrado do identificador da sua Conta do Google (um hash com uma chave secreta do servidor; dele não dá para recuperar o identificador) e a data em que ele foi ligado | Achar a mesma conta do jogo no PC e no celular | Até você apagar os seus dados, ou depois de 12 meses sem nenhuma atividade online |
 | O identificador que a Apple cria para o Flip Atlas, só se você entrar com a Apple | Achar a sua conta quando você entra com a Apple | Até você apagar os seus dados, ou depois de 12 meses sem nenhuma atividade online |
-| O número da sua conta Steam (SteamID), só se você entrar com a Steam | Achar a sua conta quando você entra com a Steam e abrir as compras feitas na Steam | Até você apagar os seus dados, ou depois de 12 meses sem nenhuma atividade online |
+| O número da sua conta Steam (SteamID), só se você entrar com o Steam | Achar a sua conta quando você entra com o Steam e abrir as compras feitas no Steam | Até você apagar os seus dados, ou depois de 12 meses sem nenhuma atividade online |
 
-- **O que não guardamos:** o e-mail, o nome, a foto e a autorização da Google, da Apple ou da Steam. O servidor só confere com a empresa do login que ele é válido e descarta a resposta, sem registrá-la.
-- **Os aparelhos da conta:** para cada aparelho que entra, o servidor guarda um resumo (hash) do número anônimo do aparelho, sem o número, o tipo (celular ou PC; o iPhone conta como celular, e a Steam como PC) e a data, e também qual aparelho está online agora. Serve para a conta ter um celular e um PC ao mesmo tempo, com um só online por vez. Sai junto com a conta.
+- **O que não guardamos:** o e-mail, o nome, a foto e a autorização da Google, da Apple ou do Steam. O servidor só confere com a empresa do login que ele é válido e descarta a resposta, sem registrá-la.
+- **Os aparelhos da conta:** para cada aparelho que entra, o servidor guarda um resumo (hash) do número anônimo do aparelho, sem o número, o tipo (celular ou PC; o iPhone conta como celular, e o Steam como PC) e a data, e também qual aparelho está online agora. Serve para a conta ter um celular e um PC ao mesmo tempo, com um só online por vez. Sai junto com a conta.
 
 **Juntar as contas:** a junção só acontece com uma conta que ainda não tem nenhum login. Se o aparelho já tinha progresso numa conta própria, a tela JUNTAR AS CONTAS mostra as duas, e você escolhe o destino de cada campanha. Nada é juntado sem o seu toque em JUNTAR.
 - Ficam na conta com o login o progresso, as compras e as medalhas das duas contas; o apelido, o avatar e o banner são os dela.
@@ -72,7 +72,7 @@ A conta pode ter um login de cada tipo: um da Google (pela Play Games ou pelo EN
 
 ## As compras com dinheiro
 
-- Na LOJA, você pode comprar moedas e power-ups com dinheiro, pela loja do aparelho: o Google Play no Android, a App Store no iPhone e no iPad, e a Steam na versão para a Steam. O pagamento é feito na loja: o jogo e o nosso servidor nunca veem o cartão nem outros dados de pagamento.
+- Na LOJA, você pode comprar moedas e power-ups com dinheiro, pela loja do aparelho: o Google Play no Android, a App Store no iPhone e no iPad, e o Steam na versão para o Steam. O pagamento é feito na loja: o jogo e o nosso servidor nunca veem o cartão nem outros dados de pagamento.
 - Para comprar, a conta do jogo precisa ter um login. Assim, o que você comprou não se perde se você trocar de aparelho.
 - A carteira é uma só: o que foi comprado numa loja vale em todos os aparelhos da conta.
 - Em contas supervisionadas, a compra só acontece com a aprovação do responsável, pelas ferramentas da própria loja (como o Family Link do Google e o Compartilhamento Familiar da Apple).
@@ -142,7 +142,7 @@ Quando você entra no VERSUS online, o jogo se conecta ao servidor da Single Dro
 **O apelido:** cada jogador recebe um apelido sorteado pelo jogo, formado por palavras do próprio jogo, que não identifica ninguém. Quem tem 18 anos ou mais, ou tem a aprovação do responsável pelo Google Play, pode trocá-lo por um apelido digitado (veja "Apelidos e denúncias"). Não há conversa entre jogadores: o apelido é o único texto que um jogador vê do outro.
 
 **Ligar à Play Games (opcional):** para recuperar a sua conta do online em outro aparelho, você pode ligá-la ao seu perfil da Google Play Games. Sem isso, a conta continua anônima.
-- A Play Games só é acionada quando você toca em LIGAR À PLAY GAMES ou ENTRAR COM A PLAY GAMES, nunca ao abrir o jogo.
+- A Play Games só é acionada quando você toca em "Fazer login com o Google", nunca ao abrir o jogo.
 - O nosso servidor guarda só o código de jogador que a Play Games cria para o Flip Atlas. Não guardamos o seu nome, e-mail nem foto do perfil, e nada do seu perfil da Play Games aparece para outros jogadores.
 - O login e o perfil são da Google e seguem a [política de privacidade do Google](https://policies.google.com/privacy).
 - Em contas supervisionadas de crianças, o perfil da Play Games depende da aprovação do responsável no Family Link.
@@ -297,13 +297,13 @@ O Flip Atlas pode ser jogado por crianças e participa do programa Famílias do 
 - O jogo é distribuído pelo Google Play. As compras são feitas pelo Google Play. A biblioteca de compras da Google, que vem dentro do jogo, envia ao Google dados técnicos do aparelho (como modelo, idioma, país e tipo de rede), de acordo com a política de privacidade do Google. O jogo não vê os dados de pagamento. O Google pode coletar dados técnicos de instalação, desempenho e falhas, de acordo com a [política de privacidade do Google](https://policies.google.com/privacy). Esses dados são tratados pelo Google, e não pela Single Drop Games.
 - A faixa de idade e a aprovação do responsável vêm da API Play Age Signals do Google Play. Elas são lidas e usadas só no aparelho, como descrito em "Crianças e adolescentes", e nunca são enviadas ao nosso servidor.
 - No PC, a faixa de idade vem da sua conta Google, pelo login da Google, só se você tocar em CONFIRMAR IDADE COM O GOOGLE. Ela é lida e usada só no PC e nunca é enviada ao nosso servidor. A Google trata o login de acordo com a [política de privacidade do Google](https://policies.google.com/privacy).
-- No PC, o login da Google do botão ENTRAR COM O GOOGLE entrega ao nosso servidor só o identificador da conta, que é conferido com a Google e guardado cifrado (veja "A mesma conta no PC e no celular").
+- No PC, o login da Google do "Fazer login com o Google" entrega ao nosso servidor só o identificador da conta, que é conferido com a Google e guardado cifrado (veja "A mesma conta no PC e no celular").
 - No PC, a verificação de idade opcional é feita pela Kids Web Services Ltd (Reino Unido), uma empresa da Epic Games, de acordo com a [política de privacidade da KWS](https://www.kidswebservices.com/privacy-policy). A KWS trata o seu e-mail e os dados da verificação no Reino Unido, nos Estados Unidos e em outros países onde ela e os parceiros dela operam, com as garantias exigidas pelas leis de proteção de dados (transferência internacional). O hash do e-mail no AgeGraph é da KWS, que responde por ele como controladora. O nosso servidor recebe da KWS só o resultado.
 - No iPhone e no iPad, a faixa de idade e a aprovação do responsável vêm da Apple (Declared Age Range). Elas são lidas e usadas só no aparelho e nunca são enviadas ao nosso servidor.
 - A conexão do online passa pela Cloudflare, como descrito acima.
 - A ligação opcional usa a Google Play Games, como descrito acima.
 - O login opcional com a Apple é feito pela Apple, de acordo com a [política de privacidade da Apple](https://www.apple.com/legal/privacy/). No iPhone e no iPad, as compras são feitas pela App Store, e a Apple trata o pagamento; o jogo não vê os dados de pagamento.
-- Na versão para a Steam, o login e as compras são feitos pela Steam, da Valve Corporation, de acordo com a [política de privacidade da Valve](https://store.steampowered.com/privacy_agreement/). O jogo não vê os dados de pagamento.
+- Na versão para o Steam, o login e as compras são feitos pelo Steam, da Valve Corporation, de acordo com a [política de privacidade da Valve](https://store.steampowered.com/privacy_agreement/). O jogo não vê os dados de pagamento.
 
 ## Permissões
 

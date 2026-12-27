@@ -4,7 +4,7 @@
 
 This page is for the game **Flip Atlas: Around the World** (Flip Atlas: Volta ao Mundo), by **Single Drop Games**, on Google Play.
 
-Flip Atlas creates an anonymous account when you enter online VERSUS or online CO-OP, or when you earn coins for the first time. Optionally, it can have a sign-in from Google (through Play Games or SIGN IN WITH GOOGLE), from Apple, and from Steam. You can delete this account and all its data in two ways.
+Flip Atlas creates an anonymous account when you enter online VERSUS or online CO-OP, or when you earn coins for the first time. Optionally, it can have a sign-in from Google, from Apple, and from Steam. You can delete this account and all its data in two ways.
 
 ## In the game (right away)
 
@@ -20,7 +20,7 @@ The account is deleted from our server immediately.
 
 If you can't use the button (for example, you no longer have the game installed), write to **contact@singledropgames.com** with the subject "Delete Flip Atlas account" and:
 - **your account code**, 8 characters long (two groups of 4, like K7Q2 M9XP), shown as "ACCOUNT CODE" on PROFILE, next to the DELETE MY SERVER DATA button;
-- if you don't have the code: your online nickname and the approximate date of your last online match or, if you never played online, the approximate date you last earned coins. Also tell us which sign-in the account used (Play Games, Google, Apple, or Steam).
+- if you don't have the code: your online nickname and the approximate date of your last online match or, if you never played online, the approximate date you last earned coins. Also tell us which sign-in the account used (Google, Apple, or Steam).
 
 If this isn't enough to find the account safely, we will ask for more information before deleting it, so no one can delete someone else's account.
 
