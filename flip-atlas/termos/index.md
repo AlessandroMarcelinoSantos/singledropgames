@@ -111,9 +111,10 @@ Conteúdo que possa indicar violação de direitos de crianças e adolescentes �
 - Você ganha moedas jogando e também pode comprá-las, ou comprar power-ups, com dinheiro, na LOJA.
 
 **Como funciona a compra**
-- A compra é feita pelo Google Play. O preço aparece na moeda do seu país antes de você confirmar. O pagamento, o recibo e os impostos ficam com o Google Play, e nós nunca vemos o cartão.
-- Para comprar, a conta do jogo precisa estar ligada à sua Conta do Google. Assim, o que você comprou não se perde se você trocar de aparelho.
-- O que você comprou é entregue na hora, ou assim que o Google Play confirmar o pagamento.
+- A compra é feita pela loja do aparelho: o Google Play no Android, a App Store no iPhone e no iPad, e o Steam na versão para o Steam. O preço aparece na moeda do seu país antes de você confirmar. O pagamento, o recibo e os impostos ficam com a loja, e nós nunca vemos o cartão.
+- Para comprar, a conta do jogo precisa ter um login (Google, Apple ou Steam). Assim, o que você comprou não se perde se você trocar de aparelho.
+- A carteira é uma só: o que foi comprado numa loja vale em todos os aparelhos da conta.
+- O que você comprou é entregue na hora, ou assim que a loja confirmar o pagamento.
 - O que é comprado é gasto por último: o jogo usa primeiro as moedas e os power-ups que você ganhou jogando.
 
 **Crianças e adolescentes**
@@ -122,7 +123,7 @@ Conteúdo que possa indicar violação de direitos de crianças e adolescentes �
 
 **Reembolso**
 - **Em até 7 dias da compra**, você pode desistir dela e receber o reembolso do que ainda não foi usado, como garante o Código de Defesa do Consumidor (art. 49).
-- Você pode pedir o reembolso pelo Google Play, conforme as regras dele, pelo PEDIR REEMBOLSO da janela SALDO (toque no saldo, na LOJA) ou por contact@singledropgames.com, com o código da conta ou o número do pedido.
+- Você pode pedir o reembolso pela loja onde comprou, conforme as regras dela, pelo PEDIR REEMBOLSO da janela SALDO (toque no saldo, na LOJA) ou por contact@singledropgames.com, com o código da conta ou o número do pedido.
 - Pais ou responsáveis podem pedir o reembolso do que foi comprado e ainda não foi usado. Pelo mesmo e-mail, você pode perguntar quanto do comprado ainda não foi usado.
 - Quando uma compra é reembolsada, o que ela trouxe sai da conta. Se as moedas compradas já tiverem sido gastas, o que faltar fica como saldo devedor, descontado das próximas moedas que você ganhar.
 

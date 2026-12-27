@@ -111,9 +111,10 @@ Content that may indicate a violation of children's and teens' rights is reporte
 - You earn coins by playing, and you can also buy coins or power-ups with money in the SHOP.
 
 **How purchases work**
-- Purchases are made through Google Play. The price is shown in your country's currency before you confirm. Payment, receipts, and taxes are handled by Google Play, and we never see your card.
-- To buy, your game account must be linked to your Google Account. That way, what you bought isn't lost if you change devices.
-- What you buy is delivered right away, or as soon as Google Play confirms the payment.
+- Purchases are made through your device's store: Google Play on Android, the App Store on iPhone and iPad, and Steam in the Steam version. The price is shown in your country's currency before you confirm. Payment, receipts, and taxes are handled by the store, and we never see your card.
+- To buy, your game account must have a sign-in (Google, Apple, or Steam). That way, what you bought isn't lost if you change devices.
+- There is a single wallet: what you buy in one store works on all of the account's devices.
+- What you buy is delivered right away, or as soon as the store confirms the payment.
 - Purchased items are spent last: the game uses the coins and power-ups you earned by playing first.
 
 **Children and teens**
@@ -122,7 +123,7 @@ Content that may indicate a violation of children's and teens' rights is reporte
 
 **Refunds**
 - **Within 7 days of a purchase**, you can cancel it and get a refund for what hasn't been used yet, as guaranteed by Brazil's Consumer Protection Code (art. 49).
-- You can ask for a refund through Google Play, under its rules, through REQUEST REFUND in the BALANCE window (tap your balance in the SHOP), or at contact@singledropgames.com, with the account code or the order number.
+- You can ask for a refund through the store where you bought it, under its rules, through REQUEST REFUND in the BALANCE window (tap your balance in the SHOP), or at contact@singledropgames.com, with the account code or the order number.
 - Parents or guardians can ask for a refund of what was bought and hasn't been used yet. At the same email, you can ask how much of what you bought is still unused.
 - When a purchase is refunded, what it gave you is removed from the account. If the purchased coins were already spent, the rest becomes a negative balance, taken from the next coins you earn.
 
