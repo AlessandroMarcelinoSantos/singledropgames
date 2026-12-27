@@ -4,7 +4,7 @@
 
 Esta página é do jogo **Flip Atlas: Volta ao Mundo**, da **Single Drop Games**, no Google Play.
 
-O Flip Atlas cria uma conta anônima quando você entra no VERSUS online ou no CO-OP online, ou quando ganha moedas pela primeira vez. Opcionalmente, ela pode ser ligada ao seu perfil da Google Play Games. Você pode excluir essa conta e todos os dados dela de duas formas.
+O Flip Atlas cria uma conta anônima quando você entra no VERSUS online ou no CO-OP online, ou quando ganha moedas pela primeira vez. Opcionalmente, ela pode ter um login da Google (pela Play Games ou pelo ENTRAR COM O GOOGLE), da Apple e da Steam. Você pode excluir essa conta e todos os dados dela de duas formas.
 
 ## No jogo (na hora)
 
@@ -20,7 +20,7 @@ A conta é apagada no nosso servidor na mesma hora.
 
 Se você não consegue usar o botão (por exemplo, não tem mais o jogo instalado), escreva para **contact@singledropgames.com** com o assunto "Excluir conta do Flip Atlas" e:
 - **o código da conta**, de 8 caracteres (dois grupos de 4, como K7Q2 M9XP), que aparece como "CÓDIGO DA CONTA" no PERFIL, junto do botão APAGAR MEUS DADOS DO SERVIDOR;
-- se você não tiver o código: o seu apelido no online e a data aproximada da sua última partida online ou, se nunca jogou online, a data aproximada em que ganhou moedas pela última vez. Diga também se a conta estava ligada à Play Games.
+- se você não tiver o código: o seu apelido no online e a data aproximada da sua última partida online ou, se nunca jogou online, a data aproximada em que ganhou moedas pela última vez. Diga também com que login a conta entrava (Play Games, Google, Apple ou Steam).
 
 Se os dados não bastarem para achar a conta com segurança, pedimos mais informações antes de apagar. Assim ninguém consegue apagar a conta de outra pessoa.
 
@@ -37,6 +37,7 @@ Respondemos e apagamos a conta em até 30 dias, com uma confirmação por e-mail
 - O avatar e o banner escolhidos.
 - Os pontos, a posição na tabela da temporada (você sai dela na hora), as medalhas, a evolução, os resultados online e as análises do jogo limpo.
 - A ligação com a Play Games, se houver: o código de jogador guardado no nosso servidor.
+- O identificador que a Apple cria para o Flip Atlas, se você entrou com a Apple, e o número da sua conta Steam (SteamID), se você entrou com a Steam.
 - A cópia do progresso guardada no servidor (as campanhas, as estrelas e o que você já viu no jogo).
 - O código cifrado da sua Conta do Google, se você entrou com o Google ou ligou a Play Games, e o registro dos aparelhos da conta.
 - As jogadas das partidas.
@@ -49,6 +50,8 @@ Fora essas exceções, nada da conta fica guardado depois da exclusão.
 
 - **O progresso salvo no seu aparelho** (fases, estrelas e opções). Ele fica no aparelho e some quando o jogo é desinstalado.
 - **A autorização dada ao Flip Atlas na sua Conta do Google.** Revogue em Conta do Google › Segurança › Apps e serviços de terceiros.
+- **A autorização dada ao Flip Atlas na sua conta Apple.** Revogue em Ajustes › [o seu nome] › Iniciar sessão com a Apple (no iPhone e no iPad) ou em account.apple.com.
+- **A sua conta Steam.** Ela é da Valve; o Flip Atlas não guarda nada nela.
 - **O seu perfil da Google Play Games.** Ele é da Google. Para apagá-lo, ou apagar os dados do Flip Atlas guardados nele, use o [perfil da Play Games](https://play.google.com/games/profile) ou a [Minha Conta do Google](https://myaccount.google.com).
 
 Uma conta que fica 12 meses sem nenhuma atividade online (partida online, sincronização do progresso ou uso da carteira: sincronizar as moedas, comprar ou gastar) também é apagada automaticamente, com as moedas. As compras dos últimos 180 dias ficam guardadas como descrito acima.

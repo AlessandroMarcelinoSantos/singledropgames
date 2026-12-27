@@ -41,7 +41,7 @@ Na primeira vez que você ganha moedas ou abre a LOJA, o jogo cria uma conta an�
 | O progresso de cada campanha (o nome, as datas em que foi criada e jogada, as fases e as cenas vencidas, as estrelas, o uso do desfazer e do recomeçar em cada cena, os locais abertos e as trocas de moedas por estrelas, com um número aleatório de cada aparelho só para somá-las) e o que você já viu ou aceitou no jogo: as falas, as ofertas, os tutoriais e o fair play | Guardar uma cópia do progresso e continuar de onde parou em outro aparelho com a mesma conta | O mesmo prazo da conta |
 | As jogadas que venceram as cenas de um local (só as teclas e as casas escolhidas no TELEPORTAR) | O servidor refaz as jogadas para conferir as moedas daquele local | Não são guardadas no servidor: ele as confere e descarta na hora |
 | O identificador da sua Conta do Google, só se você comprar | Guardar o que você comprou e recuperá-lo em outro aparelho | O mesmo prazo da conta |
-| Cada compra: a data, o produto, o número do pedido no Google Play, o que foi entregue e o reembolso, se houver | Entregar o que foi comprado, conferir o pagamento com o Google Play e atender aos pedidos de reembolso | O mesmo prazo da conta. **Se a conta for apagada, ficam até 180 dias depois de cada compra** (veja "Apagar os seus dados") |
+| Cada compra: a data, o produto, o número do pedido na loja (no Google Play, na App Store ou na Steam), o que foi entregue e o reembolso, se houver | Entregar o que foi comprado, conferir o pagamento com a loja e atender aos pedidos de reembolso | O mesmo prazo da conta. **Se a conta for apagada, ficam até 180 dias depois de cada compra** (veja "Apagar os seus dados") |
 
 - **No aparelho:** o jogo guarda a jogada mais curta que venceu cada cena, para enviar quando você completar o local. Sem internet, ela espera e vai na próxima conexão. Depois que o servidor paga o local, o aparelho apaga essas jogadas.
 - O servidor não recebe as opções escolhidas, as configurações, as gravações nem a ordem da galeria: elas ficam só no aparelho. Sem internet, o progresso espera no aparelho e sobe na próxima conexão.
@@ -49,28 +49,35 @@ Na primeira vez que você ganha moedas ou abre a LOJA, o jogo cria uma conta an�
 ## A mesma conta no PC e no celular
 
 Você pode usar a mesma conta do jogo no PC e no celular, com as moedas, as compras e a cópia do progresso. Isso é opcional: sem entrar, cada aparelho segue com a sua conta anônima.
+
+A conta pode ter um login de cada tipo: um da Google (pela Play Games ou pelo ENTRAR COM O GOOGLE), um da Apple e um da Steam. Com qualquer um deles você entra na mesma conta, com a mesma carteira de moedas e power-ups. Um login ligado fica na conta e não pode ser desligado; ele só sai quando a conta é apagada.
 - **No celular,** a conta entra pela Play Games, com LIGAR À PLAY GAMES ou ENTRAR COM A PLAY GAMES (veja "Ligar à Play Games").
 - **No PC,** pelo botão ENTRAR COM O GOOGLE, no PERFIL. O navegador abre a página de login da Google, e o Flip Atlas pede só o identificador da sua Conta do Google e a faixa de idade, sem e-mail, nome nem foto. A faixa de idade fica só no PC (veja "A faixa de idade").
+- **Com a Apple,** pelo botão ENTRAR COM A APPLE. A Apple confirma o login e entrega só um identificador que ela cria para o Flip Atlas (diferente em cada app). Não pedimos o seu e-mail nem o seu nome.
+- **Na Steam,** na versão do jogo para a Steam no PC, pelo botão ENTRAR COM A STEAM. A Steam entrega o número da sua conta Steam (SteamID). Não usamos o nome do perfil nem a lista de amigos.
 
 | O quê | Para quê | Por quanto tempo |
 |---|---|---|
 | Um código cifrado do identificador da sua Conta do Google (um hash com uma chave secreta do servidor; dele não dá para recuperar o identificador) e a data em que ele foi ligado | Achar a mesma conta do jogo no PC e no celular | Até você apagar os seus dados, ou depois de 12 meses sem nenhuma atividade online |
+| O identificador que a Apple cria para o Flip Atlas, só se você entrar com a Apple | Achar a sua conta quando você entra com a Apple | Até você apagar os seus dados, ou depois de 12 meses sem nenhuma atividade online |
+| O número da sua conta Steam (SteamID), só se você entrar com a Steam | Achar a sua conta quando você entra com a Steam e abrir as compras feitas na Steam | Até você apagar os seus dados, ou depois de 12 meses sem nenhuma atividade online |
 
-- **O que não guardamos:** o e-mail, o nome, a foto e a autorização da Google. O servidor só confere com a Google que o login é válido e descarta a resposta, sem registrá-la.
-- **Os aparelhos da conta:** para cada aparelho que entra, o servidor guarda um resumo (hash) do número anônimo do aparelho, sem o número, o tipo (celular, PC ou iPhone) e a data, e também qual aparelho está online agora. Serve para a conta ter um celular e um PC ao mesmo tempo, com um só online por vez. Sai junto com a conta.
+- **O que não guardamos:** o e-mail, o nome, a foto e a autorização da Google, da Apple ou da Steam. O servidor só confere com a empresa do login que ele é válido e descarta a resposta, sem registrá-la.
+- **Os aparelhos da conta:** para cada aparelho que entra, o servidor guarda um resumo (hash) do número anônimo do aparelho, sem o número, o tipo (celular ou PC; o iPhone conta como celular, e a Steam como PC) e a data, e também qual aparelho está online agora. Serve para a conta ter um celular e um PC ao mesmo tempo, com um só online por vez. Sai junto com a conta.
 
-**Juntar as contas:** se o aparelho já tinha progresso numa conta própria, a tela JUNTAR AS CONTAS mostra as duas, e você escolhe o destino de cada campanha. Nada é juntado sem o seu toque em JUNTAR.
-- Ficam na conta Google o progresso, as compras e as medalhas das duas contas; o apelido, o avatar e o banner são os da conta Google.
-- As moedas e os power-ups comprados e ainda não usados somam. As moedas e os power-ups grátis do aparelho não somam; só entram os prêmios de fase que a conta Google ainda não recebeu.
-- A conta que sai é desligada, e o código cifrado dela é apagado na hora. O resto dela fica 30 dias no servidor, só para o suporte desfazer um erro, e depois é apagado.
+**Juntar as contas:** a junção só acontece com uma conta que ainda não tem nenhum login. Se o aparelho já tinha progresso numa conta própria, a tela JUNTAR AS CONTAS mostra as duas, e você escolhe o destino de cada campanha. Nada é juntado sem o seu toque em JUNTAR.
+- Ficam na conta com o login o progresso, as compras e as medalhas das duas contas; o apelido, o avatar e o banner são os dela.
+- As moedas e os power-ups comprados e ainda não usados somam. As moedas e os power-ups grátis do aparelho não somam; só entram os prêmios de fase que a conta com o login ainda não recebeu.
+- A conta que sai é desligada. O resto dela fica 30 dias no servidor, só para o suporte desfazer um erro, e depois é apagado.
 
 ## As compras com dinheiro
 
-- Na LOJA, você pode comprar moedas e power-ups com dinheiro, pelo Google Play. O pagamento é feito no Google Play: o jogo e o nosso servidor nunca veem o cartão nem outros dados de pagamento.
-- Para comprar, a conta do jogo precisa estar ligada à sua Conta do Google. Assim, o que você comprou não se perde se você trocar de aparelho.
-- Em contas supervisionadas, a compra só acontece com a aprovação do responsável, pelas ferramentas do próprio Google Play (Family Link).
+- Na LOJA, você pode comprar moedas e power-ups com dinheiro, pela loja do aparelho: o Google Play no Android, a App Store no iPhone e no iPad, e a Steam na versão para a Steam. O pagamento é feito na loja: o jogo e o nosso servidor nunca veem o cartão nem outros dados de pagamento.
+- Para comprar, a conta do jogo precisa ter um login. Assim, o que você comprou não se perde se você trocar de aparelho.
+- A carteira é uma só: o que foi comprado numa loja vale em todos os aparelhos da conta.
+- Em contas supervisionadas, a compra só acontece com a aprovação do responsável, pelas ferramentas da própria loja (como o Family Link do Google e o Compartilhamento Familiar da Apple).
 - O que é comprado é gasto por último: o jogo usa primeiro as moedas e os power-ups que você ganhou jogando.
-- **Reembolso:** se a Google Play reembolsar uma compra, o que foi comprado sai da conta. Na LOJA, tocar no saldo abre a janela SALDO, que mostra o que foi comprado e ainda não foi usado. O botão PEDIR REEMBOLSO dela abre um e-mail para contact@singledropgames.com já com o código da conta. Pais ou responsáveis também podem pedir o reembolso do saldo comprado e não usado escrevendo direto para esse endereço, com o código da conta ou o número do pedido no Google Play. Pelo mesmo e-mail, você pode perguntar quanto do saldo comprado ainda não foi usado.
+- **Reembolso:** se a loja (Google Play, App Store ou Steam) reembolsar uma compra, o que foi comprado sai da conta. Na LOJA, tocar no saldo abre a janela SALDO, que mostra o que foi comprado e ainda não foi usado. O botão PEDIR REEMBOLSO dela abre um e-mail para contact@singledropgames.com já com o código da conta. Pais ou responsáveis também podem pedir o reembolso do saldo comprado e não usado escrevendo direto para esse endereço, com o código da conta ou o número do pedido na loja. Pelo mesmo e-mail, você pode perguntar quanto do saldo comprado ainda não foi usado.
 
 ## A faixa de idade
 
@@ -295,6 +302,8 @@ O Flip Atlas pode ser jogado por crianças e participa do programa Famílias do 
 - No iPhone e no iPad, a faixa de idade e a aprovação do responsável vêm da Apple (Declared Age Range). Elas são lidas e usadas só no aparelho e nunca são enviadas ao nosso servidor.
 - A conexão do online passa pela Cloudflare, como descrito acima.
 - A ligação opcional usa a Google Play Games, como descrito acima.
+- O login opcional com a Apple é feito pela Apple, de acordo com a [política de privacidade da Apple](https://www.apple.com/legal/privacy/). No iPhone e no iPad, as compras são feitas pela App Store, e a Apple trata o pagamento; o jogo não vê os dados de pagamento.
+- Na versão para a Steam, o login e as compras são feitos pela Steam, da Valve Corporation, de acordo com a [política de privacidade da Valve](https://store.steampowered.com/privacy_agreement/). O jogo não vê os dados de pagamento.
 
 ## Permissões
 

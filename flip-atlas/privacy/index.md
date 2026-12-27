@@ -41,36 +41,43 @@ The first time you earn coins or open the SHOP, the game creates an anonymous ac
 | The progress of each campaign (its name, the dates it was created and last played, levels and scenes completed, stars, undo and restart use in each scene, places unlocked, and coin-for-star trades, with a random number for each device only to add them up) and what you've already seen or accepted in the game: lines, offers, tutorials, and fair play | Keeping a copy of your progress and picking up where you left off on another device with the same account | Same as the account |
 | The moves that won the slides of a place (only the keys and the tiles chosen with TELEPORT) | The server replays the moves to check the coins for that place | Not kept on the server: it checks them and discards them right away |
 | Your Google Account identifier, only if you make a purchase | Keeping what you bought and restoring it on another device | Same period as the account |
-| Each purchase: the date, the product, the Google Play order number, what was delivered, and the refund, if any | Delivering what was bought, checking the payment with Google Play, and handling refund requests | Same period as the account. **If the account is deleted, they're kept until 180 days after each purchase** (see "Deleting your data") |
+| Each purchase: the date, the product, the store's order number (from Google Play, the App Store, or Steam), what was delivered, and the refund, if any | Delivering what was bought, checking the payment with the store, and handling refund requests | Same period as the account. **If the account is deleted, they're kept until 180 days after each purchase** (see "Deleting your data") |
 
 - **On your device:** the game keeps the shortest winning moves for each slide, to send when you complete the place. Without internet, they wait and go at the next connection. Once the server pays for the place, the device deletes those moves.
 - The server doesn't receive your chosen options, settings, recordings, or gallery order: they stay only on your device. Without internet, your progress waits on the device and goes up at the next connection.
 - **If you uninstall the game:** the anonymous number is removed from your device, and the coins and the copy of your progress stay with the old account, which is deleted after 12 months without use. To delete it sooner, use the button before uninstalling.
 ## The same account on PC and phone
 
-You can use the same game account on PC and on your phone, with your coins, purchases, and the copy of your progress. This is optional: if you don't sign in, each device keeps its own anonymous account.
+You can use the same game account on PC and on your phone, with your coins, purchases, and the copy of your progress. This is optional: If you don't sign in, each device keeps its own anonymous account.
+
+The account can have one sign-in of each kind: one from Google (through Play Games or SIGN IN WITH GOOGLE), one from Apple, and one from Steam. Any of them takes you to the same account, with the same wallet of coins and power-ups. A linked sign-in stays on the account and can't be unlinked; it only goes away when the account is deleted.
 - **On your phone,** the account signs in through Play Games, with LINK TO PLAY GAMES or SIGN IN WITH PLAY GAMES (see "Linking to Play Games").
 - **On PC,** with the SIGN IN WITH GOOGLE button in PROFILE. Your browser opens Google's sign-in page, and Flip Atlas asks only for your Google Account's identifier and your age range, with no email, name, or photo. Your age range stays on your PC (see "Age range").
+- **With Apple,** with the SIGN IN WITH APPLE button. Apple confirms the sign-in and gives us only an identifier it creates for Flip Atlas (different for each app). We don't ask for your email or your name.
+- **On Steam,** in the Steam version of the game on PC, with the SIGN IN WITH STEAM button. Steam gives us your Steam account number (SteamID). We don't use your profile name or your friends list.
 
 | What | Why | How long |
 |---|---|---|
 | An encrypted code of your Google Account's identifier (a hash with a secret server key; the identifier can't be recovered from it) and the date it was linked | Finding the same game account on PC and phone | Until you delete your data, or after 12 months with no online activity |
+| The identifier Apple creates for Flip Atlas, only if you sign in with Apple | Finding your account when you sign in with Apple | Until you delete your data, or after 12 months with no online activity |
+| Your Steam account number (SteamID), only if you sign in with Steam | Finding your account when you sign in with Steam, and opening purchases made on Steam | Until you delete your data, or after 12 months with no online activity |
 
-- **What we don't keep:** your email, your name, your photo, and Google's authorization. The server only checks with Google that the sign-in is valid and discards the reply without logging it.
-- **Your account's devices:** for each device that signs in, the server keeps a hash of the device's anonymous number (not the number itself), its type (phone, PC, or iPhone) and the date, plus which device is online right now. This lets an account have a phone and a PC at the same time, with only one online at a time. It's deleted with the account.
+- **What we don't keep:** your email, your name, your photo, and the authorization from Google, Apple, or Steam. The server only checks with the sign-in's company that it is valid and discards the reply without logging it.
+- **Your account's devices:** for each device that signs in, the server keeps a hash of the device's anonymous number (not the number itself), its type (phone or PC; an iPhone counts as a phone, and Steam as a PC) and the date, plus which device is online right now. This lets an account have a phone and a PC at the same time, with only one online at a time. It's deleted with the account.
 
-**Merging accounts:** if the device already had progress on its own account, the MERGE ACCOUNTS screen shows both, and you choose where each campaign goes. Nothing is merged until you tap MERGE.
-- The Google account keeps the progress, purchases, and medals of both accounts; the nickname, avatar, and banner are the Google account's.
-- Purchased coins and power-ups you haven't used yet add up. Free coins and power-ups from the device don't; only level rewards the Google account hasn't received yet come over.
-- The account that leaves is unlinked, and its encrypted code is deleted right away. The rest of it stays on the server for 30 days, only so support can undo a mistake, and is then deleted.
+**Merging accounts:** a merge only happens with an account that has no sign-in yet. If the device already had progress on its own account, the MERGE ACCOUNTS screen shows both, and you choose where each campaign goes. Nothing is merged until you tap MERGE.
+- The account with the sign-in keeps the progress, purchases, and medals of both accounts; the nickname, avatar, and banner are its own.
+- Purchased coins and power-ups you haven't used yet add up. Free coins and power-ups from the device don't; only level rewards the account with the sign-in hasn't received yet come over.
+- The account that leaves is unlinked. The rest of it stays on the server for 30 days, only so support can undo a mistake, and is then deleted.
 
 ## Purchases with money
 
-- In the SHOP, you can buy coins and power-ups with money through Google Play. Payment happens in Google Play: the game and our server never see your card or any other payment details.
-- To buy, your game account must be linked to your Google Account. That way, what you bought isn't lost if you change devices.
-- On supervised accounts, a purchase only goes through with a parent's approval, using Google Play's own tools (Family Link).
+- In the SHOP, you can buy coins and power-ups with money through your device's store: Google Play on Android, the App Store on iPhone and iPad, and Steam in the Steam version. Payment happens in the store: the game and our server never see your card or any other payment details.
+- To buy, your game account must have a sign-in. That way, what you bought isn't lost if you change devices.
+- There is a single wallet: what you buy in one store works on all of the account's devices.
+- On supervised accounts, a purchase only goes through with a parent's approval, using the store's own tools (such as Google's Family Link and Apple's Family Sharing).
 - Purchased items are spent last: the game uses the coins and power-ups you earned by playing first.
-- **Refunds:** if Google Play refunds a purchase, what was bought is removed from the account. In the SHOP, tapping your balance opens the BALANCE window, which shows what was bought and hasn't been used yet. Its REQUEST REFUND button opens an email to contact@singledropgames.com with the account code already filled in. Parents or guardians can also ask for a refund of the purchased balance that hasn't been used by writing directly to that address, with the account code or the Google Play order number. At the same email, you can ask how much of your purchased balance is still unused.
+- **Refunds:** if the store (Google Play, the App Store, or Steam) refunds a purchase, what was bought is removed from the account. In the SHOP, tapping your balance opens the BALANCE window, which shows what was bought and hasn't been used yet. Its REQUEST REFUND button opens an email to contact@singledropgames.com with the account code already filled in. Parents or guardians can also ask for a refund of the purchased balance that hasn't been used by writing directly to that address, with the account code or the store's order number. At the same email, you can ask how much of your purchased balance is still unused.
 
 ## Age range
 
@@ -295,6 +302,8 @@ Flip Atlas can be played by children and is part of the Google Play Families pro
 - On iPhone and iPad, the age range and the parent's approval come from Apple (Declared Age Range). They're read and used only on the device and are never sent to our server.
 - The online connection goes through Cloudflare, as described above.
 - Optional linking uses Google Play Games, as described above.
+- The optional sign-in with Apple is handled by Apple, under the [Apple privacy policy](https://www.apple.com/legal/privacy/). On iPhone and iPad, purchases are made through the App Store, and Apple handles the payment; the game doesn't see payment details.
+- In the Steam version, sign-in and purchases are handled by Steam, from Valve Corporation, under the [Valve privacy policy](https://store.steampowered.com/privacy_agreement/). The game doesn't see payment details.
 
 ## Permissions
 

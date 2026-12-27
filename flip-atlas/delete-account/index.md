@@ -4,7 +4,7 @@
 
 This page is for the game **Flip Atlas: Around the World** (Flip Atlas: Volta ao Mundo), by **Single Drop Games**, on Google Play.
 
-Flip Atlas creates an anonymous account when you enter online VERSUS or online CO-OP, or when you earn coins for the first time. Optionally, it can be linked to your Google Play Games profile. You can delete this account and all its data in two ways.
+Flip Atlas creates an anonymous account when you enter online VERSUS or online CO-OP, or when you earn coins for the first time. Optionally, it can have a sign-in from Google (through Play Games or SIGN IN WITH GOOGLE), from Apple, and from Steam. You can delete this account and all its data in two ways.
 
 ## In the game (right away)
 
@@ -20,7 +20,7 @@ The account is deleted from our server immediately.
 
 If you can't use the button (for example, you no longer have the game installed), write to **contact@singledropgames.com** with the subject "Delete Flip Atlas account" and:
 - **your account code**, 8 characters long (two groups of 4, like K7Q2 M9XP), shown as "ACCOUNT CODE" on PROFILE, next to the DELETE MY SERVER DATA button;
-- if you don't have the code: your online nickname and the approximate date of your last online match or, if you never played online, the approximate date you last earned coins. Also tell us whether the account was linked to Play Games.
+- if you don't have the code: your online nickname and the approximate date of your last online match or, if you never played online, the approximate date you last earned coins. Also tell us which sign-in the account used (Play Games, Google, Apple, or Steam).
 
 If this isn't enough to find the account safely, we will ask for more information before deleting it, so no one can delete someone else's account.
 
@@ -37,6 +37,7 @@ We will reply and delete the account within 30 days, and confirm by email. Once 
 - Your chosen avatar and banner.
 - Your points, your season leaderboard rank (you leave it right away), your medals, your progress, your online results, and your fair play reviews.
 - The Play Games link, if any: the player code stored on our server.
+- The identifier Apple creates for Flip Atlas, if you signed in with Apple, and your Steam account number (SteamID), if you signed in with Steam.
 - The copy of your game progress kept on the server (your campaigns, your stars, and what you've already seen in the game).
 - The encrypted code of your Google Account, if you signed in with Google or linked Play Games, and the record of your account's devices.
 - Your match moves.
@@ -49,6 +50,8 @@ Apart from these exceptions, nothing from the account is kept after deletion.
 
 - **Progress saved on your device** (levels, stars, and options). It stays on your device and is removed when you uninstall the game.
 - **The permission given to Flip Atlas in your Google Account.** Revoke it in Google Account › Security › Third-party apps & services.
+- **The permission given to Flip Atlas in your Apple Account.** Revoke it in Settings › [your name] › Sign in with Apple (on iPhone and iPad) or at account.apple.com.
+- **Your Steam account.** It belongs to Valve; Flip Atlas doesn't store anything in it.
 - **Your Google Play Games profile.** It belongs to Google. To delete it, or the Flip Atlas data stored in it, use your [Play Games profile](https://play.google.com/games/profile) or your [Google Account](https://myaccount.google.com).
 
 An account with no online activity (online matches, progress syncing, or wallet use: syncing coins, buying, or spending) for 12 months is also deleted automatically, along with its coins. Purchases from the last 180 days are kept as described above.
