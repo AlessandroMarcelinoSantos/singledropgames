@@ -53,7 +53,7 @@ Você pode usar a mesma conta do jogo no PC e no celular, com as moedas, as comp
 A conta pode ter um login de cada tipo: um da Google, um da Apple e um do Steam. Todos ficam no botão LOGIN, no PERFIL. Com qualquer um deles você entra na mesma conta, com a mesma carteira de moedas e power-ups. Um login ligado fica na conta e não pode ser desligado; ele só sai quando a conta é apagada.
 - **No celular,** o "Fazer login com o Google" entra pela Play Games (veja "Ligar à Play Games").
 - **No PC,** pelo "Fazer login com o Google". O navegador abre a página de login da Google, e o Flip Atlas pede só o identificador da sua Conta do Google e a faixa de idade, sem e-mail, nome nem foto. A faixa de idade fica só no PC (veja "A faixa de idade").
-- **Com a Apple,** no celular e no PC, pelo "Iniciar sessão com a Apple". A Apple confirma o login e entrega só um identificador que ela cria para o Flip Atlas (diferente em cada app). Não pedimos o seu e-mail nem o seu nome.
+- **Com a Apple,** no celular e no PC, pelo "Iniciar sessão com a Apple". A Apple confirma o login e entrega só um identificador que ela cria para o Flip Atlas (diferente em cada app). Não pedimos o seu e-mail nem o seu nome. A resposta da Apple volta ao jogo por uma página do nosso servidor, que a segura só na memória por até 2 minutos, até o jogo buscá-la, e depois a descarta, sem registrá-la.
 - **No Steam,** só na versão do jogo para o Steam, no PC, pelo "Iniciar sessão com o Steam". O Steam entrega o número da sua conta Steam (SteamID). Não usamos o nome do perfil nem a lista de amigos.
 
 | O quê | Para quê | Por quanto tempo |

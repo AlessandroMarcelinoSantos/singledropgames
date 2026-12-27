@@ -53,7 +53,7 @@ You can use the same game account on PC and on your phone, with your coins, purc
 The account can have one sign-in of each kind: one from Google, one from Apple, and one from Steam. They're all under the LOGIN button in PROFILE. Any of them takes you to the same account, with the same wallet of coins and power-ups. A linked sign-in stays on the account and can't be unlinked; it only goes away when the account is deleted.
 - **On your phone,** "Sign in with Google" signs in through Play Games (see "Linking to Play Games").
 - **On PC,** with "Sign in with Google". Your browser opens Google's sign-in page, and Flip Atlas asks only for your Google Account's identifier and your age range, with no email, name, or photo. Your age range stays on your PC (see "Age range").
-- **With Apple,** on your phone and on PC, with "Sign in with Apple". Apple confirms the sign-in and gives us only an identifier it creates for Flip Atlas (different for each app). We don't ask for your email or your name.
+- **With Apple,** on your phone and on PC, with "Sign in with Apple". Apple confirms the sign-in and gives us only an identifier it creates for Flip Atlas (different for each app). We don't ask for your email or your name. Apple's reply comes back to the game through a page on our server, which holds it only in memory for up to 2 minutes, until the game picks it up, and then discards it without logging it.
 - **On Steam,** only in the Steam version of the game on PC, with "Sign in through Steam". Steam gives us your Steam account number (SteamID). We don't use your profile name or your friends list.
 
 | What | Why | How long |
