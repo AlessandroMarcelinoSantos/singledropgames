@@ -9,7 +9,7 @@ Esta política explica como o jogo **Flip Atlas**, da Single Drop Games, trata i
 **Controlador dos dados:** Single Drop Games LTDA (CNPJ 70.804.189/0001-50), R. Olegário Paiva, 670, sala 02, Centro, 08780-040 Mogi das Cruzes/SP, Brasil. contact@singledropgames.com
 
 **Resumo:**
-- **Jogando sozinho ou contra o robô,** o seu progresso fica no aparelho. Quando você ganha ou gasta moedas, o jogo usa uma conta anônima no nosso servidor para guardá-las (veja "As moedas").
+- **Jogando sozinho ou contra o robô,** o seu progresso fica no aparelho. Se você usar a mesma conta no PC e no celular, ele também vai ao nosso servidor (veja "A mesma conta no PC e no celular"). Quando você ganha ou gasta moedas, o jogo usa uma conta anônima no nosso servidor para guardá-las (veja "As moedas").
 - **No VERSUS e no CO-OP online,** o jogo envia ao nosso servidor só o necessário para a partida:
   - um número anônimo sorteado pelo próprio jogo;
   - o avatar e o banner que você escolher e, se quiser, o apelido que digitar (para quem tem 18 anos ou mais, ou tem a aprovação do responsável informada pelo Google Play ou pela Apple; no PC, para quem entra com uma conta Google de 18 anos ou mais, veja "A faixa de idade");
@@ -24,7 +24,7 @@ Esta política explica como o jogo **Flip Atlas**, da Single Drop Games, trata i
 
 ## Jogando sozinho
 
-- O progresso (fases vencidas, estrelas e opções escolhidas) fica salvo só na memória interna do seu aparelho, na área privada do aplicativo.
+- O progresso (fases vencidas, estrelas e opções escolhidas) fica salvo na memória interna do seu aparelho, na área privada do aplicativo. Se você usar a mesma conta no PC e no celular, o progresso também vai ao servidor; as opções escolhidas, não.
 - As partidas contra o robô também não usam a internet.
 - As moedas e os power-ups são a exceção: veja "As moedas", abaixo.
 - Se você desinstalar o jogo, esses dados são apagados.
@@ -43,8 +43,28 @@ Na primeira vez que você ganha moedas ou abre a LOJA, o jogo cria uma conta an�
 | Cada compra: a data, o produto, o número do pedido no Google Play, o que foi entregue e o reembolso, se houver | Entregar o que foi comprado, conferir o pagamento com o Google Play e atender aos pedidos de reembolso | O mesmo prazo da conta. **Se a conta for apagada, ficam até 180 dias depois de cada compra** (veja "Apagar os seus dados") |
 
 - **No aparelho:** o jogo guarda a jogada mais curta que venceu cada cena, para enviar quando você completar o local. Sem internet, ela espera e vai na próxima conexão. Depois que o servidor paga o local, o aparelho apaga essas jogadas.
-- O servidor não recebe as estrelas nem as opções escolhidas: elas continuam só no aparelho.
+- O servidor não recebe as opções escolhidas. As estrelas só vão a ele se você usar a mesma conta no PC e no celular.
 - **Se você desinstalar o jogo:** o número anônimo some do aparelho, e as moedas ficam presas à conta antiga, que é apagada depois de 12 meses sem uso. Para apagar antes, use o botão antes de desinstalar.
+## A mesma conta no PC e no celular
+
+Você pode usar a mesma conta do jogo no PC e no celular. Isso é opcional: sem entrar, cada aparelho segue com a sua conta anônima.
+- **No celular,** a conta entra pela Play Games, com LIGAR À PLAY GAMES ou ENTRAR COM A PLAY GAMES (veja "Ligar à Play Games").
+- **No PC,** pelo botão ENTRAR COM O GOOGLE, no PERFIL. O navegador abre a página de login da Google, e o Flip Atlas pede só o identificador da sua Conta do Google, sem e-mail, nome nem foto.
+
+| O quê | Para quê | Por quanto tempo |
+|---|---|---|
+| Um código cifrado do identificador da sua Conta do Google (um hash com uma chave secreta do servidor; dele não dá para recuperar o identificador) e a data em que ele foi ligado | Achar a mesma conta do jogo no PC e no celular | Até você apagar os seus dados, ou depois de 12 meses sem nenhuma atividade online |
+| O progresso: as fases e as cenas vencidas, as estrelas, os tempos, as medalhas da galeria e as falas e ofertas do jogo já vistas | Continuar de onde parou no outro aparelho | O mesmo prazo |
+
+- **O que não guardamos:** o e-mail, o nome, a foto e a autorização da Google. O servidor só confere com a Google que o login é válido e descarta a resposta, sem registrá-la.
+- **Ficam só no aparelho:** as configurações, as gravações e a ordem da galeria.
+- **Sem internet,** o progresso fica no aparelho e sobe na próxima conexão.
+
+**Juntar as contas:** se o aparelho já tinha progresso numa conta própria, a tela JUNTAR AS CONTAS mostra as duas, e você escolhe o destino de cada campanha. Nada é juntado sem o seu toque em JUNTAR.
+- Ficam na conta Google o progresso, as compras e as medalhas das duas contas; o apelido, o avatar e o banner são os da conta Google.
+- As moedas compradas somam. As moedas e os power-ups grátis do aparelho não somam; só entram os prêmios de fase que a conta Google ainda não recebeu.
+- A conta que sai é desligada, e o código cifrado dela é apagado na hora. O resto dela fica 30 dias no servidor, só para o suporte desfazer um erro, e depois é apagado.
+
 ## As compras com dinheiro
 
 - Na LOJA, você pode comprar moedas e power-ups com dinheiro, pelo Google Play. O pagamento é feito no Google Play: o jogo e o nosso servidor nunca veem o cartão nem outros dados de pagamento.
@@ -120,7 +140,8 @@ Quando você entra no VERSUS online, o jogo se conecta ao servidor da Single Dro
 - O nosso servidor guarda só o código de jogador que a Play Games cria para o Flip Atlas. Não guardamos o seu nome, e-mail nem foto do perfil, e nada do seu perfil da Play Games aparece para outros jogadores.
 - O login e o perfil são da Google e seguem a [política de privacidade do Google](https://policies.google.com/privacy).
 - Em contas supervisionadas de crianças, o perfil da Play Games depende da aprovação do responsável no Family Link.
-- APAGAR MEUS DADOS DO SERVIDOR apaga a conta e o código de jogador do nosso servidor, sem deixar registro. A autorização que você deu ao Flip Atlas fica na sua Conta do Google, e você pode revogá-la nas configurações da Conta do Google, em "Apps e serviços de terceiros".
+- Ao ligar, o servidor guarda também o código cifrado da sua Conta do Google, para a mesma conta valer no PC (veja "A mesma conta no PC e no celular").
+- APAGAR MEUS DADOS DO SERVIDOR apaga a conta, o código de jogador e o código cifrado do nosso servidor, sem deixar registro. A autorização que você deu ao Flip Atlas fica na sua Conta do Google, e você pode revogá-la nas configurações da Conta do Google, em "Apps e serviços de terceiros".
 
 **O que o seu adversário vê:**
 - o seu apelido (sorteado ou, se você puder e quiser, digitado);
@@ -206,7 +227,7 @@ Como no VERSUS, o aparelho dele recebe também um código técnico da sua conta,
   Quando a análise e o recurso terminam, o que restava da sua conta é apagado. Pelos prazos dos [termos de uso](../termos/), isso leva no máximo 7 dias se a denúncia era contra você, e até 44 dias se foi você quem denunciou, por causa do prazo de recurso da outra pessoa.
 - O jogo sorteia um número novo. Se você voltar ao online, começa do zero.
 - **O que foi apagado não volta** (as moedas compradas também; veja os [termos de uso](../termos/)), e o jogo avisa isso antes de você confirmar.
-- O progresso salvo no aparelho (fases e estrelas) não é afetado.
+- O progresso salvo no aparelho (fases e estrelas) não é afetado. O progresso guardado no servidor e o código cifrado da Conta do Google são apagados.
 
 **Apagamento automático:** uma conta que fica 12 meses sem nenhuma atividade online também é apagada, com as moedas. Conta como atividade jogar uma partida online e usar a carteira: sincronizar as moedas, comprar ou gastar. Também aqui, as compras dos últimos 180 dias ficam guardadas como descrito acima.
 
@@ -270,6 +291,7 @@ O Flip Atlas pode ser jogado por crianças e participa do programa Famílias do 
 - O jogo é distribuído pelo Google Play. As compras são feitas pelo Google Play. A biblioteca de compras da Google, que vem dentro do jogo, envia ao Google dados técnicos do aparelho (como modelo, idioma, país e tipo de rede), de acordo com a política de privacidade do Google. O jogo não vê os dados de pagamento. O Google pode coletar dados técnicos de instalação, desempenho e falhas, de acordo com a [política de privacidade do Google](https://policies.google.com/privacy). Esses dados são tratados pelo Google, e não pela Single Drop Games.
 - A faixa de idade e a aprovação do responsável vêm da API Play Age Signals do Google Play. Elas são lidas e usadas só no aparelho, como descrito em "Crianças e adolescentes", e nunca são enviadas ao nosso servidor.
 - No PC, a faixa de idade vem da sua conta Google, pelo login da Google, só se você tocar em CONFIRMAR IDADE COM O GOOGLE. Ela é lida e usada só no PC e nunca é enviada ao nosso servidor. A Google trata o login de acordo com a [política de privacidade do Google](https://policies.google.com/privacy).
+- No PC, o login da Google do botão ENTRAR COM O GOOGLE entrega ao nosso servidor só o identificador da conta, que é conferido com a Google e guardado cifrado (veja "A mesma conta no PC e no celular").
 - No PC, a verificação de idade opcional é feita pela Kids Web Services Ltd (Reino Unido), uma empresa da Epic Games, de acordo com a [política de privacidade da KWS](https://www.kidswebservices.com/privacy-policy). A KWS trata o seu e-mail e os dados da verificação no Reino Unido, nos Estados Unidos e em outros países onde ela e os parceiros dela operam, com as garantias exigidas pelas leis de proteção de dados (transferência internacional). O hash do e-mail no AgeGraph é da KWS, que responde por ele como controladora. O nosso servidor recebe da KWS só o resultado.
 - No iPhone e no iPad, a faixa de idade e a aprovação do responsável vêm da Apple (Declared Age Range). Elas são lidas e usadas só no aparelho e nunca são enviadas ao nosso servidor.
 - A conexão do online passa pela Cloudflare, como descrito acima.
