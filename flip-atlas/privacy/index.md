@@ -49,20 +49,21 @@ The first time you earn coins or open the SHOP, the game creates an anonymous ac
 
 You can use the same game account on PC and on your phone. This is optional: if you don't sign in, each device keeps its own anonymous account.
 - **On your phone,** the account signs in through Play Games, with LINK TO PLAY GAMES or SIGN IN WITH PLAY GAMES (see "Linking to Play Games").
-- **On PC,** with the SIGN IN WITH GOOGLE button in PROFILE. Your browser opens Google's sign-in page, and Flip Atlas asks only for your Google Account's identifier, with no email, name, or photo.
+- **On PC,** with the SIGN IN WITH GOOGLE button in PROFILE. Your browser opens Google's sign-in page, and Flip Atlas asks only for your Google Account's identifier and your age range, with no email, name, or photo. Your age range stays on your PC (see "Age range").
 
 | What | Why | How long |
 |---|---|---|
 | An encrypted code of your Google Account's identifier (a hash with a secret server key; the identifier can't be recovered from it) and the date it was linked | Finding the same game account on PC and phone | Until you delete your data, or after 12 months with no online activity |
-| Your progress: levels and scenes completed, stars, times, gallery medals, and the game's lines and offers you've already seen | Picking up where you left off on the other device | The same period |
+| The progress of each campaign (its name, the dates it was created and last played, levels and scenes completed, stars, undo and restart use in each scene, places unlocked, and coin-for-star trades, with a random number for each device only to add them up) and what you've already seen or accepted in the game: lines, offers, tutorials, and fair play | Picking up where you left off on the other device | The same period |
 
 - **What we don't keep:** your email, your name, your photo, and Google's authorization. The server only checks with Google that the sign-in is valid and discards the reply without logging it.
 - **Kept only on the device:** your settings, recordings, and gallery order.
 - **Without internet,** your progress stays on the device and goes up on the next connection.
+- **Your account's devices:** for each device that signs in, the server keeps a hash of the device's anonymous number (not the number itself), its type (phone, PC, or iPhone) and the date, plus which device is online right now. This lets an account have a phone and a PC at the same time, with only one online at a time. It's deleted with the account.
 
 **Merging accounts:** if the device already had progress on its own account, the MERGE ACCOUNTS screen shows both, and you choose where each campaign goes. Nothing is merged until you tap MERGE.
 - The Google account keeps the progress, purchases, and medals of both accounts; the nickname, avatar, and banner are the Google account's.
-- Purchased coins add up. Free coins and power-ups from the device don't; only level rewards the Google account hasn't received yet come over.
+- Purchased coins and power-ups you haven't used yet add up. Free coins and power-ups from the device don't; only level rewards the Google account hasn't received yet come over.
 - The account that leaves is unlinked, and its encrypted code is deleted right away. The rest of it stays on the server for 30 days, only so support can undo a mistake, and is then deleted.
 
 ## Purchases with money
@@ -229,7 +230,7 @@ As in VERSUS, their device also receives a technical code for your account, whic
 - **What is deleted can't be restored** (purchased coins too; see the [terms of use](../terms/)), and the game warns you before you confirm.
 - Progress saved on your device (levels and stars) is not affected. The progress kept on the server and the encrypted code of your Google Account are deleted.
 
-**Automatic deletion:** an account that goes 12 months without any online activity is also deleted, along with its coins. Online activity means playing an online match or using the wallet: syncing coins, buying, or spending. Here too, purchases from the last 180 days are kept as described above.
+**Automatic deletion:** an account that goes 12 months without any online activity is also deleted, along with its coins. Online activity means playing an online match, syncing the progress of the same account on PC and phone, or using the wallet: syncing coins, buying, or spending. Here too, purchases from the last 180 days are kept as described above.
 
 **If you uninstall the game:**
 - the anonymous number is removed from your device, and the game can no longer delete the old account;

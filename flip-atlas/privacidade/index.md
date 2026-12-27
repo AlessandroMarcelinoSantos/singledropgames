@@ -49,20 +49,21 @@ Na primeira vez que você ganha moedas ou abre a LOJA, o jogo cria uma conta an�
 
 Você pode usar a mesma conta do jogo no PC e no celular. Isso é opcional: sem entrar, cada aparelho segue com a sua conta anônima.
 - **No celular,** a conta entra pela Play Games, com LIGAR À PLAY GAMES ou ENTRAR COM A PLAY GAMES (veja "Ligar à Play Games").
-- **No PC,** pelo botão ENTRAR COM O GOOGLE, no PERFIL. O navegador abre a página de login da Google, e o Flip Atlas pede só o identificador da sua Conta do Google, sem e-mail, nome nem foto.
+- **No PC,** pelo botão ENTRAR COM O GOOGLE, no PERFIL. O navegador abre a página de login da Google, e o Flip Atlas pede só o identificador da sua Conta do Google e a faixa de idade, sem e-mail, nome nem foto. A faixa de idade fica só no PC (veja "A faixa de idade").
 
 | O quê | Para quê | Por quanto tempo |
 |---|---|---|
 | Um código cifrado do identificador da sua Conta do Google (um hash com uma chave secreta do servidor; dele não dá para recuperar o identificador) e a data em que ele foi ligado | Achar a mesma conta do jogo no PC e no celular | Até você apagar os seus dados, ou depois de 12 meses sem nenhuma atividade online |
-| O progresso: as fases e as cenas vencidas, as estrelas, os tempos, as medalhas da galeria e as falas e ofertas do jogo já vistas | Continuar de onde parou no outro aparelho | O mesmo prazo |
+| O progresso de cada campanha (o nome, as datas em que foi criada e jogada, as fases e as cenas vencidas, as estrelas, o uso do desfazer e do recomeçar em cada cena, os locais abertos e as trocas de moedas por estrelas, com um número aleatório de cada aparelho só para somá-las) e o que você já viu ou aceitou no jogo: as falas, as ofertas, os tutoriais e o fair play | Continuar de onde parou no outro aparelho | O mesmo prazo |
 
 - **O que não guardamos:** o e-mail, o nome, a foto e a autorização da Google. O servidor só confere com a Google que o login é válido e descarta a resposta, sem registrá-la.
 - **Ficam só no aparelho:** as configurações, as gravações e a ordem da galeria.
 - **Sem internet,** o progresso fica no aparelho e sobe na próxima conexão.
+- **Os aparelhos da conta:** para cada aparelho que entra, o servidor guarda um resumo (hash) do número anônimo do aparelho, sem o número, o tipo (celular, PC ou iPhone) e a data, e também qual aparelho está online agora. Serve para a conta ter um celular e um PC ao mesmo tempo, com um só online por vez. Sai junto com a conta.
 
 **Juntar as contas:** se o aparelho já tinha progresso numa conta própria, a tela JUNTAR AS CONTAS mostra as duas, e você escolhe o destino de cada campanha. Nada é juntado sem o seu toque em JUNTAR.
 - Ficam na conta Google o progresso, as compras e as medalhas das duas contas; o apelido, o avatar e o banner são os da conta Google.
-- As moedas compradas somam. As moedas e os power-ups grátis do aparelho não somam; só entram os prêmios de fase que a conta Google ainda não recebeu.
+- As moedas e os power-ups comprados e ainda não usados somam. As moedas e os power-ups grátis do aparelho não somam; só entram os prêmios de fase que a conta Google ainda não recebeu.
 - A conta que sai é desligada, e o código cifrado dela é apagado na hora. O resto dela fica 30 dias no servidor, só para o suporte desfazer um erro, e depois é apagado.
 
 ## As compras com dinheiro
@@ -229,7 +230,7 @@ Como no VERSUS, o aparelho dele recebe também um código técnico da sua conta,
 - **O que foi apagado não volta** (as moedas compradas também; veja os [termos de uso](../termos/)), e o jogo avisa isso antes de você confirmar.
 - O progresso salvo no aparelho (fases e estrelas) não é afetado. O progresso guardado no servidor e o código cifrado da Conta do Google são apagados.
 
-**Apagamento automático:** uma conta que fica 12 meses sem nenhuma atividade online também é apagada, com as moedas. Conta como atividade jogar uma partida online e usar a carteira: sincronizar as moedas, comprar ou gastar. Também aqui, as compras dos últimos 180 dias ficam guardadas como descrito acima.
+**Apagamento automático:** uma conta que fica 12 meses sem nenhuma atividade online também é apagada, com as moedas. Conta como atividade jogar uma partida online, sincronizar o progresso da mesma conta no PC e no celular e usar a carteira: sincronizar as moedas, comprar ou gastar. Também aqui, as compras dos últimos 180 dias ficam guardadas como descrito acima.
 
 **Se você desinstalar o jogo:**
 - o número anônimo some do aparelho, e o jogo não consegue mais apagar a conta antiga;
