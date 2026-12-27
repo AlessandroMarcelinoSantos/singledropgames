@@ -64,6 +64,7 @@ A conta pode ter um login de cada tipo: um da Google, um da Apple e um do Steam.
 
 - **O que não guardamos:** o e-mail, o nome, a foto e a autorização da Google, da Apple ou do Steam. O servidor só confere com a empresa do login que ele é válido e descarta a resposta, sem registrá-la.
 - **Os aparelhos da conta:** para cada aparelho que entra, o servidor guarda um resumo (hash) do número anônimo do aparelho, sem o número, o tipo (celular ou PC; o iPhone conta como celular, e o Steam como PC) e a data, e também qual aparelho está online agora. Serve para a conta ter um celular e um PC ao mesmo tempo, com um só online por vez. Sai junto com a conta.
+- **SAIR DA CONTA,** na janela LOGIN, tira o aparelho da lista da conta na hora, com a sessão e o "online" dele. Fica só uma marca com o resumo (hash) do número antigo e do número novo do aparelho, para recusar pedidos antigos dele, e ela sai junto com a conta. O aparelho volta a ser uma conta anônima nova, com as regras de sempre; a conta do login continua guardada e volta quando você entrar de novo.
 
 **Juntar as contas:** a junção só acontece com uma conta que ainda não tem nenhum login. Se o aparelho já tinha progresso numa conta própria, a tela JUNTAR AS CONTAS mostra as duas, e você escolhe o destino de cada campanha. Nada é juntado sem o seu toque em JUNTAR.
 - Ficam na conta com o login o progresso, as compras e as medalhas das duas contas; o apelido, o avatar e o banner são os dela.

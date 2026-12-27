@@ -64,6 +64,7 @@ The account can have one sign-in of each kind: one from Google, one from Apple, 
 
 - **What we don't keep:** your email, your name, your photo, and the authorization from Google, Apple, or Steam. The server only checks with the sign-in's company that it is valid and discards the reply without logging it.
 - **Your account's devices:** for each device that signs in, the server keeps a hash of the device's anonymous number (not the number itself), its type (phone or PC; an iPhone counts as a phone, and Steam as a PC) and the date, plus which device is online right now. This lets an account have a phone and a PC at the same time, with only one online at a time. It's deleted with the account.
+- **SIGN OUT,** in the LOGIN window, removes the device from the account's list right away, along with its session and its "online" status. Only a marker with a hash of the device's old and new numbers stays, to refuse old requests from it, and it's deleted with the account. The device goes back to a new anonymous account, under the usual rules; the sign-in's account stays saved and comes back when you sign in again.
 
 **Merging accounts:** a merge only happens with an account that has no sign-in yet. If the device already had progress on its own account, the MERGE ACCOUNTS screen shows both, and you choose where each campaign goes. Nothing is merged until you tap MERGE.
 - The account with the sign-in keeps the progress, purchases, and medals of both accounts; the nickname, avatar, and banner are its own.
