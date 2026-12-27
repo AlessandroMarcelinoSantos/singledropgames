@@ -1,6 +1,6 @@
 # Kebijakan privasi Flip Atlas
 
-Terakhir diperbarui: 23 Desember 2026
+Terakhir diperbarui: 27 Desember 2026
 
 *Jika terdapat perbedaan antara terjemahan ini dan versi bahasa Portugis, versi bahasa Portugis yang berlaku.*
 
