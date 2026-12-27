@@ -37,6 +37,8 @@ We will reply and delete the account within 30 days, and confirm by email. Once 
 - Your chosen avatar and banner.
 - Your points, your season leaderboard rank (you leave it right away), your medals, your progress, your online results, and your fair play reviews.
 - The Play Games link, if any: the player code stored on our server.
+- The copy of your game progress kept on the server (your campaigns, your stars, and what you've already seen in the game).
+- The encrypted code of your Google Account, if you signed in with Google or linked Play Games, and the record of your account's devices.
 - Your match moves.
 
 **The other exception is purchases with money from the last 180 days.** Their record is kept for 180 days after each purchase, for refunds: the account code, the date, the product, the order number, what was delivered, the refund, and how much of the purchase was still unused. It has no nickname, device, or Google Account identifier, and it's deleted automatically at the end of that period.
@@ -45,10 +47,10 @@ Apart from these exceptions, nothing from the account is kept after deletion.
 
 ## What is not deleted
 
-- **Progress saved on your device** (levels, stars, and options). It stays only on your device and is removed when you uninstall the game.
+- **Progress saved on your device** (levels, stars, and options). It stays on your device and is removed when you uninstall the game.
 - **The permission given to Flip Atlas in your Google Account.** Revoke it in Google Account › Security › Third-party apps & services.
 - **Your Google Play Games profile.** It belongs to Google. To delete it, or the Flip Atlas data stored in it, use your [Play Games profile](https://play.google.com/games/profile) or your [Google Account](https://myaccount.google.com).
 
-An account with no online activity (online matches or wallet use: syncing coins, buying, or spending) for 12 months is also deleted automatically, along with its coins. Purchases from the last 180 days are kept as described above.
+An account with no online activity (online matches, progress syncing, or wallet use: syncing coins, buying, or spending) for 12 months is also deleted automatically, along with its coins. Purchases from the last 180 days are kept as described above.
 
 More details in the [privacy policy](../privacy/).

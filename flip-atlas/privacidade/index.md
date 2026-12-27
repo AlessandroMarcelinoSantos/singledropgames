@@ -9,7 +9,7 @@ Esta política explica como o jogo **Flip Atlas**, da Single Drop Games, trata i
 **Controlador dos dados:** Single Drop Games LTDA (CNPJ 70.804.189/0001-50), R. Olegário Paiva, 670, sala 02, Centro, 08780-040 Mogi das Cruzes/SP, Brasil. contact@singledropgames.com
 
 **Resumo:**
-- **Jogando sozinho ou contra o robô,** o seu progresso fica no aparelho. Se você usar a mesma conta no PC e no celular, ele também vai ao nosso servidor (veja "A mesma conta no PC e no celular"). Quando você ganha ou gasta moedas, o jogo usa uma conta anônima no nosso servidor para guardá-las (veja "As moedas").
+- **Jogando sozinho ou contra o robô,** o seu progresso fica no aparelho. Quando você ganha ou gasta moedas, o jogo usa uma conta anônima no nosso servidor para guardá-las, e ela recebe também uma cópia do progresso, para você poder continuar em outro aparelho com a mesma conta (veja "As moedas" e "A mesma conta no PC e no celular").
 - **No VERSUS e no CO-OP online,** o jogo envia ao nosso servidor só o necessário para a partida:
   - um número anônimo sorteado pelo próprio jogo;
   - o avatar e o banner que você escolher e, se quiser, o apelido que digitar (para quem tem 18 anos ou mais, ou tem a aprovação do responsável informada pelo Google Play ou pela Apple; no PC, para quem entra com uma conta Google de 18 anos ou mais, veja "A faixa de idade");
@@ -24,10 +24,10 @@ Esta política explica como o jogo **Flip Atlas**, da Single Drop Games, trata i
 
 ## Jogando sozinho
 
-- O progresso (fases vencidas, estrelas e opções escolhidas) fica salvo na memória interna do seu aparelho, na área privada do aplicativo. Se você usar a mesma conta no PC e no celular, o progresso também vai ao servidor; as opções escolhidas, não.
+- O progresso (fases vencidas, estrelas e opções escolhidas) fica salvo na memória interna do seu aparelho, na área privada do aplicativo. Quando o jogo tem a conta anônima no nosso servidor (veja "As moedas"), uma cópia do progresso também vai a ela; as opções escolhidas, não.
 - As partidas contra o robô também não usam a internet.
 - As moedas e os power-ups são a exceção: veja "As moedas", abaixo.
-- Se você desinstalar o jogo, esses dados são apagados.
+- Se você desinstalar o jogo, esses dados são apagados do aparelho. A cópia no servidor segue o prazo da conta (veja "As moedas").
 
 ## As moedas
 
@@ -38,27 +38,25 @@ Na primeira vez que você ganha moedas ou abre a LOJA, o jogo cria uma conta an�
 | O número anônimo da instalação, sorteado pelo jogo (o mesmo do online), e o código curto da conta | Saber de quem são as moedas, sem nome nem e-mail, e permitir pedir a exclusão por e-mail | Até você apagar os seus dados, ou depois de 12 meses sem nenhuma atividade online |
 | O saldo de moedas, o estoque de power-ups e o registro de cada ganho ou gasto (quanto, por quê e quando) | Guardar as moedas e os power-ups e impedir que sejam copiados ou criados fora do jogo | O mesmo prazo da conta |
 | Quais locais já pagaram o bônus de local completo | Não pagar o mesmo bônus duas vezes | O mesmo prazo da conta |
+| O progresso de cada campanha (o nome, as datas em que foi criada e jogada, as fases e as cenas vencidas, as estrelas, o uso do desfazer e do recomeçar em cada cena, os locais abertos e as trocas de moedas por estrelas, com um número aleatório de cada aparelho só para somá-las) e o que você já viu ou aceitou no jogo: as falas, as ofertas, os tutoriais e o fair play | Guardar uma cópia do progresso e continuar de onde parou em outro aparelho com a mesma conta | O mesmo prazo da conta |
 | As jogadas que venceram as cenas de um local (só as teclas e as casas escolhidas no TELEPORTAR) | O servidor refaz as jogadas para conferir as moedas daquele local | Não são guardadas no servidor: ele as confere e descarta na hora |
 | O identificador da sua Conta do Google, só se você comprar | Guardar o que você comprou e recuperá-lo em outro aparelho | O mesmo prazo da conta |
 | Cada compra: a data, o produto, o número do pedido no Google Play, o que foi entregue e o reembolso, se houver | Entregar o que foi comprado, conferir o pagamento com o Google Play e atender aos pedidos de reembolso | O mesmo prazo da conta. **Se a conta for apagada, ficam até 180 dias depois de cada compra** (veja "Apagar os seus dados") |
 
 - **No aparelho:** o jogo guarda a jogada mais curta que venceu cada cena, para enviar quando você completar o local. Sem internet, ela espera e vai na próxima conexão. Depois que o servidor paga o local, o aparelho apaga essas jogadas.
-- O servidor não recebe as opções escolhidas. As estrelas só vão a ele se você usar a mesma conta no PC e no celular.
-- **Se você desinstalar o jogo:** o número anônimo some do aparelho, e as moedas ficam presas à conta antiga, que é apagada depois de 12 meses sem uso. Para apagar antes, use o botão antes de desinstalar.
+- O servidor não recebe as opções escolhidas, as configurações, as gravações nem a ordem da galeria: elas ficam só no aparelho. Sem internet, o progresso espera no aparelho e sobe na próxima conexão.
+- **Se você desinstalar o jogo:** o número anônimo some do aparelho, e as moedas e a cópia do progresso ficam presas à conta antiga, que é apagada depois de 12 meses sem uso. Para apagar antes, use o botão antes de desinstalar.
 ## A mesma conta no PC e no celular
 
-Você pode usar a mesma conta do jogo no PC e no celular. Isso é opcional: sem entrar, cada aparelho segue com a sua conta anônima.
+Você pode usar a mesma conta do jogo no PC e no celular, com as moedas, as compras e a cópia do progresso. Isso é opcional: sem entrar, cada aparelho segue com a sua conta anônima.
 - **No celular,** a conta entra pela Play Games, com LIGAR À PLAY GAMES ou ENTRAR COM A PLAY GAMES (veja "Ligar à Play Games").
 - **No PC,** pelo botão ENTRAR COM O GOOGLE, no PERFIL. O navegador abre a página de login da Google, e o Flip Atlas pede só o identificador da sua Conta do Google e a faixa de idade, sem e-mail, nome nem foto. A faixa de idade fica só no PC (veja "A faixa de idade").
 
 | O quê | Para quê | Por quanto tempo |
 |---|---|---|
 | Um código cifrado do identificador da sua Conta do Google (um hash com uma chave secreta do servidor; dele não dá para recuperar o identificador) e a data em que ele foi ligado | Achar a mesma conta do jogo no PC e no celular | Até você apagar os seus dados, ou depois de 12 meses sem nenhuma atividade online |
-| O progresso de cada campanha (o nome, as datas em que foi criada e jogada, as fases e as cenas vencidas, as estrelas, o uso do desfazer e do recomeçar em cada cena, os locais abertos e as trocas de moedas por estrelas, com um número aleatório de cada aparelho só para somá-las) e o que você já viu ou aceitou no jogo: as falas, as ofertas, os tutoriais e o fair play | Continuar de onde parou no outro aparelho | O mesmo prazo |
 
 - **O que não guardamos:** o e-mail, o nome, a foto e a autorização da Google. O servidor só confere com a Google que o login é válido e descarta a resposta, sem registrá-la.
-- **Ficam só no aparelho:** as configurações, as gravações e a ordem da galeria.
-- **Sem internet,** o progresso fica no aparelho e sobe na próxima conexão.
 - **Os aparelhos da conta:** para cada aparelho que entra, o servidor guarda um resumo (hash) do número anônimo do aparelho, sem o número, o tipo (celular, PC ou iPhone) e a data, e também qual aparelho está online agora. Serve para a conta ter um celular e um PC ao mesmo tempo, com um só online por vez. Sai junto com a conta.
 
 **Juntar as contas:** se o aparelho já tinha progresso numa conta própria, a tela JUNTAR AS CONTAS mostra as duas, e você escolhe o destino de cada campanha. Nada é juntado sem o seu toque em JUNTAR.
@@ -196,7 +194,7 @@ No CO-OP online, duas pessoas jogam juntas a mesma cena, cada uma no seu aparelh
 
 Como no VERSUS, o aparelho dele recebe também um código técnico da sua conta, que não aparece na tela e só serve para o botão DENUNCIAR.
 
-**O que não existe:** não há conversa, reações nem texto livre entre os dois. O CO-OP online não dá pontos e não entra na tabela da temporada. As estrelas ficam salvas no seu aparelho, como no jogo sozinho. O servidor anota só a cena e a cor que a dupla venceu junta, nas contas dos dois, para valer como prova dessa cena nas moedas de local completo; isso fica até a conta ser apagada.
+**O que não existe:** não há conversa, reações nem texto livre entre os dois. O CO-OP online não dá pontos e não entra na tabela da temporada. As estrelas ficam salvas no seu aparelho e na cópia do progresso da conta, como no jogo sozinho. O servidor anota só a cena e a cor que a dupla venceu junta, nas contas dos dois, para valer como prova dessa cena nas moedas de local completo; isso fica até a conta ser apagada.
 
 ## Apelidos e denúncias
 
@@ -230,7 +228,7 @@ Como no VERSUS, o aparelho dele recebe também um código técnico da sua conta,
 - **O que foi apagado não volta** (as moedas compradas também; veja os [termos de uso](../termos/)), e o jogo avisa isso antes de você confirmar.
 - O progresso salvo no aparelho (fases e estrelas) não é afetado. O progresso guardado no servidor e o código cifrado da Conta do Google são apagados.
 
-**Apagamento automático:** uma conta que fica 12 meses sem nenhuma atividade online também é apagada, com as moedas. Conta como atividade jogar uma partida online, sincronizar o progresso da mesma conta no PC e no celular e usar a carteira: sincronizar as moedas, comprar ou gastar. Também aqui, as compras dos últimos 180 dias ficam guardadas como descrito acima.
+**Apagamento automático:** uma conta que fica 12 meses sem nenhuma atividade online também é apagada, com as moedas. Conta como atividade jogar uma partida online, sincronizar o progresso e usar a carteira: sincronizar as moedas, comprar ou gastar. Também aqui, as compras dos últimos 180 dias ficam guardadas como descrito acima.
 
 **Se você desinstalar o jogo:**
 - o número anônimo some do aparelho, e o jogo não consegue mais apagar a conta antiga;
