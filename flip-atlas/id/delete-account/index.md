@@ -8,7 +8,7 @@ Terakhir diperbarui: 23 Desember 2026
 
 Halaman ini adalah untuk game **Flip Atlas: Keliling Dunia** (Flip Atlas: Volta ao Mundo), dari **Single Drop Games**, di Google Play.
 
-Flip Atlas membuat akun anonim saat Anda masuk ke VERSUS online atau CO-OP online, atau saat Anda mendapatkan koin untuk pertama kalinya. Secara opsional, akun ini dapat ditautkan ke profil Google Play Game Anda. Anda dapat menghapus akun ini beserta semua datanya dengan dua cara.
+Flip Atlas membuat akun anonim saat Anda masuk ke VERSUS online atau CO-OP online, atau saat Anda mendapatkan koin untuk pertama kalinya. Secara opsional, akun ini dapat memiliki login dari Google, dari Apple, dan dari Steam. Anda dapat menghapus akun ini beserta semua datanya dengan dua cara.
 
 ## Di dalam game (seketika)
 
@@ -24,7 +24,7 @@ Akun langsung dihapus dari server kami saat itu juga.
 
 Jika Anda tidak dapat menggunakan tombol tersebut (misalnya, game sudah tidak terpasang lagi), tulis ke **contact@singledropgames.com** dengan subjek "Hapus akun Flip Atlas" dan sertakan:
 - **kode akun**, sepanjang 8 karakter (dua kelompok berisi 4 karakter, seperti K7Q2 M9XP), yang muncul sebagai "KODE AKUN" di PROFIL, di samping tombol HAPUS DATA SAYA DI SERVER;
-- jika Anda tidak memiliki kode tersebut: nama panggilan Anda di online dan perkiraan tanggal pertandingan online terakhir Anda atau, jika Anda belum pernah bermain online, perkiraan tanggal terakhir kali Anda mendapatkan koin. Sebutkan juga apakah akun tersebut ditautkan ke Play Game.
+- jika Anda tidak memiliki kode tersebut: nama panggilan Anda di online dan perkiraan tanggal pertandingan online terakhir Anda atau, jika Anda belum pernah bermain online, perkiraan tanggal terakhir kali Anda mendapatkan koin. Sebutkan juga login yang digunakan akun tersebut (Google, Apple, atau Steam).
 
 Jika data tersebut tidak cukup untuk menemukan akun dengan aman, kami akan meminta informasi tambahan sebelum menghapus. Dengan begitu, tidak ada yang dapat menghapus akun milik orang lain.
 
@@ -41,6 +41,7 @@ Kami akan menjawab dan menghapus akun dalam waktu paling lama 30 hari, dengan ko
 - Avatar dan banner yang dipilih.
 - Poin, peringkat di tabel musim (Anda langsung keluar dari tabel), medali, perkembangan, hasil online, dan pemeriksaan permainan adil.
 - Tautan dengan Play Game, jika ada: kode pemain yang tersimpan di server kami.
+- Pengenal yang dibuat Apple untuk Flip Atlas, jika Anda masuk dengan Apple, dan nomor akun Steam Anda (SteamID), jika Anda masuk dengan Steam.
 - Salinan progres game Anda yang disimpan di server (kampanye Anda, bintang Anda, dan apa yang sudah Anda lihat di dalam game).
 - Kode terenkripsi Akun Google Anda, jika Anda masuk dengan Google atau menautkan Play Game, dan catatan perangkat akun Anda.
 - Langkah-langkah dari pertandingan.
@@ -53,6 +54,8 @@ Di luar pengecualian tersebut, tidak ada data akun yang disimpan setelah penghap
 
 - **Progres yang tersimpan di perangkat Anda** (level, bintang, dan opsi). Progres ini ada di perangkat dan hilang saat game dihapus instalannya.
 - **Izin yang diberikan kepada Flip Atlas di Akun Google Anda.** Cabut izin tersebut di Akun Google › Keamanan › Aplikasi dan layanan pihak ketiga.
+- **Izin yang diberikan kepada Flip Atlas di Akun Apple Anda.** Cabut izin tersebut di pengaturan Akun Apple Anda, di bagian "Masuk dengan Apple", atau di account.apple.com.
+- **Akun Steam Anda.** Akun itu milik Valve; Flip Atlas tidak menyimpan apa pun di dalamnya.
 - **Profil Google Play Game Anda.** Profil itu milik Google. Untuk menghapusnya, atau menghapus data Flip Atlas yang tersimpan di dalamnya, gunakan [profil Play Game](https://play.google.com/games/profile) atau [Akun Google Saya](https://myaccount.google.com).
 
 Akun yang tidak memiliki aktivitas online apa pun selama 12 bulan (pertandingan online, sinkronisasi progres, atau penggunaan dompet: menyinkronkan koin, membeli, atau membelanjakan) juga dihapus secara otomatis, beserta koinnya. Pembelian dalam 180 hari terakhir tetap disimpan seperti dijelaskan di atas.

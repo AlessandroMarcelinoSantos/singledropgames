@@ -113,9 +113,10 @@ Konten yang dapat mengindikasikan pelanggaran hak anak dan remaja dilaporkan kep
 - Anda mendapatkan koin dengan bermain dan juga dapat membelinya, atau membeli power-up, dengan uang, di TOKO.
 
 **Cara kerja pembelian**
-- Pembelian dilakukan melalui Google Play. Harga ditampilkan dalam mata uang negara Anda sebelum Anda mengonfirmasi. Pembayaran, tanda terima, dan pajak ditangani oleh Google Play, dan kami tidak pernah melihat kartu Anda.
-- Untuk membeli, akun game harus ditautkan ke Akun Google Anda. Dengan begitu, apa yang Anda beli tidak hilang jika Anda berganti perangkat.
-- Apa yang Anda beli diserahkan seketika, atau segera setelah Google Play mengonfirmasi pembayaran.
+- Pembelian dilakukan melalui toko perangkat Anda: Google Play di Android, App Store di iPhone dan iPad, dan Steam di versi Steam. Harga ditampilkan dalam mata uang negara Anda sebelum Anda mengonfirmasi. Pembayaran, tanda terima, dan pajak ditangani oleh toko, dan kami tidak pernah melihat kartu Anda.
+- Untuk membeli, akun game harus memiliki login (Google, Apple, atau Steam). Dengan begitu, apa yang Anda beli tidak hilang jika Anda berganti perangkat.
+- Dompetnya hanya satu: apa yang dibeli di satu toko berlaku di semua perangkat akun.
+- Apa yang Anda beli diserahkan seketika, atau segera setelah toko mengonfirmasi pembayaran.
 - Yang dibeli dibelanjakan paling akhir: game lebih dahulu menggunakan koin dan power-up yang Anda dapatkan dari bermain.
 
 **Anak-anak dan remaja**
@@ -124,7 +125,7 @@ Konten yang dapat mengindikasikan pelanggaran hak anak dan remaja dilaporkan kep
 
 **Pengembalian dana**
 - **Dalam waktu paling lama 7 hari sejak pembelian**, Anda dapat membatalkan pembelian dan menerima pengembalian dana atas apa yang belum digunakan, sebagaimana dijamin oleh Código de Defesa do Consumidor (Kitab Undang-Undang Perlindungan Konsumen Brasil, art. 49).
-- Anda dapat meminta pengembalian dana melalui Google Play, sesuai aturannya, melalui MINTA PENGEMBALIAN DANA di jendela SALDO (ketuk saldo, di TOKO), atau melalui contact@singledropgames.com, dengan kode akun atau nomor pesanan.
+- Anda dapat meminta pengembalian dana melalui toko tempat Anda membeli, sesuai aturannya, melalui MINTA PENGEMBALIAN DANA di jendela SALDO (ketuk saldo, di TOKO), atau melalui contact@singledropgames.com, dengan kode akun atau nomor pesanan.
 - Orang tua atau wali dapat meminta pengembalian dana atas apa yang telah dibeli dan belum digunakan. Melalui e-mail yang sama, Anda dapat menanyakan berapa banyak dari yang dibeli yang belum digunakan.
 - Jika suatu pembelian dikembalikan dananya, apa yang diberikan oleh pembelian itu dikeluarkan dari akun. Jika koin yang dibeli sudah dibelanjakan, kekurangannya menjadi saldo utang, yang dipotong dari koin berikutnya yang Anda dapatkan.
 

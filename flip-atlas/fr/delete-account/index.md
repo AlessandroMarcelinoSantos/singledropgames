@@ -8,7 +8,7 @@ Dernière mise à jour : 23 décembre 2026
 
 Cette page concerne le jeu **Flip Atlas: Le tour du monde** (Flip Atlas: Volta ao Mundo), de **Single Drop Games**, sur Google Play.
 
-Flip Atlas crée un compte anonyme lorsque vous entrez dans le VERSUS en ligne ou dans le CO-OP en ligne, ou lorsque vous gagnez des pièces pour la première fois. Ce compte peut, si vous le souhaitez, être associé à votre profil Google Play Jeux. Vous pouvez supprimer ce compte et toutes ses données de deux façons.
+Flip Atlas crée un compte anonyme lorsque vous entrez dans le VERSUS en ligne ou dans le CO-OP en ligne, ou lorsque vous gagnez des pièces pour la première fois. Ce compte peut, si vous le souhaitez, avoir une connexion Google, une connexion Apple et une connexion Steam. Vous pouvez supprimer ce compte et toutes ses données de deux façons.
 
 ## Dans le jeu (immédiatement)
 
@@ -24,7 +24,7 @@ Le compte est supprimé de notre serveur immédiatement.
 
 Si vous ne pouvez pas utiliser le bouton (par exemple, si le jeu n'est plus installé), écrivez à **contact@singledropgames.com** avec l'objet « Supprimer le compte Flip Atlas » et :
 - **le code du compte**, de 8 caractères (deux groupes de 4, comme K7Q2 M9XP), qui apparaît sous l'intitulé « CODE DU COMPTE » dans le PROFIL, à côté du bouton SUPPRIMER MES DONNÉES DU SERVEUR ;
-- si vous n'avez pas le code : votre pseudo en ligne et la date approximative de votre dernière partie en ligne ou, si vous n'avez jamais joué en ligne, la date approximative à laquelle vous avez gagné des pièces pour la dernière fois. Indiquez aussi si le compte était associé à Play Jeux.
+- si vous n'avez pas le code : votre pseudo en ligne et la date approximative de votre dernière partie en ligne ou, si vous n'avez jamais joué en ligne, la date approximative à laquelle vous avez gagné des pièces pour la dernière fois. Indiquez aussi quelle connexion le compte utilisait (Google, Apple ou Steam).
 
 Si les informations ne suffisent pas pour retrouver le compte en toute sécurité, nous demandons des informations complémentaires avant de le supprimer. Ainsi, personne ne peut supprimer le compte de quelqu'un d'autre.
 
@@ -41,6 +41,7 @@ Nous répondons et supprimons le compte dans un délai de 30 jours, avec une con
 - L'avatar et la bannière choisis.
 - Les points, le rang dans le classement de la saison (vous en sortez immédiatement), les médailles, la progression, les résultats en ligne et les examens de fair-play.
 - L'association avec Play Jeux, le cas échéant : le code de joueur conservé sur notre serveur.
+- L'identifiant qu'Apple crée pour Flip Atlas, en cas de connexion avec Apple, et le numéro de votre compte Steam (SteamID), en cas de connexion avec Steam.
 - La copie de votre progression conservée sur le serveur (vos campagnes, vos étoiles et ce que vous avez déjà vu dans le jeu).
 - Le code chiffré de votre compte Google, en cas de connexion avec Google ou d'association à Play Jeux, et le registre des appareils du compte.
 - Les coups des parties.
@@ -53,6 +54,8 @@ En dehors de ces exceptions, rien du compte n'est conservé après la suppressio
 
 - **La progression enregistrée sur votre appareil** (niveaux, étoiles et options). Elle reste sur l'appareil et disparaît quand le jeu est désinstallé.
 - **L'autorisation donnée à Flip Atlas dans votre compte Google.** Révoquez-la dans Compte Google › Sécurité › Applications et services tiers.
+- **L'autorisation donnée à Flip Atlas dans votre compte Apple.** Révoquez-la dans les réglages de votre compte Apple, sous « Se connecter avec Apple », ou sur account.apple.com.
+- **Votre compte Steam.** Il appartient à Valve ; Flip Atlas n'y conserve rien.
 - **Votre profil Google Play Jeux.** Il appartient à Google. Pour le supprimer, ou pour supprimer les données de Flip Atlas qui y sont conservées, utilisez le [profil Play Jeux](https://play.google.com/games/profile) ou [Mon compte Google](https://myaccount.google.com).
 
 Un compte qui reste 12 mois sans aucune activité en ligne (partie en ligne, synchronisation de la progression ou utilisation du portefeuille : synchroniser les pièces, acheter ou dépenser) est également supprimé automatiquement, avec les pièces. Les achats des 180 derniers jours sont conservés comme décrit ci-dessus.

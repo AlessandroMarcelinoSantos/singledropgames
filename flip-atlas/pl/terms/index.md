@@ -113,9 +113,10 @@ Treści, które mogą wskazywać na naruszenie praw dzieci i młodzieży, są zg
 - Monety zdobywasz, grając, a w zakładce SKLEP możesz też kupić je lub wzmocnienia za prawdziwe pieniądze.
 
 **Jak działa zakup**
-- Zakup odbywa się przez Google Play. Cena jest wyświetlana w walucie Twojego kraju, zanim potwierdzisz zakup. Płatność, potwierdzenie zakupu i podatki obsługuje Google Play, a my nigdy nie widzimy Twojej karty.
-- Aby dokonać zakupu, konto gry musi być połączone z Twoim kontem Google. Dzięki temu Twoje zakupy nie przepadną, jeśli zmienisz urządzenie.
-- Zakupione produkty są dostarczane natychmiast lub gdy tylko Google Play potwierdzi płatność.
+- Zakup odbywa się przez sklep Twojego urządzenia: Google Play na Androidzie, App Store na iPhonie i iPadzie oraz Steam w wersji na Steam. Cena jest wyświetlana w walucie Twojego kraju, zanim potwierdzisz zakup. Płatność, potwierdzenie zakupu i podatki obsługuje sklep, a my nigdy nie widzimy Twojej karty.
+- Aby dokonać zakupu, konto gry musi mieć logowanie (Google, Apple lub Steam). Dzięki temu Twoje zakupy nie przepadną, jeśli zmienisz urządzenie.
+- Portfel jest jeden: to, co kupisz w jednym sklepie, działa na wszystkich urządzeniach konta.
+- Zakupione produkty są dostarczane natychmiast lub gdy tylko sklep potwierdzi płatność.
 - Zakupione produkty są wykorzystywane na końcu: gra najpierw zużywa monety i wzmocnienia zdobyte w grze.
 
 **Dzieci i młodzież**
@@ -124,7 +125,7 @@ Treści, które mogą wskazywać na naruszenie praw dzieci i młodzieży, są zg
 
 **Zwrot pieniędzy**
 - **W ciągu 7 dni od zakupu** możesz od niego odstąpić i otrzymać zwrot za to, co nie zostało jeszcze wykorzystane, co gwarantuje Código de Defesa do Consumidor (brazylijski kodeks ochrony konsumentów, art. 49).
-- Możesz poprosić o zwrot przez Google Play, zgodnie z jego zasadami, przyciskiem POPROŚ O ZWROT w oknie SALDO (dotknij salda w zakładce SKLEP) lub pod adresem contact@singledropgames.com, podając kod konta lub numer zamówienia.
+- Możesz poprosić o zwrot przez sklep, w którym dokonano zakupu, zgodnie z jego zasadami, przyciskiem POPROŚ O ZWROT w oknie SALDO (dotknij salda w zakładce SKLEP) lub pod adresem contact@singledropgames.com, podając kod konta lub numer zamówienia.
 - Rodzice lub opiekunowie mogą poprosić o zwrot za to, co zostało kupione i nie zostało jeszcze wykorzystane. Pod tym samym adresem e-mail możesz zapytać, jaka część zakupów nie została jeszcze wykorzystana.
 - Gdy za zakup zostaną zwrócone pieniądze, to, co ten zakup przyniósł, zostaje usunięte z konta. Jeśli zakupione monety zostały już wydane, brakująca kwota pozostaje jako saldo ujemne, odliczane od kolejnych monet, które zdobędziesz.
 

@@ -43,7 +43,7 @@ Bu politika, Single Drop Games'in **Flip Atlas** oyununun kişisel bilgileri nas
 | Her kampanyanın ilerlemesi (adı, oluşturulduğu ve en son oynandığı tarihler, kazanılan bölümler ve sahneler, yıldızlar, her sahnede geri alma ve baştan başlatma kullanımı, açılan yerler ve jetonların yıldızlara çevrilmesi; bunları yalnızca toplamak için her cihaza ait rastgele bir numarayla) ve oyunda zaten gördükleriniz veya kabul ettikleriniz: konuşmalar, teklifler, eğitimler ve adil oyun | İlerlemenizin bir kopyasını saklamak ve aynı hesapla başka bir cihazda kaldığınız yerden devam etmek | Hesapla aynı süre |
 | Bir yerin sahnelerini kazanan hamleler (yalnızca tuşlar ve IŞINLAN'da seçilen kareler) | Sunucu, o yerin jetonlarını doğrulamak için hamleleri yeniden oynatır | Sunucuda saklanmaz: sunucu onları doğrular ve hemen siler |
 | Google Hesabınızın tanımlayıcısı, yalnızca satın alma yaparsanız | Satın aldıklarınızı saklamak ve başka bir cihazda geri yüklemek | Hesapla aynı süre |
-| Her satın alma: tarih, ürün, Google Play sipariş numarası, teslim edilenler ve varsa iade | Satın alınanı teslim etmek, ödemeyi Google Play ile doğrulamak ve iade taleplerini karşılamak | Hesapla aynı süre. **Hesap silinirse, her satın almadan sonra 180 güne kadar saklanır** (bkz. "Verilerinizi silme") |
+| Her satın alma: tarih, ürün, mağazanın sipariş numarası (Google Play, App Store veya Steam), teslim edilenler ve varsa iade | Satın alınanı teslim etmek, ödemeyi mağazayla doğrulamak ve iade taleplerini karşılamak | Hesapla aynı süre. **Hesap silinirse, her satın almadan sonra 180 güne kadar saklanır** (bkz. "Verilerinizi silme") |
 
 - **Cihazda:** oyun, yeri tamamladığınızda göndermek üzere her sahneyi kazanan en kısa hamle dizisini saklar. İnternet yoksa bu hamleler bekler ve bir sonraki bağlantıda gönderilir. Sunucu yerin ödemesini yaptıktan sonra cihaz bu hamleleri siler.
 - Sunucu seçilen ayarları, yapılandırmaları, kayıtları veya galeri sırasını almaz: bunlar yalnızca cihazda kalır. İnternet yoksa ilerleme cihazda bekler ve bir sonraki bağlantıda gönderilir.
@@ -51,28 +51,37 @@ Bu politika, Single Drop Games'in **Flip Atlas** oyununun kişisel bilgileri nas
 ## PC'de ve telefonda aynı hesap
 
 Aynı oyun hesabını PC'de ve telefonunuzda, jetonlarınız, satın aldıklarınız ve ilerlemenizin kopyasıyla birlikte kullanabilirsiniz. Bu isteğe bağlıdır: giriş yapmazsanız her cihaz kendi anonim hesabıyla devam eder.
-- **Telefonda** hesaba Play Oyunlar üzerinden, PLAY OYUNLAR'A BAĞLA veya PLAY OYUNLAR İLE GİRİŞ YAP ile giriş yapılır (bkz. "Play Oyunlar'a bağlama").
-- **PC'de** PROFİL'deki GOOGLE İLE GİRİŞ YAP düğmesiyle. Tarayıcınız Google'ın giriş sayfasını açar ve Flip Atlas yalnızca Google Hesabınızın tanımlayıcısını ve yaş aralığınızı ister; e-posta, ad veya fotoğraf istemez. Yaş aralığınız PC'nizde kalır (bkz. "Yaş aralığı").
+
+Hesapta her türden birer giriş olabilir: bir Google, bir Apple ve bir Steam girişi. Hepsi PROFİL'deki GİRİŞ düğmesindedir. Hangisini kullanırsanız kullanın, aynı jeton ve güçlendirici cüzdanıyla aynı hesaba girersiniz. Bağlanan bir giriş hesapta kalır ve bağlantısı kaldırılamaz; yalnızca hesap silindiğinde kalkar.
+- **Telefonda** "Google'da oturum aç", Play Oyunlar üzerinden giriş yapar (bkz. "Play Oyunlar'a bağlama").
+- **PC'de** "Google'da oturum aç" düğmesiyle. Tarayıcınız Google'ın giriş sayfasını açar ve Flip Atlas yalnızca Google Hesabınızın tanımlayıcısını ve yaş aralığınızı ister; e-posta, ad veya fotoğraf istemez. Yaş aralığınız PC'nizde kalır (bkz. "Yaş aralığı").
+- **Apple ile,** telefonda ve PC'de, "Apple ile Giriş Yap" düğmesiyle. Apple girişi onaylar ve bize yalnızca Flip Atlas için oluşturduğu bir tanımlayıcıyı (her uygulama için farklıdır) verir. E-postanızı veya adınızı istemeyiz. Apple'ın yanıtı oyuna sunucumuzdaki bir sayfa üzerinden döner; bu sayfa yanıtı oyun onu alana kadar en fazla 2 dakika yalnızca bellekte tutar, ardından kaydetmeden siler.
+- **Steam'de,** yalnızca oyunun PC'deki Steam sürümünde, "Steam ile giriş yap" düğmesiyle. Steam bize Steam hesap numaranızı (SteamID) verir. Profil adınızı veya arkadaş listenizi kullanmayız.
 
 | Ne | Ne için | Ne kadar süreyle |
 |---|---|---|
 | Google Hesabınızın tanımlayıcısının şifrelenmiş bir kodu (sunucunun gizli bir anahtarıyla oluşturulan bir hash; bundan tanımlayıcı geri elde edilemez) ve bağlandığı tarih | PC'de ve telefonda aynı oyun hesabını bulmak | Verilerinizi silene kadar veya hiçbir çevrimiçi etkinlik olmadan 12 ay geçtikten sonra |
+| Apple'ın Flip Atlas için oluşturduğu tanımlayıcı, yalnızca Apple ile giriş yaparsanız | Apple ile giriş yaptığınızda hesabınızı bulmak | Verilerinizi silene kadar veya hiçbir çevrimiçi etkinlik olmadan 12 ay geçtikten sonra |
+| Steam hesap numaranız (SteamID), yalnızca Steam ile giriş yaparsanız | Steam ile giriş yaptığınızda hesabınızı bulmak ve Steam'de yapılan satın almaları açmak | Verilerinizi silene kadar veya hiçbir çevrimiçi etkinlik olmadan 12 ay geçtikten sonra |
 
-- **Saklamadıklarımız:** e-postanız, adınız, fotoğrafınız ve Google'ın yetkilendirmesi. Sunucu yalnızca girişin geçerli olduğunu Google ile doğrular ve yanıtı kaydetmeden siler.
-- **Hesabınızın cihazları:** giriş yapan her cihaz için sunucu, cihazın anonim numarasının bir hash'ini (numaranın kendisini değil), türünü (telefon, PC veya iPhone) ve tarihi, ayrıca şu anda hangi cihazın çevrimiçi olduğunu saklar. Bu, bir hesabın aynı anda bir telefona ve bir PC'ye sahip olmasını, ancak aynı anda yalnızca birinin çevrimiçi olmasını sağlar. Bu bilgiler hesapla birlikte silinir.
+- **Saklamadıklarımız:** e-postanız, adınız, fotoğrafınız ve Google'ın, Apple'ın veya Steam'in yetkilendirmesi. Sunucu yalnızca girişin geçerli olduğunu girişin ait olduğu şirketle doğrular ve yanıtı kaydetmeden siler.
+- **Hesabınızın cihazları:** giriş yapan her cihaz için sunucu, cihazın anonim numarasının bir hash'ini (numaranın kendisini değil), türünü (telefon veya PC; iPhone telefon, Steam ise PC sayılır) ve tarihi, ayrıca şu anda hangi cihazın çevrimiçi olduğunu saklar. Bu, bir hesabın aynı anda bir telefona ve bir PC'ye sahip olmasını, ancak aynı anda yalnızca birinin çevrimiçi olmasını sağlar. Bu bilgiler hesapla birlikte silinir.
+- **ÇIKIŞ YAP** (GİRİŞ penceresinde), cihazı oturumu ve "çevrimiçi" durumuyla birlikte hesabın listesinden hemen çıkarır. Cihazdan gelen eski istekleri reddetmek için yalnızca cihazın eski ve yeni numarasının hash'ini, türünü ve tarihi içeren bir işaret kalır ve bu işaret hesapla birlikte silinir. Cihaz, her zamanki kurallarla yeni bir anonim hesaba döner; girişin hesabı kayıtlı kalır ve yeniden giriş yaptığınızda geri gelir.
+- **YENİ HESAP OLUŞTUR:** HESAP DEĞİŞTİR'de, seçtiğiniz giriş henüz hiçbir hesapta değilse, yalnızca bu girişle yeni bir hesap oluşturmak ile onu mevcut hesabınıza bağlamak arasında seçim yaparsınız. Yeni hesap boş başlar ve rastgele belirlenmiş bir takma ad alır; Google veya Apple hesabınızdaki ad asla kullanılmaz. Siz seçim yaparken sunucu girişi yalnızca bellekte, en fazla 10 dakika tutar (Google için hesabın sakladığı şifrelenmiş kodun aynısı; Apple için Apple'ın yanıtı); onu saklamaz veya kaydetmez ve kullanıldığında ya da süre dolduğunda siler. Önceki hesabınız olduğu gibi kalır ve ÇIKIŞ YAP'ta olduğu gibi yalnızca bu cihazdan çıkar.
 
-**Hesapları birleştirme:** cihazda kendi hesabında zaten ilerleme varsa HESAPLARI BİRLEŞTİR ekranı iki hesabı da gösterir ve her kampanyanın nereye gideceğini siz seçersiniz. Siz BİRLEŞTİR'e dokunmadan hiçbir şey birleştirilmez.
-- Google hesabında iki hesabın ilerlemesi, satın almaları ve madalyaları kalır; takma ad, avatar ve banner Google hesabınınkilerdir.
-- Satın alınan ve henüz kullanılmamış jetonlar ve güçlendiriciler toplanır. Cihazdaki ücretsiz jetonlar ve güçlendiriciler toplanmaz; yalnızca Google hesabının henüz almadığı bölüm ödülleri aktarılır.
-- Ayrılan hesabın bağlantısı kaldırılır ve şifrelenmiş kodu hemen silinir. Geri kalanı, yalnızca destek ekibinin bir hatayı geri alabilmesi için 30 gün sunucuda kalır ve sonra silinir.
+**Hesapları birleştirme:** birleştirme yalnızca henüz hiç girişi olmayan bir hesapla yapılır. Cihazda kendi hesabında zaten ilerleme varsa HESAPLARI BİRLEŞTİR ekranı iki hesabı da gösterir ve her kampanyanın nereye gideceğini siz seçersiniz. Siz BİRLEŞTİR'e dokunmadan hiçbir şey birleştirilmez.
+- Girişin bulunduğu hesapta iki hesabın ilerlemesi, satın almaları ve madalyaları kalır; takma ad, avatar ve banner bu hesabınkilerdir.
+- Satın alınan ve henüz kullanılmamış jetonlar ve güçlendiriciler toplanır. Cihazdaki ücretsiz jetonlar ve güçlendiriciler toplanmaz; yalnızca girişin bulunduğu hesabın henüz almadığı bölüm ödülleri aktarılır.
+- Ayrılan hesabın bağlantısı kaldırılır. Geri kalanı, yalnızca destek ekibinin bir hatayı geri alabilmesi için 30 gün sunucuda kalır ve sonra silinir.
 
 ## Parayla satın almalar
 
-- MAĞAZA'da Google Play üzerinden parayla jeton ve güçlendirici satın alabilirsiniz. Ödeme Google Play'de yapılır: oyun ve sunucumuz kartınızı veya diğer ödeme bilgilerinizi hiçbir zaman görmez.
-- Satın alma yapabilmek için oyun hesabının Google Hesabınıza bağlı olması gerekir. Böylece cihaz değiştirirseniz satın aldıklarınız kaybolmaz.
-- Denetlenen hesaplarda satın alma yalnızca ebeveynin veya vasinin onayıyla, Google Play'in kendi araçları (Family Link) üzerinden gerçekleşir.
+- MAĞAZA'da cihazınızın mağazası üzerinden parayla jeton ve güçlendirici satın alabilirsiniz: Android'de Google Play, iPhone ve iPad'de App Store, Steam sürümünde Steam. Ödeme mağazada yapılır: oyun ve sunucumuz kartınızı veya diğer ödeme bilgilerinizi hiçbir zaman görmez.
+- Satın alma yapabilmek için oyun hesabınızda bir giriş olması gerekir. Böylece cihaz değiştirirseniz satın aldıklarınız kaybolmaz.
+- Tek bir cüzdan vardır: bir mağazada satın aldıklarınız hesabın tüm cihazlarında geçerlidir.
+- Denetlenen hesaplarda satın alma yalnızca ebeveynin veya vasinin onayıyla, mağazanın kendi araçları (Google'ın Family Link'i ve Apple'ın Aile Paylaşımı gibi) üzerinden gerçekleşir.
 - Satın alınanlar en son harcanır: oyun önce oynayarak kazandığınız jetonları ve güçlendiricileri kullanır.
-- **İade:** Google Play bir satın almayı iade ederse, satın alınanlar hesaptan çıkarılır. MAĞAZA'da bakiyeye dokunduğunuzda, satın alınan ve henüz kullanılmamış olanları gösteren BAKİYE penceresi açılır. Bu penceredeki İADE İSTE düğmesi, hesap kodu önceden eklenmiş olarak contact@singledropgames.com adresine bir e-posta açar. Ebeveynler veya vasiler de satın alınmış ve kullanılmamış bakiyenin iadesini, hesap kodunu veya Google Play sipariş numarasını belirterek doğrudan bu adrese yazarak isteyebilir. Aynı e-posta adresi üzerinden, satın alınan bakiyenin ne kadarının henüz kullanılmadığını sorabilirsiniz.
+- **İade:** mağaza (Google Play, App Store veya Steam) bir satın almayı iade ederse, satın alınanlar hesaptan çıkarılır. MAĞAZA'da bakiyeye dokunduğunuzda, satın alınan ve henüz kullanılmamış olanları gösteren BAKİYE penceresi açılır. Bu penceredeki İADE İSTE düğmesi, hesap kodu önceden eklenmiş olarak contact@singledropgames.com adresine bir e-posta açar. Ebeveynler veya vasiler de satın alınmış ve kullanılmamış bakiyenin iadesini, hesap kodunu veya mağazanın sipariş numarasını belirterek doğrudan bu adrese yazarak isteyebilir. Aynı e-posta adresi üzerinden, satın alınan bakiyenin ne kadarının henüz kullanılmadığını sorabilirsiniz.
 
 ## Yaş aralığı
 
@@ -137,7 +146,7 @@ Aynı oyun hesabını PC'de ve telefonunuzda, jetonlarınız, satın aldıkları
 **Takma ad:** her oyuncu, oyunun kendi kelimelerinden oluşan, kimseyi tanımlamayan ve oyunun rastgele belirlediği bir takma ad alır. 18 yaşında veya daha büyük olanlar ya da Google Play üzerinden ebeveyn veya vasi onayına sahip olanlar bunu kendi yazdıkları bir takma adla değiştirebilir (bkz. "Takma adlar ve şikayetler"). Oyuncular arasında sohbet yoktur: takma ad, bir oyuncunun diğerinden gördüğü tek metindir.
 
 **Play Oyunlar'a bağlama (isteğe bağlı):** çevrimiçi hesabınızı başka bir cihazda geri yükleyebilmek için onu Google Play Oyunlar profilinize bağlayabilirsiniz. Bağlamazsanız hesap anonim kalmaya devam eder.
-- Play Oyunlar yalnızca PLAY OYUNLAR'A BAĞLA veya PLAY OYUNLAR İLE GİRİŞ YAP düğmesine dokunduğunuzda devreye girer; oyunu açtığınızda asla devreye girmez.
+- Play Oyunlar yalnızca "Google'da oturum aç" düğmesine dokunduğunuzda devreye girer; oyunu açtığınızda asla devreye girmez.
 - Sunucumuz yalnızca Play Oyunlar'ın Flip Atlas için oluşturduğu oyuncu kodunu saklar. Adınızı, e-postanızı veya profil fotoğrafınızı saklamayız ve Play Oyunlar profilinizden hiçbir şey diğer oyunculara görünmez.
 - Giriş ve profil Google'a aittir ve [Google gizlilik politikasına](https://policies.google.com/privacy) tabidir.
 - Çocukların denetlenen hesaplarında Play Oyunlar profili, ebeveynin veya vasinin Family Link'teki onayına bağlıdır.
@@ -292,11 +301,13 @@ Flip Atlas çocuklar tarafından oynanabilir ve Google Play Aileler programına 
 - Oyun Google Play üzerinden dağıtılır. Satın almalar Google Play üzerinden yapılır. Oyunun içinde gelen Google satın alma kütüphanesi, Google gizlilik politikasına uygun olarak Google'a cihaza ait teknik veriler (model, dil, ülke ve ağ türü gibi) gönderir. Oyun ödeme verilerini görmez. Google, [Google gizlilik politikasına](https://policies.google.com/privacy) uygun olarak kurulum, performans ve hatalarla ilgili teknik veriler toplayabilir. Bu veriler Single Drop Games tarafından değil, Google tarafından işlenir.
 - Yaş aralığı ve ebeveyn veya vasi onayı, Google Play'in Play Age Signals API'sinden gelir. Bunlar, "Çocuklar ve ergenler" bölümünde açıklandığı gibi yalnızca cihazda okunur ve kullanılır ve asla sunucumuza gönderilmez.
 - PC'de yaş aralığı, yalnızca YAŞI GOOGLE İLE ONAYLA düğmesine dokunursanız, Google ile giriş aracılığıyla Google Hesabınızdan gelir. Yalnızca PC'de okunur ve kullanılır ve asla sunucumuza gönderilmez. Google, girişi [Google gizlilik politikasına](https://policies.google.com/privacy) uygun olarak işler.
-- PC'de, GOOGLE İLE GİRİŞ YAP düğmesiyle yapılan Google girişi sunucumuza yalnızca hesabın tanımlayıcısını verir; bu tanımlayıcı Google ile doğrulanır ve şifrelenmiş olarak saklanır (bkz. "PC'de ve telefonda aynı hesap").
+- PC'de, "Google'da oturum aç" düğmesiyle yapılan Google girişi sunucumuza yalnızca hesabın tanımlayıcısını verir; bu tanımlayıcı Google ile doğrulanır ve şifrelenmiş olarak saklanır (bkz. "PC'de ve telefonda aynı hesap").
 - PC'de isteğe bağlı yaş doğrulaması, bir Epic Games şirketi olan Kids Web Services Ltd (Birleşik Krallık) tarafından [KWS gizlilik politikasına](https://www.kidswebservices.com/privacy-policy) uygun olarak yapılır. KWS, e-postanızı ve doğrulama verilerini Birleşik Krallık'ta, Amerika Birleşik Devletleri'nde ve kendisinin ve iş ortaklarının faaliyet gösterdiği diğer ülkelerde, veri koruma yasalarının gerektirdiği güvencelerle (yurt dışına aktarım) işler. AgeGraph'taki e-posta hash'i KWS'ye aittir; KWS bundan veri sorumlusu olarak sorumludur. Sunucumuz KWS'den yalnızca sonucu alır.
 - iPhone ve iPad'de yaş aralığı ve ebeveyn veya vasi onayı Apple'dan (Declared Age Range) gelir. Bunlar yalnızca cihazda okunur ve kullanılır ve asla sunucumuza gönderilmez.
 - Çevrimiçi bağlantı, yukarıda açıklandığı gibi Cloudflare üzerinden geçer.
 - İsteğe bağlı bağlama, yukarıda açıklandığı gibi Google Play Oyunlar'ı kullanır.
+- İsteğe bağlı Apple ile giriş, [Apple gizlilik politikasına](https://www.apple.com/legal/privacy/) uygun olarak Apple tarafından işlenir. iPhone ve iPad'de satın almalar App Store üzerinden yapılır ve ödemeyi Apple işler; oyun ödeme verilerini görmez.
+- Steam sürümünde giriş ve satın almalar, Valve Corporation'a ait Steam tarafından [Valve gizlilik politikasına](https://store.steampowered.com/privacy_agreement/) uygun olarak işlenir. Oyun ödeme verilerini görmez.
 
 ## İzinler
 

@@ -113,9 +113,10 @@ Bildirimin kendisi üzerinden, **30 gün** içinde bir kez itiraz edebilirsiniz.
 - Jetonları oynayarak kazanırsınız; ayrıca MAĞAZA'da parayla jeton veya güçlendirici de satın alabilirsiniz.
 
 **Satın alma nasıl işler**
-- Satın alma Google Play üzerinden yapılır. Fiyat, siz onaylamadan önce ülkenizin para biriminde görünür. Ödeme, makbuz ve vergiler Google Play'in sorumluluğundadır ve biz kartınızı asla görmeyiz.
-- Satın alma yapabilmek için oyun hesabının Google Hesabınıza bağlı olması gerekir. Böylece cihaz değiştirirseniz satın aldıklarınız kaybolmaz.
-- Satın aldıklarınız hemen ya da Google Play ödemeyi onaylar onaylamaz teslim edilir.
+- Satın alma cihazınızın mağazası üzerinden yapılır: Android'de Google Play, iPhone ve iPad'de App Store, Steam sürümünde Steam. Fiyat, siz onaylamadan önce ülkenizin para biriminde görünür. Ödeme, makbuz ve vergiler mağazanın sorumluluğundadır ve biz kartınızı asla görmeyiz.
+- Satın alma yapabilmek için oyun hesabınızda bir giriş (Google, Apple veya Steam) olması gerekir. Böylece cihaz değiştirirseniz satın aldıklarınız kaybolmaz.
+- Tek bir cüzdan vardır: bir mağazada satın aldıklarınız hesabın tüm cihazlarında geçerlidir.
+- Satın aldıklarınız hemen ya da mağaza ödemeyi onaylar onaylamaz teslim edilir.
 - Satın alınanlar en son harcanır: oyun önce oynayarak kazandığınız jetonları ve güçlendiricileri kullanır.
 
 **Çocuklar ve ergenler**
@@ -124,7 +125,7 @@ Bildirimin kendisi üzerinden, **30 gün** içinde bir kez itiraz edebilirsiniz.
 
 **İade**
 - **Satın alma tarihinden itibaren 7 gün içinde**, Código de Defesa do Consumidor'un (Brezilya Tüketiciyi Koruma Kanunu, art. 49) güvence altına aldığı şekilde satın almadan cayabilir ve henüz kullanılmamış olanın iadesini alabilirsiniz.
-- İadeyi Google Play üzerinden (Google Play'in kurallarına göre), BAKİYE penceresindeki İADE İSTE ile (MAĞAZA'da bakiyeye dokunun) veya hesap kodu ya da sipariş numarasıyla contact@singledropgames.com üzerinden isteyebilirsiniz.
+- İadeyi satın aldığınız mağaza üzerinden (mağazanın kurallarına göre), BAKİYE penceresindeki İADE İSTE ile (MAĞAZA'da bakiyeye dokunun) veya hesap kodu ya da sipariş numarasıyla contact@singledropgames.com üzerinden isteyebilirsiniz.
 - Ebeveynler veya vasiler, satın alınan ve henüz kullanılmamış olanın iadesini isteyebilir. Aynı e-posta adresi üzerinden, satın alınanların ne kadarının henüz kullanılmadığını sorabilirsiniz.
 - Bir satın alma iade edildiğinde, o satın almayla gelenler hesaptan çıkarılır. Satın alınan jetonlar zaten harcanmışsa eksik kalan miktar borç bakiyesi olarak kalır ve kazanacağınız sonraki jetonlardan düşülür.
 

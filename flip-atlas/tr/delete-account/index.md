@@ -8,7 +8,7 @@ Son güncelleme: 23 Aralık 2026
 
 Bu sayfa, **Single Drop Games**'in Google Play'deki **Flip Atlas: Dünya Turu** oyununa aittir.
 
-Flip Atlas, çevrimiçi VERSUS'a veya çevrimiçi CO-OP'a girdiğinizde ya da ilk kez jeton kazandığınızda anonim bir hesap oluşturur. Bu hesap isteğe bağlı olarak Google Play Oyunlar profilinize bağlanabilir. Bu hesabı ve tüm verilerini iki şekilde silebilirsiniz.
+Flip Atlas, çevrimiçi VERSUS'a veya çevrimiçi CO-OP'a girdiğinizde ya da ilk kez jeton kazandığınızda anonim bir hesap oluşturur. Bu hesaba isteğe bağlı olarak Google'dan, Apple'dan ve Steam'den birer giriş eklenebilir. Bu hesabı ve tüm verilerini iki şekilde silebilirsiniz.
 
 ## Oyunda (hemen)
 
@@ -24,7 +24,7 @@ Hesap sunucumuzda anında silinir.
 
 Düğmeyi kullanamıyorsanız (örneğin oyun artık yüklü değilse), "Flip Atlas hesabını sil" konulu bir e-postayla **contact@singledropgames.com** adresine yazın ve şunları ekleyin:
 - **hesap kodu**: 8 karakterden oluşur (K7Q2 M9XP gibi 4'erli iki grup) ve PROFİL'de, SUNUCUDAKİ VERİLERİMİ SİL düğmesinin yanında "HESAP KODU" olarak görünür;
-- kodunuz yoksa: çevrimiçi takma adınız ve son çevrimiçi maçınızın yaklaşık tarihi ya da hiç çevrimiçi oynamadıysanız en son jeton kazandığınız yaklaşık tarih. Hesabın Play Oyunlar'a bağlı olup olmadığını da belirtin.
+- kodunuz yoksa: çevrimiçi takma adınız ve son çevrimiçi maçınızın yaklaşık tarihi ya da hiç çevrimiçi oynamadıysanız en son jeton kazandığınız yaklaşık tarih. Hesabın hangi girişi kullandığını da belirtin (Google, Apple veya Steam).
 
 Bu bilgiler hesabı güvenli bir şekilde bulmaya yetmezse silmeden önce ek bilgi isteriz. Böylece kimse başkasının hesabını silemez.
 
@@ -41,6 +41,7 @@ Bu bilgiler hesabı güvenli bir şekilde bulmaya yetmezse silmeden önce ek bil
 - Seçilen avatar ve banner.
 - Puanlar, sezon tablosundaki sıra (tablodan hemen çıkarsınız), madalyalar, gelişim, çevrimiçi sonuçlar ve adil oyun incelemeleri.
 - Varsa Play Oyunlar bağlantısı: sunucumuzda saklanan oyuncu kodu.
+- Apple ile giriş yaptıysanız Apple'ın Flip Atlas için oluşturduğu tanımlayıcı ve Steam ile giriş yaptıysanız Steam hesap numaranız (SteamID).
 - Sunucuda saklanan oyun ilerlemenizin kopyası (kampanyalarınız, yıldızlarınız ve oyunda zaten gördükleriniz).
 - Google ile giriş yaptıysanız veya Play Oyunlar'ı bağladıysanız Google Hesabınızın şifrelenmiş kodu ve hesabınızın cihazlarının kaydı.
 - Maçların hamleleri.
@@ -53,6 +54,8 @@ Bu istisnalar dışında, silme işleminden sonra hesaptan hiçbir şey saklanma
 
 - **Cihazınızda kayıtlı ilerleme** (bölümler, yıldızlar ve ayarlar). Bu ilerleme cihazda kalır ve oyun kaldırıldığında kaybolur.
 - **Google Hesabınızda Flip Atlas'a verilen yetki.** Google Hesabı › Güvenlik › Üçüncü taraf uygulamalar ve hizmetler bölümünden iptal edin.
+- **Apple Hesabınızda Flip Atlas'a verilen yetki.** Apple Hesabı ayarlarınızda, "Apple ile Giriş Yap" bölümünden veya account.apple.com adresinden iptal edin.
+- **Steam hesabınız.** Bu hesap Valve'a aittir; Flip Atlas onda hiçbir şey saklamaz.
 - **Google Play Oyunlar profiliniz.** Bu profil Google'a aittir. Profili veya içinde saklanan Flip Atlas verilerini silmek için [Play Oyunlar profilini](https://play.google.com/games/profile) ya da [Google Hesabım](https://myaccount.google.com) sayfasını kullanın.
 
 12 ay boyunca hiçbir çevrimiçi etkinlik (çevrimiçi maç, ilerleme senkronizasyonu veya cüzdan kullanımı: jetonları senkronize etmek, satın almak veya harcamak) olmayan bir hesap da jetonlarıyla birlikte otomatik olarak silinir. Son 180 gündeki satın almalar yukarıda açıklandığı şekilde saklanır.

@@ -8,7 +8,7 @@ Ultimo aggiornamento: 23 dicembre 2026
 
 Questa pagina riguarda il gioco **Flip Atlas: Il giro del mondo** (Flip Atlas: Volta ao Mundo), di **Single Drop Games**, su Google Play.
 
-Flip Atlas crea un account anonimo quando entri nel VERSUS online o nel CO-OP online, o quando guadagni monete per la prima volta. Facoltativamente, può essere collegato al tuo profilo Google Play Giochi. Puoi cancellare questo account e tutti i suoi dati in due modi.
+Flip Atlas crea un account anonimo quando entri nel VERSUS online o nel CO-OP online, o quando guadagni monete per la prima volta. Facoltativamente, può avere un accesso con Google, con Apple e con Steam. Puoi cancellare questo account e tutti i suoi dati in due modi.
 
 ## Nel gioco (subito)
 
@@ -24,7 +24,7 @@ L'account viene cancellato dal nostro server all'istante.
 
 Se non riesci a usare il pulsante (per esempio, non hai più il gioco installato), scrivi a **contact@singledropgames.com** con l'oggetto "Cancellare account Flip Atlas" e:
 - **il codice dell'account**, di 8 caratteri (due gruppi di 4, come K7Q2 M9XP), che compare come "CODICE ACCOUNT" nel PROFILO, accanto al pulsante ELIMINA I MIEI DATI DEL SERVER;
-- se non hai il codice: il tuo nickname online e la data approssimativa della tua ultima partita online o, se non hai mai giocato online, la data approssimativa in cui hai guadagnato monete l'ultima volta. Indica anche se l'account era collegato a Play Giochi.
+- se non hai il codice: il tuo nickname online e la data approssimativa della tua ultima partita online o, se non hai mai giocato online, la data approssimativa in cui hai guadagnato monete l'ultima volta. Indica anche quale accesso usava l'account (Google, Apple o Steam).
 
 Se i dati non bastano per trovare l'account in modo sicuro, chiediamo altre informazioni prima di cancellarlo. Così nessuno può cancellare l'account di un'altra persona.
 
@@ -41,6 +41,7 @@ Rispondiamo e cancelliamo l'account entro 30 giorni, con una conferma via e-mail
 - L'avatar e il banner scelti.
 - I punti, la posizione nella classifica della stagione (ne esci subito), le medaglie, i progressi, i risultati online e gli esami del fair play.
 - Il collegamento con Play Giochi, se presente: il codice giocatore conservato sul nostro server.
+- L'identificativo che Apple crea per Flip Atlas, se hai effettuato l'accesso con Apple, e il numero del tuo account Steam (SteamID), se hai effettuato l'accesso con Steam.
 - La copia dei tuoi progressi conservata sul server (le campagne, le stelle e ciò che hai già visto nel gioco).
 - Il codice cifrato del tuo Account Google, se hai effettuato l'accesso con Google o collegato Play Giochi, e il registro dei dispositivi dell'account.
 - Le mosse delle partite.
@@ -53,6 +54,8 @@ A parte queste eccezioni, nulla dell'account resta conservato dopo la cancellazi
 
 - **I progressi salvati sul tuo dispositivo** (livelli, stelle e opzioni). Restano sul dispositivo e spariscono quando il gioco viene disinstallato.
 - **L'autorizzazione data a Flip Atlas nel tuo Account Google.** Revocala in Account Google › Sicurezza › App e servizi di terze parti.
+- **L'autorizzazione data a Flip Atlas nel tuo Account Apple.** Revocala nelle impostazioni del tuo Account Apple, in "Accedi con Apple", o su account.apple.com.
+- **Il tuo account Steam.** Appartiene a Valve; Flip Atlas non vi conserva nulla.
 - **Il tuo profilo Google Play Giochi.** Appartiene a Google. Per cancellarlo, o cancellare i dati di Flip Atlas conservati al suo interno, usa il [profilo Play Giochi](https://play.google.com/games/profile) o il tuo [Account Google](https://myaccount.google.com).
 
 Anche un account che resta 12 mesi senza alcuna attività online (partita online, sincronizzazione dei progressi o uso del portafoglio: sincronizzare le monete, acquistare o spendere) viene cancellato automaticamente, con le monete. Gli acquisti degli ultimi 180 giorni restano conservati come descritto sopra.

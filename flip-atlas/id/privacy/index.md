@@ -43,7 +43,7 @@ Saat pertama kali Anda mendapatkan koin atau membuka TOKO, game membuat akun ano
 | Progres setiap kampanye (namanya, tanggal dibuat dan terakhir dimainkan, level dan adegan yang telah dimenangkan, bintang, penggunaan urungkan dan mulai ulang di setiap adegan, tempat yang telah terbuka, dan penukaran koin dengan bintang, dengan nomor acak untuk setiap perangkat hanya untuk menjumlahkannya) dan apa yang sudah Anda lihat atau terima di dalam game: dialog, penawaran, tutorial, dan permainan adil | Menyimpan salinan progres Anda dan melanjutkan dari titik terakhir di perangkat lain dengan akun yang sama | Jangka waktu yang sama dengan akun |
 | Langkah-langkah yang memenangkan adegan-adegan suatu tempat (hanya tombol dan petak yang dipilih pada TELEPORTASI) | Server mengulang langkah-langkah tersebut untuk memeriksa koin tempat itu | Tidak disimpan di server: server memeriksanya lalu langsung membuangnya |
 | Pengenal Akun Google Anda, hanya jika Anda melakukan pembelian | Menyimpan apa yang Anda beli dan memulihkannya di perangkat lain | Jangka waktu yang sama dengan akun |
-| Setiap pembelian: tanggal, produk, nomor pesanan di Google Play, apa yang telah diserahkan, dan pengembalian dana, jika ada | Menyerahkan apa yang dibeli, memeriksa pembayaran dengan Google Play, dan menangani permintaan pengembalian dana | Jangka waktu yang sama dengan akun. **Jika akun dihapus, data ini disimpan hingga 180 hari setelah setiap pembelian** (lihat "Menghapus data Anda") |
+| Setiap pembelian: tanggal, produk, nomor pesanan di toko (di Google Play, App Store, atau Steam), apa yang telah diserahkan, dan pengembalian dana, jika ada | Menyerahkan apa yang dibeli, memeriksa pembayaran dengan toko, dan menangani permintaan pengembalian dana | Jangka waktu yang sama dengan akun. **Jika akun dihapus, data ini disimpan hingga 180 hari setelah setiap pembelian** (lihat "Menghapus data Anda") |
 
 - **Di perangkat:** game menyimpan langkah terpendek yang memenangkan setiap adegan, untuk dikirim saat Anda menyelesaikan tempat tersebut. Tanpa internet, langkah itu menunggu dan dikirim pada koneksi berikutnya. Setelah server membayarkan tempat tersebut, perangkat menghapus langkah-langkah itu.
 - Server tidak menerima opsi yang dipilih, setelan, rekaman, maupun urutan galeri: semuanya tetap hanya di perangkat. Tanpa internet, progres Anda menunggu di perangkat dan dikirim pada koneksi berikutnya.
@@ -52,28 +52,37 @@ Saat pertama kali Anda mendapatkan koin atau membuka TOKO, game membuat akun ano
 ## Akun yang sama di PC dan ponsel
 
 Anda dapat menggunakan akun game yang sama di PC dan di ponsel, beserta koin, pembelian, dan salinan progres Anda. Ini opsional: jika Anda tidak masuk, setiap perangkat tetap memakai akun anonimnya sendiri.
-- **Di ponsel,** akun masuk melalui Play Game, dengan TAUTKAN KE PLAY GAME atau MASUK DENGAN PLAY GAME (lihat "Menautkan ke Play Game").
-- **Di PC,** melalui tombol MASUK DENGAN GOOGLE di PROFIL. Browser Anda membuka halaman login Google, dan Flip Atlas hanya meminta pengenal Akun Google Anda dan kelompok usia Anda, tanpa e-mail, nama, maupun foto. Kelompok usia Anda tetap di PC Anda (lihat "Kelompok usia").
+
+Akun dapat memiliki satu login dari setiap jenis: satu dari Google, satu dari Apple, dan satu dari Steam. Semuanya ada di tombol LOGIN di PROFIL. Dengan login mana pun, Anda masuk ke akun yang sama, dengan dompet koin dan power-up yang sama. Login yang sudah ditautkan tetap berada di akun dan tidak dapat dilepas tautannya; login itu hanya hilang saat akun dihapus.
+- **Di ponsel,** "Login dengan Google" masuk melalui Play Game (lihat "Menautkan ke Play Game").
+- **Di PC,** melalui "Login dengan Google". Browser Anda membuka halaman login Google, dan Flip Atlas hanya meminta pengenal Akun Google Anda dan kelompok usia Anda, tanpa e-mail, nama, maupun foto. Kelompok usia Anda tetap di PC Anda (lihat "Kelompok usia").
+- **Dengan Apple,** di ponsel dan di PC, melalui "Masuk dengan Apple". Apple mengonfirmasi login dan hanya memberikan kepada kami pengenal yang dibuatnya untuk Flip Atlas (berbeda untuk setiap aplikasi). Kami tidak meminta e-mail maupun nama Anda. Jawaban Apple kembali ke game melalui sebuah halaman di server kami, yang menahannya hanya di memori selama paling lama 2 menit, sampai game mengambilnya, lalu membuangnya tanpa mencatatnya.
+- **Di Steam,** hanya di versi Steam game di PC, melalui "Login dengan Steam". Steam memberikan nomor akun Steam Anda (SteamID) kepada kami. Kami tidak menggunakan nama profil maupun daftar teman Anda.
 
 | Apa | Untuk apa | Berapa lama |
 |---|---|---|
 | Kode terenkripsi dari pengenal Akun Google Anda (hash dengan kunci rahasia server; pengenal tidak dapat dipulihkan dari hash ini) dan tanggal penautannya | Menemukan akun game yang sama di PC dan ponsel | Sampai Anda menghapus data Anda, atau setelah 12 bulan tanpa aktivitas online apa pun |
+| Pengenal yang dibuat Apple untuk Flip Atlas, hanya jika Anda masuk dengan Apple | Menemukan akun Anda saat Anda masuk dengan Apple | Sampai Anda menghapus data Anda, atau setelah 12 bulan tanpa aktivitas online apa pun |
+| Nomor akun Steam Anda (SteamID), hanya jika Anda masuk dengan Steam | Menemukan akun Anda saat Anda masuk dengan Steam, dan membuka pembelian yang dilakukan di Steam | Sampai Anda menghapus data Anda, atau setelah 12 bulan tanpa aktivitas online apa pun |
 
-- **Yang tidak kami simpan:** e-mail, nama, foto, dan otorisasi Google Anda. Server hanya memeriksa ke Google bahwa login tersebut valid, lalu membuang jawabannya tanpa mencatatnya.
-- **Perangkat akun Anda:** untuk setiap perangkat yang masuk, server menyimpan hash dari nomor anonim perangkat (bukan nomornya itu sendiri), jenisnya (ponsel, PC, atau iPhone), dan tanggalnya, serta perangkat mana yang sedang online saat ini. Hal ini memungkinkan satu akun memiliki ponsel dan PC sekaligus, dengan hanya satu yang online pada satu waktu. Data ini dihapus bersama akun.
+- **Yang tidak kami simpan:** e-mail, nama, foto, dan otorisasi dari Google, Apple, atau Steam. Server hanya memeriksa ke perusahaan penyedia login bahwa login tersebut valid, lalu membuang jawabannya tanpa mencatatnya.
+- **Perangkat akun Anda:** untuk setiap perangkat yang masuk, server menyimpan hash dari nomor anonim perangkat (bukan nomornya itu sendiri), jenisnya (ponsel atau PC; iPhone dihitung sebagai ponsel, dan Steam sebagai PC), dan tanggalnya, serta perangkat mana yang sedang online saat ini. Hal ini memungkinkan satu akun memiliki ponsel dan PC sekaligus, dengan hanya satu yang online pada satu waktu. Data ini dihapus bersama akun.
+- **KELUAR,** di jendela LOGIN, langsung mengeluarkan perangkat dari daftar akun, beserta sesinya dan status "online"-nya. Yang tersisa hanya sebuah penanda berisi hash dari nomor lama dan nomor baru perangkat, jenisnya, dan tanggalnya, untuk menolak permintaan lama dari perangkat itu, dan penanda ini dihapus bersama akun. Perangkat kembali ke akun anonim baru, dengan aturan yang biasa; akun milik login tersebut tetap tersimpan dan kembali saat Anda masuk lagi.
+- **BUAT AKUN BARU:** di GANTI AKUN, jika login yang Anda pilih belum ada di akun mana pun, Anda memilih antara membuat akun baru hanya dengan login itu atau menautkannya ke akun Anda saat ini. Akun baru dimulai kosong, dengan nama panggilan yang diundi; nama di akun Google atau Apple Anda tidak pernah digunakan. Selama Anda memilih, server menahan login itu hanya di memori, selama paling lama 10 menit (untuk Google, kode terenkripsi yang sama dengan yang disimpan akun; untuk Apple, jawaban Apple), tanpa menyimpan atau mencatatnya, dan membuangnya setelah digunakan atau saat waktunya habis. Akun Anda sebelumnya tetap utuh dan hanya keluar dari perangkat ini, seperti pada KELUAR.
 
-**Menggabungkan akun:** jika perangkat sudah memiliki progres di akunnya sendiri, layar GABUNGKAN AKUN menampilkan kedua akun, dan Anda memilih ke mana setiap kampanye dipindahkan. Tidak ada yang digabungkan sampai Anda mengetuk GABUNGKAN.
-- Progres, pembelian, dan medali dari kedua akun tetap di akun Google; nama panggilan, avatar, dan banner adalah milik akun Google.
-- Koin dan power-up yang dibeli dan belum digunakan dijumlahkan. Koin dan power-up gratis dari perangkat tidak dijumlahkan; hanya hadiah level yang belum diterima akun Google yang ikut masuk.
-- Akun yang ditinggalkan dilepas tautannya, dan kode terenkripsinya langsung dihapus. Sisanya tetap di server selama 30 hari, hanya agar tim dukungan dapat membatalkan kesalahan, lalu dihapus.
+**Menggabungkan akun:** penggabungan hanya terjadi dengan akun yang belum memiliki login apa pun. Jika perangkat sudah memiliki progres di akunnya sendiri, layar GABUNGKAN AKUN menampilkan kedua akun, dan Anda memilih ke mana setiap kampanye dipindahkan. Tidak ada yang digabungkan sampai Anda mengetuk GABUNGKAN.
+- Progres, pembelian, dan medali dari kedua akun tetap di akun dengan login; nama panggilan, avatar, dan banner adalah milik akun tersebut.
+- Koin dan power-up yang dibeli dan belum digunakan dijumlahkan. Koin dan power-up gratis dari perangkat tidak dijumlahkan; hanya hadiah level yang belum diterima akun dengan login yang ikut masuk.
+- Akun yang ditinggalkan dilepas tautannya. Sisanya tetap di server selama 30 hari, hanya agar tim dukungan dapat membatalkan kesalahan, lalu dihapus.
 
 ## Pembelian dengan uang
 
-- Di TOKO, Anda dapat membeli koin dan power-up dengan uang, melalui Google Play. Pembayaran dilakukan di Google Play: game dan server kami tidak pernah melihat kartu maupun data pembayaran lainnya.
-- Untuk membeli, akun game harus ditautkan ke Akun Google Anda. Dengan begitu, apa yang Anda beli tidak hilang jika Anda berganti perangkat.
-- Pada akun yang diawasi, pembelian hanya terjadi dengan persetujuan orang tua atau wali, melalui alat Google Play sendiri (Family Link).
+- Di TOKO, Anda dapat membeli koin dan power-up dengan uang, melalui toko perangkat Anda: Google Play di Android, App Store di iPhone dan iPad, dan Steam di versi Steam. Pembayaran dilakukan di toko: game dan server kami tidak pernah melihat kartu maupun data pembayaran lainnya.
+- Untuk membeli, akun game harus memiliki login. Dengan begitu, apa yang Anda beli tidak hilang jika Anda berganti perangkat.
+- Dompetnya hanya satu: apa yang dibeli di satu toko berlaku di semua perangkat akun.
+- Pada akun yang diawasi, pembelian hanya terjadi dengan persetujuan orang tua atau wali, melalui alat milik toko itu sendiri (seperti Family Link dari Google dan Berbagi Keluarga dari Apple).
 - Yang dibeli dibelanjakan paling akhir: game lebih dahulu menggunakan koin dan power-up yang Anda dapatkan dari bermain.
-- **Pengembalian dana:** jika Google Play mengembalikan dana suatu pembelian, apa yang dibeli akan dikeluarkan dari akun. Di TOKO, mengetuk saldo akan membuka jendela SALDO, yang menampilkan apa yang telah dibeli dan belum digunakan. Tombol MINTA PENGEMBALIAN DANA di jendela itu membuka e-mail ke contact@singledropgames.com yang sudah berisi kode akun. Orang tua atau wali juga dapat meminta pengembalian dana atas saldo yang dibeli dan belum digunakan dengan menulis langsung ke alamat tersebut, disertai kode akun atau nomor pesanan di Google Play. Melalui e-mail yang sama, Anda dapat menanyakan berapa banyak saldo yang dibeli yang belum digunakan.
+- **Pengembalian dana:** jika toko (Google Play, App Store, atau Steam) mengembalikan dana suatu pembelian, apa yang dibeli akan dikeluarkan dari akun. Di TOKO, mengetuk saldo akan membuka jendela SALDO, yang menampilkan apa yang telah dibeli dan belum digunakan. Tombol MINTA PENGEMBALIAN DANA di jendela itu membuka e-mail ke contact@singledropgames.com yang sudah berisi kode akun. Orang tua atau wali juga dapat meminta pengembalian dana atas saldo yang dibeli dan belum digunakan dengan menulis langsung ke alamat tersebut, disertai kode akun atau nomor pesanan di toko. Melalui e-mail yang sama, Anda dapat menanyakan berapa banyak saldo yang dibeli yang belum digunakan.
 
 ## Kelompok usia
 
@@ -138,7 +147,7 @@ Saat Anda masuk ke VERSUS online, game terhubung ke server Single Drop Games. Ko
 **Nama panggilan:** setiap pemain menerima nama panggilan yang diundi oleh game, terdiri dari kata-kata dari game itu sendiri, yang tidak mengidentifikasi siapa pun. Yang berusia 18 tahun atau lebih, atau dengan persetujuan orang tua atau wali melalui Google Play, dapat menggantinya dengan nama panggilan yang diketik (lihat "Nama panggilan dan laporan"). Tidak ada percakapan antarpemain: nama panggilan adalah satu-satunya teks yang dilihat seorang pemain dari pemain lain.
 
 **Menautkan ke Play Game (opsional):** untuk memulihkan akun online Anda di perangkat lain, Anda dapat menautkannya ke profil Google Play Game Anda. Tanpa itu, akun tetap anonim.
-- Play Game hanya dipanggil saat Anda mengetuk TAUTKAN KE PLAY GAME atau MASUK DENGAN PLAY GAME, tidak pernah saat membuka game.
+- Play Game hanya dipanggil saat Anda mengetuk "Login dengan Google", tidak pernah saat membuka game.
 - Server kami hanya menyimpan kode pemain yang dibuat Play Game untuk Flip Atlas. Kami tidak menyimpan nama, e-mail, maupun foto profil Anda, dan tidak ada apa pun dari profil Play Game Anda yang terlihat oleh pemain lain.
 - Login dan profil adalah milik Google dan mengikuti [kebijakan privasi Google](https://policies.google.com/privacy).
 - Pada akun anak yang diawasi, profil Play Game bergantung pada persetujuan orang tua atau wali di Family Link.
@@ -293,11 +302,13 @@ Flip Atlas dapat dimainkan oleh anak-anak dan berpartisipasi dalam program Kelua
 - Game didistribusikan melalui Google Play. Pembelian dilakukan melalui Google Play. Pustaka pembelian Google, yang disertakan di dalam game, mengirimkan kepada Google data teknis perangkat (seperti model, bahasa, negara, dan jenis jaringan), sesuai dengan kebijakan privasi Google. Game tidak melihat data pembayaran. Google dapat mengumpulkan data teknis instalasi, kinerja, dan error, sesuai dengan [kebijakan privasi Google](https://policies.google.com/privacy). Data ini diproses oleh Google, bukan oleh Single Drop Games.
 - Kelompok usia dan persetujuan orang tua atau wali berasal dari API Play Age Signals milik Google Play. Informasi tersebut dibaca dan digunakan hanya di perangkat, seperti dijelaskan dalam "Anak-anak dan remaja", dan tidak pernah dikirim ke server kami.
 - Di PC, kelompok usia berasal dari Akun Google Anda, melalui login Google, hanya jika Anda mengetuk KONFIRMASI USIA DENGAN GOOGLE. Informasi tersebut dibaca dan digunakan hanya di PC dan tidak pernah dikirim ke server kami. Google memproses login sesuai dengan [kebijakan privasi Google](https://policies.google.com/privacy).
-- Di PC, login Google dari tombol MASUK DENGAN GOOGLE hanya memberikan pengenal akun kepada server kami, yang diperiksa ke Google dan disimpan dalam bentuk terenkripsi (lihat "Akun yang sama di PC dan ponsel").
+- Di PC, login Google dari "Login dengan Google" hanya memberikan pengenal akun kepada server kami, yang diperiksa ke Google dan disimpan dalam bentuk terenkripsi (lihat "Akun yang sama di PC dan ponsel").
 - Di PC, verifikasi usia opsional dilakukan oleh Kids Web Services Ltd (Britania Raya), perusahaan Epic Games, sesuai dengan [kebijakan privasi KWS](https://www.kidswebservices.com/privacy-policy). KWS memproses e-mail Anda dan data verifikasi di Britania Raya, Amerika Serikat, dan negara lain tempat KWS dan mitranya beroperasi, dengan perlindungan yang diwajibkan oleh undang-undang pelindungan data (transfer internasional). Hash e-mail di AgeGraph adalah milik KWS, yang bertanggung jawab atasnya sebagai pengendali data. Server kami hanya menerima hasilnya dari KWS.
 - Di iPhone dan iPad, kelompok usia dan persetujuan orang tua atau wali berasal dari Apple (Declared Age Range). Informasi tersebut dibaca dan digunakan hanya di perangkat dan tidak pernah dikirim ke server kami.
 - Koneksi online melewati Cloudflare, seperti dijelaskan di atas.
 - Penautan opsional menggunakan Google Play Game, seperti dijelaskan di atas.
+- Login opsional dengan Apple ditangani oleh Apple, sesuai dengan [kebijakan privasi Apple](https://www.apple.com/legal/privacy/). Di iPhone dan iPad, pembelian dilakukan melalui App Store, dan Apple menangani pembayarannya; game tidak melihat data pembayaran.
+- Di versi Steam, login dan pembelian ditangani oleh Steam, dari Valve Corporation, sesuai dengan [kebijakan privasi Valve](https://store.steampowered.com/privacy_agreement/). Game tidak melihat data pembayaran.
 
 ## Izin
 

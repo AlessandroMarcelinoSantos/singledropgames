@@ -8,7 +8,7 @@
 
 Esta página es del juego **Flip Atlas: La vuelta al mundo**, de **Single Drop Games**, en Google Play.
 
-Flip Atlas crea una cuenta anónima cuando entras al VERSUS en línea o al CO-OP en línea, o cuando ganas monedas por primera vez. De forma opcional, puede vincularse a tu perfil de Google Play Juegos. Puedes eliminar esta cuenta y todos sus datos de dos formas.
+Flip Atlas crea una cuenta anónima cuando entras al VERSUS en línea o al CO-OP en línea, o cuando ganas monedas por primera vez. De forma opcional, puede tener un inicio de sesión de Google, de Apple y de Steam. Puedes eliminar esta cuenta y todos sus datos de dos formas.
 
 ## En el juego (en el momento)
 
@@ -24,7 +24,7 @@ La cuenta se borra de nuestro servidor en el mismo momento.
 
 Si no puedes usar el botón (por ejemplo, ya no tienes el juego instalado), escribe a **contact@singledropgames.com** con el asunto "Eliminar cuenta de Flip Atlas" e incluye:
 - **el código de la cuenta**, de 8 caracteres (dos grupos de 4, como K7Q2 M9XP), que aparece como "CÓDIGO DE LA CUENTA" en el PERFIL, junto al botón BORRAR MIS DATOS DEL SERVIDOR;
-- si no tienes el código: tu apodo en línea y la fecha aproximada de tu última partida en línea o, si nunca jugaste en línea, la fecha aproximada en que ganaste monedas por última vez. Indica también si la cuenta estaba vinculada a Play Juegos.
+- si no tienes el código: tu apodo en línea y la fecha aproximada de tu última partida en línea o, si nunca jugaste en línea, la fecha aproximada en que ganaste monedas por última vez. Indica también qué inicio de sesión usaba la cuenta (Google, Apple o Steam).
 
 Si los datos no bastan para encontrar la cuenta con seguridad, pedimos más información antes de borrarla. Así nadie puede borrar la cuenta de otra persona.
 
@@ -41,6 +41,7 @@ Respondemos y borramos la cuenta en un plazo máximo de 30 días, con una confir
 - El avatar y el banner elegidos.
 - Los puntos, la posición en la tabla de la temporada (sales de ella en el momento), las medallas, la evolución, los resultados en línea y los análisis del juego limpio.
 - La vinculación con Play Juegos, si existe: el código de jugador guardado en nuestro servidor.
+- El identificador que Apple crea para Flip Atlas, si iniciaste sesión con Apple, y el número de tu cuenta de Steam (SteamID), si iniciaste sesión con Steam.
 - La copia de tu progreso guardada en el servidor (las campañas, las estrellas y lo que ya viste en el juego).
 - El código cifrado de tu Cuenta de Google, si iniciaste sesión con Google o vinculaste Play Juegos, y el registro de los dispositivos de la cuenta.
 - Las jugadas de las partidas.
@@ -53,6 +54,8 @@ Aparte de estas excepciones, no se guarda nada de la cuenta después de la elimi
 
 - **El progreso guardado en tu dispositivo** (niveles, estrellas y opciones). Queda en el dispositivo y desaparece cuando se desinstala el juego.
 - **La autorización que le diste a Flip Atlas en tu Cuenta de Google.** Revócala en Cuenta de Google › Seguridad › Apps y servicios de terceros.
+- **La autorización que le diste a Flip Atlas en tu cuenta de Apple.** Revócala en la configuración de tu cuenta de Apple, en "Iniciar sesión con Apple", o en account.apple.com.
+- **Tu cuenta de Steam.** Es de Valve; Flip Atlas no guarda nada en ella.
 - **Tu perfil de Google Play Juegos.** Es de Google. Para borrarlo, o borrar los datos de Flip Atlas guardados en él, usa el [perfil de Play Juegos](https://play.google.com/games/profile) o [Mi Cuenta de Google](https://myaccount.google.com).
 
 Una cuenta que pasa 12 meses sin ninguna actividad en línea (partida en línea, sincronización del progreso o uso de la billetera: sincronizar las monedas, comprar o gastar) también se borra automáticamente, con las monedas. Las compras de los últimos 180 días se guardan como se describe arriba.

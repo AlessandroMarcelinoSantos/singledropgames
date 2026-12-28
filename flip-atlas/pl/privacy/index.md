@@ -43,7 +43,7 @@ Gdy po raz pierwszy zdobędziesz monety lub otworzysz SKLEP, gra tworzy anonimow
 | Postęp każdej kampanii (jej nazwa, daty utworzenia i ostatniej gry, ukończone poziomy i sceny, gwiazdki, użycie cofania i restartu w każdej scenie, odblokowane miejsca oraz wymiany monet na gwiazdki, z losowym numerem każdego urządzenia służącym tylko do ich zsumowania) oraz to, co zostało już wyświetlone lub zaakceptowane w grze: kwestie, oferty, samouczki i fair play | Przechowywanie kopii postępu i kontynuowanie gry od miejsca, w którym ją przerwano, na innym urządzeniu z tym samym kontem | Tak długo jak konto |
 | Ruchy, którymi wygrano sceny danego miejsca (tylko klawisze i pola wybrane we wzmocnieniu TELEPORT) | Serwer odtwarza ruchy, aby zweryfikować monety za to miejsce | Nie są przechowywane na serwerze: serwer je weryfikuje i natychmiast odrzuca |
 | Identyfikator Twojego konta Google, tylko jeśli dokonasz zakupu | Przechowywanie Twoich zakupów i ich odzyskanie na innym urządzeniu | Tak długo jak konto |
-| Każdy zakup: data, produkt, numer zamówienia w Google Play, co zostało dostarczone oraz ewentualny zwrot | Dostarczenie zakupionych produktów, weryfikacja płatności w Google Play i obsługa wniosków o zwrot | Tak długo jak konto. **Jeśli konto zostanie usunięte, dane te są przechowywane do upływu 180 dni od każdego zakupu** (zob. „Usuwanie Twoich danych”) |
+| Każdy zakup: data, produkt, numer zamówienia w sklepie (w Google Play, App Store lub Steam), co zostało dostarczone oraz ewentualny zwrot | Dostarczenie zakupionych produktów, weryfikacja płatności w sklepie i obsługa wniosków o zwrot | Tak długo jak konto. **Jeśli konto zostanie usunięte, dane te są przechowywane do upływu 180 dni od każdego zakupu** (zob. „Usuwanie Twoich danych”) |
 
 - **Na urządzeniu:** gra zapisuje najkrótszą serię ruchów, która wygrała każdą scenę, aby wysłać ją, gdy ukończysz miejsce. Bez internetu seria ta czeka i zostaje wysłana przy następnym połączeniu. Gdy serwer wypłaci nagrodę za miejsce, urządzenie usuwa te ruchy.
 - Serwer nie otrzymuje wybranych opcji, ustawień, nagrań ani kolejności w galerii: pozostają one wyłącznie na urządzeniu. Bez internetu postęp czeka na urządzeniu i zostaje wysłany przy następnym połączeniu.
@@ -52,28 +52,37 @@ Gdy po raz pierwszy zdobędziesz monety lub otworzysz SKLEP, gra tworzy anonimow
 ## To samo konto na PC i telefonie
 
 Możesz używać tego samego konta gry na PC i na telefonie, z monetami, zakupami i kopią postępu. Jest to opcjonalne: bez zalogowania każde urządzenie zachowuje własne anonimowe konto.
-- **Na telefonie** konto loguje się przez Gry Play, przyciskiem POŁĄCZ Z GRAMI PLAY lub ZALOGUJ SIĘ PRZEZ GRY PLAY (zob. „Połączenie z Grami Play”).
-- **Na PC** przyciskiem ZALOGUJ SIĘ PRZEZ GOOGLE w oknie PROFIL. Przeglądarka otwiera stronę logowania Google, a Flip Atlas prosi tylko o identyfikator Twojego konta Google i przedział wiekowy, bez adresu e-mail, imienia ani zdjęcia. Przedział wiekowy pozostaje wyłącznie na PC (zob. „Przedział wiekowy”).
+
+Konto może mieć po jednym logowaniu każdego rodzaju: jedno przez Google, jedno przez Apple i jedno przez Steam. Wszystkie znajdują się pod przyciskiem LOGOWANIE w oknie PROFIL. Każde z nich prowadzi do tego samego konta, z tym samym portfelem monet i wzmocnień. Połączone logowanie pozostaje na koncie i nie można go odłączyć; znika dopiero po usunięciu konta.
+- **Na telefonie** „Zaloguj się przez Google” loguje przez Gry Play (zob. „Połączenie z Grami Play”).
+- **Na PC** za pomocą „Zaloguj się przez Google”. Przeglądarka otwiera stronę logowania Google, a Flip Atlas prosi tylko o identyfikator Twojego konta Google i przedział wiekowy, bez adresu e-mail, imienia ani zdjęcia. Przedział wiekowy pozostaje wyłącznie na PC (zob. „Przedział wiekowy”).
+- **Przez Apple**, na telefonie i na PC, za pomocą „Zaloguj się, używając konta Apple”. Apple potwierdza logowanie i przekazuje nam tylko identyfikator, który tworzy dla Flip Atlas (inny dla każdej aplikacji). Nie prosimy o Twój adres e-mail ani imię. Odpowiedź Apple wraca do gry przez stronę na naszym serwerze, która przechowuje ją wyłącznie w pamięci, przez maksymalnie 2 minuty, dopóki gra jej nie odbierze, a następnie odrzuca ją bez zapisywania.
+- **Przez Steam**, tylko w wersji gry na Steam na PC, za pomocą „Zaloguj się przez Steam”. Steam przekazuje nam numer Twojego konta Steam (SteamID). Nie używamy nazwy profilu ani listy znajomych.
 
 | Co | W jakim celu | Jak długo |
 |---|---|---|
 | Zaszyfrowany kod identyfikatora Twojego konta Google (hash, czyli skrót obliczony z użyciem tajnego klucza serwera, z którego nie da się odtworzyć identyfikatora) oraz data połączenia | Odnalezienie tego samego konta gry na PC i na telefonie | Do czasu usunięcia przez Ciebie danych lub po 12 miesiącach bez żadnej aktywności online |
+| Identyfikator, który Apple tworzy dla Flip Atlas, tylko jeśli logujesz się przez Apple | Odnalezienie Twojego konta, gdy logujesz się przez Apple | Do czasu usunięcia przez Ciebie danych lub po 12 miesiącach bez żadnej aktywności online |
+| Numer Twojego konta Steam (SteamID), tylko jeśli logujesz się przez Steam | Odnalezienie Twojego konta, gdy logujesz się przez Steam, oraz rozpoczynanie zakupów dokonywanych na Steam | Do czasu usunięcia przez Ciebie danych lub po 12 miesiącach bez żadnej aktywności online |
 
-- **Czego nie przechowujemy:** adresu e-mail, imienia, zdjęcia ani autoryzacji Google. Serwer jedynie sprawdza w Google, czy logowanie jest ważne, i odrzuca odpowiedź bez jej zapisywania.
-- **Urządzenia konta:** dla każdego urządzenia, które się loguje, serwer przechowuje skrót (hash) anonimowego numeru urządzenia, bez samego numeru, jego typ (telefon, PC lub iPhone) i datę, a także informację, które urządzenie jest teraz online. Dzięki temu konto może mieć jednocześnie telefon i PC, przy czym online może być tylko jedno z nich naraz. Dane te są usuwane razem z kontem.
+- **Czego nie przechowujemy:** adresu e-mail, imienia, zdjęcia ani autoryzacji Google, Apple czy Steam. Serwer jedynie sprawdza u firmy obsługującej logowanie, czy jest ono ważne, i odrzuca odpowiedź bez jej zapisywania.
+- **Urządzenia konta:** dla każdego urządzenia, które się loguje, serwer przechowuje skrót (hash) anonimowego numeru urządzenia, bez samego numeru, jego typ (telefon lub PC; iPhone liczy się jako telefon, a Steam jako PC) i datę, a także informację, które urządzenie jest teraz online. Dzięki temu konto może mieć jednocześnie telefon i PC, przy czym online może być tylko jedno z nich naraz. Dane te są usuwane razem z kontem.
+- **WYLOGUJ SIĘ** w oknie LOGOWANIE natychmiast usuwa urządzenie z listy konta, razem z jego sesją i statusem „online”. Pozostaje tylko znacznik ze skrótem (hash) starego i nowego numeru urządzenia, jego typem i datą, aby odrzucać dawne żądania z tego urządzenia; jest on usuwany razem z kontem. Urządzenie wraca do nowego anonimowego konta, na zwykłych zasadach; konto powiązane z logowaniem pozostaje zapisane i wraca, gdy zalogujesz się ponownie.
+- **UTWÓRZ NOWE KONTO:** jeśli w opcji ZMIEŃ KONTO wybrane logowanie nie jest jeszcze przypisane do żadnego konta, wybierasz, czy utworzyć nowe konto tylko z tym logowaniem, czy połączyć je z obecnym kontem. Nowe konto jest na początku puste i ma losowy pseudonim; nazwa z Twojego konta Google lub konta Apple nigdy nie jest używana. Podczas wyboru serwer przechowuje logowanie wyłącznie w pamięci, przez maksymalnie 10 minut (w przypadku Google jest to ten sam zaszyfrowany kod, który przechowuje konto; w przypadku Apple – odpowiedź Apple), nie zapisując go ani nie rejestrując, i odrzuca je po użyciu lub po upływie czasu. Twoje poprzednie konto pozostaje nienaruszone i tylko opuszcza to urządzenie, tak jak przy WYLOGUJ SIĘ.
 
-**Łączenie kont:** jeśli urządzenie miało już postęp na własnym koncie, ekran POŁĄCZ KONTA pokazuje oba konta, a Ty wybierasz, dokąd trafi każda kampania. Nic nie zostanie połączone, dopóki nie dotkniesz przycisku POŁĄCZ.
-- Na koncie Google pozostają postęp, zakupy i medale obu kont; pseudonim, awatar i baner pochodzą z konta Google.
-- Kupione i jeszcze niewykorzystane monety oraz wzmocnienia sumują się. Darmowe monety i wzmocnienia z urządzenia się nie sumują; przechodzą tylko nagrody za poziomy, których konto Google jeszcze nie otrzymało.
-- Opuszczane konto zostaje odłączone, a jego zaszyfrowany kod jest natychmiast usuwany. Reszta pozostaje na serwerze przez 30 dni, wyłącznie po to, aby pomoc techniczna mogła cofnąć błąd, a następnie jest usuwana.
+**Łączenie kont:** do połączenia dochodzi tylko z kontem, które nie ma jeszcze żadnego logowania. Jeśli urządzenie miało już postęp na własnym koncie, ekran POŁĄCZ KONTA pokazuje oba konta, a Ty wybierasz, dokąd trafi każda kampania. Nic nie zostanie połączone, dopóki nie dotkniesz przycisku POŁĄCZ.
+- Na koncie z logowaniem pozostają postęp, zakupy i medale obu kont; pseudonim, awatar i baner pochodzą z tego konta.
+- Kupione i jeszcze niewykorzystane monety oraz wzmocnienia sumują się. Darmowe monety i wzmocnienia z urządzenia się nie sumują; przechodzą tylko nagrody za poziomy, których konto z logowaniem jeszcze nie otrzymało.
+- Opuszczane konto zostaje odłączone. Reszta pozostaje na serwerze przez 30 dni, wyłącznie po to, aby pomoc techniczna mogła cofnąć błąd, a następnie jest usuwana.
 
 ## Zakupy za prawdziwe pieniądze
 
-- W zakładce SKLEP możesz kupić monety i wzmocnienia za prawdziwe pieniądze, przez Google Play. Płatność odbywa się w Google Play: gra i nasz serwer nigdy nie widzą karty ani innych danych płatniczych.
-- Aby dokonać zakupu, konto gry musi być połączone z Twoim kontem Google. Dzięki temu Twoje zakupy nie przepadną, jeśli zmienisz urządzenie.
-- Na kontach nadzorowanych zakup jest możliwy tylko za zgodą opiekuna, za pomocą narzędzi samego Google Play (Family Link).
+- W zakładce SKLEP możesz kupić monety i wzmocnienia za prawdziwe pieniądze, przez sklep Twojego urządzenia: Google Play na Androidzie, App Store na iPhonie i iPadzie oraz Steam w wersji na Steam. Płatność odbywa się w sklepie: gra i nasz serwer nigdy nie widzą karty ani innych danych płatniczych.
+- Aby dokonać zakupu, konto gry musi mieć logowanie. Dzięki temu Twoje zakupy nie przepadną, jeśli zmienisz urządzenie.
+- Portfel jest jeden: to, co kupisz w jednym sklepie, działa na wszystkich urządzeniach konta.
+- Na kontach nadzorowanych zakup jest możliwy tylko za zgodą opiekuna, za pomocą narzędzi samego sklepu (takich jak Family Link od Google i Chmura rodzinna od Apple).
 - Zakupione produkty są wykorzystywane na końcu: gra najpierw zużywa monety i wzmocnienia zdobyte w grze.
-- **Zwrot pieniędzy:** jeśli Google Play zwróci pieniądze za zakup, zakupione produkty zostaną usunięte z konta. W zakładce SKLEP dotknięcie salda otwiera okno SALDO, które pokazuje, co zostało kupione i nie zostało jeszcze wykorzystane. Znajdujący się w nim przycisk POPROŚ O ZWROT otwiera wiadomość e-mail do contact@singledropgames.com z już wpisanym kodem konta. Rodzice lub opiekunowie mogą również poprosić o zwrot za kupione i niewykorzystane saldo, pisząc bezpośrednio na ten adres i podając kod konta lub numer zamówienia w Google Play. Pod tym samym adresem e-mail możesz zapytać, jaka część kupionego salda nie została jeszcze wykorzystana.
+- **Zwrot pieniędzy:** jeśli sklep (Google Play, App Store lub Steam) zwróci pieniądze za zakup, zakupione produkty zostaną usunięte z konta. W zakładce SKLEP dotknięcie salda otwiera okno SALDO, które pokazuje, co zostało kupione i nie zostało jeszcze wykorzystane. Znajdujący się w nim przycisk POPROŚ O ZWROT otwiera wiadomość e-mail do contact@singledropgames.com z już wpisanym kodem konta. Rodzice lub opiekunowie mogą również poprosić o zwrot za kupione i niewykorzystane saldo, pisząc bezpośrednio na ten adres i podając kod konta lub numer zamówienia w sklepie. Pod tym samym adresem e-mail możesz zapytać, jaka część kupionego salda nie została jeszcze wykorzystana.
 
 ## Przedział wiekowy
 
@@ -138,7 +147,7 @@ Gdy wchodzisz do VERSUS online, gra łączy się z serwerem Single Drop Games. P
 **Pseudonim:** każdy gracz otrzymuje pseudonim wylosowany przez grę, złożony ze słów pochodzących z samej gry, który nikogo nie identyfikuje. Osoby, które mają 18 lat lub więcej, albo mają zgodę opiekuna przez Google Play, mogą zamienić go na wpisany pseudonim (zob. „Pseudonimy i zgłoszenia”). Między graczami nie ma czatu: pseudonim jest jedynym tekstem, jaki jeden gracz widzi od drugiego.
 
 **Połączenie z Grami Play (opcjonalne):** aby móc odzyskać swoje konto online na innym urządzeniu, możesz połączyć je ze swoim profilem w Grach Google Play. Bez tego konto pozostaje anonimowe.
-- Gry Play są uruchamiane tylko po dotknięciu przycisku POŁĄCZ Z GRAMI PLAY lub ZALOGUJ SIĘ PRZEZ GRY PLAY, nigdy przy otwieraniu gry.
+- Gry Play są uruchamiane tylko po dotknięciu „Zaloguj się przez Google”, nigdy przy otwieraniu gry.
 - Nasz serwer przechowuje tylko kod gracza, który tworzą Gry Play dla Flip Atlas. Nie przechowujemy Twojego imienia, adresu e-mail ani zdjęcia profilowego, a nic z Twojego profilu Gier Play nie jest widoczne dla innych graczy.
 - Logowanie i profil należą do Google i podlegają [polityce prywatności Google](https://policies.google.com/privacy).
 - Na nadzorowanych kontach dzieci profil Gier Play wymaga zgody opiekuna w Family Link.
@@ -293,11 +302,13 @@ Z Flip Atlas mogą korzystać dzieci, a gra uczestniczy w programie Google Play 
 - Gra jest dystrybuowana przez Google Play. Zakupy są realizowane przez Google Play. Biblioteka zakupów Google, wbudowana w grę, wysyła do Google dane techniczne urządzenia (takie jak model, język, kraj i typ sieci), zgodnie z polityką prywatności Google. Gra nie widzi danych płatniczych. Google może zbierać dane techniczne dotyczące instalacji, wydajności i awarii zgodnie z [polityką prywatności Google](https://policies.google.com/privacy). Dane te przetwarza Google, a nie Single Drop Games.
 - Przedział wiekowy i zgoda opiekuna pochodzą z API Play Age Signals Google Play. Są odczytywane i wykorzystywane wyłącznie na urządzeniu, jak opisano w sekcji „Dzieci i młodzież”, i nigdy nie są wysyłane na nasz serwer.
 - Na PC przedział wiekowy pochodzi z Twojego konta Google, przez logowanie Google, tylko jeśli dotkniesz przycisku POTWIERDŹ WIEK PRZEZ GOOGLE. Jest odczytywany i wykorzystywany wyłącznie na PC i nigdy nie jest wysyłany na nasz serwer. Google obsługuje logowanie zgodnie z [polityką prywatności Google](https://policies.google.com/privacy).
-- Na PC logowanie Google przyciskiem ZALOGUJ SIĘ PRZEZ GOOGLE przekazuje naszemu serwerowi tylko identyfikator konta, który jest weryfikowany w Google i przechowywany w postaci zaszyfrowanej (zob. „To samo konto na PC i telefonie”).
+- Na PC logowanie Google za pomocą „Zaloguj się przez Google” przekazuje naszemu serwerowi tylko identyfikator konta, który jest weryfikowany w Google i przechowywany w postaci zaszyfrowanej (zob. „To samo konto na PC i telefonie”).
 - Na PC opcjonalną weryfikację wieku przeprowadza Kids Web Services Ltd (Zjednoczone Królestwo), spółka Epic Games, zgodnie z [polityką prywatności KWS](https://www.kidswebservices.com/privacy-policy). KWS przetwarza Twój adres e-mail i dane weryfikacyjne w Zjednoczonym Królestwie, Stanach Zjednoczonych i innych krajach, w których działają KWS i jej partnerzy, z zabezpieczeniami wymaganymi przez przepisy o ochronie danych (przekazywanie międzynarodowe). Hash adresu e-mail w AgeGraph należy do KWS, która odpowiada za niego jako administrator. Nasz serwer otrzymuje od KWS tylko wynik.
 - Na iPhonie i iPadzie przedział wiekowy i zgoda opiekuna pochodzą od Apple (Declared Age Range). Są odczytywane i wykorzystywane wyłącznie na urządzeniu i nigdy nie są wysyłane na nasz serwer.
 - Połączenie online przechodzi przez Cloudflare, jak opisano powyżej.
 - Opcjonalne połączenie konta korzysta z Gier Google Play, jak opisano powyżej.
+- Opcjonalne logowanie przez Apple obsługuje Apple, zgodnie z [polityką prywatności Apple](https://www.apple.com/legal/privacy/). Na iPhonie i iPadzie zakupy są realizowane przez App Store, a płatność obsługuje Apple; gra nie widzi danych płatniczych.
+- W wersji na Steam logowanie i zakupy obsługuje Steam, należący do Valve Corporation, zgodnie z [polityką prywatności Valve](https://store.steampowered.com/privacy_agreement/). Gra nie widzi danych płatniczych.
 
 ## Uprawnienia
 

@@ -113,9 +113,10 @@ Inhalte, die auf eine Verletzung der Rechte von Kindern und Jugendlichen hindeut
 - Du verdienst Münzen beim Spielen und kannst sie im SHOP auch mit Echtgeld kaufen, ebenso wie Power-ups.
 
 **Wie der Kauf funktioniert**
-- Der Kauf erfolgt über Google Play. Der Preis wird in der Währung deines Landes angezeigt, bevor du bestätigst. Zahlung, Beleg und Steuern liegen bei Google Play, und wir sehen nie deine Karte.
-- Zum Kaufen muss das Spielkonto mit deinem Google-Konto verknüpft sein. So geht das Gekaufte nicht verloren, wenn du das Gerät wechselst.
-- Was du gekauft hast, wird sofort geliefert oder sobald Google Play die Zahlung bestätigt.
+- Der Kauf erfolgt über den Store deines Geräts: Google Play auf Android, den App Store auf iPhone und iPad und Steam in der Steam-Version. Der Preis wird in der Währung deines Landes angezeigt, bevor du bestätigst. Zahlung, Beleg und Steuern liegen beim Store, und wir sehen nie deine Karte.
+- Zum Kaufen muss das Spielkonto eine Anmeldung haben (Google, Apple oder Steam). So geht das Gekaufte nicht verloren, wenn du das Gerät wechselst.
+- Es gibt nur eine Wallet: Was du in einem Store kaufst, gilt auf allen Geräten des Kontos.
+- Was du gekauft hast, wird sofort geliefert oder sobald der Store die Zahlung bestätigt.
 - Gekauftes wird zuletzt verbraucht: Das Spiel nutzt zuerst die Münzen und Power-ups, die du beim Spielen verdient hast.
 
 **Kinder und Jugendliche**
@@ -124,7 +125,7 @@ Inhalte, die auf eine Verletzung der Rechte von Kindern und Jugendlichen hindeut
 
 **Erstattung**
 - **Innerhalb von 7 Tagen nach dem Kauf** kannst du den Kauf widerrufen und die Erstattung dessen erhalten, was noch nicht verbraucht wurde, wie es das Código de Defesa do Consumidor (brasilianisches Verbraucherschutzgesetz, art. 49) garantiert.
-- Du kannst die Erstattung über Google Play nach dessen Regeln anfordern, über ERSTATTUNG ANFORDERN im Fenster GUTHABEN (tippe im SHOP auf das Guthaben) oder über contact@singledropgames.com, mit dem Kontocode oder der Bestellnummer.
+- Du kannst die Erstattung über den Store, in dem du gekauft hast, nach dessen Regeln anfordern, über ERSTATTUNG ANFORDERN im Fenster GUTHABEN (tippe im SHOP auf das Guthaben) oder über contact@singledropgames.com, mit dem Kontocode oder der Bestellnummer.
 - Eltern oder Erziehungsberechtigte können die Erstattung des Gekauften und noch nicht Verbrauchten anfordern. Über dieselbe E-Mail-Adresse kannst du fragen, wie viel vom Gekauften noch nicht verbraucht ist.
 - Wenn ein Kauf erstattet wird, wird das, was er gebracht hat, vom Konto entfernt. Wenn die gekauften Münzen bereits ausgegeben wurden, bleibt der fehlende Betrag als negatives Guthaben bestehen, das mit den nächsten Münzen verrechnet wird, die du verdienst.
 

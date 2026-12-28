@@ -113,9 +113,10 @@ Tout contenu pouvant indiquer une atteinte aux droits des enfants et des adolesc
 - Vous gagnez des pièces en jouant et pouvez aussi en acheter, ou acheter des bonus, avec de l'argent réel, dans la BOUTIQUE.
 
 **Comment fonctionne l'achat**
-- L'achat s'effectue via Google Play. Le prix s'affiche dans la devise de votre pays avant que vous ne confirmiez. Le paiement, le reçu et les taxes sont gérés par Google Play, et nous ne voyons jamais la carte.
-- Pour acheter, le compte du jeu doit être associé à votre compte Google. Ainsi, ce que vous avez acheté n'est pas perdu si vous changez d'appareil.
-- Ce que vous avez acheté est livré immédiatement, ou dès que Google Play confirme le paiement.
+- L'achat s'effectue via la boutique de votre appareil : Google Play sur Android, l'App Store sur iPhone et iPad, et Steam dans la version Steam. Le prix s'affiche dans la devise de votre pays avant que vous ne confirmiez. Le paiement, le reçu et les taxes sont gérés par la boutique, et nous ne voyons jamais la carte.
+- Pour acheter, le compte du jeu doit avoir une connexion (Google, Apple ou Steam). Ainsi, ce que vous avez acheté n'est pas perdu si vous changez d'appareil.
+- Il y a un seul portefeuille : ce que vous achetez dans une boutique est valable sur tous les appareils du compte.
+- Ce que vous avez acheté est livré immédiatement, ou dès que la boutique confirme le paiement.
 - Ce qui est acheté est dépensé en dernier : le jeu utilise d'abord les pièces et les bonus que vous avez gagnés en jouant.
 
 **Enfants et adolescents**
@@ -124,7 +125,7 @@ Tout contenu pouvant indiquer une atteinte aux droits des enfants et des adolesc
 
 **Remboursement**
 - **Dans un délai de 7 jours après l'achat**, vous pouvez y renoncer et être remboursé de ce qui n'a pas encore été utilisé, comme le garantit le Código de Defesa do Consumidor (code brésilien de protection du consommateur, art. 49).
-- Vous pouvez demander le remboursement via Google Play, selon ses règles, via DEMANDER UN REMBOURSEMENT dans la fenêtre SOLDE (touchez le solde, dans la BOUTIQUE) ou à contact@singledropgames.com, avec le code du compte ou le numéro de commande.
+- Vous pouvez demander le remboursement via la boutique où vous avez acheté, selon ses règles, via DEMANDER UN REMBOURSEMENT dans la fenêtre SOLDE (touchez le solde, dans la BOUTIQUE) ou à contact@singledropgames.com, avec le code du compte ou le numéro de commande.
 - Les parents ou tuteurs peuvent demander le remboursement de ce qui a été acheté et n'a pas encore été utilisé. Par ce même e-mail, vous pouvez demander quelle part de l'achat n'a pas encore été utilisée.
 - Quand un achat est remboursé, ce qu'il a apporté est retiré du compte. Si les pièces achetées ont déjà été dépensées, la différence devient un solde débiteur, déduit des prochaines pièces que vous gagnerez.
 

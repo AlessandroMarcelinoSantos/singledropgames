@@ -8,7 +8,7 @@ Zuletzt aktualisiert: 23. Dezember 2026
 
 Diese Seite gehört zum Spiel **Flip Atlas: Reise um die Welt** (Flip Atlas: Volta ao Mundo) von **Single Drop Games** bei Google Play.
 
-Flip Atlas erstellt ein anonymes Konto, wenn du das Online-VERSUS oder das Online-CO-OP betrittst oder wenn du zum ersten Mal Münzen verdienst. Optional kann es mit deinem Google Play Spiele-Profil verknüpft werden. Du kannst dieses Konto und alle seine Daten auf zwei Arten löschen.
+Flip Atlas erstellt ein anonymes Konto, wenn du das Online-VERSUS oder das Online-CO-OP betrittst oder wenn du zum ersten Mal Münzen verdienst. Optional kann es eine Anmeldung über Google, über Apple und über Steam haben. Du kannst dieses Konto und alle seine Daten auf zwei Arten löschen.
 
 ## Im Spiel (sofort)
 
@@ -24,7 +24,7 @@ Das Konto wird sofort auf unserem Server gelöscht.
 
 Wenn du den Button nicht nutzen kannst (zum Beispiel, weil das Spiel nicht mehr installiert ist), schreib an **contact@singledropgames.com** mit dem Betreff „Flip Atlas-Konto löschen“ und gib Folgendes an:
 - **den Kontocode** aus 8 Zeichen (zwei Gruppen zu je 4, etwa K7Q2 M9XP), der als „KONTOCODE“ im PROFIL neben dem Button MEINE SERVERDATEN LÖSCHEN erscheint;
-- wenn du den Code nicht hast: deinen Online-Spitznamen und das ungefähre Datum deiner letzten Online-Partie oder, wenn du nie online gespielt hast, das ungefähre Datum, an dem du zuletzt Münzen verdient hast. Gib außerdem an, ob das Konto mit Play Spiele verknüpft war.
+- wenn du den Code nicht hast: deinen Online-Spitznamen und das ungefähre Datum deiner letzten Online-Partie oder, wenn du nie online gespielt hast, das ungefähre Datum, an dem du zuletzt Münzen verdient hast. Gib außerdem an, mit welcher Anmeldung das Konto genutzt wurde (Google, Apple oder Steam).
 
 Wenn die Angaben nicht ausreichen, um das Konto sicher zu finden, bitten wir vor dem Löschen um weitere Informationen. So kann niemand das Konto einer anderen Person löschen.
 
@@ -41,6 +41,7 @@ Wir antworten und löschen das Konto innerhalb von 30 Tagen, mit einer Bestätig
 - Der gewählte Avatar und das gewählte Banner.
 - Die Punkte, der Platz in der Saisontabelle (du verschwindest sofort aus ihr), die Medaillen, die Entwicklung, die Online-Ergebnisse und die Fairplay-Prüfungen.
 - Die Verknüpfung mit Play Spiele, falls vorhanden: der auf unserem Server gespeicherte Spielercode.
+- Die Kennung, die Apple für Flip Atlas erstellt, wenn du dich mit Apple angemeldet hast, und die Nummer deines Steam-Kontos (SteamID), wenn du dich mit Steam angemeldet hast.
 - Die auf dem Server gespeicherte Kopie deines Spielfortschritts (deine Kampagnen, deine Sterne und was du im Spiel bereits gesehen hast).
 - Der verschlüsselte Code deines Google-Kontos, wenn du dich mit Google angemeldet oder Play Spiele verknüpft hast, und die Aufzeichnung der Geräte deines Kontos.
 - Die Züge der Partien.
@@ -53,6 +54,8 @@ Abgesehen von diesen Ausnahmen bleibt nach der Löschung nichts vom Konto gespei
 
 - **Der auf deinem Gerät gespeicherte Fortschritt** (Level, Sterne und Optionen). Er bleibt auf dem Gerät und verschwindet, wenn das Spiel deinstalliert wird.
 - **Die Berechtigung, die Flip Atlas in deinem Google-Konto erteilt wurde.** Widerrufe sie unter Google-Konto › Sicherheit › Drittanbieter-Apps und -Dienste.
+- **Die Berechtigung, die Flip Atlas in deinem Apple Account erteilt wurde.** Widerrufe sie in den Einstellungen deines Apple Account unter „Mit Apple anmelden“ oder auf account.apple.com.
+- **Dein Steam-Konto.** Es gehört Valve; Flip Atlas speichert nichts darin.
 - **Dein Google Play Spiele-Profil.** Es gehört Google. Um es zu löschen oder die darin gespeicherten Daten von Flip Atlas zu löschen, nutze das [Play Spiele-Profil](https://play.google.com/games/profile) oder [Mein Google-Konto](https://myaccount.google.com).
 
 Ein Konto, das 12 Monate lang keinerlei Online-Aktivität hat (Online-Partie, Synchronisieren des Fortschritts oder Nutzung der Wallet: Münzen synchronisieren, kaufen oder ausgeben), wird ebenfalls automatisch gelöscht, mitsamt den Münzen. Die Käufe der letzten 180 Tage bleiben wie oben beschrieben gespeichert.
