@@ -63,7 +63,7 @@ Anulowanie rozgrywki może być automatyczne. Zawieszenie i zamknięcie zawsze p
 
 ## 4. Wpisany pseudonim
 
-- Każdy gracz ma losowy pseudonim. Tylko osoby, które według Google Play, Apple lub, na PC, według konta Google, na które się zalogowały, lub weryfikacji wieku przez KWS, mają **18 lat lub więcej**, albo mają na koncie nadzorowanym **zgodę opiekuna** przekazaną przez Google Play lub Apple, mogą zamienić go na wpisany pseudonim.
+- Każdy gracz ma losowy pseudonim. Tylko osoby, które według Google Play, Apple lub, na PC, a także na Androidzie, gdy Google Play nie podaje wieku, według swojego konta Google, lub według weryfikacji wieku przez KWS, na dowolnym urządzeniu, mają **18 lat lub więcej**, albo mają na koncie nadzorowanym **zgodę opiekuna** przekazaną przez Google Play lub Apple, mogą zamienić go na wpisany pseudonim.
 - Pseudonim jest widoczny dla Twoich przeciwników i w tabeli, także dla dzieci. Dlatego **niedozwolony jest** pseudonim, który:
   - obraża, poniża lub komuś grozi;
   - dyskryminuje ze względu na rasę, kolor skóry, pochodzenie etniczne, religię, pochodzenie, płeć, orientację seksualną, niepełnosprawność lub wiek;
@@ -116,6 +116,7 @@ Treści, które mogą wskazywać na naruszenie praw dzieci i młodzieży, są zg
 **Jak działa zakup**
 - Zakup odbywa się przez sklep Twojego urządzenia: Google Play na Androidzie, App Store na iPhonie i iPadzie oraz Steam w wersji na Steam. Cena jest wyświetlana w walucie Twojego kraju, zanim potwierdzisz zakup. Płatność, potwierdzenie zakupu i podatki obsługuje sklep, a my nigdy nie widzimy Twojej karty.
 - Aby dokonać zakupu, konto gry musi mieć logowanie (Google, Apple lub Steam). Dzięki temu Twoje zakupy nie przepadną, jeśli zmienisz urządzenie.
+- Zakupy za prawdziwe pieniądze są możliwe tylko z wiekiem zweryfikowanym oficjalną drogą: przez Google Play, Apple, Twoje konto Google lub KWS (zob. „Zakupy za prawdziwe pieniądze” w [polityce prywatności](../privacy/)). Bez zweryfikowanego wieku zakupy pozostają zablokowane.
 - Portfel jest jeden: to, co kupisz w jednym sklepie, działa na wszystkich urządzeniach konta.
 - Zakupione produkty są dostarczane natychmiast lub gdy tylko sklep potwierdzi płatność.
 - Zakupione produkty są wykorzystywane na końcu: gra najpierw zużywa monety i wzmocnienia zdobyte w grze.

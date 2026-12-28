@@ -15,12 +15,12 @@ Questa informativa spiega come il gioco **Flip Atlas**, di Single Drop Games, tr
 - **Nel VERSUS e nel CO-OP online,** il gioco invia al nostro server solo ciò che serve per la partita:
   - un numero anonimo generato a caso dal gioco stesso;
   - l'avatar e il banner che scegli e, se lo desideri, il nickname che scrivi (per chi ha 18 anni o più, o con l'approvazione del genitore o tutore comunicata da Google Play o Apple; su PC, o su Android quando Google Play non comunica l'età, per chi conferma con un account Google di 18 anni o più, vedi "La fascia d'età");
-  - su PC, se verifichi la tua età con KWS, solo il risultato (18 anni o più) e la data;
+  - se verifichi la tua età con KWS, solo il risultato (18 anni o più) e la data;
   - le mosse, i risultati e i punti;
   - se vuoi collegare l'account a Play Giochi, il relativo codice giocatore.
 - **La classifica della stagione è pubblica** per chi gioca online: mostra il nickname, l'avatar, il banner e i punti, mai il nome o l'età.
 - **I minori di 18 anni hanno il nickname casuale, a meno che il genitore o tutore non approvi un nickname personalizzato tramite Google Play o Apple. Su PC, i nickname personalizzati sono per chi accede con un account Google di 18 anni o più.** I nickname personalizzati passano per un filtro e possono essere segnalati.
-- **Cosa il gioco non chiede:** nome, e-mail, telefono, posizione né età. Per scrivere un nickname, su PC, o su Android quando Google Play non comunica l'età, puoi confermare la tua età con il tuo account Google, e il gioco legge solo la sua fascia d'età; su PC, se preferisci, il gioco chiede la tua e-mail solo per la verifica dell'età di KWS (vedi "La fascia d'età").
+- **Cosa il gioco non chiede:** nome, e-mail, telefono, posizione né età. Per scrivere un nickname o acquistare con denaro, su PC, o su Android quando Google Play non comunica l'età, puoi confermare la tua età con il tuo account Google, e il gioco legge solo la sua fascia d'età; oppure, su qualsiasi dispositivo, il gioco chiede la tua e-mail solo per la verifica dell'età di KWS (vedi "La fascia d'età").
 - **In alcuni paesi il gioco non usa il nostro server:** tutto resta sul dispositivo, senza online e senza acquisti con denaro (vedi "Il paese").
 - **Non vendiamo né condividiamo** dati, e il gioco non ha pubblicità.
 
@@ -79,6 +79,7 @@ L'account può avere un accesso di ogni tipo: uno di Google, uno di Apple e uno 
 
 - Nel NEGOZIO puoi acquistare monete e potenziamenti con denaro, tramite lo store del tuo dispositivo: Google Play su Android, l'App Store su iPhone e iPad, e Steam nella versione Steam. Il pagamento avviene nello store: il gioco e il nostro server non vedono mai la carta né altri dati di pagamento.
 - Per acquistare, l'account del gioco deve avere un accesso. Così, ciò che hai acquistato non va perso se cambi dispositivo.
+- **Solo con la tua età verificata tramite un canale ufficiale:** la fascia d'età di Google Play su Android, quella di Apple su iPhone e iPad o, su PC e su Android quando Google Play non comunica l'età, la conferma con il tuo account Google o, su qualsiasi dispositivo, con KWS (che aprono gli acquisti a chi ha 18 anni o più). Il gioco non chiede la tua età e non usa nessun altro metodo. Senza l'età verificata, gli acquisti con denaro restano chiusi, e le monete guadagnate giocando restano valide. I minori di 13 anni non acquistano mai con denaro.
 - C'è un solo portafoglio: ciò che acquisti in uno store vale su tutti i dispositivi dell'account.
 - Negli account supervisionati, l'acquisto avviene solo con l'approvazione del genitore o tutore, tramite gli strumenti dello store stesso (come Family Link di Google e In famiglia di Apple).
 - Ciò che è acquistato viene speso per ultimo: il gioco usa prima le monete e i potenziamenti che hai guadagnato giocando.
@@ -87,34 +88,39 @@ L'account può avere un accesso di ogni tipo: uno di Google, uno di Apple e uno 
 ## La fascia d'età
 
 - All'apertura, il gioco chiede a Google Play la fascia d'età dell'account (per esempio, "18 anni o più"). La risposta arriva solo se la persona o il genitore o tutore ha scelto di condividerla con le app.
-- Serve solo ad adattare il gioco all'età: per esempio, solo chi ha 18 anni o più, o l'approvazione del genitore o tutore, può scrivere un nickname, e i minori di 13 anni giocano senza online e senza acquisti con denaro (vedi "Bambini e adolescenti"). Insieme alla fascia, negli account supervisionati, Google Play comunica se il genitore o tutore ha approvato l'online, gli acquisti e un nickname personalizzato, nei paesi in cui questa approvazione viene comunicata.
+- Serve solo ad adattare il gioco all'età: per esempio, solo chi ha 18 anni o più, o l'approvazione del genitore o tutore, può scrivere un nickname, gli acquisti con denaro avvengono solo con l'età verificata, e i minori di 13 anni giocano senza online e senza acquisti con denaro (vedi "Bambini e adolescenti"). Insieme alla fascia, negli account supervisionati, Google Play comunica se il genitore o tutore ha approvato l'online, gli acquisti e un nickname personalizzato, nei paesi in cui questa approvazione viene comunicata.
 - **Cosa non succede:**
   - la fascia non viene registrata;
   - non esce dal dispositivo;
   - non viene inviata al nostro server.
-- Se l'età non è comunicata, il gioco sceglie l'opzione più protettiva dove l'età conta (il nickname casuale, per esempio), e l'online e gli acquisti seguono le regole di "Da 13 a 17 anni ed età non comunicata" (vedi "Bambini e adolescenti").
+- Se l'età non è comunicata, il gioco sceglie l'opzione più protettiva: il nickname casuale e nessun acquisto con denaro. L'online segue le regole di "Da 13 a 17 anni ed età non comunicata" (vedi "Bambini e adolescenti").
+
+**CONFERMA L'ETÀ:** sul lucchetto del nickname o nel NEGOZIO, mostra le opzioni disponibili sul tuo dispositivo, e ne scegli una: Google Play (su Android), il tuo account Google (su Android, quando Google Play non comunica l'età, e su PC), Apple (su iPhone e iPad) e KWS (su tutti). Sono solo canali ufficiali: il gioco non chiede la tua età.
 
 **Su Android, quando Google Play non comunica l'età:**
-- Per scrivere un nickname, puoi toccare CONFERMA L'ETÀ sul lucchetto del nickname. Google apre, sopra il gioco, la scelta del tuo account e, la prima volta, ti chiede di permettere a Flip Atlas di vedere solo la sua fascia d'età ("meno di 18 anni", "da 18 a 20 anni" o "21 anni o più"). Il gioco non chiede il tuo nome, la tua e-mail né la tua data di nascita.
+- Per scrivere un nickname o acquistare con denaro, puoi toccare CONFERMA L'ETÀ sul lucchetto del nickname o nel NEGOZIO. Google apre, sopra il gioco, la scelta del tuo account e, la prima volta, ti chiede di permettere a Flip Atlas di vedere solo la sua fascia d'età ("meno di 18 anni", "da 18 a 20 anni" o "21 anni o più"). Il gioco non chiede il tuo nome, la tua e-mail né la tua data di nascita.
 - Il dispositivo legge la fascia d'età e conserva solo il risultato (18 anni o più: sì o no) e il mese della verifica. L'autorizzazione di Google viene revocata e scartata subito dopo, e niente di tutto questo va al nostro server.
 - Google Play resta la prima fonte: se comunica l'età, vale la sua fascia d'età.
 - Un "sì" resta valido. Un "no" vale 12 mesi; prima di allora, puoi verificare di nuovo con CONFERMA DI NUOVO L'ETÀ nel PROFILO.
 
 **Su PC:**
-- I PC non hanno Google Play. Per scrivere un nickname, puoi toccare CONFERMA L'ETÀ CON GOOGLE: il browser apre la pagina di accesso di Google, e tu permetti a Flip Atlas di vedere solo la fascia d'età dell'account ("meno di 18 anni", "da 18 a 20 anni" o "21 anni o più"). Il gioco non chiede il tuo nome, la tua e-mail né la tua data di nascita.
+- I PC non hanno Google Play. Per scrivere un nickname o acquistare con denaro, puoi toccare CONFERMA L'ETÀ CON GOOGLE: il browser apre la pagina di accesso di Google, e tu permetti a Flip Atlas di vedere solo la fascia d'età dell'account ("meno di 18 anni", "da 18 a 20 anni" o "21 anni o più"). Il gioco non chiede il tuo nome, la tua e-mail né la tua data di nascita.
 - Il PC legge la fascia d'età e conserva solo il risultato (18 anni o più: sì o no) e il mese della verifica. L'autorizzazione di Google viene revocata e scartata subito dopo, e niente di tutto questo va al nostro server.
 - Un "sì" resta valido. Un "no" vale 12 mesi; prima di allora, puoi verificare di nuovo con CONFERMA DI NUOVO L'ETÀ nel PROFILO.
-- Senza account Google, o se risulta di meno di 18 anni, puoi toccare "Non ho un Account Google o ho meno di 18 anni" e verificare la tua età con Kids Web Services (KWS), un servizio di Epic Games, che conferma se hai 18 anni o più:
-  - scrivi la tua e-mail; passa per il nostro server fino a KWS e non viene registrata da noi;
-  - KWS invia un'e-mail con un link, e la verifica avviene sulla sua pagina, con il metodo che scegli (in Brasile, per esempio, CPF e data di nascita, una carta di pagamento, un documento con foto o la stima dell'età dal volto). Questi dati vanno solo a KWS e ai suoi partner: il gioco e il nostro server non li vedono mai;
-  - KWS avvisa il nostro server quando la verifica va a buon fine. Il server conserva solo "18 anni o più", "verificato da KWS" e la data, collegati al numero anonimo del tuo account, finché non cancelli i tuoi dati o dopo 12 mesi senza alcuna attività online;
-  - KWS conserva un hash della tua e-mail nel suo AgeGraph, così non devi verificarti di nuovo in altri giochi che usano KWS. L'e-mail di conferma di KWS contiene un link per uscire dall'AgeGraph.
-- Senza nessuna delle due, resti con il nickname casuale. Su PC non c'è l'approvazione del genitore o tutore.
+- Senza account Google, o se risulta di meno di 18 anni, puoi scegliere KWS (vedi sotto). Senza nessuna conferma, resti con il nickname casuale e gli acquisti con denaro restano chiusi. Su PC non c'è l'approvazione del genitore o tutore.
 - Puoi rimuovere l'accesso di Flip Atlas nel tuo account Google, in "App e servizi di terze parti". Il risultato conservato sul PC viene cancellato insieme a ELIMINA I MIEI DATI DEL SERVER.
 
 **Su iPhone e iPad:**
 - Il gioco chiede a iOS la fascia d'età dell'account Apple (Declared Age Range di Apple). Arriva solo se la persona sceglie di condividerla; negli account dei bambini gestiti con In famiglia, decide il genitore o tutore.
 - Funziona come su Android: la fascia d'età viene letta e usata solo sul dispositivo, non viene registrata e non va al nostro server. I nickname personalizzati sono per chi ha 18 anni o più o l'approvazione del genitore o tutore tramite Apple; senza fascia d'età, resta il nickname casuale.
+
+**Tramite KWS, su qualsiasi dispositivo:**
+- In CONFERMA L'ETÀ, sul telefono o su PC, puoi scegliere Kids Web Services (KWS), un servizio di Epic Games, che conferma se hai 18 anni o più:
+  - scrivi la tua e-mail; passa per il nostro server fino a KWS e non viene registrata da noi;
+  - KWS invia un'e-mail con un link, e la verifica avviene sulla sua pagina, con il metodo che scegli (in Brasile, per esempio, CPF e data di nascita, una carta di pagamento, un documento con foto o la stima dell'età dal volto). Questi dati vanno solo a KWS e ai suoi partner: il gioco e il nostro server non li vedono mai;
+  - KWS avvisa il nostro server quando la verifica va a buon fine. Il server conserva solo "18 anni o più", "verificato da KWS" e la data, collegati al numero anonimo del tuo account, finché non cancelli i tuoi dati o dopo 12 mesi senza alcuna attività online;
+  - KWS conserva un hash della tua e-mail nel suo AgeGraph, così non devi verificarti di nuovo in altri giochi che usano KWS. L'e-mail di conferma di KWS contiene un link per uscire dall'AgeGraph.
+- KWS conferma solo i 18 anni o più. Per chi ha da 13 a 17 anni, valgono la fascia d'età e l'approvazione del genitore o tutore comunicate da Google Play o Apple.
 
 ## Il paese
 
@@ -141,7 +147,7 @@ Quando entri nel VERSUS online, il gioco si collega al server di Single Drop Gam
 | Medaglie: quante volte hai vinto ciascuna, i mesi che ti hanno già dato una medaglia e, delle ultime 12 stagioni in cui hai vinto una medaglia, il mese, la posizione finale e la medaglia; e il numero di PIONIERE (l'ordine in cui l'account è stato creato sul server, per la medaglia dei primi 1000 account) | Mostrare le tue medaglie e il tuo storico nel tuo profilo, in una prossima versione. Solo tu vedi il profilo; gli altri giocatori vedranno solo le medaglie che sceglierai per il banner | Finché non cancelli i tuoi dati, o dopo 12 mesi senza alcuna attività online. Quando arriva la 13ª stagione con una medaglia, la più vecchia esce dall'elenco. Se un imbroglio viene confermato, la medaglia di quella stagione viene ritirata, e torna se il ricorso viene accolto |
 | Nickname personalizzato (per i maggiorenni, tramite Google Play, Apple o, su PC e su Android, tramite il proprio account Google, o con l'approvazione del genitore o tutore tramite Google Play o Apple, se lo desideri) | Mostrare chi sei all'avversario e nella classifica | Finché non lo cambi o non cancelli i tuoi dati, o dopo 12 mesi senza alcuna attività online. Se viene rimosso a seguito di una segnalazione, resta conservato fino alla fine dell'esame e del ricorso |
 | Il tuo nickname personalizzato precedente, dopo un cambio | Gestire una richiesta di tornare al nickname precedente (vedi "Nickname e segnalazioni") | Fino alla fine della stagione del cambio, o fino al ripristino, se avviene prima, o finché non cancelli i tuoi dati. Poi viene cancellato |
-| Verifica dell'età di KWS, solo su PC (il risultato "18 anni o più", il fatto che proviene da KWS e la data) | Sbloccare il nickname personalizzato su PC | Finché non cancelli i tuoi dati, o dopo 12 mesi senza alcuna attività online |
+| Verifica dell'età di KWS (il risultato "18 anni o più", il fatto che proviene da KWS e la data) | Sbloccare il nickname personalizzato e gli acquisti con denaro | Finché non cancelli i tuoi dati, o dopo 12 mesi senza alcuna attività online |
 | Segnalazioni che fai o ricevi (chi ha segnalato, chi è stato segnalato, il nickname, il motivo scelto, le date, la decisione e l'eventuale ricorso) | Moderazione dei nickname e risposta ai ricorsi | 6 mesi dopo la decisione; cancellate alla prima pulizia successiva (la pulizia avviene insieme alle partite, al massimo una volta ogni 6 ore). Una segnalazione in esame resta finché l'esame e il ricorso non terminano |
 | Blocco tra chi ha segnalato e chi è stato segnalato | Non mettere i due nella stessa partita mentre la segnalazione è in esame e, se risulta fondata, mai più | Fino alla decisione, se la segnalazione non è fondata; se è fondata, finché uno dei due non cancella i propri dati |
 | Mosse di ogni partita | Verificare il risultato e impedire gli imbrogli; esaminare una segnalazione | 30 giorni dopo la partita; quelle di una partita in esame, o di un imbroglio confermato, restano finché resta l'esame |
@@ -221,7 +227,7 @@ Come nel VERSUS, il suo dispositivo riceve anche un codice tecnico del tuo accou
 
 **Nickname personalizzato:**
 - **Perché solo da 18 anni in su:** il nickname personalizzato è visibile agli altri giocatori, nelle partite e nella classifica. Per proteggere bambini e adolescenti, solo chi ha 18 anni o più, o un account supervisionato, di 13 anni o più, il cui genitore o tutore ha approvato un nickname personalizzato, può scriverne uno. Tutti gli altri giocano con il nickname casuale, fatto di parole del gioco.
-- **Come viene confermata la tua età:** sul telefono, tocca CONFERMA L'ETÀ sul lucchetto del nickname. Su Android vale la fascia d'età di Google Play; se Google Play non comunica l'età, il tuo account Google conferma la fascia. Su PC, l'accesso con Google si apre nel browser (o, senza account Google, la verifica dell'età di KWS). Su iPhone e iPad, l'età viene da Apple. La verifica avviene sul dispositivo: il nostro server riceve solo il nickname, mai l'età né l'approvazione (vedi "La fascia d'età").
+- **Come viene confermata la tua età:** sul telefono, tocca CONFERMA L'ETÀ sul lucchetto del nickname. Su Android vale la fascia d'età di Google Play; se Google Play non comunica l'età, il tuo account Google conferma la fascia. Su PC, l'accesso con Google si apre nel browser. Su iPhone e iPad, l'età viene da Apple. Su qualsiasi dispositivo, puoi anche scegliere KWS. Con Google Play, Google e Apple, la verifica avviene sul dispositivo, e il nostro server riceve solo il nickname, mai l'età né l'approvazione; con KWS, riceve da KWS solo il risultato "18 anni o più" (vedi "La fascia d'età").
 - Prima di scriverlo, accetti i [termini d'uso](../terms/). Vietano, tra l'altro, offese e dati personali (nome completo, telefono, e-mail, @ o link).
 - Il server fa passare ogni nickname personalizzato per un filtro di parole. Se il filtro lo rifiuta, il nickname non viene salvato.
 - **Un cambio per stagione:** puoi cambiare il nickname, anche tornando a quello casuale, 1 volta per stagione. Il gioco ti chiede di confermare prima di salvare. Generarne uno a caso senza salvarlo non conta.
@@ -266,7 +272,7 @@ Come nel VERSUS, il suo dispositivo riceve anche un codice tecnico del tuo accou
 
 Flip Atlas può essere giocato dai bambini e partecipa al programma Famiglie di Google Play.
 
-**Come il gioco conosce l'età:** dalla fascia d'età e dall'approvazione del genitore o tutore che Google Play comunica (API Play Age Signals). Questa informazione resta solo sul dispositivo: **l'età non arriva mai al nostro server.** Il gioco consulta Google Play prima di creare qualsiasi account sul server. In molti paesi, e su PC, Google Play non comunica l'età. In questo caso puoi confermare la tua età con il tuo account Google solo per scrivere un nickname (vedi "La fascia d'età"), e tutto il resto segue le regole di "Da 13 a 17 anni ed età non comunicata", qui sotto.
+**Come il gioco conosce l'età:** dalla fascia d'età e dall'approvazione del genitore o tutore che Google Play comunica (API Play Age Signals). Questa informazione resta solo sul dispositivo: **l'età non arriva mai al nostro server.** Il gioco consulta Google Play prima di creare qualsiasi account sul server. In molti paesi, e su PC, Google Play non comunica l'età. In questo caso puoi confermare la tua età con il tuo account Google o tramite KWS solo per scrivere un nickname o acquistare con denaro (vedi "La fascia d'età"), e tutto il resto segue le regole di "Da 13 a 17 anni ed età non comunicata", qui sotto.
 
 **Minori di 13 anni (secondo Google Play):**
 - giocano solo sul dispositivo: **senza account sul nostro server**, senza VERSUS e CO-OP online e senza acquisti con denaro;
@@ -284,7 +290,7 @@ Flip Atlas può essere giocato dai bambini e partecipa al programma Famiglie di 
 - ogni nickname personalizzato passa per il filtro e può essere segnalato, perché lo vedono anche i bambini;
 - nella classifica della stagione, i minori di 18 anni compaiono con il nickname casuale (o quello personalizzato, se il genitore o tutore lo ha approvato), l'avatar e il banner del gioco;
 - i punti derivano solo dal risultato delle partite: non ci sono premi per giorni consecutivi né per tempo di gioco;
-- gli acquisti con denaro passano per i controlli di Google Play stesso: negli account supervisionati, solo con l'approvazione del genitore o tutore.
+- gli acquisti con denaro avvengono solo con l'età verificata (vedi "Gli acquisti con denaro"): senza l'età comunicata, restano chiusi; da 13 a 17 anni, passano per i controlli di Google Play stesso, e negli account supervisionati solo con l'approvazione del genitore o tutore.
 
 **Nel NEGOZIO, per tutti:**
 - la classificazione per età del gioco compare in alto nel NEGOZIO;
@@ -314,7 +320,7 @@ Flip Atlas può essere giocato dai bambini e partecipa al programma Famiglie di 
 - La fascia d'età e l'approvazione del genitore o tutore provengono dall'API Play Age Signals di Google Play. Vengono lette e usate solo sul dispositivo, come descritto in "Bambini e adolescenti", e non vengono mai inviate al nostro server.
 - Su PC, e su Android quando Google Play non comunica l'età, la fascia d'età può provenire dal tuo account Google, tramite l'accesso con Google, solo se tocchi CONFERMA L'ETÀ CON GOOGLE (su PC) o CONFERMA L'ETÀ (su Android). Viene letta e usata solo sul dispositivo e non viene mai inviata al nostro server. Google gestisce l'accesso in conformità alle [norme sulla privacy di Google](https://policies.google.com/privacy).
 - Su PC, l'accesso con Google di "Accedi con Google" fornisce al nostro server solo l'identificativo dell'account, che viene verificato con Google e conservato cifrato (vedi "Lo stesso account su PC e telefono").
-- Su PC, la verifica facoltativa dell'età è effettuata da Kids Web Services Ltd (Regno Unito), una società di Epic Games, in conformità all'[informativa sulla privacy di KWS](https://www.kidswebservices.com/privacy-policy). KWS tratta la tua e-mail e i dati della verifica nel Regno Unito, negli Stati Uniti e in altri paesi in cui operano KWS e i suoi partner, con le garanzie richieste dalle leggi sulla protezione dei dati (trasferimento internazionale). L'hash dell'e-mail nell'AgeGraph appartiene a KWS, che ne risponde come titolare del trattamento. Il nostro server riceve da KWS solo il risultato.
+- La verifica facoltativa dell'età di KWS, su qualsiasi dispositivo, è effettuata da Kids Web Services Ltd (Regno Unito), una società di Epic Games, in conformità all'[informativa sulla privacy di KWS](https://www.kidswebservices.com/privacy-policy). KWS tratta la tua e-mail e i dati della verifica nel Regno Unito, negli Stati Uniti e in altri paesi in cui operano KWS e i suoi partner, con le garanzie richieste dalle leggi sulla protezione dei dati (trasferimento internazionale). L'hash dell'e-mail nell'AgeGraph appartiene a KWS, che ne risponde come titolare del trattamento. Il nostro server riceve da KWS solo il risultato.
 - Su iPhone e iPad, la fascia d'età e l'approvazione del genitore o tutore provengono da Apple (Declared Age Range). Vengono lette e usate solo sul dispositivo e non vengono mai inviate al nostro server.
 - La connessione online passa per Cloudflare, come descritto sopra.
 - Il collegamento facoltativo usa Google Play Giochi, come descritto sopra.

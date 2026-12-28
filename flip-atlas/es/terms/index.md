@@ -63,7 +63,7 @@ La anulación de una partida puede ser automática. La suspensión y el cierre s
 
 ## 4. El apodo escrito
 
-- Todo jugador tiene un apodo generado al azar. Solo quien tiene **18 años o más**, según Google Play, Apple o, en PC, según la cuenta de Google con la que inició sesión o la verificación de edad de KWS, o la **aprobación del responsable** informada por Google Play o Apple en una cuenta supervisada, puede cambiarlo por un apodo escrito.
+- Todo jugador tiene un apodo generado al azar. Solo quien tiene **18 años o más**, según Google Play, Apple o, en PC y en Android cuando Google Play no informa la edad, según su cuenta de Google, o la verificación de edad de KWS, en cualquier dispositivo, o la **aprobación del responsable** informada por Google Play o Apple en una cuenta supervisada, puede cambiarlo por un apodo escrito.
 - El apodo aparece para tus rivales y en la tabla, incluso para niños. Por eso, **no está permitido** un apodo que:
   - ofenda, humille o amenace a alguien;
   - discrimine por raza, color, etnia, religión, origen, género, orientación sexual, discapacidad o edad;
@@ -116,6 +116,7 @@ El contenido que pueda indicar una violación de los derechos de niños y adoles
 **Cómo funciona la compra**
 - La compra se hace a través de la tienda de tu dispositivo: Google Play en Android, la App Store en iPhone y iPad, y Steam en la versión de Steam. El precio aparece en la moneda de tu país antes de que confirmes. El pago, el recibo y los impuestos quedan a cargo de la tienda, y nosotros nunca vemos la tarjeta.
 - Para comprar, la cuenta del juego debe tener un inicio de sesión (Google, Apple o Steam). Así, lo que compraste no se pierde si cambias de dispositivo.
+- Las compras con dinero solo se realizan con tu edad verificada por una vía oficial: Google Play, Apple, tu cuenta de Google o KWS (consulta "Las compras con dinero" en la [política de privacidad](../privacy/)). Sin la edad verificada, las compras quedan bloqueadas.
 - Hay una sola billetera: lo que compras en una tienda vale en todos los dispositivos de la cuenta.
 - Lo que compraste se entrega en el momento, o en cuanto la tienda confirme el pago.
 - Lo que se compra se gasta al final: el juego usa primero las monedas y los potenciadores que ganaste jugando.

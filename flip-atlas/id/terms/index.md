@@ -63,7 +63,7 @@ Pembatalan pertandingan dapat dilakukan secara otomatis. Penangguhan dan penutup
 
 ## 4. Nama panggilan yang diketik
 
-- Setiap pemain memiliki nama panggilan acak. Hanya yang berusia **18 tahun atau lebih**, menurut Google Play, Apple, atau, di PC, menurut Akun Google yang mereka gunakan untuk masuk atau verifikasi usia KWS, atau yang memiliki **persetujuan orang tua atau wali** yang dilaporkan oleh Google Play atau Apple pada akun yang diawasi, yang dapat menggantinya dengan nama panggilan yang diketik.
+- Setiap pemain memiliki nama panggilan acak. Hanya yang berusia **18 tahun atau lebih**, menurut Google Play, Apple, atau, di PC dan di Android saat Google Play tidak memberikan informasi usia, menurut Akun Google mereka, atau verifikasi usia KWS, di perangkat apa pun, atau yang memiliki **persetujuan orang tua atau wali** yang dilaporkan oleh Google Play atau Apple pada akun yang diawasi, yang dapat menggantinya dengan nama panggilan yang diketik.
 - Nama panggilan terlihat oleh lawan-lawan Anda dan di tabel, termasuk oleh anak-anak. Karena itu, **tidak diperbolehkan** nama panggilan yang:
   - menghina, merendahkan, atau mengancam seseorang;
   - mendiskriminasi berdasarkan ras, warna kulit, etnis, agama, asal-usul, gender, orientasi seksual, disabilitas, atau usia;
@@ -116,6 +116,7 @@ Konten yang dapat mengindikasikan pelanggaran hak anak dan remaja dilaporkan kep
 **Cara kerja pembelian**
 - Pembelian dilakukan melalui toko perangkat Anda: Google Play di Android, App Store di iPhone dan iPad, dan Steam di versi Steam. Harga ditampilkan dalam mata uang negara Anda sebelum Anda mengonfirmasi. Pembayaran, tanda terima, dan pajak ditangani oleh toko, dan kami tidak pernah melihat kartu Anda.
 - Untuk membeli, akun game harus memiliki login (Google, Apple, atau Steam). Dengan begitu, apa yang Anda beli tidak hilang jika Anda berganti perangkat.
+- Pembelian dengan uang hanya terjadi dengan usia Anda yang diverifikasi melalui jalur resmi: Google Play, Apple, Akun Google Anda, atau KWS (lihat "Pembelian dengan uang" dalam [kebijakan privasi](../privacy/)). Tanpa usia yang diverifikasi, pembelian tetap tertutup.
 - Dompetnya hanya satu: apa yang dibeli di satu toko berlaku di semua perangkat akun.
 - Apa yang Anda beli diserahkan seketika, atau segera setelah toko mengonfirmasi pembayaran.
 - Yang dibeli dibelanjakan paling akhir: game lebih dahulu menggunakan koin dan power-up yang Anda dapatkan dari bermain.

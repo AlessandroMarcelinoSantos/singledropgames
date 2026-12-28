@@ -15,12 +15,12 @@ Esta política explica cómo el juego **Flip Atlas**, de Single Drop Games, trat
 - **En VERSUS y CO-OP en línea,** el juego envía a nuestro servidor solo lo necesario para la partida:
   - un número anónimo generado al azar por el propio juego;
   - el avatar y el banner que elijas y, si lo deseas, el apodo que escribas (para quien tiene 18 años o más, o con la aprobación del responsable informada por Google Play o Apple; en PC, o en Android cuando Google Play no informa la edad, para quien confirma con una cuenta de Google de 18 años o más, consulta "El rango de edad");
-  - en PC, si verificas tu edad con KWS, solo el resultado (18 años o más) y la fecha;
+  - si verificas tu edad con KWS, solo el resultado (18 años o más) y la fecha;
   - las jugadas, los resultados y los puntos;
   - si quieres vincular la cuenta a Play Juegos, su código de jugador.
 - **La tabla de la temporada es pública** para quienes juegan en línea: muestra el apodo, el avatar, el banner y los puntos, nunca el nombre ni la edad.
 - **Los menores de 18 años tienen el apodo generado al azar, salvo que el responsable apruebe un apodo escrito a través de Google Play o Apple. En PC, el apodo escrito es para quien inicia sesión con una cuenta de Google de 18 años o más.** Los apodos escritos pasan por un filtro y pueden ser denunciados.
-- **Lo que el juego no pide:** nombre, correo electrónico, teléfono, ubicación ni edad. Para escribir un apodo, en PC, o en Android cuando Google Play no informa la edad, puedes confirmar tu edad con tu cuenta de Google, y el juego solo lee su rango de edad; en PC, si lo prefieres, el juego pide tu correo electrónico solo para la verificación de edad de KWS (consulta "El rango de edad").
+- **Lo que el juego no pide:** nombre, correo electrónico, teléfono, ubicación ni edad. Para escribir un apodo o comprar con dinero, en PC, o en Android cuando Google Play no informa la edad, puedes confirmar tu edad con tu cuenta de Google, y el juego solo lee su rango de edad; o, en cualquier dispositivo, el juego pide tu correo electrónico solo para la verificación de edad de KWS (consulta "El rango de edad").
 - **En algunos países, el juego no usa nuestro servidor:** todo queda en el dispositivo, sin modo en línea y sin compras con dinero (consulta "El país").
 - **No vendemos ni compartimos** datos, y el juego no tiene anuncios.
 
@@ -78,6 +78,7 @@ La cuenta puede tener un inicio de sesión de cada tipo: uno de Google, uno de A
 
 - En la TIENDA, puedes comprar monedas y potenciadores con dinero, a través de la tienda de tu dispositivo: Google Play en Android, la App Store en iPhone y iPad, y Steam en la versión de Steam. El pago se hace en la tienda: el juego y nuestro servidor nunca ven la tarjeta ni otros datos de pago.
 - Para comprar, la cuenta del juego debe tener un inicio de sesión. Así, lo que compraste no se pierde si cambias de dispositivo.
+- **Solo con tu edad verificada por una vía oficial:** el rango de edad de Google Play en Android, el de Apple en iPhone y iPad o, en PC y en Android cuando Google Play no informa la edad, la confirmación con tu cuenta de Google o, en cualquier dispositivo, con KWS (que abren las compras a quienes tienen 18 años o más). El juego no pregunta tu edad ni usa ningún otro método. Sin la edad verificada, las compras con dinero quedan bloqueadas, y las monedas ganadas jugando siguen siendo válidas. Los menores de 13 años nunca compran con dinero.
 - Hay una sola billetera: lo que compras en una tienda vale en todos los dispositivos de la cuenta.
 - En las cuentas supervisadas, la compra solo se realiza con la aprobación del responsable, mediante las herramientas de la propia tienda (como Family Link de Google y En familia de Apple).
 - Lo que se compra se gasta al final: el juego usa primero las monedas y los potenciadores que ganaste jugando.
@@ -86,34 +87,39 @@ La cuenta puede tener un inicio de sesión de cada tipo: uno de Google, uno de A
 ## El rango de edad
 
 - Al abrirse, el juego le pregunta a Google Play el rango de edad de la cuenta (por ejemplo, "18 años o más"). La respuesta solo llega si la persona o el responsable eligió compartirla con las apps.
-- Sirve solo para adaptar el juego a la edad: por ejemplo, solo quien tiene 18 años o más, o la aprobación del responsable, puede escribir un apodo, y los menores de 13 años juegan sin modo en línea y sin compras con dinero (consulta "Niños y adolescentes"). Junto con el rango, Google Play informa si el responsable aprobó el modo en línea, las compras y un apodo escrito, en las cuentas supervisadas, en los países donde se informa esta aprobación.
+- Sirve solo para adaptar el juego a la edad: por ejemplo, solo quien tiene 18 años o más, o la aprobación del responsable, puede escribir un apodo, las compras con dinero solo se realizan con la edad verificada, y los menores de 13 años juegan sin modo en línea y sin compras con dinero (consulta "Niños y adolescentes"). Junto con el rango, Google Play informa si el responsable aprobó el modo en línea, las compras y un apodo escrito, en las cuentas supervisadas, en los países donde se informa esta aprobación.
 - **Lo que no ocurre:**
   - el rango no se guarda;
   - no sale del dispositivo;
   - no se envía a nuestro servidor.
-- Si no se informa la edad, el juego aplica la opción más protectora donde la edad importa (el apodo generado al azar, por ejemplo), y el modo en línea y las compras siguen las reglas de "13 a 17 años y edad no informada" (consulta "Niños y adolescentes").
+- Si no se informa la edad, el juego aplica la opción más protectora: el apodo generado al azar y ninguna compra con dinero. El modo en línea sigue las reglas de "13 a 17 años y edad no informada" (consulta "Niños y adolescentes").
+
+**CONFIRMAR EDAD:** en el candado del apodo o en la TIENDA, muestra las opciones disponibles en tu dispositivo, y eliges una: Google Play (en Android), tu cuenta de Google (en Android, cuando Google Play no informa la edad, y en PC), Apple (en iPhone y iPad) y KWS (en todos). Son solo vías oficiales: el juego no pregunta tu edad.
 
 **En Android, cuando Google Play no informa la edad:**
-- Para escribir un apodo, puedes tocar CONFIRMAR EDAD en el candado del apodo. Google abre, encima del juego, la elección de tu cuenta y, la primera vez, te pide que permitas que Flip Atlas vea solo su rango de edad ("menos de 18 años", "de 18 a 20 años" o "21 años o más"). El juego no pide tu nombre, tu correo electrónico ni tu fecha de nacimiento.
+- Para escribir un apodo o comprar con dinero, puedes tocar CONFIRMAR EDAD en el candado del apodo o en la TIENDA. Google abre, encima del juego, la elección de tu cuenta y, la primera vez, te pide que permitas que Flip Atlas vea solo su rango de edad ("menos de 18 años", "de 18 a 20 años" o "21 años o más"). El juego no pide tu nombre, tu correo electrónico ni tu fecha de nacimiento.
 - El dispositivo lee el rango de edad y guarda solo el resultado (18 años o más: sí o no) y el mes de la consulta. La autorización de Google se revoca y se descarta enseguida, y nada de esto va a nuestro servidor.
 - Google Play sigue siendo la primera fuente: si informa la edad, se aplica su rango de edad.
 - El "sí" sigue siendo válido. El "no" dura 12 meses; antes de eso, puedes volver a consultar con CONFIRMAR LA EDAD DE NUEVO, en el PERFIL.
 
 **En PC:**
-- Los PC no tienen Google Play. Para escribir un apodo, puedes tocar CONFIRMAR EDAD CON GOOGLE: el navegador abre la página de inicio de sesión de Google, y tú permites que Flip Atlas vea solo el rango de edad de la cuenta ("menos de 18 años", "de 18 a 20 años" o "21 años o más"). El juego no pide tu nombre, tu correo electrónico ni tu fecha de nacimiento.
+- Los PC no tienen Google Play. Para escribir un apodo o comprar con dinero, puedes tocar CONFIRMAR EDAD CON GOOGLE: el navegador abre la página de inicio de sesión de Google, y tú permites que Flip Atlas vea solo el rango de edad de la cuenta ("menos de 18 años", "de 18 a 20 años" o "21 años o más"). El juego no pide tu nombre, tu correo electrónico ni tu fecha de nacimiento.
 - El PC lee el rango de edad y guarda solo el resultado (18 años o más: sí o no) y el mes de la consulta. La autorización de Google se revoca y se descarta enseguida, y nada de esto va a nuestro servidor.
 - El "sí" sigue siendo válido. El "no" dura 12 meses; antes de eso, puedes volver a consultar con CONFIRMAR LA EDAD DE NUEVO, en el PERFIL.
-- Sin cuenta de Google, o si aparece como de menos de 18 años, puedes tocar "No tengo cuenta de Google o soy menor de 18 años" y verificar tu edad con Kids Web Services (KWS), un servicio de Epic Games, que confirma si tienes 18 años o más:
-  - escribes tu correo electrónico; pasa por nuestro servidor hasta KWS y no lo guardamos;
-  - KWS envía un correo electrónico con un enlace, y la verificación se hace en su página, con el método que elijas (en Brasil, por ejemplo, CPF y fecha de nacimiento, una tarjeta, un documento con foto o la estimación de edad por el rostro). Esos datos van solo a KWS y a sus socios: el juego y nuestro servidor nunca los ven;
-  - KWS avisa a nuestro servidor cuando la verificación sale bien. El servidor guarda solo "18 años o más", "verificado por KWS" y la fecha, vinculados al número anónimo de tu cuenta, hasta que borres tus datos o después de 12 meses sin ninguna actividad en línea;
-  - KWS guarda un hash de tu correo electrónico en su AgeGraph, para que no tengas que verificarte de nuevo en otros juegos que usan KWS. El correo de confirmación de KWS trae un enlace para salir del AgeGraph.
-- Sin ninguna de las dos, te quedas con el apodo generado al azar. En PC no hay aprobación del responsable.
+- Sin cuenta de Google, o si aparece como de menos de 18 años, puedes elegir KWS (consulta más abajo). Sin ninguna confirmación, te quedas con el apodo generado al azar y las compras con dinero quedan bloqueadas. En PC no hay aprobación del responsable.
 - Puedes quitar el acceso de Flip Atlas en tu cuenta de Google, en "Aplicaciones y servicios de terceros". El resultado guardado en el PC se borra junto con BORRAR MIS DATOS DEL SERVIDOR.
 
 **En iPhone y iPad:**
 - El juego le pide a iOS el rango de edad de la cuenta de Apple (Declared Age Range de Apple). Solo llega si la persona elige compartirlo; en las cuentas infantiles de En familia, decide el responsable.
 - Funciona como en Android: el rango de edad se lee y se usa solo en el dispositivo, no se guarda y no va a nuestro servidor. El apodo escrito es para quien tiene 18 años o más o la aprobación del responsable a través de Apple; sin rango de edad, se mantiene el apodo generado al azar.
+
+**A través de KWS, en cualquier dispositivo:**
+- En CONFIRMAR EDAD, en el teléfono o en el PC, puedes elegir Kids Web Services (KWS), un servicio de Epic Games, que confirma si tienes 18 años o más:
+  - escribes tu correo electrónico; pasa por nuestro servidor hasta KWS y no lo guardamos;
+  - KWS envía un correo electrónico con un enlace, y la verificación se hace en su página, con el método que elijas (en Brasil, por ejemplo, CPF y fecha de nacimiento, una tarjeta, un documento con foto o la estimación de edad por el rostro). Esos datos van solo a KWS y a sus socios: el juego y nuestro servidor nunca los ven;
+  - KWS avisa a nuestro servidor cuando la verificación sale bien. El servidor guarda solo "18 años o más", "verificado por KWS" y la fecha, vinculados al número anónimo de tu cuenta, hasta que borres tus datos o después de 12 meses sin ninguna actividad en línea;
+  - KWS guarda un hash de tu correo electrónico en su AgeGraph, para que no tengas que verificarte de nuevo en otros juegos que usan KWS. El correo de confirmación de KWS trae un enlace para salir del AgeGraph.
+- KWS solo confirma los 18 años o más. Para quienes tienen de 13 a 17 años, se aplican el rango de edad y la aprobación del responsable informados por Google Play o Apple.
 
 ## El país
 
@@ -140,7 +146,7 @@ Cuando entras al VERSUS en línea, el juego se conecta al servidor de Single Dro
 | Medallas: cuántas veces ganaste cada una, los meses que ya dieron medalla y, de las últimas 12 temporadas en las que ganaste medalla, el mes, la posición final y la medalla; y el número de PIONERO (el orden en que se creó la cuenta en el servidor, para la medalla de las primeras 1000 cuentas) | Mostrar tus medallas y tu historial en tu perfil, en una próxima versión. Solo tú ves el perfil; los demás jugadores verán solo las medallas que elijas para el banner | Hasta que borres tus datos, o después de 12 meses sin ninguna actividad en línea. Cuando llega la 13.ª temporada con medalla, la más antigua sale de la lista. Si se confirma una trampa, la medalla de esa temporada se retira, y vuelve si se acepta la apelación |
 | Apodo escrito (para mayores de 18 años, a través de Google Play, Apple o, en PC y en Android, de su cuenta de Google, o con la aprobación del responsable a través de Google Play o Apple, si lo deseas) | Mostrar quién eres al rival y en la tabla | Hasta que lo cambies o borres tus datos, o después de 12 meses sin ninguna actividad en línea. Si se elimina por una denuncia, se guarda hasta el final del análisis y de la apelación |
 | Tu apodo escrito anterior, después de un cambio | Atender una solicitud para volver a tu apodo anterior (consulta "Apodos y denuncias") | Hasta el final de la temporada del cambio, o hasta que se restaure, lo que ocurra primero, o hasta que borres tus datos. Después, se borra |
-| Verificación de edad de KWS, solo en PC (el resultado "18 años o más", que vino de KWS y la fecha) | Desbloquear el apodo escrito en PC | Hasta que borres tus datos, o después de 12 meses sin ninguna actividad en línea |
+| Verificación de edad de KWS (el resultado "18 años o más", que vino de KWS y la fecha) | Desbloquear el apodo escrito y las compras con dinero | Hasta que borres tus datos, o después de 12 meses sin ninguna actividad en línea |
 | Denuncias que haces o recibes (quién denunció, a quién se denunció, el apodo, el motivo elegido, las fechas, la decisión y la apelación, si la hubo) | Moderación de los apodos y respuesta a las apelaciones | 6 meses después de la decisión; se borran en la primera limpieza posterior (la limpieza se ejecuta junto con las partidas, como máximo una vez cada 6 horas). Una denuncia en análisis se conserva hasta que terminen el análisis y la apelación |
 | Bloqueo entre quien denunció y quien fue denunciado | No poner a los dos en la misma partida mientras se analiza la denuncia y, si procede, nunca más | Hasta la decisión, si la denuncia no procede; si procede, hasta que uno de los dos borre sus datos |
 | Jugadas de cada partida | Verificar el resultado e impedir trampas; analizar una denuncia | 30 días después de la partida; las de una partida en análisis, o de una trampa confirmada, se conservan mientras dure el análisis |
@@ -220,7 +226,7 @@ Como en el VERSUS, su dispositivo también recibe un código técnico de tu cuen
 
 **Apodo escrito:**
 - **Por qué solo con 18 años o más:** el apodo escrito se muestra a otros jugadores, en la partida y en la tabla. Para proteger a los niños y adolescentes, solo quien tiene 18 años o más, o una cuenta supervisada, de 13 años o más, cuyo responsable aprobó un apodo escrito, puede escribir uno. Los demás juegan con el apodo generado al azar, hecho con las palabras del juego.
-- **Cómo se confirma tu edad:** en el teléfono, toca CONFIRMAR EDAD en el candado del apodo. En Android, se aplica el rango de edad de Google Play; si no informa la edad, tu cuenta de Google confirma el rango. En PC, el inicio de sesión de Google se abre en el navegador (o, sin cuenta de Google, la verificación de edad de KWS). En iPhone y iPad, la edad viene de Apple. La verificación se hace en el dispositivo: nuestro servidor recibe solo el apodo, nunca la edad ni la aprobación (consulta "El rango de edad").
+- **Cómo se confirma tu edad:** en el teléfono, toca CONFIRMAR EDAD en el candado del apodo. En Android, se aplica el rango de edad de Google Play; si no informa la edad, tu cuenta de Google confirma el rango. En PC, el inicio de sesión de Google se abre en el navegador. En iPhone y iPad, la edad viene de Apple. En cualquier dispositivo, también puedes elegir KWS. Con Google Play, Google y Apple, la verificación se hace en el dispositivo, y nuestro servidor recibe solo el apodo, nunca la edad ni la aprobación; con KWS, recibe de KWS solo el resultado "18 años o más" (consulta "El rango de edad").
 - Antes de escribir, aceptas los [términos de uso](../terms/). Prohíben, entre otras cosas, las ofensas y los datos personales (nombre completo, teléfono, correo electrónico, @ o enlaces).
 - El servidor pasa todo apodo escrito por un filtro de palabras. Si el filtro lo rechaza, el apodo no se guarda.
 - **Un cambio por temporada:** puedes cambiar el apodo, incluso volver al generado al azar, 1 vez por temporada. El juego te pide que confirmes antes de guardar. Generar uno al azar sin guardarlo no cuenta.
@@ -265,7 +271,7 @@ Como en el VERSUS, su dispositivo también recibe un código técnico de tu cuen
 
 Flip Atlas puede ser jugado por niños y participa en el programa Familias de Google Play.
 
-**Cómo sabe el juego la edad:** por el rango de edad y por la aprobación del responsable que informa Google Play (API Play Age Signals). Esta información queda solo en el dispositivo: **la edad nunca llega a nuestro servidor.** El juego consulta a Google Play antes de crear cualquier cuenta en el servidor. En muchos países, y en PC, Google Play no informa la edad. En ese caso, puedes confirmar tu edad con tu cuenta de Google solo para escribir un apodo (consulta "El rango de edad"), y todo lo demás sigue las reglas de "13 a 17 años y edad no informada", más abajo.
+**Cómo sabe el juego la edad:** por el rango de edad y por la aprobación del responsable que informa Google Play (API Play Age Signals). Esta información queda solo en el dispositivo: **la edad nunca llega a nuestro servidor.** El juego consulta a Google Play antes de crear cualquier cuenta en el servidor. En muchos países, y en PC, Google Play no informa la edad. En ese caso, puedes confirmar tu edad con tu cuenta de Google o con KWS solo para escribir un apodo o comprar con dinero (consulta "El rango de edad"), y todo lo demás sigue las reglas de "13 a 17 años y edad no informada", más abajo.
 
 **Menores de 13 años (según Google Play):**
 - juegan solo en el dispositivo: **sin cuenta en nuestro servidor**, sin VERSUS ni CO-OP en línea y sin compras con dinero;
@@ -283,7 +289,7 @@ Flip Atlas puede ser jugado por niños y participa en el programa Familias de Go
 - todo apodo escrito pasa por el filtro y puede ser denunciado, porque los niños también lo ven;
 - en la tabla de la temporada, los menores de 18 años aparecen con el apodo generado al azar (o el escrito, si el responsable lo aprobó), el avatar y el banner del juego;
 - los puntos vienen solo del resultado de las partidas: no hay premio por días seguidos ni por tiempo de juego;
-- las compras con dinero pasan por los controles del propio Google Play: en las cuentas supervisadas, solo con la aprobación del responsable.
+- las compras con dinero solo se realizan con la edad verificada (consulta "Las compras con dinero"): sin edad informada, quedan bloqueadas; de 13 a 17 años, pasan por los controles del propio Google Play, y en las cuentas supervisadas solo con la aprobación del responsable.
 
 **En la TIENDA, para todos:**
 - la clasificación por edad del juego aparece en la parte superior de la TIENDA;
@@ -313,7 +319,7 @@ Flip Atlas puede ser jugado por niños y participa en el programa Familias de Go
 - El rango de edad y la aprobación del responsable vienen de la API Play Age Signals de Google Play. Se leen y se usan solo en el dispositivo, como se describe en "Niños y adolescentes", y nunca se envían a nuestro servidor.
 - En PC, y en Android cuando Google Play no informa la edad, el rango de edad puede venir de tu cuenta de Google, mediante el inicio de sesión de Google, solo si tocas CONFIRMAR EDAD CON GOOGLE (en PC) o CONFIRMAR EDAD (en Android). Se lee y se usa solo en el dispositivo y nunca se envía a nuestro servidor. Google gestiona el inicio de sesión de acuerdo con la [política de privacidad de Google](https://policies.google.com/privacy).
 - En PC, el inicio de sesión de Google de "Iniciar sesión con Google" solo le entrega a nuestro servidor el identificador de la cuenta, que se comprueba con Google y se guarda cifrado (consulta "La misma cuenta en PC y en el teléfono").
-- En PC, la verificación de edad opcional la hace Kids Web Services Ltd (Reino Unido), una empresa de Epic Games, de acuerdo con la [política de privacidad de KWS](https://www.kidswebservices.com/privacy-policy). KWS trata tu correo electrónico y los datos de la verificación en el Reino Unido, en los Estados Unidos y en otros países donde operan ella y sus socios, con las garantías que exigen las leyes de protección de datos (transferencia internacional). El hash del correo electrónico en el AgeGraph pertenece a KWS, que responde por él como responsable del tratamiento. Nuestro servidor recibe de KWS solo el resultado.
+- La verificación de edad opcional de KWS, en cualquier dispositivo, la hace Kids Web Services Ltd (Reino Unido), una empresa de Epic Games, de acuerdo con la [política de privacidad de KWS](https://www.kidswebservices.com/privacy-policy). KWS trata tu correo electrónico y los datos de la verificación en el Reino Unido, en los Estados Unidos y en otros países donde operan ella y sus socios, con las garantías que exigen las leyes de protección de datos (transferencia internacional). El hash del correo electrónico en el AgeGraph pertenece a KWS, que responde por él como responsable del tratamiento. Nuestro servidor recibe de KWS solo el resultado.
 - En iPhone y iPad, el rango de edad y la aprobación del responsable vienen de Apple (Declared Age Range). Se leen y se usan solo en el dispositivo y nunca se envían a nuestro servidor.
 - La conexión del modo en línea pasa por Cloudflare, como se describe arriba.
 - La vinculación opcional usa Google Play Juegos, como se describe arriba.

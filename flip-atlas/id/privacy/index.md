@@ -15,12 +15,12 @@ Kebijakan ini menjelaskan cara game **Flip Atlas**, dari Single Drop Games, memp
 - **Di VERSUS dan CO-OP online,** game hanya mengirimkan ke server kami apa yang diperlukan untuk pertandingan:
   - sebuah nomor anonim yang diundi oleh game itu sendiri;
   - avatar dan banner yang Anda pilih dan, jika Anda menginginkannya, nama panggilan yang Anda ketik (bagi yang berusia 18 tahun atau lebih, atau dengan persetujuan orang tua atau wali yang dilaporkan oleh Google Play atau Apple; di PC, atau di Android saat Google Play tidak memberikan informasi usia, bagi yang mengonfirmasi dengan Akun Google milik pengguna berusia 18 tahun atau lebih, lihat "Kelompok usia");
-  - di PC, jika Anda memverifikasi usia dengan KWS, hanya hasilnya (18 tahun atau lebih) dan tanggalnya;
+  - jika Anda memverifikasi usia dengan KWS, hanya hasilnya (18 tahun atau lebih) dan tanggalnya;
   - langkah, hasil, dan poin;
   - jika Anda ingin menautkan akun ke Play Game, kode pemain dari Play Game.
 - **Tabel musim bersifat publik** bagi yang bermain online: tabel ini menampilkan nama panggilan, avatar, banner, dan poin, tidak pernah nama atau usia.
 - **Pengguna di bawah 18 tahun memakai nama panggilan acak, kecuali orang tua atau wali menyetujui nama panggilan yang diketik melalui Google Play atau Apple. Di PC, nama panggilan yang diketik hanya untuk yang masuk dengan Akun Google milik pengguna berusia 18 tahun atau lebih.** Nama panggilan yang diketik melewati filter dan dapat dilaporkan.
-- **Yang tidak diminta oleh game:** nama, e-mail, nomor telepon, lokasi, maupun usia. Untuk mengetik nama panggilan, di PC, atau di Android saat Google Play tidak memberikan informasi usia, Anda dapat mengonfirmasi usia dengan Akun Google Anda, dan game hanya membaca kelompok usianya; di PC, jika Anda mau, game meminta e-mail Anda hanya untuk verifikasi usia KWS (lihat "Kelompok usia").
+- **Yang tidak diminta oleh game:** nama, e-mail, nomor telepon, lokasi, maupun usia. Untuk mengetik nama panggilan atau membeli dengan uang, di PC, atau di Android saat Google Play tidak memberikan informasi usia, Anda dapat mengonfirmasi usia dengan Akun Google Anda, dan game hanya membaca kelompok usianya; atau, di perangkat apa pun, game meminta e-mail Anda hanya untuk verifikasi usia KWS (lihat "Kelompok usia").
 - **Di beberapa negara, game tidak menggunakan server kami:** semuanya tetap di perangkat, tanpa online dan tanpa pembelian dengan uang (lihat "Negara").
 - **Kami tidak menjual maupun membagikan** data, dan game ini tidak memiliki iklan.
 
@@ -79,6 +79,7 @@ Akun dapat memiliki satu login dari setiap jenis: satu dari Google, satu dari Ap
 
 - Di TOKO, Anda dapat membeli koin dan power-up dengan uang, melalui toko perangkat Anda: Google Play di Android, App Store di iPhone dan iPad, dan Steam di versi Steam. Pembayaran dilakukan di toko: game dan server kami tidak pernah melihat kartu maupun data pembayaran lainnya.
 - Untuk membeli, akun game harus memiliki login. Dengan begitu, apa yang Anda beli tidak hilang jika Anda berganti perangkat.
+- **Hanya dengan usia yang diverifikasi melalui jalur resmi:** kelompok usia dari Google Play di Android, dari Apple di iPhone dan iPad, atau, di PC dan di Android saat Google Play tidak memberikan informasi usia, konfirmasi melalui Akun Google Anda atau, di perangkat apa pun, melalui KWS (yang membuka pembelian bagi yang berusia 18 tahun atau lebih). Game tidak menanyakan usia Anda maupun menggunakan cara lain. Tanpa usia yang diverifikasi, pembelian dengan uang tetap tertutup, dan koin yang didapat dari bermain tetap berlaku. Pengguna di bawah 13 tahun tidak pernah membeli dengan uang.
 - Dompetnya hanya satu: apa yang dibeli di satu toko berlaku di semua perangkat akun.
 - Pada akun yang diawasi, pembelian hanya terjadi dengan persetujuan orang tua atau wali, melalui alat milik toko itu sendiri (seperti Family Link dari Google dan Berbagi Keluarga dari Apple).
 - Yang dibeli dibelanjakan paling akhir: game lebih dahulu menggunakan koin dan power-up yang Anda dapatkan dari bermain.
@@ -87,34 +88,39 @@ Akun dapat memiliki satu login dari setiap jenis: satu dari Google, satu dari Ap
 ## Kelompok usia
 
 - Saat dibuka, game menanyakan kepada Google Play kelompok usia akun (misalnya, "18 tahun atau lebih"). Jawaban hanya diberikan jika orang tersebut atau orang tua/walinya telah memilih untuk membagikannya kepada aplikasi.
-- Informasi ini hanya digunakan untuk menyesuaikan game dengan usia: misalnya, hanya yang berusia 18 tahun atau lebih, atau dengan persetujuan orang tua atau wali, yang dapat mengetik nama panggilan, dan pengguna di bawah 13 tahun bermain tanpa online dan tanpa pembelian dengan uang (lihat "Anak-anak dan remaja"). Bersama informasi itu, Google Play memberi tahu apakah orang tua atau wali telah menyetujui fitur online, pembelian, dan nama panggilan yang diketik, pada akun yang diawasi, di negara-negara tempat persetujuan ini dilaporkan.
+- Informasi ini hanya digunakan untuk menyesuaikan game dengan usia: misalnya, hanya yang berusia 18 tahun atau lebih, atau dengan persetujuan orang tua atau wali, yang dapat mengetik nama panggilan, pembelian dengan uang hanya terjadi dengan usia yang diverifikasi, dan pengguna di bawah 13 tahun bermain tanpa online dan tanpa pembelian dengan uang (lihat "Anak-anak dan remaja"). Bersama informasi itu, Google Play memberi tahu apakah orang tua atau wali telah menyetujui fitur online, pembelian, dan nama panggilan yang diketik, pada akun yang diawasi, di negara-negara tempat persetujuan ini dilaporkan.
 - **Yang tidak terjadi:**
   - kelompok usia tidak direkam;
   - informasi itu tidak keluar dari perangkat;
   - informasi itu tidak dikirim ke server kami.
-- Tanpa informasi usia, game memilih opsi yang paling protektif di bagian yang bergantung pada usia (misalnya, nama panggilan acak), dan fitur online serta pembelian mengikuti aturan "13 hingga 17 tahun dan usia tidak diketahui" (lihat "Anak-anak dan remaja").
+- Tanpa informasi usia, game memilih opsi yang paling protektif: nama panggilan acak dan tanpa pembelian dengan uang. Fitur online mengikuti aturan "13 hingga 17 tahun dan usia tidak diketahui" (lihat "Anak-anak dan remaja").
+
+**KONFIRMASI USIA:** pada gembok nama panggilan atau di TOKO, tombol ini menampilkan opsi yang tersedia di perangkat Anda, dan Anda memilih salah satunya: Google Play (di Android), Akun Google Anda (di Android, saat Google Play tidak memberikan informasi usia, dan di PC), Apple (di iPhone dan iPad), dan KWS (di semuanya). Semuanya hanya jalur resmi: game tidak menanyakan usia Anda.
 
 **Di Android, saat Google Play tidak memberikan informasi usia:**
-- Untuk mengetik nama panggilan, Anda dapat mengetuk KONFIRMASI USIA pada gembok nama panggilan. Google membuka, di atas game, pilihan akun Anda dan, pada kali pertama, meminta Anda mengizinkan Flip Atlas melihat hanya kelompok usia akun tersebut ("di bawah 18 tahun", "18 hingga 20 tahun", atau "21 tahun atau lebih"). Game tidak meminta nama, e-mail, maupun tanggal lahir Anda.
+- Untuk mengetik nama panggilan atau membeli dengan uang, Anda dapat mengetuk KONFIRMASI USIA pada gembok nama panggilan atau di TOKO. Google membuka, di atas game, pilihan akun Anda dan, pada kali pertama, meminta Anda mengizinkan Flip Atlas melihat hanya kelompok usia akun tersebut ("di bawah 18 tahun", "18 hingga 20 tahun", atau "21 tahun atau lebih"). Game tidak meminta nama, e-mail, maupun tanggal lahir Anda.
 - Perangkat membaca kelompok usia dan hanya menyimpan hasilnya (18 tahun atau lebih: ya atau tidak) dan bulan pemeriksaannya. Otorisasi dari Google langsung dicabut dan dibuang setelahnya, dan tidak ada satu pun dari informasi ini yang dikirim ke server kami.
 - Google Play tetap menjadi sumber pertama: jika Google Play memberikan informasi usia, kelompok usia dari Google Play yang berlaku.
 - Hasil "ya" tetap berlaku. Hasil "tidak" berlaku selama 12 bulan; sebelum itu, Anda dapat memeriksa lagi dengan KONFIRMASI USIA LAGI di PROFIL.
 
 **Di PC:**
-- PC tidak memiliki Google Play. Untuk mengetik nama panggilan, Anda dapat mengetuk KONFIRMASI USIA DENGAN GOOGLE: browser membuka halaman login Google, dan Anda mengizinkan Flip Atlas melihat hanya kelompok usia akun ("di bawah 18 tahun", "18 hingga 20 tahun", atau "21 tahun atau lebih"). Game tidak meminta nama, e-mail, maupun tanggal lahir Anda.
+- PC tidak memiliki Google Play. Untuk mengetik nama panggilan atau membeli dengan uang, Anda dapat mengetuk KONFIRMASI USIA DENGAN GOOGLE: browser membuka halaman login Google, dan Anda mengizinkan Flip Atlas melihat hanya kelompok usia akun ("di bawah 18 tahun", "18 hingga 20 tahun", atau "21 tahun atau lebih"). Game tidak meminta nama, e-mail, maupun tanggal lahir Anda.
 - PC membaca kelompok usia dan hanya menyimpan hasilnya (18 tahun atau lebih: ya atau tidak) dan bulan pemeriksaannya. Otorisasi dari Google langsung dicabut dan dibuang setelahnya, dan tidak ada satu pun dari informasi ini yang dikirim ke server kami.
 - Hasil "ya" tetap berlaku. Hasil "tidak" berlaku selama 12 bulan; sebelum itu, Anda dapat memeriksa lagi dengan KONFIRMASI USIA LAGI di PROFIL.
-- Tanpa Akun Google, atau jika akun tersebut tercatat di bawah 18 tahun, Anda dapat mengetuk "Aku tidak punya Akun Google atau usiaku di bawah 18 tahun" dan memverifikasi usia Anda dengan Kids Web Services (KWS), layanan dari Epic Games, yang memastikan apakah Anda berusia 18 tahun atau lebih:
-  - Anda mengetik e-mail Anda; e-mail itu melewati server kami menuju KWS dan tidak kami simpan;
-  - KWS mengirim e-mail berisi tautan, dan verifikasi dilakukan di halaman KWS, dengan metode yang Anda pilih (di Brasil, misalnya, CPF dan tanggal lahir, kartu, dokumen identitas berfoto, atau estimasi usia dari wajah). Data tersebut hanya diterima oleh KWS dan mitranya: game dan server kami tidak pernah melihatnya;
-  - KWS memberi tahu server kami saat verifikasi berhasil. Server hanya menyimpan "18 tahun atau lebih", "diverifikasi oleh KWS", dan tanggalnya, yang ditautkan ke nomor anonim akun Anda, sampai Anda menghapus data Anda, atau setelah 12 bulan tanpa aktivitas online apa pun;
-  - KWS menyimpan hash e-mail Anda di AgeGraph miliknya, sehingga Anda tidak perlu memverifikasi lagi di game lain yang menggunakan KWS. E-mail konfirmasi dari KWS berisi tautan untuk keluar dari AgeGraph.
-- Tanpa keduanya, nama panggilan acak tetap dipakai. Di PC tidak ada persetujuan orang tua atau wali.
+- Tanpa Akun Google, atau jika akun tersebut tercatat di bawah 18 tahun, Anda dapat memilih KWS (lihat di bawah). Tanpa konfirmasi apa pun, nama panggilan acak tetap dipakai dan pembelian dengan uang tetap tertutup. Di PC tidak ada persetujuan orang tua atau wali.
 - Anda dapat menghapus akses Flip Atlas di Akun Google Anda, pada "Aplikasi dan layanan pihak ketiga". Hasil yang disimpan di PC ikut terhapus dengan HAPUS DATA SAYA DI SERVER.
 
 **Di iPhone dan iPad:**
 - Game meminta kepada iOS kelompok usia Akun Apple (Declared Age Range dari Apple). Informasi ini hanya diberikan jika orang tersebut memilih untuk membagikannya; pada akun anak di Berbagi Keluarga, orang tua atau wali yang memutuskan.
 - Cara kerjanya sama seperti di Android: kelompok usia dibaca dan digunakan hanya di perangkat, tidak direkam, dan tidak dikirim ke server kami. Nama panggilan yang diketik hanya untuk yang berusia 18 tahun atau lebih atau dengan persetujuan orang tua atau wali melalui Apple; tanpa kelompok usia, nama panggilan acak tetap dipakai.
+
+**Melalui KWS, di perangkat apa pun:**
+- Di KONFIRMASI USIA, di ponsel atau PC, Anda dapat memilih Kids Web Services (KWS), layanan dari Epic Games, yang memastikan apakah Anda berusia 18 tahun atau lebih:
+  - Anda mengetik e-mail Anda; e-mail itu melewati server kami menuju KWS dan tidak kami simpan;
+  - KWS mengirim e-mail berisi tautan, dan verifikasi dilakukan di halaman KWS, dengan metode yang Anda pilih (di Brasil, misalnya, CPF dan tanggal lahir, kartu, dokumen identitas berfoto, atau estimasi usia dari wajah). Data tersebut hanya diterima oleh KWS dan mitranya: game dan server kami tidak pernah melihatnya;
+  - KWS memberi tahu server kami saat verifikasi berhasil. Server hanya menyimpan "18 tahun atau lebih", "diverifikasi oleh KWS", dan tanggalnya, yang ditautkan ke nomor anonim akun Anda, sampai Anda menghapus data Anda, atau setelah 12 bulan tanpa aktivitas online apa pun;
+  - KWS menyimpan hash e-mail Anda di AgeGraph miliknya, sehingga Anda tidak perlu memverifikasi lagi di game lain yang menggunakan KWS. E-mail konfirmasi dari KWS berisi tautan untuk keluar dari AgeGraph.
+- KWS hanya mengonfirmasi usia 18 tahun atau lebih. Bagi yang berusia 13 hingga 17 tahun, yang berlaku adalah kelompok usia dan persetujuan orang tua atau wali yang dilaporkan oleh Google Play atau Apple.
 
 ## Negara
 
@@ -141,7 +147,7 @@ Saat Anda masuk ke VERSUS online, game terhubung ke server Single Drop Games. Ko
 | Medali: berapa kali Anda memenangkan masing-masing, bulan-bulan yang sudah memberikan medali dan, dari 12 musim terakhir saat Anda memenangkan medali, bulannya, peringkat akhir, dan medalinya; serta nomor PERINTIS (urutan pembuatan akun di server, untuk medali 1000 akun pertama) | Menampilkan medali dan riwayat Anda di profil Anda, pada versi berikutnya. Hanya Anda yang melihat profil; pemain lain hanya akan melihat medali yang Anda pilih untuk banner | Sampai Anda menghapus data Anda, atau setelah 12 bulan tanpa aktivitas online apa pun. Saat musim ke-13 dengan medali tiba, yang paling lama keluar dari daftar. Jika kecurangan dikonfirmasi, medali musim itu dicabut, dan dikembalikan jika banding diterima |
 | Nama panggilan yang diketik (untuk yang berusia 18 tahun atau lebih, melalui Google Play, Apple, atau, di PC dan Android, melalui Akun Google mereka, atau dengan persetujuan orang tua atau wali melalui Google Play atau Apple, jika Anda menginginkannya) | Menunjukkan siapa Anda kepada lawan dan di tabel | Sampai Anda menggantinya atau menghapus data Anda, atau setelah 12 bulan tanpa aktivitas online apa pun. Jika dihapus karena laporan, nama panggilan disimpan sampai pemeriksaan dan banding selesai |
 | Nama panggilan yang diketik sebelumnya, setelah penggantian | Menangani permintaan untuk kembali ke nama panggilan sebelumnya (lihat "Nama panggilan dan laporan") | Sampai akhir musim saat penggantian dilakukan, atau sampai nama panggilan itu dipulihkan, mana yang lebih dulu, atau sampai Anda menghapus data Anda. Setelah itu, dihapus |
-| Verifikasi usia KWS, hanya di PC (hasil "18 tahun atau lebih", bahwa hasil itu berasal dari KWS, dan tanggalnya) | Membuka nama panggilan yang diketik di PC | Sampai Anda menghapus data Anda, atau setelah 12 bulan tanpa aktivitas online apa pun |
+| Verifikasi usia KWS (hasil "18 tahun atau lebih", bahwa hasil itu berasal dari KWS, dan tanggalnya) | Membuka nama panggilan yang diketik dan pembelian dengan uang | Sampai Anda menghapus data Anda, atau setelah 12 bulan tanpa aktivitas online apa pun |
 | Laporan yang Anda buat atau terima (siapa yang melapor, siapa yang dilaporkan, nama panggilan, alasan yang dipilih, tanggal, keputusan, dan banding, jika ada) | Moderasi nama panggilan dan tanggapan atas banding | 6 bulan setelah keputusan; dihapus pada pembersihan pertama setelah itu (pembersihan berjalan bersamaan dengan pertandingan, paling sering sekali setiap 6 jam). Laporan yang sedang diperiksa disimpan sampai pemeriksaan dan banding selesai |
 | Pemblokiran antara pelapor dan yang dilaporkan | Tidak menempatkan keduanya dalam pertandingan yang sama selama laporan diperiksa dan, jika laporan terbukti, tidak pernah lagi | Sampai keputusan, jika laporan tidak terbukti; jika terbukti, sampai salah satu dari keduanya menghapus datanya |
 | Langkah-langkah setiap pertandingan | Memeriksa hasil dan mencegah kecurangan; memeriksa laporan | 30 hari setelah pertandingan; langkah dari pertandingan yang sedang diperiksa, atau dari kecurangan yang dikonfirmasi, disimpan selama pemeriksaan itu disimpan |
@@ -221,7 +227,7 @@ Seperti di VERSUS, perangkat partner juga menerima kode teknis akun Anda, yang t
 
 **Nama panggilan yang diketik:**
 - **Mengapa hanya 18 tahun atau lebih:** nama panggilan yang diketik ditampilkan kepada pemain lain, di pertandingan dan di tabel. Untuk melindungi anak-anak dan remaja, hanya yang berusia 18 tahun atau lebih, atau yang memiliki akun yang diawasi, berusia 13 tahun atau lebih, yang orang tua atau walinya telah menyetujui nama panggilan yang diketik, yang dapat mengetiknya. Yang lainnya bermain dengan nama panggilan acak, yang dibuat dari kata-kata game itu sendiri.
-- **Cara usia Anda dikonfirmasi:** di ponsel, ketuk KONFIRMASI USIA pada gembok nama panggilan. Di Android, kelompok usia dari Google Play yang berlaku; jika Google Play tidak memberikan informasi usia, Akun Google Anda yang mengonfirmasi kelompok usia. Di PC, login Google terbuka di browser Anda (atau, tanpa Akun Google, verifikasi usia KWS). Di iPhone dan iPad, usia berasal dari Apple. Verifikasi terjadi di perangkat: server kami hanya menerima nama panggilan, tidak pernah usia atau persetujuan itu (lihat "Kelompok usia").
+- **Cara usia Anda dikonfirmasi:** di ponsel, ketuk KONFIRMASI USIA pada gembok nama panggilan. Di Android, kelompok usia dari Google Play yang berlaku; jika Google Play tidak memberikan informasi usia, Akun Google Anda yang mengonfirmasi kelompok usia. Di PC, login Google terbuka di browser Anda. Di iPhone dan iPad, usia berasal dari Apple. Di perangkat apa pun, Anda juga dapat memilih KWS. Melalui Google Play, Google, dan Apple, verifikasi terjadi di perangkat, dan server kami hanya menerima nama panggilan, tidak pernah usia atau persetujuan itu; melalui KWS, server kami hanya menerima dari KWS hasil "18 tahun atau lebih" (lihat "Kelompok usia").
 - Sebelum mengetik, Anda menyetujui [ketentuan penggunaan](../terms/). Ketentuan tersebut melarang, antara lain, hinaan dan data pribadi (nama lengkap, nomor telepon, e-mail, @, atau tautan).
 - Server melewatkan setiap nama panggilan yang diketik melalui filter kata. Jika filter menolaknya, nama panggilan tidak disimpan.
 - **Satu penggantian per musim:** Anda dapat mengganti nama panggilan, termasuk kembali ke nama panggilan acak, 1 kali per musim. Game meminta konfirmasi Anda sebelum menyimpan. Mengundi tanpa menyimpan tidak dihitung.
@@ -266,7 +272,7 @@ Seperti di VERSUS, perangkat partner juga menerima kode teknis akun Anda, yang t
 
 Flip Atlas dapat dimainkan oleh anak-anak dan berpartisipasi dalam program Keluarga Google Play.
 
-**Cara game mengetahui usia:** melalui kelompok usia dan persetujuan orang tua atau wali yang diberikan oleh Google Play (API Play Age Signals). Informasi ini hanya tersimpan di perangkat: **usia tidak pernah dikirim ke server kami.** Game menanyakan kepada Google Play sebelum membuat akun apa pun di server. Di banyak negara, dan di PC, Google Play tidak memberikan informasi usia. Dalam hal ini, Anda dapat mengonfirmasi usia dengan Akun Google Anda hanya untuk mengetik nama panggilan (lihat "Kelompok usia"), dan hal lainnya mengikuti aturan "13 hingga 17 tahun dan usia tidak diketahui", di bawah.
+**Cara game mengetahui usia:** melalui kelompok usia dan persetujuan orang tua atau wali yang diberikan oleh Google Play (API Play Age Signals). Informasi ini hanya tersimpan di perangkat: **usia tidak pernah dikirim ke server kami.** Game menanyakan kepada Google Play sebelum membuat akun apa pun di server. Di banyak negara, dan di PC, Google Play tidak memberikan informasi usia. Dalam hal ini, Anda dapat mengonfirmasi usia dengan Akun Google Anda atau melalui KWS hanya untuk mengetik nama panggilan atau membeli dengan uang (lihat "Kelompok usia"), dan hal lainnya mengikuti aturan "13 hingga 17 tahun dan usia tidak diketahui", di bawah.
 
 **Di bawah 13 tahun (menurut Google Play):**
 - hanya bermain di perangkat: **tanpa akun di server kami**, tanpa VERSUS dan CO-OP online, dan tanpa pembelian dengan uang;
@@ -284,7 +290,7 @@ Flip Atlas dapat dimainkan oleh anak-anak dan berpartisipasi dalam program Kelua
 - setiap nama panggilan yang diketik melewati filter dan dapat dilaporkan, karena anak-anak juga melihatnya;
 - di tabel musim, pengguna di bawah 18 tahun muncul dengan nama panggilan acak (atau yang diketik, jika orang tua atau wali menyetujuinya), avatar, dan banner dari game;
 - poin hanya berasal dari hasil pertandingan: tidak ada hadiah untuk hari berturut-turut maupun untuk lama bermain;
-- pembelian dengan uang melewati kontrol Google Play sendiri: pada akun yang diawasi, hanya dengan persetujuan orang tua atau wali.
+- pembelian dengan uang hanya terjadi dengan usia yang diverifikasi (lihat "Pembelian dengan uang"): tanpa informasi usia, pembelian tetap tertutup; dari 13 hingga 17 tahun, pembelian melewati kontrol Google Play sendiri, dan pada akun yang diawasi hanya dengan persetujuan orang tua atau wali.
 
 **Di TOKO, untuk semua orang:**
 - klasifikasi usia game ditampilkan di bagian atas TOKO;
@@ -314,7 +320,7 @@ Flip Atlas dapat dimainkan oleh anak-anak dan berpartisipasi dalam program Kelua
 - Kelompok usia dan persetujuan orang tua atau wali berasal dari API Play Age Signals milik Google Play. Informasi tersebut dibaca dan digunakan hanya di perangkat, seperti dijelaskan dalam "Anak-anak dan remaja", dan tidak pernah dikirim ke server kami.
 - Di PC, dan di Android saat Google Play tidak memberikan informasi usia, kelompok usia dapat berasal dari Akun Google Anda, melalui login Google, hanya jika Anda mengetuk KONFIRMASI USIA DENGAN GOOGLE (di PC) atau KONFIRMASI USIA (di Android). Informasi tersebut dibaca dan digunakan hanya di perangkat dan tidak pernah dikirim ke server kami. Google memproses login sesuai dengan [kebijakan privasi Google](https://policies.google.com/privacy).
 - Di PC, login Google dari "Login dengan Google" hanya memberikan pengenal akun kepada server kami, yang diperiksa ke Google dan disimpan dalam bentuk terenkripsi (lihat "Akun yang sama di PC dan ponsel").
-- Di PC, verifikasi usia opsional dilakukan oleh Kids Web Services Ltd (Britania Raya), perusahaan Epic Games, sesuai dengan [kebijakan privasi KWS](https://www.kidswebservices.com/privacy-policy). KWS memproses e-mail Anda dan data verifikasi di Britania Raya, Amerika Serikat, dan negara lain tempat KWS dan mitranya beroperasi, dengan perlindungan yang diwajibkan oleh undang-undang pelindungan data (transfer internasional). Hash e-mail di AgeGraph adalah milik KWS, yang bertanggung jawab atasnya sebagai pengendali data. Server kami hanya menerima hasilnya dari KWS.
+- Verifikasi usia KWS opsional, di perangkat apa pun, dilakukan oleh Kids Web Services Ltd (Britania Raya), perusahaan Epic Games, sesuai dengan [kebijakan privasi KWS](https://www.kidswebservices.com/privacy-policy). KWS memproses e-mail Anda dan data verifikasi di Britania Raya, Amerika Serikat, dan negara lain tempat KWS dan mitranya beroperasi, dengan perlindungan yang diwajibkan oleh undang-undang pelindungan data (transfer internasional). Hash e-mail di AgeGraph adalah milik KWS, yang bertanggung jawab atasnya sebagai pengendali data. Server kami hanya menerima hasilnya dari KWS.
 - Di iPhone dan iPad, kelompok usia dan persetujuan orang tua atau wali berasal dari Apple (Declared Age Range). Informasi tersebut dibaca dan digunakan hanya di perangkat dan tidak pernah dikirim ke server kami.
 - Koneksi online melewati Cloudflare, seperti dijelaskan di atas.
 - Penautan opsional menggunakan Google Play Game, seperti dijelaskan di atas.
