@@ -1,6 +1,6 @@
 # Flip Atlas Kullanım Koşulları: çevrimiçi oyun ve satın almalar
 
-Son güncelleme: 23 Aralık 2026
+Son güncelleme: 28 Aralık 2026
 
 *Bu çeviri ile Portekizce sürüm arasında herhangi bir farklılık olması durumunda Portekizce sürüm geçerlidir.*
 

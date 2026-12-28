@@ -1,6 +1,6 @@
 # Cancellare il tuo account di Flip Atlas
 
-Ultimo aggiornamento: 23 dicembre 2026
+Ultimo aggiornamento: 28 dicembre 2026
 
 *In caso di differenze tra questa traduzione e la versione in portoghese, prevale la versione in portoghese.*
 

@@ -1,6 +1,6 @@
 # Conditions d'utilisation de Flip Atlas : jeu en ligne et achats
 
-Dernière mise à jour : 23 décembre 2026
+Dernière mise à jour : 28 décembre 2026
 
 *En cas de divergence entre cette traduction et la version portugaise, la version portugaise prévaut.*
 
