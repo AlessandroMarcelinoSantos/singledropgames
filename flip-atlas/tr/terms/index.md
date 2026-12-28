@@ -72,7 +72,8 @@ Bir maçın geçersiz sayılması otomatik olabilir. Askıya alma ve kapatma kar
   - başka bir kişiyi, bir markayı veya Flip Atlas ekibini taklit eden;
   - reklam yapan.
 - Sunucu, yazılan her takma adı bir kelime filtresinden geçirir. Filtre her şeyi yakalamaz: yukarıdaki kurallar, filtrenin geçirdikleri için de geçerlidir.
-- Takma adınızı, rastgele olana geri dönmek de dahil, sezon başına 1 kez değiştirebilirsiniz. Kaydetmeden rastgele üretmek sayılmaz.
+- Takma adınızı, rastgele olana geri dönmek de dahil, sezon başına 1 kez değiştirebilirsiniz. Oyun, kaydetmeden önce onayınızı ister. Kaydetmeden rastgele üretmek sayılmaz.
+- Bir değişiklikten pişman olursanız, değişikliğin yapıldığı sezonun sonuna kadar [contact@singledropgames.com](mailto:contact@singledropgames.com) adresine e-posta göndererek önceki takma adınızın geri verilmesini isteyebilirsiniz. Talebi Single Drop Games'ten bir kişi inceler. Geri dönmek, sezonun değişiklik hakkını geri vermez: takma adınızı ancak bir sonraki sezonda yeniden değiştirebilirsiniz. Şikayet nedeniyle kaldırılan bir takma ad geri gelmez.
 
 ## 5. ŞİKAYET ET
 

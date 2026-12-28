@@ -72,7 +72,8 @@ Anulowanie rozgrywki może być automatyczne. Zawieszenie i zamknięcie zawsze p
   - podszywa się pod inną osobę, markę lub zespół Flip Atlas;
   - stanowi reklamę.
 - Serwer sprawdza każdy wpisany pseudonim filtrem słów. Filtr nie wychwytuje wszystkiego: powyższe zasady obowiązują także w odniesieniu do tego, co przepuści.
-- Pseudonim możesz zmienić, także wracając do losowego, 1 raz na sezon. Losowanie bez zapisania się nie liczy.
+- Pseudonim możesz zmienić, także wracając do losowego, 1 raz na sezon. Przed zapisaniem gra prosi o potwierdzenie. Losowanie bez zapisania się nie liczy.
+- Jeśli żałujesz zmiany, możesz do końca sezonu, w którym jej dokonano, poprosić o przywrócenie poprzedniego pseudonimu, pisząc na adres [contact@singledropgames.com](mailto:contact@singledropgames.com). Prośbę rozpatruje osoba z Single Drop Games. Powrót nie przywraca zmiany przysługującej w danym sezonie: pseudonim możesz zmienić ponownie dopiero w następnym sezonie. Pseudonim usunięty w wyniku zgłoszenia nie wraca.
 
 ## 5. ZGŁOŚ
 

@@ -72,7 +72,8 @@ L'annullamento di una partita può essere automatico. La sospensione e la chiusu
   - si spacci per un'altra persona, per un marchio o per il team di Flip Atlas;
   - faccia pubblicità.
 - Il server fa passare ogni nickname personalizzato per un filtro di parole. Il filtro non blocca tutto: le regole qui sopra valgono anche per ciò che lascia passare.
-- Puoi cambiare il nickname, anche tornando a quello casuale, 1 volta per stagione. Generarne uno a caso senza salvarlo non conta.
+- Puoi cambiare il nickname, anche tornando a quello casuale, 1 volta per stagione. Il gioco ti chiede di confermare prima di salvare. Generarne uno a caso senza salvarlo non conta.
+- Se ti penti di un cambio, puoi scrivere a [contact@singledropgames.com](mailto:contact@singledropgames.com) per chiedere di riavere il nickname precedente, fino alla fine della stagione del cambio. Una persona di Single Drop Games esamina la richiesta. Tornare indietro non ti restituisce il cambio della stagione: potrai cambiare di nuovo il nickname solo nella stagione successiva. Un nickname rimosso a seguito di una segnalazione non torna.
 
 ## 5. SEGNALA
 

@@ -72,7 +72,8 @@ L'annulation d'une partie peut être automatique. La suspension et la fermeture 
   - se fait passer pour une autre personne, une marque ou l'équipe de Flip Atlas ;
   - fait de la publicité.
 - Le serveur fait passer chaque pseudo saisi par un filtre de mots. Le filtre ne détecte pas tout : les règles ci-dessus s'appliquent même à ce qu'il laisse passer.
-- Vous pouvez changer de pseudo, y compris revenir au pseudo tiré au sort, 1 fois par saison. Un tirage au sort sans enregistrement ne compte pas.
+- Vous pouvez changer de pseudo, y compris revenir au pseudo tiré au sort, 1 fois par saison. Le jeu vous demande de confirmer avant d'enregistrer. Un tirage au sort sans enregistrement ne compte pas.
+- Si vous regrettez un changement, vous pouvez écrire à [contact@singledropgames.com](mailto:contact@singledropgames.com) pour demander à retrouver votre pseudo précédent, jusqu'à la fin de la saison du changement. Une personne de Single Drop Games examine la demande. Le retour ne vous rend pas le changement de la saison : vous ne pourrez changer de pseudo à nouveau qu'à la saison suivante. Un pseudo retiré à la suite d'un signalement ne revient pas.
 
 ## 5. SIGNALER
 

@@ -72,7 +72,8 @@ La anulación de una partida puede ser automática. La suspensión y el cierre s
   - se haga pasar por otra persona, por una marca o por el equipo de Flip Atlas;
   - haga publicidad.
 - El servidor pasa todo apodo escrito por un filtro de palabras. El filtro no lo detecta todo: las reglas anteriores se aplican incluso a lo que deje pasar.
-- Puedes cambiar el apodo, incluso volver al generado al azar, 1 vez por temporada. Generar uno al azar sin guardarlo no cuenta.
+- Puedes cambiar el apodo, incluso volver al generado al azar, 1 vez por temporada. El juego te pide que confirmes antes de guardar. Generar uno al azar sin guardarlo no cuenta.
+- Si te arrepientes de un cambio, puedes escribir a [contact@singledropgames.com](mailto:contact@singledropgames.com) para pedir que te devuelvan tu apodo anterior, hasta el final de la temporada del cambio. Una persona de Single Drop Games revisa la solicitud. Volver no te devuelve el cambio de la temporada: solo podrás cambiar el apodo otra vez en la próxima temporada. Un apodo eliminado por una denuncia no vuelve.
 
 ## 5. DENUNCIAR
 

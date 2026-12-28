@@ -72,7 +72,8 @@ Pembatalan pertandingan dapat dilakukan secara otomatis. Penangguhan dan penutup
   - menyamar sebagai orang lain, sebuah merek, atau tim Flip Atlas;
   - berisi iklan.
 - Server melewatkan setiap nama panggilan yang diketik melalui filter kata. Filter tidak menangkap semuanya: aturan di atas tetap berlaku bahkan untuk yang lolos dari filter.
-- Anda dapat mengganti nama panggilan, termasuk kembali ke nama panggilan acak, 1 kali per musim. Mengundi tanpa menyimpan tidak dihitung.
+- Anda dapat mengganti nama panggilan, termasuk kembali ke nama panggilan acak, 1 kali per musim. Game meminta konfirmasi Anda sebelum menyimpan. Mengundi tanpa menyimpan tidak dihitung.
+- Jika Anda menyesali penggantian, Anda dapat mengirim e-mail ke [contact@singledropgames.com](mailto:contact@singledropgames.com) untuk meminta nama panggilan sebelumnya dikembalikan, sampai akhir musim saat penggantian dilakukan. Seseorang dari Single Drop Games meninjau permintaan tersebut. Kembali ke nama panggilan sebelumnya tidak mengembalikan jatah penggantian musim itu: Anda baru dapat mengganti nama panggilan lagi pada musim berikutnya. Nama panggilan yang dihapus karena laporan tidak dikembalikan.
 
 ## 5. LAPORKAN
 

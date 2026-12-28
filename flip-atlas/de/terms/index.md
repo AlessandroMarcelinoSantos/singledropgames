@@ -72,7 +72,8 @@ Die Annullierung einer Partie kann automatisch erfolgen. Sperrung und Schließun
   - sich als eine andere Person, eine Marke oder das Team von Flip Atlas ausgibt;
   - Werbung macht.
 - Der Server lässt jeden eingegebenen Spitznamen durch einen Wortfilter laufen. Der Filter erfasst nicht alles: Die obigen Regeln gelten auch für das, was er durchlässt.
-- Du kannst den Spitznamen 1-mal pro Saison ändern, auch zurück zum zufällig erzeugten. Ein Auslosen ohne Speichern zählt nicht.
+- Du kannst den Spitznamen 1-mal pro Saison ändern, auch zurück zum zufällig erzeugten. Das Spiel bittet dich vor dem Speichern um eine Bestätigung. Ein Auslosen ohne Speichern zählt nicht.
+- Wenn du eine Änderung bereust, kannst du bis zum Ende der Saison der Änderung per E-Mail an [contact@singledropgames.com](mailto:contact@singledropgames.com) um deinen vorherigen Spitznamen bitten. Eine Person bei Single Drop Games prüft die Anfrage. Die Rückkehr gibt dir die Änderung der Saison nicht zurück: Du kannst deinen Spitznamen erst in der nächsten Saison wieder ändern. Ein aufgrund einer Meldung entfernter Spitzname kommt nicht zurück.
 
 ## 5. MELDEN
 
