@@ -208,7 +208,7 @@ Tak jak w VERSUS, jego urządzenie otrzymuje też techniczny kod Twojego konta, 
 
 **Czego nie ma:** nie ma czatu, reakcji ani dowolnego tekstu między graczami. CO-OP online nie daje punktów i nie jest uwzględniany w tabeli sezonu. Gwiazdki są zapisywane na Twoim urządzeniu i w kopii postępu Twojego konta, tak jak w grze w pojedynkę. Serwer zapisuje na kontach obu graczy tylko scenę i kolor, w którym para wygrała razem, aby liczyło się to jako dowód ukończenia tej sceny przy monetach za ukończenie miejsca; zapis ten jest przechowywany do usunięcia konta.
 
-## Pseudonimy i zgłoszenia
+## Pseudonimy i zgłoszenia {#apelido}
 
 **Wpisany pseudonim:**
 - Pole do wpisania pojawia się tylko wtedy, gdy Google Play poinformuje, że konto należy do osoby, która ma 18 lat lub więcej, albo że jest to konto nadzorowane osoby, która ma 13 lat lub więcej, której opiekun zatwierdził wpisany pseudonim. Weryfikacja odbywa się na urządzeniu: nasz serwer otrzymuje tylko pseudonim, nigdy wiek ani zgodę.

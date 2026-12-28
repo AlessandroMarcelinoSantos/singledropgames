@@ -208,7 +208,7 @@ Comme dans le VERSUS, son appareil reçoit aussi un code technique de votre comp
 
 **Ce qui n'existe pas :** il n'y a ni discussion, ni réactions, ni texte libre entre les deux joueurs. Le CO-OP en ligne ne rapporte pas de points et ne compte pas pour le classement de la saison. Les étoiles sont enregistrées sur votre appareil et dans la copie de la progression de votre compte, comme en jeu solo. Le serveur note uniquement la scène et la couleur que le duo a réussies ensemble, sur les comptes des deux joueurs, pour qu'elles comptent comme preuve de cette scène pour les pièces de lieu complet ; cette information est conservée jusqu'à la suppression du compte.
 
-## Pseudos et signalements
+## Pseudos et signalements {#apelido}
 
 **Pseudo saisi :**
 - Le champ de saisie n'apparaît que lorsque Google Play indique que le compte a 18 ans ou plus, ou qu'il s'agit d'un compte supervisé, de 13 ans ou plus, dont le parent ou tuteur a approuvé un pseudo saisi. La vérification a lieu sur l'appareil : notre serveur reçoit uniquement le pseudo, jamais l'âge ni l'approbation.

@@ -208,7 +208,7 @@ Wie im VERSUS erhält sein Gerät außerdem einen technischen Code deines Kontos
 
 **Was es nicht gibt:** Es gibt keinen Chat, keine Reaktionen und keinen freien Text zwischen den beiden. Das Online-CO-OP bringt keine Punkte und zählt nicht für die Saisontabelle. Die Sterne bleiben auf deinem Gerät und in der Kopie des Fortschritts deines Kontos gespeichert, wie beim Spielen allein. Der Server vermerkt nur die Szene und die Farbe, die das Duo gemeinsam gewonnen hat, in beiden Konten, damit dies als Nachweis für diese Szene bei den Münzen für den abgeschlossenen Ort gilt; das bleibt gespeichert, bis das Konto gelöscht wird.
 
-## Spitznamen und Meldungen
+## Spitznamen und Meldungen {#apelido}
 
 **Eingegebener Spitzname:**
 - Das Eingabefeld erscheint nur, wenn Google Play mitteilt, dass das Konto 18 Jahre oder älter ist oder dass es ein beaufsichtigtes Konto ab 13 Jahren ist, dessen erziehungsberechtigte Person einen eingegebenen Spitznamen genehmigt hat. Die Prüfung erfolgt auf dem Gerät: Unser Server erhält nur den Spitznamen, nie das Alter oder die Genehmigung.

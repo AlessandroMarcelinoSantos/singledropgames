@@ -70,7 +70,8 @@ A anulação de uma partida pode ser automática. A suspensão e o encerramento 
   - se passe por outra pessoa, por uma marca ou pela equipe do Flip Atlas;
   - faça propaganda.
 - O servidor passa todo apelido digitado por um filtro de palavras. O filtro não pega tudo: as regras acima valem mesmo para o que ele deixar passar.
-- Você pode trocar o apelido, inclusive voltar ao sorteado, 1 vez por temporada. Sortear sem salvar não conta.
+- Você pode trocar o apelido, inclusive voltar ao sorteado, 1 vez por temporada. Antes de salvar, o jogo pede a confirmação. Sortear sem salvar não conta.
+- Se você se arrepender de uma troca, pode pedir por e-mail, em [contact@singledropgames.com](mailto:contact@singledropgames.com), a volta ao apelido anterior, até o fim da temporada da troca. Uma pessoa da Single Drop Games analisa o pedido. A volta não devolve a troca da temporada: você só pode trocar o apelido de novo na temporada seguinte. Um apelido removido por denúncia não volta.
 
 ## 5. DENUNCIAR
 

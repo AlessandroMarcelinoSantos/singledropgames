@@ -207,7 +207,7 @@ Como en el VERSUS, su dispositivo también recibe un código técnico de tu cuen
 
 **Lo que no existe:** no hay chat, reacciones ni texto libre entre los dos. El CO-OP en línea no da puntos y no entra en la tabla de la temporada. Las estrellas quedan guardadas en tu dispositivo y en la copia del progreso de tu cuenta, como en el juego individual. El servidor anota solo la escena y el color que la pareja ganó en conjunto, en las cuentas de ambos, para que valga como prueba de esa escena en las monedas de lugar completo; esto se conserva hasta que se borre la cuenta.
 
-## Apodos y denuncias
+## Apodos y denuncias {#apelido}
 
 **Apodo escrito:**
 - El campo para escribir solo aparece cuando Google Play informa que la cuenta tiene 18 años o más, o que es una cuenta supervisada, de 13 años o más, cuyo responsable aprobó un apodo escrito. La verificación se hace en el dispositivo: nuestro servidor recibe solo el apodo, nunca la edad ni la aprobación.

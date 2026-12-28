@@ -208,7 +208,7 @@ Seperti di VERSUS, perangkat partner juga menerima kode teknis akun Anda, yang t
 
 **Yang tidak ada:** tidak ada percakapan, reaksi, maupun teks bebas antara keduanya. CO-OP online tidak memberi poin dan tidak masuk ke tabel musim. Bintang tersimpan di perangkat Anda dan di salinan progres akun Anda, seperti saat bermain sendiri. Server hanya mencatat adegan dan warna yang dimenangkan pasangan itu bersama-sama, di akun keduanya, agar berlaku sebagai bukti adegan tersebut untuk koin tempat lengkap; catatan ini disimpan sampai akun dihapus.
 
-## Nama panggilan dan laporan
+## Nama panggilan dan laporan {#apelido}
 
 **Nama panggilan yang diketik:**
 - Kolom untuk mengetik hanya muncul jika Google Play memberi tahu bahwa akun berusia 18 tahun atau lebih, atau bahwa akun tersebut adalah akun yang diawasi, berusia 13 tahun atau lebih, yang orang tua atau walinya telah menyetujui nama panggilan yang diketik. Verifikasi terjadi di perangkat: server kami hanya menerima nama panggilan, tidak pernah usia atau persetujuan itu.

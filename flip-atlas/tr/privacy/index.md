@@ -207,7 +207,7 @@ VERSUS'ta olduğu gibi ortağınızın cihazı da hesabınıza ait, ekranda gör
 
 **Olmayanlar:** ikisi arasında sohbet, tepki veya serbest metin yoktur. Çevrimiçi CO-OP puan kazandırmaz ve sezon tablosuna girmez. Yıldızlar, tek başına oyunda olduğu gibi cihazınızda ve hesabınızdaki ilerleme kopyasında kayıtlı kalır. Sunucu, yer tamamlama jetonlarında o sahnenin kanıtı sayılması için yalnızca ikilinin birlikte kazandığı sahneyi ve rengi, iki oyuncunun hesabına not eder; bu bilgi hesap silinene kadar saklanır.
 
-## Takma adlar ve şikayetler
+## Takma adlar ve şikayetler {#apelido}
 
 **Yazılan takma ad:**
 - Yazma alanı yalnızca Google Play, hesabın 18 yaşında veya daha büyük olduğunu ya da ebeveyninin veya vasisinin yazılan bir takma adı onayladığı, 13 yaşında veya daha büyük, denetlenen bir hesap olduğunu bildirdiğinde görünür. Doğrulama cihazda yapılır: sunucumuz yalnızca takma adı alır, yaşı veya onayı asla almaz.

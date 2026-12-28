@@ -208,7 +208,7 @@ Come nel VERSUS, il suo dispositivo riceve anche un codice tecnico del tuo accou
 
 **Cosa non esiste:** non ci sono chat, reazioni né testo libero tra i due. Il CO-OP online non dà punti e non entra nella classifica della stagione. Le stelle restano salvate sul tuo dispositivo e nella copia dei progressi del tuo account, come nel gioco da solo. Il server annota solo la scena e il colore che la coppia ha vinto insieme, negli account di entrambi, perché valga come prova di quella scena per le monete del luogo completato; questo dato resta finché l'account non viene cancellato.
 
-## Nickname e segnalazioni
+## Nickname e segnalazioni {#apelido}
 
 **Nickname personalizzato:**
 - Il campo per scriverlo compare solo quando Google Play comunica che l'account ha 18 anni o più, o che è un account supervisionato, di 13 anni o più, il cui genitore o tutore ha approvato un nickname personalizzato. La verifica avviene sul dispositivo: il nostro server riceve solo il nickname, mai l'età né l'approvazione.

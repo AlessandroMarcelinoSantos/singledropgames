@@ -12,13 +12,13 @@ Esta política explica como o jogo **Flip Atlas**, da Single Drop Games, trata i
 - **Jogando sozinho ou contra o robô,** o seu progresso fica no aparelho. Quando você ganha ou gasta moedas, o jogo usa uma conta anônima no nosso servidor para guardá-las, e ela recebe também uma cópia do progresso, para você poder continuar em outro aparelho com a mesma conta (veja "As moedas" e "A mesma conta no PC e no celular").
 - **No VERSUS e no CO-OP online,** o jogo envia ao nosso servidor só o necessário para a partida:
   - um número anônimo sorteado pelo próprio jogo;
-  - o avatar e o banner que você escolher e, se quiser, o apelido que digitar (para quem tem 18 anos ou mais, ou tem a aprovação do responsável informada pelo Google Play ou pela Apple; no PC, para quem entra com uma conta Google de 18 anos ou mais, veja "A faixa de idade");
+  - o avatar e o banner que você escolher e, se quiser, o apelido que digitar (para quem tem 18 anos ou mais, ou tem a aprovação do responsável informada pelo Google Play ou pela Apple; no PC, ou no Android quando o Google Play não informa a idade, para quem confirma com uma conta Google de 18 anos ou mais, veja "A faixa de idade");
   - no PC, se você verificar a idade pela KWS, só o resultado (18 anos ou mais) e a data;
   - as jogadas, os resultados e os pontos;
   - se você quiser ligar a conta à Play Games, o código de jogador dela.
 - **A tabela da temporada é pública** para quem joga o online: mostra o apelido, o avatar, o banner e os pontos, nunca nome ou idade.
 - **Menores de 18 anos têm o apelido sorteado, a não ser que o responsável aprove o apelido digitado pelo Google Play ou pela Apple. No PC, o apelido digitado fica para quem entra com uma conta Google de 18 anos ou mais.** O apelido digitado passa por filtro e pode ser denunciado.
-- **O que o jogo não pede:** nome, e-mail, telefone, localização nem idade. No PC, para digitar um apelido, você pode entrar com a sua conta Google, e o jogo lê dela só a faixa de idade; ou, se preferir, o jogo pede o seu e-mail só para a verificação de idade da KWS (veja "A faixa de idade").
+- **O que o jogo não pede:** nome, e-mail, telefone, localização nem idade. Para digitar um apelido, no PC, ou no Android quando o Google Play não informa a idade, você pode confirmar a idade com a sua conta Google, e o jogo lê dela só a faixa de idade; no PC, se preferir, o jogo pede o seu e-mail só para a verificação de idade da KWS (veja "A faixa de idade").
 - **Em alguns países, o jogo não usa o nosso servidor:** tudo fica no aparelho, sem online e sem compras com dinheiro (veja "O país").
 - **Não vendemos nem compartilhamos** dados, e o jogo não tem anúncios.
 
@@ -91,6 +91,12 @@ A conta pode ter um login de cada tipo: um da Google, um da Apple e um do Steam.
   - ela não é enviada ao nosso servidor.
 - Sem a idade informada, o jogo fica com o mais protetivo onde a idade pesa (o apelido sorteado, por exemplo), e o online e as compras seguem as regras de "13 a 17 anos e idade não informada" (veja "Crianças e adolescentes").
 
+**No Android, quando o Google Play não informa a idade:**
+- Para digitar um apelido, você pode tocar em CONFIRMAR IDADE, no cadeado do apelido. O Google abre, por cima do jogo, a escolha da sua conta e, na primeira vez, pede que você autorize o Flip Atlas a ver só a faixa de idade dela ("menor de 18", "18 a 20" ou "21 ou mais"). O jogo não pede nome, e-mail nem data de nascimento.
+- O aparelho lê a faixa e guarda só o resultado (18 anos ou mais: sim ou não) e o mês da consulta. A autorização da Google é revogada e descartada logo depois, e nada disso vai ao nosso servidor.
+- O Google Play continua sendo a primeira fonte: se ele informar a idade, vale a faixa dele.
+- O "sim" continua valendo. O "não" vale por 12 meses; antes disso, você pode refazer a consulta em CONFIRMAR IDADE DE NOVO, no PERFIL.
+
 **No PC:**
 - O PC não tem o Google Play. Para digitar um apelido, você pode tocar em CONFIRMAR IDADE COM O GOOGLE: o navegador abre a página de login da Google, e você autoriza o Flip Atlas a ver só a faixa de idade da conta ("menor de 18", "18 a 20" ou "21 ou mais"). O jogo não pede nome, e-mail nem data de nascimento.
 - O PC lê a faixa e guarda só o resultado (18 anos ou mais: sim ou não) e o mês da consulta. A autorização da Google é revogada e descartada logo depois, e nada disso vai ao nosso servidor.
@@ -130,7 +136,8 @@ Quando você entra no VERSUS online, o jogo se conecta ao servidor da Single Dro
 | Pontos, posição na temporada e os pontos de cada dia | A tabela da temporada e o gráfico da sua evolução | Até você apagar os seus dados, ou depois de 12 meses sem nenhuma atividade online. No fim de cada temporada, a tabela recomeça. A tabela que fechou (a posição e os pontos de cada um) fica guardada até o fechamento seguinte, para a GALERIA da temporada anterior, que chega numa próxima versão, e é apagada na primeira limpeza depois dele (a limpeza roda junto das partidas, no máximo uma vez a cada 6 horas). Na sua conta ficam a sua posição na temporada anterior e a sua melhor posição, com a temporada em que você a alcançou |
 | Resultados online: vitórias, empates, derrotas, as últimas 10 partidas, a sequência de vitórias e a melhor posição numa temporada | Mostrar o seu histórico a você | Até você apagar os seus dados, ou depois de 12 meses sem nenhuma atividade online |
 | Medalhas: quantas vezes você ganhou cada uma, os meses que já deram medalha e, das últimas 12 temporadas em que você ganhou medalha, o mês, a posição final e a medalha; e o número de PIONEIRO (a ordem em que a conta foi criada no servidor, para a medalha das 1000 primeiras contas) | Mostrar as suas medalhas e o seu histórico no seu perfil, numa próxima versão. Só você vê o perfil; os outros jogadores vão ver só as medalhas que você escolher para o banner | Até você apagar os seus dados, ou depois de 12 meses sem nenhuma atividade online. Quando chega a 13ª temporada com medalha, a mais antiga sai da lista. Se uma trapaça for confirmada, a medalha daquela temporada é retirada, e volta se o recurso for aceito |
-| Apelido digitado (para maiores de 18 anos, pelo Google Play, pela Apple ou, no PC, pela conta Google, ou com a aprovação do responsável pelo Google Play ou pela Apple, se você quiser) | Mostrar quem é você ao adversário e na tabela | Até você trocá-lo ou apagar os seus dados, ou depois de 12 meses sem nenhuma atividade online. Se for removido por uma denúncia, fica guardado até o fim da análise e do recurso |
+| Apelido digitado (para maiores de 18 anos, pelo Google Play, pela Apple ou, no PC e no Android, pela conta Google, ou com a aprovação do responsável pelo Google Play ou pela Apple, se você quiser) | Mostrar quem é você ao adversário e na tabela | Até você trocá-lo ou apagar os seus dados, ou depois de 12 meses sem nenhuma atividade online. Se for removido por uma denúncia, fica guardado até o fim da análise e do recurso |
+| O apelido digitado anterior, depois de uma troca | Atender um pedido de volta ao apelido anterior (veja "Apelidos e denúncias") | Até o fim da temporada da troca, ou até a volta, o que vier primeiro, ou até você apagar os seus dados. Depois disso, é apagado |
 | Verificação de idade pela KWS, só no PC (o resultado "18 anos ou mais", que ele veio da KWS e a data) | Liberar o apelido digitado no PC | Até você apagar os seus dados, ou depois de 12 meses sem nenhuma atividade online |
 | Denúncias que você faz ou recebe (quem denunciou, quem foi denunciado, o apelido, o motivo escolhido, as datas, a decisão e o recurso, se houver) | Moderação dos apelidos e resposta aos recursos | 6 meses depois da decisão; apagadas na primeira limpeza depois disso (a limpeza roda junto das partidas, no máximo uma vez a cada 6 horas). Uma denúncia em análise fica até a análise e o recurso terminarem |
 | Bloqueio entre quem denunciou e quem foi denunciado | Não colocar os dois na mesma partida enquanto a denúncia é analisada e, se ela proceder, nunca mais | Até a decisão, se a denúncia não proceder; se proceder, até um dos dois apagar os seus dados |
@@ -205,13 +212,15 @@ Como no VERSUS, o aparelho dele recebe também um código técnico da sua conta,
 
 **O que não existe:** não há conversa, reações nem texto livre entre os dois. O CO-OP online não dá pontos e não entra na tabela da temporada. As estrelas ficam salvas no seu aparelho e na cópia do progresso da conta, como no jogo sozinho. O servidor anota só a cena e a cor que a dupla venceu junta, nas contas dos dois, para valer como prova dessa cena nas moedas de local completo; isso fica até a conta ser apagada.
 
-## Apelidos e denúncias
+## Apelidos e denúncias {#apelido}
 
 **Apelido digitado:**
-- O campo de digitar só aparece quando o Google Play informa que a conta tem 18 anos ou mais, ou que é uma conta supervisionada, de 13 anos ou mais, cujo responsável aprovou o apelido digitado. A verificação acontece no aparelho: o nosso servidor recebe só o apelido, nunca a idade nem a aprovação.
+- **Por que só 18 anos ou mais:** o apelido digitado aparece para outros jogadores, na partida e na tabela. Para proteger crianças e adolescentes, só quem tem 18 anos ou mais, ou tem uma conta supervisionada, de 13 anos ou mais, cujo responsável aprovou o apelido digitado, pode digitar um. Os outros jogam com o apelido sorteado, feito das palavras do jogo.
+- **Como a idade é confirmada:** no celular, toque em CONFIRMAR IDADE, no cadeado do apelido. No Android, vale a faixa do Google Play; se ele não informar a idade, a sua conta Google confirma a faixa. No PC, o login do Google abre no navegador (ou, sem conta Google, a verificação da KWS). No iPhone e no iPad, a idade vem da Apple. A verificação acontece no aparelho: o nosso servidor recebe só o apelido, nunca a idade nem a aprovação (veja "A faixa de idade").
 - Antes de digitar, você aceita os [termos de uso](../termos/). Eles proíbem, entre outras coisas, ofensas e dados pessoais (nome completo, telefone, e-mail, @ ou links).
 - O servidor passa todo apelido digitado por um filtro de palavras. Se o filtro recusar, o apelido não é salvo.
-- Você pode trocar o apelido, inclusive voltar ao sorteado, 1 vez por temporada. Sortear sem salvar não conta.
+- **Uma troca por temporada:** você pode trocar o apelido, inclusive voltar ao sorteado, 1 vez por temporada. Antes de salvar, o jogo pede a confirmação. Sortear sem salvar não conta.
+- **Voltar ao apelido anterior:** se você se arrepender de uma troca, pode pedir por e-mail, em [contact@singledropgames.com](mailto:contact@singledropgames.com), com o código da sua conta, a volta ao apelido anterior, até o fim da temporada da troca. Uma pessoa da Single Drop Games analisa o pedido. A volta não devolve a troca da temporada: você só pode trocar o apelido de novo na temporada seguinte. Um apelido removido por denúncia não volta.
 
 **DENUNCIAR:** na partida ou na tabela, qualquer jogador pode denunciar um apelido digitado (o sorteado vem das palavras do jogo e não precisa de denúncia), escolhendo um motivo.
 - A denúncia não é anônima para nós: ela fica ligada à conta do online de quem denunciou, como pede o Estatuto Digital da Criança e do Adolescente. Quem foi denunciado não fica sabendo quem denunciou.
@@ -252,7 +261,7 @@ Como no VERSUS, o aparelho dele recebe também um código técnico da sua conta,
 
 O Flip Atlas pode ser jogado por crianças e participa do programa Famílias do Google Play.
 
-**Como o jogo sabe a idade:** pela faixa de idade e pela aprovação do responsável que o Google Play informa (API Play Age Signals). Essa informação fica só no aparelho: **a idade nunca vai ao nosso servidor.** O jogo consulta o Google Play antes de criar qualquer conta no servidor. Em muitos países, e no PC, o Google Play não informa a idade. Nesse caso, valem as regras de "13 a 17 anos e idade não informada", abaixo.
+**Como o jogo sabe a idade:** pela faixa de idade e pela aprovação do responsável que o Google Play informa (API Play Age Signals). Essa informação fica só no aparelho: **a idade nunca vai ao nosso servidor.** O jogo consulta o Google Play antes de criar qualquer conta no servidor. Em muitos países, e no PC, o Google Play não informa a idade. Nesse caso, você pode confirmar a idade com a sua conta Google só para digitar um apelido (veja "A faixa de idade"), e o resto segue as regras de "13 a 17 anos e idade não informada", abaixo.
 
 **Menores de 13 anos (segundo o Google Play):**
 - jogam só no aparelho: **sem conta no nosso servidor**, sem VERSUS e CO-OP online e sem compras com dinheiro;
@@ -298,7 +307,7 @@ O Flip Atlas pode ser jogado por crianças e participa do programa Famílias do 
 - O jogo não inclui bibliotecas de análise, de publicidade nem de rastreamento.
 - O jogo é distribuído pelo Google Play. As compras são feitas pelo Google Play. A biblioteca de compras da Google, que vem dentro do jogo, envia ao Google dados técnicos do aparelho (como modelo, idioma, país e tipo de rede), de acordo com a política de privacidade do Google. O jogo não vê os dados de pagamento. O Google pode coletar dados técnicos de instalação, desempenho e falhas, de acordo com a [política de privacidade do Google](https://policies.google.com/privacy). Esses dados são tratados pelo Google, e não pela Single Drop Games.
 - A faixa de idade e a aprovação do responsável vêm da API Play Age Signals do Google Play. Elas são lidas e usadas só no aparelho, como descrito em "Crianças e adolescentes", e nunca são enviadas ao nosso servidor.
-- No PC, a faixa de idade vem da sua conta Google, pelo login da Google, só se você tocar em CONFIRMAR IDADE COM O GOOGLE. Ela é lida e usada só no PC e nunca é enviada ao nosso servidor. A Google trata o login de acordo com a [política de privacidade do Google](https://policies.google.com/privacy).
+- No PC, e no Android quando o Google Play não informa a idade, a faixa de idade pode vir da sua conta Google, pelo login da Google, só se você tocar em CONFIRMAR IDADE COM O GOOGLE (no PC) ou CONFIRMAR IDADE (no Android). Ela é lida e usada só no aparelho e nunca é enviada ao nosso servidor. A Google trata o login de acordo com a [política de privacidade do Google](https://policies.google.com/privacy).
 - No PC, o login da Google do "Fazer login com o Google" entrega ao nosso servidor só o identificador da conta, que é conferido com a Google e guardado cifrado (veja "A mesma conta no PC e no celular").
 - No PC, a verificação de idade opcional é feita pela Kids Web Services Ltd (Reino Unido), uma empresa da Epic Games, de acordo com a [política de privacidade da KWS](https://www.kidswebservices.com/privacy-policy). A KWS trata o seu e-mail e os dados da verificação no Reino Unido, nos Estados Unidos e em outros países onde ela e os parceiros dela operam, com as garantias exigidas pelas leis de proteção de dados (transferência internacional). O hash do e-mail no AgeGraph é da KWS, que responde por ele como controladora. O nosso servidor recebe da KWS só o resultado.
 - No iPhone e no iPad, a faixa de idade e a aprovação do responsável vêm da Apple (Declared Age Range). Elas são lidas e usadas só no aparelho e nunca são enviadas ao nosso servidor.

@@ -70,7 +70,8 @@ A match may be voided automatically. Suspensions and account closures are always
   - impersonate another person, a brand, or the Flip Atlas team;
   - advertise anything.
 - The server runs every typed nickname through a word filter. The filter doesn't catch everything: the rules above apply even to what it lets through.
-- You can change your nickname, including going back to a generated one, once per season. Generating one without saving it doesn't count.
+- You can change your nickname, including going back to a generated one, once per season. The game asks you to confirm before saving. Generating one without saving it doesn't count.
+- If you regret a change, you can email [contact@singledropgames.com](mailto:contact@singledropgames.com) to ask for your previous nickname back, until the end of the season of the change. A person at Single Drop Games reviews the request. Going back doesn't give you the season's change back: you can only change your nickname again next season. A nickname removed after a report doesn't come back.
 
 ## 5. REPORT
 
