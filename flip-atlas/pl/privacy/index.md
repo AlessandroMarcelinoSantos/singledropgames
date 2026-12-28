@@ -93,7 +93,7 @@ Konto może mieć po jednym logowaniu każdego rodzaju: jedno przez Google, jedn
   - przedział nie jest zapisywany;
   - nie opuszcza urządzenia;
   - nie jest wysyłany na nasz serwer.
-- **Co trafia do Twojego konta:** tylko uprawnienia, które odblokowuje Twój wiek („może wpisać pseudonim: tak” i „może kupować za prawdziwe pieniądze: tak”), wraz ze źródłem (Google Play, Google, Apple lub KWS) i datą. Dzięki temu działają na wszystkich urządzeniach z tym kontem, w tym zakupy odblokowane przez przedział wiekowy od 13 do 17 lat z Google Play, z kontrolą rodzicielską Google Play, które działają także na PC. Twój wiek i przedział wiekowy nigdy nie trafiają na nasz serwer.
+- **Co trafia do Twojego konta:** tylko uprawnienia, które odblokowuje Twój wiek („może wpisać pseudonim: tak” i „może kupować za prawdziwe pieniądze: tak”), wraz ze źródłem (Google Play, Google, Apple lub KWS) i datą. Dzięki temu działają na wszystkich urządzeniach z tym kontem, w tym zakupy odblokowane przez przedział wiekowy od 13 do 17 lat z Google Play (z kontrolą rodzicielską Google Play, na Androidzie): to odblokowanie działa także na PC, gdzie nie ma zgody opiekuna na każdy zakup. Twój wiek i przedział wiekowy nigdy nie trafiają na nasz serwer.
 - **Obowiązuje najnowsza weryfikacja:** jeśli po odblokowaniu oficjalne źródło wskaże, że nie masz wymaganego wieku, wpisany pseudonim i zakupy za prawdziwe pieniądze zostają zablokowane do czasu nowej weryfikacji.
 - Jeśli wiek nie zostanie podany, gra stosuje najbardziej ochronne rozwiązanie: losowy pseudonim i brak zakupów za prawdziwe pieniądze. Tryb online podlega zasadom z sekcji „Od 13 do 17 lat i wiek niepodany” (zob. „Dzieci i młodzież”).
 

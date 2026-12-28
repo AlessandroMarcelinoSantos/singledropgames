@@ -90,7 +90,7 @@ A conta pode ter um login de cada tipo: um da Google, um da Apple e um do Steam.
   - a faixa não é gravada;
   - ela não sai do aparelho;
   - ela não é enviada ao nosso servidor.
-- **O que vai à sua conta:** só as permissões que a idade libera ("pode digitar o apelido: sim" e "pode comprar com dinheiro: sim"), com a fonte (Google Play, Google, Apple ou KWS) e a data. Assim, elas valem em todos os aparelhos da conta, inclusive a compra liberada pela faixa de 13 a 17 anos do Google Play, com os controles dos pais do Google Play, que vale também no PC. A idade e a faixa nunca vão ao nosso servidor.
+- **O que vai à sua conta:** só as permissões que a idade libera ("pode digitar o apelido: sim" e "pode comprar com dinheiro: sim"), com a fonte (Google Play, Google, Apple ou KWS) e a data. Assim, elas valem em todos os aparelhos da conta, inclusive a compra liberada pela faixa de 13 a 17 anos do Google Play (com os controles dos pais do Google Play, no Android): a liberação vale também no PC, onde não há a aprovação de cada compra pelo responsável. A idade e a faixa nunca vão ao nosso servidor.
 - **Vale a verificação mais recente:** se uma fonte oficial disser que você é menor depois de uma liberação, o apelido digitado e a compra com dinheiro fecham até uma nova verificação.
 - Sem a idade informada, o jogo fica com o mais protetivo: o apelido sorteado e nenhuma compra com dinheiro. O online segue as regras de "13 a 17 anos e idade não informada" (veja "Crianças e adolescentes").
 

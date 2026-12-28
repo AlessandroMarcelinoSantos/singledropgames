@@ -92,7 +92,7 @@ La cuenta puede tener un inicio de sesión de cada tipo: uno de Google, uno de A
   - el rango no se guarda;
   - no sale del dispositivo;
   - no se envía a nuestro servidor.
-- **Lo que va a tu cuenta:** solo los permisos que tu edad desbloquea ("puede escribir un apodo: sí" y "puede comprar con dinero: sí"), con la fuente (Google Play, Google, Apple o KWS) y la fecha. Así, valen en todos los dispositivos de la cuenta, incluidas las compras desbloqueadas por el rango de edad de 13 a 17 años de Google Play, con el control parental de Google Play, que también valen en PC. Tu edad y tu rango de edad nunca van a nuestro servidor.
+- **Lo que va a tu cuenta:** solo los permisos que tu edad desbloquea ("puede escribir un apodo: sí" y "puede comprar con dinero: sí"), con la fuente (Google Play, Google, Apple o KWS) y la fecha. Así, valen en todos los dispositivos de la cuenta, incluidas las compras desbloqueadas por el rango de edad de 13 a 17 años de Google Play (con el control parental de Google Play, en Android): el desbloqueo también vale en PC, donde no hay aprobación de cada compra por parte del responsable. Tu edad y tu rango de edad nunca van a nuestro servidor.
 - **Vale la verificación más reciente:** si una fuente oficial indica que eres menor de edad después de un desbloqueo, el apodo escrito y las compras con dinero se bloquean hasta una nueva verificación.
 - Si no se informa la edad, el juego aplica la opción más protectora: el apodo generado al azar y ninguna compra con dinero. El modo en línea sigue las reglas de "13 a 17 años y edad no informada" (consulta "Niños y adolescentes").
 

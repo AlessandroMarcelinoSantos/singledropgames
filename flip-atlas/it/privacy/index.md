@@ -93,7 +93,7 @@ L'account può avere un accesso di ogni tipo: uno di Google, uno di Apple e uno 
   - la fascia non viene registrata;
   - non esce dal dispositivo;
   - non viene inviata al nostro server.
-- **Cosa va al tuo account:** solo i permessi che la tua età sblocca ("può scrivere un nickname: sì" e "può acquistare con denaro: sì"), con la fonte (Google Play, Google, Apple o KWS) e la data. Così valgono su tutti i dispositivi dell'account, compresi gli acquisti sbloccati dalla fascia d'età da 13 a 17 anni di Google Play, con il controllo genitori di Google Play, che valgono anche su PC. La tua età e la tua fascia d'età non vanno mai al nostro server.
+- **Cosa va al tuo account:** solo i permessi che la tua età sblocca ("può scrivere un nickname: sì" e "può acquistare con denaro: sì"), con la fonte (Google Play, Google, Apple o KWS) e la data. Così valgono su tutti i dispositivi dell'account, compresi gli acquisti sbloccati dalla fascia d'età da 13 a 17 anni di Google Play (con il controllo genitori di Google Play, su Android): lo sblocco vale anche su PC, dove non c'è l'approvazione di ogni acquisto da parte del genitore o tutore. La tua età e la tua fascia d'età non vanno mai al nostro server.
 - **Vale la verifica più recente:** se una fonte ufficiale dice che sei minorenne dopo uno sblocco, il nickname personalizzato e gli acquisti con denaro si chiudono fino a una nuova verifica.
 - Se l'età non è comunicata, il gioco sceglie l'opzione più protettiva: il nickname casuale e nessun acquisto con denaro. L'online segue le regole di "Da 13 a 17 anni ed età non comunicata" (vedi "Bambini e adolescenti").
 

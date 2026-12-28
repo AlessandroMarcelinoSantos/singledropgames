@@ -93,7 +93,7 @@ Akun dapat memiliki satu login dari setiap jenis: satu dari Google, satu dari Ap
   - kelompok usia tidak direkam;
   - informasi itu tidak keluar dari perangkat;
   - informasi itu tidak dikirim ke server kami.
-- **Yang masuk ke akun Anda:** hanya izin yang dibuka oleh usia Anda ("boleh mengetik nama panggilan: ya" dan "boleh membeli dengan uang: ya"), beserta sumbernya (Google Play, Google, Apple, atau KWS) dan tanggalnya. Dengan begitu, izin tersebut berlaku di semua perangkat pada akun, termasuk pembelian yang dibuka oleh kelompok usia 13 hingga 17 tahun dari Google Play, dengan kontrol orang tua Google Play, dan pembelian itu juga berlaku di PC. Usia dan kelompok usia Anda tidak pernah dikirim ke server kami.
+- **Yang masuk ke akun Anda:** hanya izin yang dibuka oleh usia Anda ("boleh mengetik nama panggilan: ya" dan "boleh membeli dengan uang: ya"), beserta sumbernya (Google Play, Google, Apple, atau KWS) dan tanggalnya. Dengan begitu, izin tersebut berlaku di semua perangkat pada akun, termasuk pembelian yang dibuka oleh kelompok usia 13 hingga 17 tahun dari Google Play (dengan kontrol orang tua Google Play, di Android): izin itu juga berlaku di PC, tempat tidak ada persetujuan orang tua atau wali untuk setiap pembelian. Usia dan kelompok usia Anda tidak pernah dikirim ke server kami.
 - **Pemeriksaan terbaru yang berlaku:** jika sumber resmi menyatakan Anda di bawah umur setelah izin dibuka, nama panggilan yang diketik dan pembelian dengan uang ditutup sampai ada pemeriksaan baru.
 - Tanpa informasi usia, game memilih opsi yang paling protektif: nama panggilan acak dan tanpa pembelian dengan uang. Fitur online mengikuti aturan "13 hingga 17 tahun dan usia tidak diketahui" (lihat "Anak-anak dan remaja").
 

@@ -92,7 +92,7 @@ Hesapta her türden birer giriş olabilir: bir Google, bir Apple ve bir Steam gi
   - yaş aralığı kaydedilmez;
   - cihazdan çıkmaz;
   - sunucumuza gönderilmez.
-- **Hesabınıza gidenler:** yalnızca yaşınızın açtığı izinler ("takma ad yazabilir: evet" ve "parayla satın alabilir: evet"), kaynak (Google Play, Google, Apple veya KWS) ve tarihle birlikte. Böylece bu izinler aynı hesabın kullanıldığı her cihazda geçerli olur; Google Play ebeveyn denetimleriyle Google Play'in 13–17 yaş aralığının açtığı satın almalar da buna dahildir ve PC'de de geçerlidir. Yaşınız ve yaş aralığınız asla sunucumuza gitmez.
+- **Hesabınıza gidenler:** yalnızca yaşınızın açtığı izinler ("takma ad yazabilir: evet" ve "parayla satın alabilir: evet"), kaynak (Google Play, Google, Apple veya KWS) ve tarihle birlikte. Böylece bu izinler aynı hesabın kullanıldığı her cihazda geçerli olur; Google Play'in 13–17 yaş aralığının açtığı satın almalar da (Android'de Google Play ebeveyn denetimleriyle) buna dahildir: bu izin PC'de de geçerlidir, ancak PC'de her satın alma için ebeveyn veya vasi onayı yoktur. Yaşınız ve yaş aralığınız asla sunucumuza gitmez.
 - **En son kontrol geçerlidir:** kilit açıldıktan sonra resmî bir kaynak yaşınızın yetmediğini bildirirse, yazılan takma ad ve parayla satın almalar yeni bir kontrole kadar kapanır.
 - Yaş bildirilmezse oyun en koruyucu seçeneği uygular: rastgele takma ad ve parayla satın alma yok. Çevrimiçi oyun ise "13–17 yaş ve yaşı bildirilmeyenler" kurallarına uyar (bkz. "Çocuklar ve ergenler").
 

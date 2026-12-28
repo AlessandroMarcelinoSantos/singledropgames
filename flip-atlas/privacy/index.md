@@ -90,7 +90,7 @@ The account can have one sign-in of each kind: one from Google, one from Apple, 
   - the age range is not saved;
   - it never leaves the device;
   - it is not sent to our server.
-- **What goes to your account:** only the permissions your age unlocks ("can type a nickname: yes" and "can buy with money: yes"), with the source (Google Play, Google, Apple, or KWS) and the date. That way, they work on every device on the account, including purchases unlocked by Google Play's 13 to 17 age range, with Google Play's parental controls, which also work on PC. Your age and age range never go to our server.
+- **What goes to your account:** only the permissions your age unlocks ("can type a nickname: yes" and "can buy with money: yes"), with the source (Google Play, Google, Apple, or KWS) and the date. That way, they work on every device on the account, including purchases unlocked by Google Play's 13 to 17 age range (with Google Play's parental controls, on Android): the unlock also works on PC, where there is no parent's approval for each purchase. Your age and age range never go to our server.
 - **The most recent check applies:** if an official source says you are under age after an unlock, the typed nickname and purchases with money close until a new check.
 - If no age is provided, the game takes the most protective option: the random nickname and no purchases with money. Online play follows the "13 to 17 and age not provided" rules (see "Children and teens").
 
