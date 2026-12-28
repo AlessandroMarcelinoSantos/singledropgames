@@ -153,7 +153,9 @@ Cuando entras al VERSUS en línea, el juego se conecta al servidor de Single Dro
 **El apodo:** cada jugador recibe un apodo generado al azar por el juego, formado por palabras del propio juego, que no identifica a nadie. Quien tiene 18 años o más, o la aprobación del responsable a través de Google Play, puede cambiarlo por un apodo escrito (consulta "Apodos y denuncias"). No hay chat entre jugadores: el apodo es el único texto que un jugador ve del otro.
 
 **Vincular a Play Juegos (opcional):** para recuperar tu cuenta en línea en otro dispositivo, puedes vincularla a tu perfil de Google Play Juegos. Sin esto, la cuenta sigue siendo anónima.
-- Play Juegos solo se activa cuando tocas "Iniciar sesión con Google", nunca al abrir el juego.
+- **Al abrir el juego,** si el dispositivo tiene un perfil de Play Juegos, el propio Google Play Juegos puede iniciar sesión solo y mostrar un aviso de bienvenida con tu nombre de jugador y tu nivel. Ese aviso es de Google: Flip Atlas no lee tu perfil en ese momento, no se vincula nada a tu cuenta del juego y no se envía nada a nuestro servidor. Esto no ocurre cuando Google Play informa que la cuenta es de un niño menor de 13 años.
+- **La vinculación** solo ocurre cuando tocas "Iniciar sesión con Google". Solo entonces el juego recibe de Play Juegos el código de jugador.
+- Google Play Juegos recopila, por su cuenta, datos de diagnóstico y de uso para mantener el servicio en funcionamiento, como se describe en la [política de privacidad de Google](https://policies.google.com/privacy).
 - Nuestro servidor guarda solo el código de jugador que Play Juegos crea para Flip Atlas. No guardamos tu nombre, correo electrónico ni foto de perfil, y nada de tu perfil de Play Juegos aparece para otros jugadores.
 - El inicio de sesión y el perfil son de Google y siguen la [política de privacidad de Google](https://policies.google.com/privacy).
 - En las cuentas supervisadas de niños, el perfil de Play Juegos depende de la aprobación del responsable en Family Link.

@@ -154,7 +154,9 @@ Quando entri nel VERSUS online, il gioco si collega al server di Single Drop Gam
 **Il nickname:** ogni giocatore riceve un nickname casuale generato dal gioco, formato da parole del gioco stesso, che non identifica nessuno. Chi ha 18 anni o più, o l'approvazione del genitore o tutore tramite Google Play, può sostituirlo con un nickname personalizzato (vedi "Nickname e segnalazioni"). Non c'è chat tra giocatori: il nickname è l'unico testo che un giocatore vede dell'altro.
 
 **Collegare a Play Giochi (facoltativo):** per recuperare il tuo account online su un altro dispositivo, puoi collegarlo al tuo profilo Google Play Giochi. Altrimenti l'account resta anonimo.
-- Play Giochi viene attivato solo quando tocchi "Accedi con Google", mai all'apertura del gioco.
+- **All'apertura del gioco,** se il dispositivo ha un profilo Play Giochi, Google Play Giochi può accedere da solo e mostrare un messaggio di benvenuto con il tuo nome giocatore e il tuo livello. Quel messaggio è di Google: Flip Atlas non legge il tuo profilo in quel momento, nulla viene collegato al tuo account del gioco e nulla viene inviato al nostro server. Questo non succede quando Google Play indica che l'account appartiene a un bambino sotto i 13 anni.
+- **Il collegamento** avviene solo quando tocchi "Accedi con Google". Solo allora il gioco riceve da Play Giochi il codice giocatore.
+- Google Play Giochi raccoglie, per conto proprio, dati di diagnostica e di utilizzo per mantenere attivo il servizio, come descritto nelle [norme sulla privacy di Google](https://policies.google.com/privacy).
 - Il nostro server conserva solo il codice giocatore che Play Giochi crea per Flip Atlas. Non conserviamo il tuo nome, la tua e-mail né la foto del profilo, e nulla del tuo profilo Play Giochi è visibile agli altri giocatori.
 - L'accesso e il profilo sono di Google e seguono le [norme sulla privacy di Google](https://policies.google.com/privacy).
 - Negli account supervisionati dei bambini, il profilo Play Giochi dipende dall'approvazione del genitore o tutore in Family Link.

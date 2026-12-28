@@ -153,7 +153,9 @@ Hesapta her türden birer giriş olabilir: bir Google, bir Apple ve bir Steam gi
 **Takma ad:** her oyuncu, oyunun kendi kelimelerinden oluşan, kimseyi tanımlamayan ve oyunun rastgele belirlediği bir takma ad alır. 18 yaşında veya daha büyük olanlar ya da Google Play üzerinden ebeveyn veya vasi onayına sahip olanlar bunu kendi yazdıkları bir takma adla değiştirebilir (bkz. "Takma adlar ve şikayetler"). Oyuncular arasında sohbet yoktur: takma ad, bir oyuncunun diğerinden gördüğü tek metindir.
 
 **Play Oyunlar'a bağlama (isteğe bağlı):** çevrimiçi hesabınızı başka bir cihazda geri yükleyebilmek için onu Google Play Oyunlar profilinize bağlayabilirsiniz. Bağlamazsanız hesap anonim kalmaya devam eder.
-- Play Oyunlar yalnızca "Google'da oturum aç" düğmesine dokunduğunuzda devreye girer; oyunu açtığınızda asla devreye girmez.
+- **Oyunu açtığınızda,** cihazda bir Play Oyunlar profili varsa Google Play Oyunlar kendiliğinden oturum açabilir ve oyuncu adınızı ve seviyenizi gösteren bir hoş geldiniz mesajı gösterebilir. Bu mesaj Google'a aittir: Flip Atlas o anda profilinizi okumaz, oyun hesabınıza hiçbir şey bağlanmaz ve sunucumuza hiçbir şey gönderilmez. Google Play hesabın 13 yaşından küçük bir çocuğa ait olduğunu bildirdiğinde bu olmaz.
+- **Bağlama** yalnızca "Google'da oturum aç" düğmesine dokunduğunuzda gerçekleşir. Oyun, oyuncu kodunu Play Oyunlar'dan ancak o zaman alır.
+- Google Play Oyunlar, hizmetin çalışmasını sağlamak için kendi adına teşhis ve kullanım verileri toplar; bu, [Google gizlilik politikasında](https://policies.google.com/privacy) açıklanmıştır.
 - Sunucumuz yalnızca Play Oyunlar'ın Flip Atlas için oluşturduğu oyuncu kodunu saklar. Adınızı, e-postanızı veya profil fotoğrafınızı saklamayız ve Play Oyunlar profilinizden hiçbir şey diğer oyunculara görünmez.
 - Giriş ve profil Google'a aittir ve [Google gizlilik politikasına](https://policies.google.com/privacy) tabidir.
 - Çocukların denetlenen hesaplarında Play Oyunlar profili, ebeveynin veya vasinin Family Link'teki onayına bağlıdır.

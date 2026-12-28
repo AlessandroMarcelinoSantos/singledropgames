@@ -154,7 +154,9 @@ Gdy wchodzisz do VERSUS online, gra łączy się z serwerem Single Drop Games. P
 **Pseudonim:** każdy gracz otrzymuje pseudonim wylosowany przez grę, złożony ze słów pochodzących z samej gry, który nikogo nie identyfikuje. Osoby, które mają 18 lat lub więcej, albo mają zgodę opiekuna przez Google Play, mogą zamienić go na wpisany pseudonim (zob. „Pseudonimy i zgłoszenia”). Między graczami nie ma czatu: pseudonim jest jedynym tekstem, jaki jeden gracz widzi od drugiego.
 
 **Połączenie z Grami Play (opcjonalne):** aby móc odzyskać swoje konto online na innym urządzeniu, możesz połączyć je ze swoim profilem w Grach Google Play. Bez tego konto pozostaje anonimowe.
-- Gry Play są uruchamiane tylko po dotknięciu „Zaloguj się przez Google”, nigdy przy otwieraniu gry.
+- **Przy otwieraniu gry,** jeśli na urządzeniu jest profil Gier Play, Gry Google Play mogą same się zalogować i wyświetlić powitanie z Twoją nazwą gracza i poziomem. To powitanie pochodzi od Google: Flip Atlas nie odczytuje wtedy Twojego profilu, nic nie zostaje połączone z Twoim kontem w grze i nic nie jest wysyłane na nasz serwer. Nie dzieje się tak, gdy Google Play informuje, że konto należy do dziecka poniżej 13 lat.
+- **Połączenie** następuje tylko po dotknięciu „Zaloguj się przez Google”. Dopiero wtedy gra otrzymuje od Gier Play kod gracza.
+- Gry Google Play same zbierają dane diagnostyczne i dane o użyciu, aby usługa działała, jak opisano w [polityce prywatności Google](https://policies.google.com/privacy).
 - Nasz serwer przechowuje tylko kod gracza, który tworzą Gry Play dla Flip Atlas. Nie przechowujemy Twojego imienia, adresu e-mail ani zdjęcia profilowego, a nic z Twojego profilu Gier Play nie jest widoczne dla innych graczy.
 - Logowanie i profil należą do Google i podlegają [polityce prywatności Google](https://policies.google.com/privacy).
 - Na nadzorowanych kontach dzieci profil Gier Play wymaga zgody opiekuna w Family Link.

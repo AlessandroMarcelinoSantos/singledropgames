@@ -154,7 +154,9 @@ Quand vous entrez dans le VERSUS en ligne, le jeu se connecte au serveur de Sing
 **Le pseudo :** chaque joueur reçoit un pseudo tiré au sort par le jeu, formé de mots du jeu lui-même, qui n'identifie personne. Les personnes de 18 ans ou plus, ou avec l'approbation du parent ou tuteur via Google Play, peuvent le remplacer par un pseudo saisi (voir « Pseudos et signalements »). Il n'y a pas de discussion entre joueurs : le pseudo est le seul texte qu'un joueur voit de l'autre.
 
 **Associer à Play Jeux (facultatif) :** pour récupérer votre compte en ligne sur un autre appareil, vous pouvez l'associer à votre profil Google Play Jeux. Sans cela, le compte reste anonyme.
-- Play Jeux n'est sollicité que lorsque vous touchez « Se connecter avec Google », jamais à l'ouverture du jeu.
+- **À l'ouverture du jeu,** si l'appareil a un profil Play Jeux, Google Play Jeux peut se connecter tout seul et afficher un message de bienvenue avec votre nom de joueur et votre niveau. Ce message vient de Google : Flip Atlas ne lit pas votre profil à ce moment-là, rien n'est associé à votre compte du jeu et rien n'est envoyé à notre serveur. Cela n'arrive pas lorsque Google Play indique que le compte appartient à un enfant de moins de 13 ans.
+- **L'association** n'a lieu que lorsque vous touchez « Se connecter avec Google ». C'est seulement à ce moment-là que le jeu reçoit de Play Jeux le code de joueur.
+- Google Play Jeux collecte, de son côté, des données de diagnostic et d'utilisation pour assurer le fonctionnement du service, comme le décrivent les [règles de confidentialité de Google](https://policies.google.com/privacy).
 - Notre serveur conserve uniquement le code de joueur que Play Jeux crée pour Flip Atlas. Nous ne conservons ni votre nom, ni votre e-mail, ni votre photo de profil, et rien de votre profil Play Jeux n'est visible par les autres joueurs.
 - La connexion et le profil relèvent de Google et suivent les [règles de confidentialité de Google](https://policies.google.com/privacy).
 - Sur les comptes supervisés d'enfants, le profil Play Jeux dépend de l'approbation du parent ou tuteur dans Family Link.

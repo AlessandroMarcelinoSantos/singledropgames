@@ -154,7 +154,9 @@ Saat Anda masuk ke VERSUS online, game terhubung ke server Single Drop Games. Ko
 **Nama panggilan:** setiap pemain menerima nama panggilan yang diundi oleh game, terdiri dari kata-kata dari game itu sendiri, yang tidak mengidentifikasi siapa pun. Yang berusia 18 tahun atau lebih, atau dengan persetujuan orang tua atau wali melalui Google Play, dapat menggantinya dengan nama panggilan yang diketik (lihat "Nama panggilan dan laporan"). Tidak ada percakapan antarpemain: nama panggilan adalah satu-satunya teks yang dilihat seorang pemain dari pemain lain.
 
 **Menautkan ke Play Game (opsional):** untuk memulihkan akun online Anda di perangkat lain, Anda dapat menautkannya ke profil Google Play Game Anda. Tanpa itu, akun tetap anonim.
-- Play Game hanya dipanggil saat Anda mengetuk "Login dengan Google", tidak pernah saat membuka game.
+- **Saat membuka game,** jika perangkat memiliki profil Play Game, Google Play Game sendiri dapat login secara otomatis dan menampilkan pesan sambutan dengan nama pemain dan level Anda. Pesan itu berasal dari Google: Flip Atlas tidak membaca profil Anda saat itu, tidak ada yang ditautkan ke akun game Anda, dan tidak ada yang dikirim ke server kami. Hal ini tidak terjadi jika Google Play memberi tahu bahwa akun tersebut milik anak di bawah 13 tahun.
+- **Penautan** hanya terjadi saat Anda mengetuk "Login dengan Google". Baru saat itulah game menerima kode pemain dari Play Game.
+- Google Play Game mengumpulkan sendiri data diagnostik dan penggunaan agar layanan tetap berjalan, seperti dijelaskan dalam [kebijakan privasi Google](https://policies.google.com/privacy).
 - Server kami hanya menyimpan kode pemain yang dibuat Play Game untuk Flip Atlas. Kami tidak menyimpan nama, e-mail, maupun foto profil Anda, dan tidak ada apa pun dari profil Play Game Anda yang terlihat oleh pemain lain.
 - Login dan profil adalah milik Google dan mengikuti [kebijakan privasi Google](https://policies.google.com/privacy).
 - Pada akun anak yang diawasi, profil Play Game bergantung pada persetujuan orang tua atau wali di Family Link.
