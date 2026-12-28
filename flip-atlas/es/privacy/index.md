@@ -74,7 +74,7 @@ La cuenta puede tener un inicio de sesión de cada tipo: uno de Google, uno de A
 - Las monedas y los potenciadores comprados y todavía no usados se suman. Las monedas y los potenciadores gratuitos del dispositivo no se suman; solo pasan los premios de nivel que la cuenta con el inicio de sesión todavía no recibió.
 - La cuenta que sale se desvincula. El resto se queda 30 días en el servidor, solo para que el soporte pueda deshacer un error, y después se borra.
 
-## Las compras con dinero
+## Las compras con dinero {#compras}
 
 - En la TIENDA, puedes comprar monedas y potenciadores con dinero, a través de la tienda de tu dispositivo: Google Play en Android, la App Store en iPhone y iPad, y Steam en la versión de Steam. El pago se hace en la tienda: el juego y nuestro servidor nunca ven la tarjeta ni otros datos de pago.
 - Para comprar, la cuenta del juego debe tener un inicio de sesión. Así, lo que compraste no se pierde si cambias de dispositivo.
@@ -84,7 +84,7 @@ La cuenta puede tener un inicio de sesión de cada tipo: uno de Google, uno de A
 - Lo que se compra se gasta al final: el juego usa primero las monedas y los potenciadores que ganaste jugando.
 - **Reembolso:** si la tienda (Google Play, la App Store o Steam) reembolsa una compra, lo comprado sale de la cuenta. En la TIENDA, al tocar el saldo se abre la ventana SALDO, que muestra lo que se compró y todavía no se usó. Su botón SOLICITAR REEMBOLSO abre un correo electrónico a contact@singledropgames.com que ya incluye el código de la cuenta. Los padres o responsables también pueden solicitar el reembolso del saldo comprado y no usado escribiendo directamente a esa dirección, con el código de la cuenta o el número de pedido de la tienda. Por el mismo correo electrónico, puedes preguntar cuánto del saldo comprado todavía no se usó.
 
-## El rango de edad
+## El rango de edad {#idade}
 
 - Al abrirse, el juego le pregunta a Google Play el rango de edad de la cuenta (por ejemplo, "18 años o más"). La respuesta solo llega si la persona o el responsable eligió compartirla con las apps.
 - Sirve solo para adaptar el juego a la edad: por ejemplo, solo quien tiene 18 años o más, o la aprobación del responsable, puede escribir un apodo, las compras con dinero solo se realizan con la edad verificada, y los menores de 13 años juegan sin modo en línea y sin compras con dinero (consulta "Niños y adolescentes"). Junto con el rango, Google Play informa si el responsable aprobó el modo en línea, las compras y un apodo escrito, en las cuentas supervisadas, en los países donde se informa esta aprobación.

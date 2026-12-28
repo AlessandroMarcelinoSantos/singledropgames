@@ -75,7 +75,7 @@ Le compte peut avoir une connexion de chaque type : une de Google, une d'Apple 
 - Les pièces et les bonus achetés et pas encore utilisés s'additionnent. Les pièces et les bonus gratuits de l'appareil ne s'additionnent pas ; seules les récompenses de niveau que le compte avec la connexion n'a pas encore reçues sont transférées.
 - Le compte qui part est dissocié. Le reste est conservé 30 jours sur le serveur, uniquement pour que l'assistance puisse annuler une erreur, puis il est supprimé.
 
-## Les achats avec de l'argent réel
+## Les achats avec de l'argent réel {#compras}
 
 - Dans la BOUTIQUE, vous pouvez acheter des pièces et des bonus avec de l'argent réel, via la boutique de votre appareil : Google Play sur Android, l'App Store sur iPhone et iPad, et Steam dans la version Steam. Le paiement s'effectue dans la boutique : le jeu et notre serveur ne voient jamais la carte ni les autres données de paiement.
 - Pour acheter, le compte du jeu doit avoir une connexion. Ainsi, ce que vous avez acheté n'est pas perdu si vous changez d'appareil.
@@ -85,7 +85,7 @@ Le compte peut avoir une connexion de chaque type : une de Google, une d'Apple 
 - Ce qui est acheté est dépensé en dernier : le jeu utilise d'abord les pièces et les bonus que vous avez gagnés en jouant.
 - **Remboursement :** si la boutique (Google Play, l'App Store ou Steam) rembourse un achat, ce qui a été acheté est retiré du compte. Dans la BOUTIQUE, toucher le solde ouvre la fenêtre SOLDE, qui affiche ce qui a été acheté et n'a pas encore été utilisé. Son bouton DEMANDER UN REMBOURSEMENT ouvre un e-mail à contact@singledropgames.com contenant déjà le code du compte. Les parents ou tuteurs peuvent aussi demander le remboursement du solde acheté et non utilisé en écrivant directement à cette adresse, avec le code du compte ou le numéro de commande de la boutique. Par ce même e-mail, vous pouvez demander quelle part du solde acheté n'a pas encore été utilisée.
 
-## La tranche d'âge
+## La tranche d'âge {#idade}
 
 - À l'ouverture, le jeu demande à Google Play la tranche d'âge du compte (par exemple, « 18 ans ou plus »). La réponse n'arrive que si la personne ou son parent ou tuteur a choisi de la partager avec les applications.
 - Elle sert uniquement à adapter le jeu à l'âge : par exemple, seules les personnes de 18 ans ou plus, ou avec l'approbation du parent ou tuteur, peuvent saisir un pseudo, les achats avec de l'argent réel n'ont lieu qu'avec un âge vérifié, et les moins de 13 ans jouent sans le jeu en ligne et sans achats avec de l'argent réel (voir « Enfants et adolescents »). En même temps, Google Play indique si le parent ou tuteur a approuvé le jeu en ligne, les achats et un pseudo saisi, sur les comptes supervisés, dans les pays où cette approbation est indiquée.

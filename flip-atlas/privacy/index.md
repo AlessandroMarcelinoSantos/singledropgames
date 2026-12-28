@@ -72,7 +72,7 @@ The account can have one sign-in of each kind: one from Google, one from Apple, 
 - Purchased coins and power-ups you haven't used yet add up. Free coins and power-ups from the device don't; only level rewards the account with the sign-in hasn't received yet come over.
 - The account that leaves is unlinked. The rest of it stays on the server for 30 days, only so support can undo a mistake, and is then deleted.
 
-## Purchases with money
+## Purchases with money {#compras}
 
 - In the SHOP, you can buy coins and power-ups with money through your device's store: Google Play on Android, the App Store on iPhone and iPad, and Steam in the Steam version. Payment happens in the store: the game and our server never see your card or any other payment details.
 - To buy, your game account must have a sign-in. That way, what you bought isn't lost if you change devices.
@@ -82,7 +82,7 @@ The account can have one sign-in of each kind: one from Google, one from Apple, 
 - Purchased items are spent last: the game uses the coins and power-ups you earned by playing first.
 - **Refunds:** if the store (Google Play, the App Store, or Steam) refunds a purchase, what was bought is removed from the account. In the SHOP, tapping your balance opens the BALANCE window, which shows what was bought and hasn't been used yet. Its REQUEST REFUND button opens an email to contact@singledropgames.com with the account code already filled in. Parents or guardians can also ask for a refund of the purchased balance that hasn't been used by writing directly to that address, with the account code or the store's order number. At the same email, you can ask how much of your purchased balance is still unused.
 
-## Age range
+## Age range {#idade}
 
 - When it starts, the game asks Google Play for the account's age range (for example, "18 or older"). Google Play only answers if the user or their parent has chosen to share it with apps.
 - It is used only to make the game appropriate for the player's age: for example, only players 18 or older, or with a parent's approval, can type a nickname, purchases with money only happen with a verified age, and children under 13 play without online features or purchases with money (see "Children and teens"). Along with it, on supervised accounts, Google Play reports whether a parent approved online play, purchases, and a typed nickname, in the countries where this approval is reported.

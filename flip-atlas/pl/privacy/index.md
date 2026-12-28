@@ -75,7 +75,7 @@ Konto może mieć po jednym logowaniu każdego rodzaju: jedno przez Google, jedn
 - Kupione i jeszcze niewykorzystane monety oraz wzmocnienia sumują się. Darmowe monety i wzmocnienia z urządzenia się nie sumują; przechodzą tylko nagrody za poziomy, których konto z logowaniem jeszcze nie otrzymało.
 - Opuszczane konto zostaje odłączone. Reszta pozostaje na serwerze przez 30 dni, wyłącznie po to, aby pomoc techniczna mogła cofnąć błąd, a następnie jest usuwana.
 
-## Zakupy za prawdziwe pieniądze
+## Zakupy za prawdziwe pieniądze {#compras}
 
 - W zakładce SKLEP możesz kupić monety i wzmocnienia za prawdziwe pieniądze, przez sklep Twojego urządzenia: Google Play na Androidzie, App Store na iPhonie i iPadzie oraz Steam w wersji na Steam. Płatność odbywa się w sklepie: gra i nasz serwer nigdy nie widzą karty ani innych danych płatniczych.
 - Aby dokonać zakupu, konto gry musi mieć logowanie. Dzięki temu Twoje zakupy nie przepadną, jeśli zmienisz urządzenie.
@@ -85,7 +85,7 @@ Konto może mieć po jednym logowaniu każdego rodzaju: jedno przez Google, jedn
 - Zakupione produkty są wykorzystywane na końcu: gra najpierw zużywa monety i wzmocnienia zdobyte w grze.
 - **Zwrot pieniędzy:** jeśli sklep (Google Play, App Store lub Steam) zwróci pieniądze za zakup, zakupione produkty zostaną usunięte z konta. W zakładce SKLEP dotknięcie salda otwiera okno SALDO, które pokazuje, co zostało kupione i nie zostało jeszcze wykorzystane. Znajdujący się w nim przycisk POPROŚ O ZWROT otwiera wiadomość e-mail do contact@singledropgames.com z już wpisanym kodem konta. Rodzice lub opiekunowie mogą również poprosić o zwrot za kupione i niewykorzystane saldo, pisząc bezpośrednio na ten adres i podając kod konta lub numer zamówienia w sklepie. Pod tym samym adresem e-mail możesz zapytać, jaka część kupionego salda nie została jeszcze wykorzystana.
 
-## Przedział wiekowy
+## Przedział wiekowy {#idade}
 
 - Po uruchomieniu gra pyta Google Play o przedział wiekowy konta (na przykład „18 lat lub więcej”). Odpowiedź przychodzi tylko wtedy, gdy dana osoba lub jej opiekun zdecydowali się udostępniać ją aplikacjom.
 - Przedział ten służy wyłącznie do dostosowania gry do wieku: na przykład tylko osoby, które mają 18 lat lub więcej, albo mają zgodę opiekuna, mogą wpisać pseudonim, zakupy za prawdziwe pieniądze są możliwe tylko przy zweryfikowanym wieku, a osoby poniżej 13 lat grają bez trybu online i bez zakupów za prawdziwe pieniądze (zob. „Dzieci i młodzież”). Wraz z nim Google Play informuje, czy na kontach nadzorowanych opiekun zatwierdził tryb online, zakupy i wpisany pseudonim, w krajach, w których ta zgoda jest przekazywana.

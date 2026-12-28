@@ -75,7 +75,7 @@ L'account può avere un accesso di ogni tipo: uno di Google, uno di Apple e uno 
 - Le monete e i potenziamenti acquistati e non ancora usati si sommano. Le monete e i potenziamenti gratuiti del dispositivo non si sommano; passano solo i premi dei livelli che l'account con l'accesso non ha ancora ricevuto.
 - L'account che esce viene scollegato. Il resto rimane sul server per 30 giorni, solo perché l'assistenza possa annullare un errore, e poi viene cancellato.
 
-## Gli acquisti con denaro
+## Gli acquisti con denaro {#compras}
 
 - Nel NEGOZIO puoi acquistare monete e potenziamenti con denaro, tramite lo store del tuo dispositivo: Google Play su Android, l'App Store su iPhone e iPad, e Steam nella versione Steam. Il pagamento avviene nello store: il gioco e il nostro server non vedono mai la carta né altri dati di pagamento.
 - Per acquistare, l'account del gioco deve avere un accesso. Così, ciò che hai acquistato non va perso se cambi dispositivo.
@@ -85,7 +85,7 @@ L'account può avere un accesso di ogni tipo: uno di Google, uno di Apple e uno 
 - Ciò che è acquistato viene speso per ultimo: il gioco usa prima le monete e i potenziamenti che hai guadagnato giocando.
 - **Rimborso:** se lo store (Google Play, l'App Store o Steam) rimborsa un acquisto, ciò che è stato acquistato viene tolto dall'account. Nel NEGOZIO, toccando il saldo si apre la finestra SALDO, che mostra ciò che è stato acquistato e non è ancora stato usato. Il suo pulsante RICHIEDI RIMBORSO apre un'e-mail a contact@singledropgames.com con il codice dell'account già inserito. Anche i genitori o tutori possono chiedere il rimborso del saldo acquistato e non usato scrivendo direttamente a questo indirizzo, con il codice dell'account o il numero dell'ordine dello store. Con la stessa e-mail puoi chiedere quanta parte del saldo acquistato non è ancora stata usata.
 
-## La fascia d'età
+## La fascia d'età {#idade}
 
 - All'apertura, il gioco chiede a Google Play la fascia d'età dell'account (per esempio, "18 anni o più"). La risposta arriva solo se la persona o il genitore o tutore ha scelto di condividerla con le app.
 - Serve solo ad adattare il gioco all'età: per esempio, solo chi ha 18 anni o più, o l'approvazione del genitore o tutore, può scrivere un nickname, gli acquisti con denaro avvengono solo con l'età verificata, e i minori di 13 anni giocano senza online e senza acquisti con denaro (vedi "Bambini e adolescenti"). Insieme alla fascia, negli account supervisionati, Google Play comunica se il genitore o tutore ha approvato l'online, gli acquisti e un nickname personalizzato, nei paesi in cui questa approvazione viene comunicata.

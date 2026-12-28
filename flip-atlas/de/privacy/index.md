@@ -75,7 +75,7 @@ Das Konto kann eine Anmeldung jeder Art haben: eine von Google, eine von Apple u
 - Gekaufte und noch nicht genutzte Münzen und Power-ups werden zusammengezählt. Kostenlose Münzen und Power-ups des Geräts nicht; übernommen werden nur Level-Belohnungen, die das Konto mit der Anmeldung noch nicht erhalten hat.
 - Beim Konto, das wegfällt, wird die Verknüpfung aufgehoben. Der Rest bleibt 30 Tage auf dem Server, nur damit der Support einen Fehler rückgängig machen kann, und wird dann gelöscht.
 
-## Käufe mit Echtgeld
+## Käufe mit Echtgeld {#compras}
 
 - Im SHOP kannst du Münzen und Power-ups mit Echtgeld über den Store deines Geräts kaufen: Google Play auf Android, den App Store auf iPhone und iPad und Steam in der Steam-Version. Die Zahlung erfolgt im Store: Das Spiel und unser Server sehen nie deine Karte oder andere Zahlungsdaten.
 - Zum Kaufen muss das Spielkonto eine Anmeldung haben. So geht das Gekaufte nicht verloren, wenn du das Gerät wechselst.
@@ -85,7 +85,7 @@ Das Konto kann eine Anmeldung jeder Art haben: eine von Google, eine von Apple u
 - Gekauftes wird zuletzt verbraucht: Das Spiel nutzt zuerst die Münzen und Power-ups, die du beim Spielen verdient hast.
 - **Erstattung:** Wenn der Store (Google Play, der App Store oder Steam) einen Kauf erstattet, wird das Gekaufte vom Konto entfernt. Im SHOP öffnet ein Tippen auf das Guthaben das Fenster GUTHABEN, das zeigt, was gekauft und noch nicht verbraucht wurde. Dessen Button ERSTATTUNG ANFORDERN öffnet eine E-Mail an contact@singledropgames.com, in der der Kontocode bereits eingetragen ist. Eltern oder Erziehungsberechtigte können die Erstattung des gekauften und nicht verbrauchten Guthabens auch direkt per E-Mail an diese Adresse anfordern, mit dem Kontocode oder der Bestellnummer des Stores. Über dieselbe E-Mail-Adresse kannst du fragen, wie viel vom gekauften Guthaben noch nicht verbraucht ist.
 
-## Die Altersgruppe
+## Die Altersgruppe {#idade}
 
 - Beim Start fragt das Spiel bei Google Play die Altersgruppe des Kontos ab (zum Beispiel „18 Jahre oder älter“). Eine Antwort kommt nur, wenn die Person oder die erziehungsberechtigte Person entschieden hat, sie mit Apps zu teilen.
 - Sie dient nur dazu, das Spiel an das Alter anzupassen: Zum Beispiel darf nur, wer 18 Jahre oder älter ist oder die Genehmigung der erziehungsberechtigten Person hat, einen Spitznamen eingeben, Käufe mit Echtgeld gibt es nur mit verifiziertem Alter, und Kinder unter 13 Jahren spielen ohne Online-Modus und ohne Käufe mit Echtgeld (siehe „Kinder und Jugendliche“). Zusammen mit ihr teilt Google Play bei beaufsichtigten Konten mit, ob die erziehungsberechtigte Person den Online-Modus, die Käufe und einen eingegebenen Spitznamen genehmigt hat, in den Ländern, in denen diese Genehmigung mitgeteilt wird.

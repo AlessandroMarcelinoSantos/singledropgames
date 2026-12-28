@@ -74,7 +74,7 @@ Hesapta her türden birer giriş olabilir: bir Google, bir Apple ve bir Steam gi
 - Satın alınan ve henüz kullanılmamış jetonlar ve güçlendiriciler toplanır. Cihazdaki ücretsiz jetonlar ve güçlendiriciler toplanmaz; yalnızca girişin bulunduğu hesabın henüz almadığı bölüm ödülleri aktarılır.
 - Ayrılan hesabın bağlantısı kaldırılır. Geri kalanı, yalnızca destek ekibinin bir hatayı geri alabilmesi için 30 gün sunucuda kalır ve sonra silinir.
 
-## Parayla satın almalar
+## Parayla satın almalar {#compras}
 
 - MAĞAZA'da cihazınızın mağazası üzerinden parayla jeton ve güçlendirici satın alabilirsiniz: Android'de Google Play, iPhone ve iPad'de App Store, Steam sürümünde Steam. Ödeme mağazada yapılır: oyun ve sunucumuz kartınızı veya diğer ödeme bilgilerinizi hiçbir zaman görmez.
 - Satın alma yapabilmek için oyun hesabınızda bir giriş olması gerekir. Böylece cihaz değiştirirseniz satın aldıklarınız kaybolmaz.
@@ -84,7 +84,7 @@ Hesapta her türden birer giriş olabilir: bir Google, bir Apple ve bir Steam gi
 - Satın alınanlar en son harcanır: oyun önce oynayarak kazandığınız jetonları ve güçlendiricileri kullanır.
 - **İade:** mağaza (Google Play, App Store veya Steam) bir satın almayı iade ederse, satın alınanlar hesaptan çıkarılır. MAĞAZA'da bakiyeye dokunduğunuzda, satın alınan ve henüz kullanılmamış olanları gösteren BAKİYE penceresi açılır. Bu penceredeki İADE İSTE düğmesi, hesap kodu önceden eklenmiş olarak contact@singledropgames.com adresine bir e-posta açar. Ebeveynler veya vasiler de satın alınmış ve kullanılmamış bakiyenin iadesini, hesap kodunu veya mağazanın sipariş numarasını belirterek doğrudan bu adrese yazarak isteyebilir. Aynı e-posta adresi üzerinden, satın alınan bakiyenin ne kadarının henüz kullanılmadığını sorabilirsiniz.
 
-## Yaş aralığı
+## Yaş aralığı {#idade}
 
 - Oyun açılırken Google Play'e hesabın yaş aralığını sorar (örneğin "18 yaş ve üzeri"). Yanıt yalnızca kişi veya ebeveyni ya da vasisi bunu uygulamalarla paylaşmayı seçmişse gelir.
 - Bu bilgi yalnızca oyunu yaşa uygun hâle getirmek için kullanılır: örneğin yalnızca 18 yaşında veya daha büyük olanlar ya da ebeveyn veya vasi onayına sahip olanlar takma ad yazabilir, parayla satın almalar yalnızca doğrulanmış bir yaşla yapılır ve 13 yaşından küçükler çevrimiçi oyun ve parayla satın alma olmadan oynar (bkz. "Çocuklar ve ergenler"). Google Play bununla birlikte, denetlenen hesaplarda ebeveynin veya vasinin çevrimiçi oyunu, satın almaları ve yazılan bir takma adı onaylayıp onaylamadığını da, bu onayın bildirildiği ülkelerde, bildirir.

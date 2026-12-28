@@ -72,7 +72,7 @@ A conta pode ter um login de cada tipo: um da Google, um da Apple e um do Steam.
 - As moedas e os power-ups comprados e ainda não usados somam. As moedas e os power-ups grátis do aparelho não somam; só entram os prêmios de fase que a conta com o login ainda não recebeu.
 - A conta que sai é desligada. O resto dela fica 30 dias no servidor, só para o suporte desfazer um erro, e depois é apagado.
 
-## As compras com dinheiro
+## As compras com dinheiro {#compras}
 
 - Na LOJA, você pode comprar moedas e power-ups com dinheiro, pela loja do aparelho: o Google Play no Android, a App Store no iPhone e no iPad, e o Steam na versão para o Steam. O pagamento é feito na loja: o jogo e o nosso servidor nunca veem o cartão nem outros dados de pagamento.
 - Para comprar, a conta do jogo precisa ter um login. Assim, o que você comprou não se perde se você trocar de aparelho.
@@ -82,7 +82,7 @@ A conta pode ter um login de cada tipo: um da Google, um da Apple e um do Steam.
 - O que é comprado é gasto por último: o jogo usa primeiro as moedas e os power-ups que você ganhou jogando.
 - **Reembolso:** se a loja (Google Play, App Store ou Steam) reembolsar uma compra, o que foi comprado sai da conta. Na LOJA, tocar no saldo abre a janela SALDO, que mostra o que foi comprado e ainda não foi usado. O botão PEDIR REEMBOLSO dela abre um e-mail para contact@singledropgames.com já com o código da conta. Pais ou responsáveis também podem pedir o reembolso do saldo comprado e não usado escrevendo direto para esse endereço, com o código da conta ou o número do pedido na loja. Pelo mesmo e-mail, você pode perguntar quanto do saldo comprado ainda não foi usado.
 
-## A faixa de idade
+## A faixa de idade {#idade}
 
 - Ao abrir, o jogo pergunta ao Google Play a faixa de idade da conta (por exemplo, "18 anos ou mais"). A resposta só vem se a pessoa ou o responsável tiver escolhido compartilhá-la com os apps.
 - Ela serve só para adequar o jogo à idade: por exemplo, só quem tem 18 anos ou mais, ou tem a aprovação do responsável, pode digitar um apelido, só com a idade verificada há compras com dinheiro, e menores de 13 anos jogam sem o online e sem compras com dinheiro (veja "Crianças e adolescentes"). Junto com ela, nas contas supervisionadas, o Google Play informa se o responsável aprovou o online, as compras e o apelido digitado, nos países onde essa aprovação é informada.

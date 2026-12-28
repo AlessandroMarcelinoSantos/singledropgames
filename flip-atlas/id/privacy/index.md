@@ -75,7 +75,7 @@ Akun dapat memiliki satu login dari setiap jenis: satu dari Google, satu dari Ap
 - Koin dan power-up yang dibeli dan belum digunakan dijumlahkan. Koin dan power-up gratis dari perangkat tidak dijumlahkan; hanya hadiah level yang belum diterima akun dengan login yang ikut masuk.
 - Akun yang ditinggalkan dilepas tautannya. Sisanya tetap di server selama 30 hari, hanya agar tim dukungan dapat membatalkan kesalahan, lalu dihapus.
 
-## Pembelian dengan uang
+## Pembelian dengan uang {#compras}
 
 - Di TOKO, Anda dapat membeli koin dan power-up dengan uang, melalui toko perangkat Anda: Google Play di Android, App Store di iPhone dan iPad, dan Steam di versi Steam. Pembayaran dilakukan di toko: game dan server kami tidak pernah melihat kartu maupun data pembayaran lainnya.
 - Untuk membeli, akun game harus memiliki login. Dengan begitu, apa yang Anda beli tidak hilang jika Anda berganti perangkat.
@@ -85,7 +85,7 @@ Akun dapat memiliki satu login dari setiap jenis: satu dari Google, satu dari Ap
 - Yang dibeli dibelanjakan paling akhir: game lebih dahulu menggunakan koin dan power-up yang Anda dapatkan dari bermain.
 - **Pengembalian dana:** jika toko (Google Play, App Store, atau Steam) mengembalikan dana suatu pembelian, apa yang dibeli akan dikeluarkan dari akun. Di TOKO, mengetuk saldo akan membuka jendela SALDO, yang menampilkan apa yang telah dibeli dan belum digunakan. Tombol MINTA PENGEMBALIAN DANA di jendela itu membuka e-mail ke contact@singledropgames.com yang sudah berisi kode akun. Orang tua atau wali juga dapat meminta pengembalian dana atas saldo yang dibeli dan belum digunakan dengan menulis langsung ke alamat tersebut, disertai kode akun atau nomor pesanan di toko. Melalui e-mail yang sama, Anda dapat menanyakan berapa banyak saldo yang dibeli yang belum digunakan.
 
-## Kelompok usia
+## Kelompok usia {#idade}
 
 - Saat dibuka, game menanyakan kepada Google Play kelompok usia akun (misalnya, "18 tahun atau lebih"). Jawaban hanya diberikan jika orang tersebut atau orang tua/walinya telah memilih untuk membagikannya kepada aplikasi.
 - Informasi ini hanya digunakan untuk menyesuaikan game dengan usia: misalnya, hanya yang berusia 18 tahun atau lebih, atau dengan persetujuan orang tua atau wali, yang dapat mengetik nama panggilan, pembelian dengan uang hanya terjadi dengan usia yang diverifikasi, dan pengguna di bawah 13 tahun bermain tanpa online dan tanpa pembelian dengan uang (lihat "Anak-anak dan remaja"). Bersama informasi itu, Google Play memberi tahu apakah orang tua atau wali telah menyetujui fitur online, pembelian, dan nama panggilan yang diketik, pada akun yang diawasi, di negara-negara tempat persetujuan ini dilaporkan.
