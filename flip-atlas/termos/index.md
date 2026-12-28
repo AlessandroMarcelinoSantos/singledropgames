@@ -12,7 +12,7 @@ Ao entrar no online ou fazer uma compra com dinheiro, você concorda com estes t
 
 ## 1. O online
 
-- A conta do online é anônima: o jogo sorteia um número e um apelido. Ela pode ser ligada à Google Play Games, se você quiser.
+- A conta do online é anônima: o jogo sorteia um número e um apelido. Ela pode ter um login da Google, da Apple e do Steam, se você quiser.
 - Cada partida é uma cena, com 5 minutos no relógio. Ganha quem terminar primeiro; se ninguém terminar, empata.
 - Não há conversa entre jogadores.
 - O online é gratuito, e os avatares e os banners são livres. Nada do online se compra com dinheiro.
@@ -55,7 +55,7 @@ O online é para pessoas jogando com as próprias mãos. **Não é permitido:**
 - suspender a conta do online por um tempo;
 - encerrar a conta do online.
 
-A anulação de uma partida pode ser automática. A suspensão e o encerramento sempre passam por uma pessoa. O que você comprou com dinheiro não é tirado por isso; o reembolso e o estorno seguem as regras da Google Play.
+A anulação de uma partida pode ser automática. A suspensão e o encerramento sempre passam por uma pessoa. O que você comprou com dinheiro não é tirado por isso; o reembolso e o estorno seguem as regras da loja onde a compra foi feita.
 
 **Aviso e recurso:** se uma partida sua ficar em análise ou for anulada, se a trapaça for confirmada ou se a sua conta for suspensa, o jogo avisa você e informa o motivo, se a decisão foi automática ou de uma pessoa, e como recorrer. Você pode recorrer uma vez, pelo próprio aviso, em até **30 dias**. Uma pessoa da Single Drop Games revê a decisão e responde no jogo em até **7 dias**. Se o recurso proceder, as partidas, os pontos presos da temporada em curso e as moedas voltam, e a conta volta à tabela.
 
@@ -118,7 +118,7 @@ Conteúdo que possa indicar violação de direitos de crianças e adolescentes �
 - O que é comprado é gasto por último: o jogo usa primeiro as moedas e os power-ups que você ganhou jogando.
 
 **Crianças e adolescentes**
-- Em contas supervisionadas, a compra só acontece com a aprovação do responsável no Google Play (Family Link). Se a supervisão estiver pendente ou tiver sido recusada, a compra com dinheiro fica fechada.
+- Em contas supervisionadas, a compra só acontece com a aprovação do responsável, pelas ferramentas da própria loja (como o Family Link do Google e o Compartilhamento Familiar da Apple). Se a supervisão estiver pendente ou tiver sido recusada, a compra com dinheiro fica fechada.
 - Menores de 13 anos, segundo o Google Play, não fazem compras com dinheiro. As moedas ganhas jogando continuam valendo.
 
 **Reembolso**

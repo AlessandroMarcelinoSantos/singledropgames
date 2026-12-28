@@ -12,7 +12,7 @@ By going online or making a purchase with money, you agree to these terms. Befor
 
 ## 1. Online play
 
-- Your online account is anonymous: the game generates a number and a nickname. You can link it to Google Play Games if you want.
+- Your online account is anonymous: the game generates a number and a nickname. It can have a sign-in from Google, Apple, and Steam, if you want.
 - Each match is one slide, with 5 minutes on the clock. The first to finish wins; if no one finishes, it's a draw.
 - There is no chat between players.
 - Online play is free, and avatars and banners are free. Nothing in online play is bought with money.
@@ -55,7 +55,7 @@ Online play is for people playing with their own hands. **You may not use:**
 - suspending your online account for a while;
 - closing your online account.
 
-A match may be voided automatically. Suspensions and account closures are always reviewed by a person. Anything you bought with money is not taken away for this; refunds and chargebacks follow Google Play's rules.
+A match may be voided automatically. Suspensions and account closures are always reviewed by a person. Anything you bought with money is not taken away for this; refunds and chargebacks follow the rules of the store where the purchase was made.
 
 **Notice and appeal:** if a match of yours is put under review or voided, if cheating is confirmed, or if your account is suspended, the game tells you the reason, whether the decision was automatic or made by a person, and how to appeal. You can appeal once, from the notice itself, within **30 days**. A person at Single Drop Games reviews the decision and answers in the game within **7 days**. If the appeal succeeds, the matches, the held points from the current season, and the coins are restored, and your account returns to the leaderboard.
 
@@ -118,7 +118,7 @@ Content that may indicate a violation of children's and teens' rights is reporte
 - Purchased items are spent last: the game uses the coins and power-ups you earned by playing first.
 
 **Children and teens**
-- On supervised accounts, a purchase only goes through with a parent's approval in Google Play (Family Link). If supervision is pending or was declined, purchases with money are closed.
+- On supervised accounts, a purchase only goes through with a parent's approval, using the store's own tools (such as Google's Family Link and Apple's Family Sharing). If supervision is pending or was declined, purchases with money are closed.
 - Children under 13, according to Google Play, don't make purchases with money. Coins earned by playing still work.
 
 **Refunds**
