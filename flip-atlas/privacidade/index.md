@@ -64,7 +64,7 @@ A conta pode ter um login de cada tipo: um da Google, um da Apple e um do Steam.
 
 - **O que não guardamos:** o e-mail, o nome, a foto e a autorização da Google, da Apple ou do Steam. O servidor só confere com a empresa do login que ele é válido e descarta a resposta, sem registrá-la.
 - **Os aparelhos da conta:** para cada aparelho que entra, o servidor guarda um resumo (hash) do número anônimo do aparelho, sem o número, o tipo (celular ou PC; o iPhone conta como celular, e o Steam como PC) e a data, e também qual aparelho está online agora. Serve para a conta ter um celular e um PC ao mesmo tempo, com um só online por vez. Sai junto com a conta.
-- **SAIR DA CONTA,** na janela LOGIN, tira o aparelho da lista da conta na hora, com a sessão e o "online" dele. Fica só uma marca com o resumo (hash) do número antigo e do número novo do aparelho, para recusar pedidos antigos dele, e ela sai junto com a conta. O aparelho volta a ser uma conta anônima nova, com as regras de sempre; a conta do login continua guardada e volta quando você entrar de novo.
+- **SAIR DA CONTA,** na janela LOGIN, tira o aparelho da lista da conta na hora, com a sessão e o "online" dele. Fica só uma marca com o resumo (hash) do número antigo e do número novo do aparelho, o tipo dele e a data, para recusar pedidos antigos dele, e ela sai junto com a conta. O aparelho volta a ser uma conta anônima nova, com as regras de sempre; a conta do login continua guardada e volta quando você entrar de novo.
 - **CRIAR CONTA NOVA:** no TROCAR DE CONTA, se o login escolhido ainda não está em nenhuma conta, você escolhe entre criar uma conta nova só com ele ou ligá-lo à conta de agora. A conta nova começa vazia, com um apelido sorteado; o nome da sua conta Google ou Apple nunca é usado. Enquanto você escolhe, o servidor segura o login só na memória, por até 10 minutos (do Google, o mesmo código cifrado que a conta guarda; da Apple, a resposta dela), sem gravá-lo nem registrá-lo, e o descarta quando é usado ou quando o tempo acaba. A conta de antes continua intacta e só sai deste aparelho, como no SAIR DA CONTA.
 
 **Juntar as contas:** a junção só acontece com uma conta que ainda não tem nenhum login. Se o aparelho já tinha progresso numa conta própria, a tela JUNTAR AS CONTAS mostra as duas, e você escolhe o destino de cada campanha. Nada é juntado sem o seu toque em JUNTAR.
@@ -141,7 +141,7 @@ Quando você entra no VERSUS online, o jogo se conecta ao servidor da Single Dro
 
 **O endereço IP:** como em toda conexão à internet, o servidor recebe o endereço IP do aparelho. Ele é usado só para manter a conexão e não é guardado.
 
-**O apelido:** cada jogador recebe um apelido sorteado pelo jogo, formado por palavras do próprio jogo, que não identifica ninguém. Quem tem 18 anos ou mais, ou tem a aprovação do responsável pelo Google Play, pode trocá-lo por um apelido digitado, se a conta tiver um login (veja "Apelidos e denúncias"). Não há conversa entre jogadores: o apelido é o único texto que um jogador vê do outro.
+**O apelido:** cada jogador recebe um apelido sorteado pelo jogo, formado por palavras do próprio jogo, que não identifica ninguém. Quem tem 18 anos ou mais, ou tem a aprovação do responsável pelo Google Play, pode trocá-lo por um apelido digitado (veja "Apelidos e denúncias"). Não há conversa entre jogadores: o apelido é o único texto que um jogador vê do outro.
 
 **Ligar à Play Games (opcional):** para recuperar a sua conta do online em outro aparelho, você pode ligá-la ao seu perfil da Google Play Games. Sem isso, a conta continua anônima.
 - A Play Games só é acionada quando você toca em "Fazer login com o Google", nunca ao abrir o jogo.
@@ -208,7 +208,7 @@ Como no VERSUS, o aparelho dele recebe também um código técnico da sua conta,
 ## Apelidos e denúncias
 
 **Apelido digitado:**
-- O apelido digitado pede uma conta com login (Google, Apple ou Steam). O campo de digitar só aparece quando o Google Play informa que a conta tem 18 anos ou mais, ou que é uma conta supervisionada, de 13 anos ou mais, cujo responsável aprovou o apelido digitado. A verificação acontece no aparelho: o nosso servidor recebe só o apelido, nunca a idade nem a aprovação.
+- O campo de digitar só aparece quando o Google Play informa que a conta tem 18 anos ou mais, ou que é uma conta supervisionada, de 13 anos ou mais, cujo responsável aprovou o apelido digitado. A verificação acontece no aparelho: o nosso servidor recebe só o apelido, nunca a idade nem a aprovação.
 - Antes de digitar, você aceita os [termos de uso](../termos/). Eles proíbem, entre outras coisas, ofensas e dados pessoais (nome completo, telefone, e-mail, @ ou links).
 - O servidor passa todo apelido digitado por um filtro de palavras. Se o filtro recusar, o apelido não é salvo.
 - Você pode trocar o apelido, inclusive voltar ao sorteado, 1 vez por temporada. Sortear sem salvar não conta.
