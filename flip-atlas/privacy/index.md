@@ -90,7 +90,8 @@ The account can have one sign-in of each kind: one from Google, one from Apple, 
   - the age range is not saved;
   - it never leaves the device;
   - it is not sent to our server.
-- **What goes to your account:** only the permissions your age unlocks ("can type a nickname: yes" and "can buy with money: yes"), with the source (Google Play, Google, Apple, or KWS) and the date. That way, they work on every device on the account. Your age and age range never go to our server.
+- **What goes to your account:** only the permissions your age unlocks ("can type a nickname: yes" and "can buy with money: yes"), with the source (Google Play, Google, Apple, or KWS) and the date. That way, they work on every device on the account, including purchases unlocked by Google Play's 13 to 17 age range, with Google Play's parental controls, which also work on PC. Your age and age range never go to our server.
+- **The most recent check applies:** if an official source says you are under age after an unlock, the typed nickname and purchases with money close until a new check.
 - If no age is provided, the game takes the most protective option: the random nickname and no purchases with money. Online play follows the "13 to 17 and age not provided" rules (see "Children and teens").
 
 **CONFIRM AGE:** on the nickname lock or in the SHOP, it shows the options available on your device, and you choose one: Google Play (on Android), your Google Account (on Android, when Google Play doesn't provide the age, and on PC), Apple (on iPhone and iPad), and KWS (on all of them). They are official paths only: the game doesn't ask for your age.
@@ -105,7 +106,7 @@ The account can have one sign-in of each kind: one from Google, one from Apple, 
 - PCs don't have Google Play. To type a nickname or buy with money, you can tap CONFIRM AGE WITH GOOGLE: your browser opens Google's sign-in page, and you allow Flip Atlas to see only the account's age range ("under 18", "18 to 20", or "21 or older"). The game doesn't ask for your name, email, or date of birth.
 - The PC reads the age range and keeps only the result (18 or older: yes or no) and the month of the check. Google's authorization is revoked and discarded right after. The age range and the result don't go to our server: only the permissions they unlock go to your account.
 - A "yes" stays valid. A "no" lasts 12 months; before that, you can check again with CONFIRM AGE AGAIN in PROFILE.
-- Without a Google Account, or if it shows as under 18, you can choose KWS (see below). Without any confirmation, you keep the random nickname and purchases with money stay closed. On PC there is no parent's approval.
+- Without a Google Account, or if it shows as under 18, you can choose KWS (see below). Without any confirmation, you keep the random nickname and purchases with money stay closed. On PC there is no parent's approval; purchases already unlocked on your account by Google Play apply (see "What goes to your account").
 - You can remove Flip Atlas's access in your Google Account, under "Third-party apps & services". The result kept on the PC is deleted along with DELETE MY SERVER DATA.
 
 **On iPhone and iPad:**

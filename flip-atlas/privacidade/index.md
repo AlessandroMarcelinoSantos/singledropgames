@@ -90,7 +90,8 @@ A conta pode ter um login de cada tipo: um da Google, um da Apple e um do Steam.
   - a faixa não é gravada;
   - ela não sai do aparelho;
   - ela não é enviada ao nosso servidor.
-- **O que vai à sua conta:** só as permissões que a idade libera ("pode digitar o apelido: sim" e "pode comprar com dinheiro: sim"), com a fonte (Google Play, Google, Apple ou KWS) e a data. Assim, elas valem em todos os aparelhos da conta. A idade e a faixa nunca vão ao nosso servidor.
+- **O que vai à sua conta:** só as permissões que a idade libera ("pode digitar o apelido: sim" e "pode comprar com dinheiro: sim"), com a fonte (Google Play, Google, Apple ou KWS) e a data. Assim, elas valem em todos os aparelhos da conta, inclusive a compra liberada pela faixa de 13 a 17 anos do Google Play, com os controles dos pais do Google Play, que vale também no PC. A idade e a faixa nunca vão ao nosso servidor.
+- **Vale a verificação mais recente:** se uma fonte oficial disser que você é menor depois de uma liberação, o apelido digitado e a compra com dinheiro fecham até uma nova verificação.
 - Sem a idade informada, o jogo fica com o mais protetivo: o apelido sorteado e nenhuma compra com dinheiro. O online segue as regras de "13 a 17 anos e idade não informada" (veja "Crianças e adolescentes").
 
 **O CONFIRMAR IDADE:** no cadeado do apelido ou na LOJA, ele mostra as opções disponíveis no seu aparelho, e você escolhe uma: o Google Play (no Android), a sua conta Google (no Android, quando o Google Play não informa a idade, e no PC), a Apple (no iPhone e no iPad) e a KWS (em todos). São só caminhos oficiais: o jogo não pergunta a sua idade.
@@ -105,7 +106,7 @@ A conta pode ter um login de cada tipo: um da Google, um da Apple e um do Steam.
 - O PC não tem o Google Play. Para digitar um apelido ou comprar com dinheiro, você pode tocar em CONFIRMAR IDADE COM O GOOGLE: o navegador abre a página de login da Google, e você autoriza o Flip Atlas a ver só a faixa de idade da conta ("menor de 18", "18 a 20" ou "21 ou mais"). O jogo não pede nome, e-mail nem data de nascimento.
 - O PC lê a faixa e guarda só o resultado (18 anos ou mais: sim ou não) e o mês da consulta. A autorização da Google é revogada e descartada logo depois. A faixa e o resultado não vão ao nosso servidor: vão à sua conta só as permissões que eles liberam.
 - O "sim" continua valendo. O "não" vale por 12 meses; antes disso, você pode refazer a consulta em CONFIRMAR IDADE DE NOVO, no PERFIL.
-- Sem conta Google, ou se ela aparecer como menor de 18 anos, você pode escolher a KWS (veja abaixo). Sem nenhuma confirmação, fica o apelido sorteado e a compra com dinheiro fica fechada. No PC não há a aprovação do responsável.
+- Sem conta Google, ou se ela aparecer como menor de 18 anos, você pode escolher a KWS (veja abaixo). Sem nenhuma confirmação, fica o apelido sorteado e a compra com dinheiro fica fechada. No PC não há a aprovação do responsável; vale a compra já liberada na sua conta pelo Google Play (veja "O que vai à sua conta").
 - Você pode retirar o acesso do Flip Atlas na sua Conta do Google, em "Apps e serviços de terceiros". O resultado guardado no PC é apagado junto com APAGAR MEUS DADOS DO SERVIDOR.
 
 **No iPhone e no iPad:**
