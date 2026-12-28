@@ -14,7 +14,7 @@ Entrando nell'online o facendo un acquisto con denaro, accetti questi termini. P
 
 ## 1. L'online
 
-- L'account online è anonimo: il gioco genera a caso un numero e un nickname. Se vuoi, puoi collegarlo a Google Play Giochi.
+- L'account online è anonimo: il gioco genera a caso un numero e un nickname. Se vuoi, può avere un accesso Google, Apple e Steam.
 - Ogni partita è una scena, con 5 minuti sull'orologio. Vince chi finisce per primo; se nessuno finisce, è pareggio.
 - Non c'è chat tra giocatori.
 - L'online è gratuito, e gli avatar e i banner sono liberi. Nulla dell'online si acquista con denaro.
@@ -57,7 +57,7 @@ L'online è per persone che giocano con le proprie mani. **Non è consentito:**
 - sospendere l'account online per un periodo;
 - chiudere l'account online.
 
-L'annullamento di una partita può essere automatico. La sospensione e la chiusura passano sempre per una persona. Ciò che hai acquistato con denaro non ti viene tolto per questo motivo; il rimborso e lo storno seguono le regole di Google Play.
+L'annullamento di una partita può essere automatico. La sospensione e la chiusura passano sempre per una persona. Ciò che hai acquistato con denaro non ti viene tolto per questo motivo; il rimborso e lo storno seguono le regole dello store in cui è stato fatto l'acquisto.
 
 **Avviso e ricorso:** se una tua partita è in esame o viene annullata, se l'imbroglio viene confermato o se il tuo account viene sospeso, il gioco ti avvisa e ti comunica il motivo, se la decisione è stata automatica o di una persona, e come presentare ricorso. Puoi presentare ricorso una volta, dall'avviso stesso, entro **30 giorni**. Una persona di Single Drop Games riesamina la decisione e risponde nel gioco entro **7 giorni**. Se il ricorso viene accolto, le partite, i punti bloccati della stagione in corso e le monete tornano, e l'account torna in classifica.
 
@@ -120,7 +120,7 @@ I contenuti che possano indicare una violazione dei diritti di bambini e adolesc
 - Ciò che è acquistato viene speso per ultimo: il gioco usa prima le monete e i potenziamenti che hai guadagnato giocando.
 
 **Bambini e adolescenti**
-- Negli account supervisionati, l'acquisto avviene solo con l'approvazione del genitore o tutore su Google Play (Family Link). Se la supervisione è in sospeso o è stata rifiutata, l'acquisto con denaro resta chiuso.
+- Negli account supervisionati, l'acquisto avviene solo con l'approvazione del genitore o tutore, tramite gli strumenti dello store stesso (come Family Link di Google e In famiglia di Apple). Se la supervisione è in sospeso o è stata rifiutata, l'acquisto con denaro resta chiuso.
 - I minori di 13 anni, secondo Google Play, non fanno acquisti con denaro. Le monete guadagnate giocando restano valide.
 
 **Rimborso**

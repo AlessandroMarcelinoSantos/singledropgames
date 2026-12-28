@@ -14,7 +14,7 @@ Dengan masuk ke online atau melakukan pembelian dengan uang, Anda menyetujui ket
 
 ## 1. Online
 
-- Akun online bersifat anonim: game mengundi sebuah nomor dan sebuah nama panggilan. Akun ini dapat ditautkan ke Google Play Game, jika Anda menginginkannya.
+- Akun online bersifat anonim: game mengundi sebuah nomor dan sebuah nama panggilan. Akun ini dapat memiliki login Google, Apple, dan Steam, jika Anda menginginkannya.
 - Setiap pertandingan adalah satu adegan, dengan waktu 5 menit. Yang pertama selesai menang; jika tidak ada yang selesai, hasilnya seri.
 - Tidak ada percakapan antarpemain.
 - Online gratis, dan avatar serta banner tersedia bebas. Tidak ada apa pun di online yang dibeli dengan uang.
@@ -57,7 +57,7 @@ Online diperuntukkan bagi orang yang bermain dengan tangannya sendiri. **Tidak d
 - menangguhkan akun online untuk sementara waktu;
 - menutup akun online.
 
-Pembatalan pertandingan dapat dilakukan secara otomatis. Penangguhan dan penutupan selalu melalui seseorang. Apa yang Anda beli dengan uang tidak diambil karena hal ini; pengembalian dana dan pembatalan transaksi (chargeback) mengikuti aturan Google Play.
+Pembatalan pertandingan dapat dilakukan secara otomatis. Penangguhan dan penutupan selalu melalui seseorang. Apa yang Anda beli dengan uang tidak diambil karena hal ini; pengembalian dana dan pembatalan transaksi (chargeback) mengikuti aturan toko tempat pembelian dilakukan.
 
 **Pemberitahuan dan banding:** jika salah satu pertandingan Anda sedang diperiksa atau dibatalkan, jika kecurangan dikonfirmasi, atau jika akun Anda ditangguhkan, game memberi tahu Anda dan menyampaikan alasannya, apakah keputusan diambil secara otomatis atau oleh seseorang, dan cara mengajukan banding. Anda dapat mengajukan banding satu kali, melalui pemberitahuan itu sendiri, dalam waktu paling lama **30 hari**. Seseorang dari Single Drop Games meninjau keputusan dan menjawab di dalam game dalam waktu paling lama **7 hari**. Jika banding diterima, pertandingan, poin yang ditahan dari musim yang sedang berjalan, dan koin dikembalikan, dan akun kembali ke tabel.
 
@@ -120,7 +120,7 @@ Konten yang dapat mengindikasikan pelanggaran hak anak dan remaja dilaporkan kep
 - Yang dibeli dibelanjakan paling akhir: game lebih dahulu menggunakan koin dan power-up yang Anda dapatkan dari bermain.
 
 **Anak-anak dan remaja**
-- Pada akun yang diawasi, pembelian hanya terjadi dengan persetujuan orang tua atau wali di Google Play (Family Link). Jika pengawasan masih tertunda atau telah ditolak, pembelian dengan uang ditutup.
+- Pada akun yang diawasi, pembelian hanya terjadi dengan persetujuan orang tua atau wali, melalui alat dari toko itu sendiri (seperti Family Link dari Google dan Berbagi Keluarga dari Apple). Jika pengawasan masih tertunda atau telah ditolak, pembelian dengan uang ditutup.
 - Pengguna di bawah 13 tahun, menurut Google Play, tidak melakukan pembelian dengan uang. Koin yang didapat dari bermain tetap berlaku.
 
 **Pengembalian dana**

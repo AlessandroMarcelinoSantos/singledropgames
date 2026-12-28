@@ -14,7 +14,7 @@ En entrant dans le jeu en ligne ou en effectuant un achat avec de l'argent réel
 
 ## 1. Le jeu en ligne
 
-- Le compte en ligne est anonyme : le jeu tire au sort un numéro et un pseudo. Il peut être associé à Google Play Jeux, si vous le souhaitez.
+- Le compte en ligne est anonyme : le jeu tire au sort un numéro et un pseudo. Il peut avoir une connexion Google, Apple et Steam, si vous le souhaitez.
 - Chaque partie est une scène, avec 5 minutes au chrono. Le premier qui termine gagne ; si personne ne termine, c'est un match nul.
 - Il n'y a pas de discussion entre joueurs.
 - Le jeu en ligne est gratuit, et les avatars et les bannières sont accessibles à tous. Rien du jeu en ligne ne s'achète avec de l'argent réel.
@@ -57,7 +57,7 @@ Le jeu en ligne est réservé aux personnes qui jouent de leurs propres mains. *
 - suspendre le compte en ligne pendant une durée déterminée ;
 - fermer le compte en ligne.
 
-L'annulation d'une partie peut être automatique. La suspension et la fermeture passent toujours par une personne. Ce que vous avez acheté avec de l'argent réel ne vous est pas retiré pour autant ; le remboursement et la rétrofacturation suivent les règles de Google Play.
+L'annulation d'une partie peut être automatique. La suspension et la fermeture passent toujours par une personne. Ce que vous avez acheté avec de l'argent réel ne vous est pas retiré pour autant ; le remboursement et la rétrofacturation suivent les règles de la boutique où l'achat a été effectué.
 
 **Avertissement et appel :** si l'une de vos parties est mise en examen ou annulée, si la triche est confirmée ou si votre compte est suspendu, le jeu vous avertit et vous indique le motif, si la décision a été automatique ou prise par une personne, et comment faire appel. Vous pouvez faire appel une fois, depuis l'avertissement lui-même, dans un délai de **30 jours**. Une personne de Single Drop Games réexamine la décision et répond dans le jeu dans un délai de **7 jours**. Si l'appel est fondé, les parties, les points bloqués de la saison en cours et les pièces sont rétablis, et le compte revient dans le classement.
 
@@ -120,7 +120,7 @@ Tout contenu pouvant indiquer une atteinte aux droits des enfants et des adolesc
 - Ce qui est acheté est dépensé en dernier : le jeu utilise d'abord les pièces et les bonus que vous avez gagnés en jouant.
 
 **Enfants et adolescents**
-- Sur les comptes supervisés, l'achat n'a lieu qu'avec l'approbation du parent ou tuteur dans Google Play (Family Link). Si la supervision est en attente ou a été refusée, l'achat avec de l'argent réel reste fermé.
+- Sur les comptes supervisés, l'achat n'a lieu qu'avec l'approbation du parent ou tuteur, grâce aux outils de la boutique elle-même (comme Family Link de Google et le Partage familial d'Apple). Si la supervision est en attente ou a été refusée, l'achat avec de l'argent réel reste fermé.
 - Les moins de 13 ans, selon Google Play, ne font pas d'achats avec de l'argent réel. Les pièces gagnées en jouant restent valables.
 
 **Remboursement**

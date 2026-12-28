@@ -14,7 +14,7 @@ Wenn du online gehst oder einen Kauf mit Echtgeld tätigst, stimmst du diesen Nu
 
 ## 1. Der Online-Modus
 
-- Das Online-Konto ist anonym: Das Spiel lost eine Nummer und einen Spitznamen aus. Du kannst es mit Google Play Spiele verknüpfen, wenn du möchtest.
+- Das Online-Konto ist anonym: Das Spiel lost eine Nummer und einen Spitznamen aus. Es kann eine Anmeldung von Google, von Apple und von Steam haben, wenn du möchtest.
 - Jede Partie ist eine Szene, mit 5 Minuten auf der Uhr. Wer zuerst fertig ist, gewinnt; wenn niemand fertig wird, endet die Partie unentschieden.
 - Es gibt keinen Chat zwischen Spielern.
 - Der Online-Modus ist kostenlos, und die Avatare und Banner sind frei verfügbar. Nichts im Online-Modus kann mit Echtgeld gekauft werden.
@@ -57,7 +57,7 @@ Der Online-Modus ist für Menschen, die mit den eigenen Händen spielen. **Nicht
 - das Online-Konto für eine gewisse Zeit sperren;
 - das Online-Konto schließen.
 
-Die Annullierung einer Partie kann automatisch erfolgen. Sperrung und Schließung werden immer von einer Person geprüft. Was du mit Echtgeld gekauft hast, wird dadurch nicht entzogen; Erstattung und Rückbuchung folgen den Regeln von Google Play.
+Die Annullierung einer Partie kann automatisch erfolgen. Sperrung und Schließung werden immer von einer Person geprüft. Was du mit Echtgeld gekauft hast, wird dadurch nicht entzogen; Erstattung und Rückbuchung folgen den Regeln des Stores, in dem gekauft wurde.
 
 **Benachrichtigung und Einspruch:** Wenn eine deiner Partien geprüft oder annulliert wird, wenn das Schummeln bestätigt wird oder wenn dein Konto gesperrt wird, benachrichtigt dich das Spiel und teilt dir den Grund mit, ob die Entscheidung automatisch oder von einer Person getroffen wurde und wie du Einspruch einlegen kannst. Du kannst einmal Einspruch einlegen, direkt über die Benachrichtigung, innerhalb von **30 Tagen**. Eine Person bei Single Drop Games überprüft die Entscheidung und antwortet im Spiel innerhalb von **7 Tagen**. Wird dem Einspruch stattgegeben, werden die Partien, die zurückgehaltenen Punkte der laufenden Saison und die Münzen wiederhergestellt, und das Konto kehrt in die Tabelle zurück.
 
@@ -120,7 +120,7 @@ Inhalte, die auf eine Verletzung der Rechte von Kindern und Jugendlichen hindeut
 - Gekauftes wird zuletzt verbraucht: Das Spiel nutzt zuerst die Münzen und Power-ups, die du beim Spielen verdient hast.
 
 **Kinder und Jugendliche**
-- Bei beaufsichtigten Konten kommt ein Kauf nur mit Genehmigung der erziehungsberechtigten Person in Google Play (Family Link) zustande. Wenn die Zustimmung im Rahmen der Aufsicht aussteht oder verweigert wurde, ist der Kauf mit Echtgeld gesperrt.
+- Bei beaufsichtigten Konten kommt ein Kauf nur mit Genehmigung der erziehungsberechtigten Person zustande, über die Tools des Stores selbst (wie Family Link von Google und die Familienfreigabe von Apple). Wenn die Zustimmung im Rahmen der Aufsicht aussteht oder verweigert wurde, ist der Kauf mit Echtgeld gesperrt.
 - Kinder unter 13 Jahren laut Google Play tätigen keine Käufe mit Echtgeld. Die beim Spielen verdienten Münzen bleiben gültig.
 
 **Erstattung**

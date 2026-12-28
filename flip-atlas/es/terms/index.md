@@ -14,7 +14,7 @@ Al entrar al modo en línea o hacer una compra con dinero, aceptas estos términ
 
 ## 1. El modo en línea
 
-- La cuenta en línea es anónima: el juego genera al azar un número y un apodo. Puede vincularse a Google Play Juegos, si lo deseas.
+- La cuenta en línea es anónima: el juego genera al azar un número y un apodo. Puede tener un inicio de sesión de Google, de Apple y de Steam, si lo deseas.
 - Cada partida es una escena, con 5 minutos en el reloj. Gana quien termine primero; si nadie termina, es empate.
 - No hay chat entre jugadores.
 - El modo en línea es gratuito, y los avatares y los banners son libres. Nada del modo en línea se compra con dinero.
@@ -57,7 +57,7 @@ El modo en línea es para personas que juegan con sus propias manos. **No está 
 - suspender la cuenta en línea por un tiempo;
 - cerrar la cuenta en línea.
 
-La anulación de una partida puede ser automática. La suspensión y el cierre siempre pasan por una persona. Lo que compraste con dinero no se quita por esto; el reembolso y el contracargo siguen las reglas de Google Play.
+La anulación de una partida puede ser automática. La suspensión y el cierre siempre pasan por una persona. Lo que compraste con dinero no se quita por esto; el reembolso y el contracargo siguen las reglas de la tienda donde se hizo la compra.
 
 **Aviso y apelación:** si una partida tuya queda en análisis o se anula, si se confirma la trampa o si se suspende tu cuenta, el juego te avisa e informa el motivo, si la decisión fue automática o de una persona, y cómo apelar. Puedes apelar una vez, desde el propio aviso, en un plazo máximo de **30 días**. Una persona de Single Drop Games revisa la decisión y responde en el juego en un plazo máximo de **7 días**. Si la apelación procede, las partidas, los puntos retenidos de la temporada en curso y las monedas vuelven, y la cuenta vuelve a la tabla.
 
@@ -120,7 +120,7 @@ El contenido que pueda indicar una violación de los derechos de niños y adoles
 - Lo que se compra se gasta al final: el juego usa primero las monedas y los potenciadores que ganaste jugando.
 
 **Niños y adolescentes**
-- En las cuentas supervisadas, la compra solo se realiza con la aprobación del responsable en Google Play (Family Link). Si la supervisión está pendiente o fue rechazada, la compra con dinero queda bloqueada.
+- En las cuentas supervisadas, la compra solo se realiza con la aprobación del responsable, mediante las herramientas de la propia tienda (como Family Link de Google y En familia de Apple). Si la supervisión está pendiente o fue rechazada, la compra con dinero queda bloqueada.
 - Los menores de 13 años, según Google Play, no hacen compras con dinero. Las monedas ganadas jugando siguen siendo válidas.
 
 **Reembolso**

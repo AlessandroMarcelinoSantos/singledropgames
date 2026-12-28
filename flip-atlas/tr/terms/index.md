@@ -14,7 +14,7 @@ Bu koşullar, Single Drop Games'in **Flip Atlas** oyunundaki **çevrimiçi VERSU
 
 ## 1. Çevrimiçi oyun
 
-- Çevrimiçi hesap anonimdir: oyun rastgele bir numara ve bir takma ad belirler. İsterseniz hesap Google Play Oyunlar'a bağlanabilir.
+- Çevrimiçi hesap anonimdir: oyun rastgele bir numara ve bir takma ad belirler. İsterseniz hesabın Google, Apple ve Steam girişi olabilir.
 - Her maç, saatte 5 dakika olan bir sahnedir. İlk bitiren kazanır; kimse bitiremezse maç berabere biter.
 - Oyuncular arasında sohbet yoktur.
 - Çevrimiçi oyun ücretsizdir; avatarlar ve bannerlar serbesttir. Çevrimiçi oyundaki hiçbir şey parayla satın alınmaz.
@@ -57,7 +57,7 @@ Bu koşullar, Single Drop Games'in **Flip Atlas** oyunundaki **çevrimiçi VERSU
 - çevrimiçi hesabı bir süreliğine askıya almak;
 - çevrimiçi hesabı kapatmak.
 
-Bir maçın geçersiz sayılması otomatik olabilir. Askıya alma ve kapatma kararlarını her zaman bir kişi verir. Parayla satın aldıklarınız bu nedenle geri alınmaz; iade ve ters ibraz Google Play kurallarına tabidir.
+Bir maçın geçersiz sayılması otomatik olabilir. Askıya alma ve kapatma kararlarını her zaman bir kişi verir. Parayla satın aldıklarınız bu nedenle geri alınmaz; iade ve ters ibraz, satın almanın yapıldığı mağazanın kurallarına tabidir.
 
 **Bildirim ve itiraz:** maçlarınızdan biri incelemeye alınır veya geçersiz sayılırsa, hile onaylanırsa ya da hesabınız askıya alınırsa oyun sizi bilgilendirir ve nedeni, kararın otomatik mi yoksa bir kişi tarafından mı verildiğini ve nasıl itiraz edeceğinizi bildirir. Bildirimin kendisi üzerinden, **30 gün** içinde bir kez itiraz edebilirsiniz. Single Drop Games'ten bir kişi kararı yeniden inceler ve **7 gün** içinde oyunda yanıt verir. İtiraz haklı bulunursa maçlar, geçerli sezonun bekletilen puanları ve jetonlar geri gelir ve hesap tabloya geri döner.
 
@@ -120,7 +120,7 @@ Bildirimin kendisi üzerinden, **30 gün** içinde bir kez itiraz edebilirsiniz.
 - Satın alınanlar en son harcanır: oyun önce oynayarak kazandığınız jetonları ve güçlendiricileri kullanır.
 
 **Çocuklar ve ergenler**
-- Denetlenen hesaplarda satın alma yalnızca ebeveynin veya vasinin Google Play'deki (Family Link) onayıyla gerçekleşir. Denetim onayı beklemedeyse veya reddedilmişse parayla satın alma kapalı kalır.
+- Denetlenen hesaplarda satın alma yalnızca ebeveynin veya vasinin, mağazanın kendi araçlarıyla (Google'ın Family Link'i ve Apple'ın Aile Paylaşımı gibi) verdiği onayla gerçekleşir. Denetim onayı beklemedeyse veya reddedilmişse parayla satın alma kapalı kalır.
 - Google Play'e göre 13 yaşından küçük olanlar parayla satın alma yapamaz. Oynayarak kazanılan jetonlar geçerli olmaya devam eder.
 
 **İade**

@@ -14,7 +14,7 @@ Wchodząc do trybu online lub dokonując zakupu za prawdziwe pieniądze, akceptu
 
 ## 1. Tryb online
 
-- Konto online jest anonimowe: gra losuje numer i pseudonim. Jeśli chcesz, możesz połączyć je z Grami Google Play.
+- Konto online jest anonimowe: gra losuje numer i pseudonim. Jeśli chcesz, może mieć logowanie przez Google, Apple i Steam.
 - Każda rozgrywka to jedna scena z 5 minutami na zegarze. Wygrywa ten, kto pierwszy ją ukończy; jeśli nikt jej nie ukończy, jest remis.
 - Między graczami nie ma czatu.
 - Tryb online jest bezpłatny, a awatary i banery są dostępne bez ograniczeń. Niczego w trybie online nie można kupić za prawdziwe pieniądze.
@@ -57,7 +57,7 @@ Tryb online jest dla ludzi grających własnymi rękami. **Zabronione są:**
 - czasowe zawieszenie konta online;
 - zamknięcie konta online.
 
-Anulowanie rozgrywki może być automatyczne. Zawieszenie i zamknięcie zawsze przechodzą przez człowieka. Produkty kupione przez Ciebie za prawdziwe pieniądze nie są z tego powodu odbierane; zwrot pieniędzy i obciążenie zwrotne podlegają zasadom Google Play.
+Anulowanie rozgrywki może być automatyczne. Zawieszenie i zamknięcie zawsze przechodzą przez człowieka. Produkty kupione przez Ciebie za prawdziwe pieniądze nie są z tego powodu odbierane; zwrot pieniędzy i obciążenie zwrotne podlegają zasadom sklepu, w którym dokonano zakupu.
 
 **Powiadomienie i odwołanie:** jeśli Twoja rozgrywka zostanie objęta analizą lub anulowana, jeśli oszustwo zostanie potwierdzone lub jeśli Twoje konto zostanie zawieszone, gra Cię powiadomi i poinformuje o powodzie, o tym, czy decyzja była automatyczna czy podjęta przez człowieka, oraz o tym, jak się odwołać. Możesz odwołać się jeden raz, bezpośrednio z powiadomienia, w ciągu **30 dni**. Osoba z Single Drop Games ponownie rozpatruje decyzję i odpowiada w grze w ciągu **7 dni**. Jeśli odwołanie zostanie uwzględnione, rozgrywki, wstrzymane punkty z bieżącego sezonu i monety wracają, a konto wraca do tabeli.
 
@@ -120,7 +120,7 @@ Treści, które mogą wskazywać na naruszenie praw dzieci i młodzieży, są zg
 - Zakupione produkty są wykorzystywane na końcu: gra najpierw zużywa monety i wzmocnienia zdobyte w grze.
 
 **Dzieci i młodzież**
-- Na kontach nadzorowanych zakup jest możliwy tylko za zgodą opiekuna w Google Play (Family Link). Jeśli zgoda w ramach nadzoru oczekuje na decyzję lub została odmówiona, zakupy za prawdziwe pieniądze są zablokowane.
+- Na kontach nadzorowanych zakup jest możliwy tylko za zgodą opiekuna, za pomocą narzędzi samego sklepu (takich jak Family Link od Google i Chmura rodzinna od Apple). Jeśli zgoda w ramach nadzoru oczekuje na decyzję lub została odmówiona, zakupy za prawdziwe pieniądze są zablokowane.
 - Osoby poniżej 13 lat, według Google Play, nie dokonują zakupów za prawdziwe pieniądze. Monety zdobyte w grze pozostają ważne.
 
 **Zwrot pieniędzy**
