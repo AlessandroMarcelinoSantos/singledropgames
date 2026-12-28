@@ -61,7 +61,7 @@ A match may be voided automatically. Suspensions and account closures are always
 
 ## 4. Typed nicknames
 
-- Every player has a generated nickname. Only players who are **18 or older**, according to Google Play, Apple or, on PC, according to the Google Account they signed in with or the KWS age check, or who have a **parent's approval** reported by Google Play or Apple on a supervised account, can replace it with a typed nickname.
+- Every player has a generated nickname. Only players who are **18 or older**, according to Google Play, Apple or, on PC and on Android when Google Play doesn't provide the age, according to their Google Account, or who have a **parent's approval** reported by Google Play or Apple on a supervised account, can replace it with a typed nickname.
 - Your nickname is shown to your opponents and on the leaderboard, including to children. That's why a nickname **may not**:
   - insult, humiliate, or threaten anyone;
   - discriminate based on race, color, ethnicity, religion, origin, gender, sexual orientation, disability, or age;
@@ -114,6 +114,7 @@ Content that may indicate a violation of children's and teens' rights is reporte
 **How purchases work**
 - Purchases are made through your device's store: Google Play on Android, the App Store on iPhone and iPad, and Steam in the Steam version. The price is shown in your country's currency before you confirm. Payment, receipts, and taxes are handled by the store, and we never see your card.
 - To buy, your game account must have a sign-in (Google, Apple, or Steam). That way, what you bought isn't lost if you change devices.
+- Purchases with money only happen with your age verified through an official path: Google Play, Apple, or your Google Account (see "Purchases with money" in the [privacy policy](../privacy/)). Without a verified age, purchases stay closed.
 - There is a single wallet: what you buy in one store works on all of the account's devices.
 - What you buy is delivered right away, or as soon as the store confirms the payment.
 - Purchased items are spent last: the game uses the coins and power-ups you earned by playing first.
