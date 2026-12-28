@@ -61,7 +61,7 @@ A anulação de uma partida pode ser automática. A suspensão e o encerramento 
 
 ## 4. O apelido digitado
 
-- Todo jogador tem um apelido sorteado. Só quem tem **18 anos ou mais**, segundo o Google Play, a Apple ou, no PC e no Android quando o Google Play não informa a idade, segundo a sua conta Google, ou tem a **aprovação do responsável** informada pelo Google Play ou pela Apple numa conta supervisionada, pode trocá-lo por um apelido digitado.
+- Todo jogador tem um apelido sorteado. Só quem tem **18 anos ou mais**, segundo o Google Play, a Apple ou, no PC e no Android quando o Google Play não informa a idade, segundo a sua conta Google, ou a verificação de idade da KWS, em qualquer aparelho, ou tem a **aprovação do responsável** informada pelo Google Play ou pela Apple numa conta supervisionada, pode trocá-lo por um apelido digitado.
 - O apelido aparece para os seus adversários e na tabela, inclusive para crianças. Por isso, **não é permitido** um apelido que:
   - ofenda, humilhe ou ameace alguém;
   - discrimine por raça, cor, etnia, religião, origem, gênero, orientação sexual, deficiência ou idade;
@@ -114,7 +114,7 @@ Conteúdo que possa indicar violação de direitos de crianças e adolescentes �
 **Como funciona a compra**
 - A compra é feita pela loja do aparelho: o Google Play no Android, a App Store no iPhone e no iPad, e o Steam na versão para o Steam. O preço aparece na moeda do seu país antes de você confirmar. O pagamento, o recibo e os impostos ficam com a loja, e nós nunca vemos o cartão.
 - Para comprar, a conta do jogo precisa ter um login (Google, Apple ou Steam). Assim, o que você comprou não se perde se você trocar de aparelho.
-- A compra com dinheiro só acontece com a idade verificada por um caminho oficial: o Google Play, a Apple ou a sua conta Google (veja "As compras com dinheiro" na [política de privacidade](../privacidade/)). Sem a idade verificada, a compra fica fechada.
+- A compra com dinheiro só acontece com a idade verificada por um caminho oficial: o Google Play, a Apple, a sua conta Google ou a KWS (veja "As compras com dinheiro" na [política de privacidade](../privacidade/)). Sem a idade verificada, a compra fica fechada.
 - A carteira é uma só: o que foi comprado numa loja vale em todos os aparelhos da conta.
 - O que você comprou é entregue na hora, ou assim que a loja confirmar o pagamento.
 - O que é comprado é gasto por último: o jogo usa primeiro as moedas e os power-ups que você ganhou jogando.
