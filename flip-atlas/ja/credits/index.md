@@ -1,6 +1,6 @@
 # Flip Atlas 画像クレジット
 
-最終更新日：2026年12月21日
+最終更新日：2026年12月31日
 
 *本翻訳とポルトガル語版との間に相違がある場合は、ポルトガル語版が優先されます。*
 
@@ -19,6 +19,10 @@
 - **F03 · ヨークルスアゥルロゥン、アイスランド**：“Jökulsárlón Glacier Lake Panorama April 2025”、撮影：Manticorp、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)（[オリジナル](https://commons.wikimedia.org/wiki/File:J%C3%B6kuls%C3%A1rl%C3%B3n_Glacier_Lake_Panorama_April_2025.jpg)）、改変あり。
 - **F04 · ミューレンのアルプス（アイガー、メンヒ、ユングフラウ）、スイス**：“Panorama van de Alpen nabij Mürren met de Eiger, Mönch en de Jungfrau, RP-F-F01156-CQ”、撮影：Gebrüder Wehrli (Rijksmuseum)、[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)（[オリジナル](https://commons.wikimedia.org/wiki/File:Panorama_van_de_Alpen_nabij_M%C3%BCrren_met_de_Eiger,_M%C3%B6nch_en_de_Jungfrau,_RP-F-F01156-CQ.jpg)）、改変あり。
 - **F05 · ドロミーティ（セチェダ）、イタリア**：“Seceda 2.518 (Panorama) (Unsplash)”、撮影：Jaromír Kavan jerrykavan、[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)（[オリジナル](https://commons.wikimedia.org/wiki/File:Seceda_2.518_%28Panorama%29_%28Unsplash%29.jpg)）、改変あり。
+  - 参考資料：“Seceda, Puez-Geisler, Dolomites - Flickr - Dmitry Djouce”、撮影：Dmitry Djouce from London、[CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)（[オリジナル](https://commons.wikimedia.org/wiki/File:Seceda,_Puez-Geisler,_Dolomites_-_Flickr_-_Dmitry_Djouce.jpg)）
+  - 参考資料：“Dolomites - Flickr - Robert J Heath”、撮影：Robert J Heath、[CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)（[オリジナル](https://commons.wikimedia.org/wiki/File:Dolomites_-_Flickr_-_Robert_J_Heath.jpg)）
+  - 参考資料：“Le Odle, Patrimonio dell'Unesco”、撮影：Franco Vannini、[CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)（[オリジナル](https://commons.wikimedia.org/wiki/File:Le_Odle,_Patrimonio_dell%27Unesco.jpg)）
+  - 参考資料：“The Dolomites from Seceda”、撮影：BobTanGo、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)（[オリジナル](https://commons.wikimedia.org/wiki/File:The_Dolomites_from_Seceda.jpg)）
 - **F06 · クルカの滝、クロアチア**：“Krka waterfalls panorama”、撮影：old_s、[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)（[オリジナル](https://commons.wikimedia.org/wiki/File:Krka_waterfalls_panorama.jpg)）、改変あり。
 - **F07 · ゴゾ島の断崖、マルタ**：“Gozo-cliffs”、撮影：Myriam Thyes、パブリックドメイン（[オリジナル](https://commons.wikimedia.org/wiki/File:Gozo-cliffs.jpg)）。
 - **F08 · ワディ・ラム、ヨルダン**：“Wadi Rum - Flickr - GregTheBusker (1)”、撮影：Greg Schechter from San Francisco, USA、[CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)（[オリジナル](https://commons.wikimedia.org/wiki/File:Wadi_Rum_-_Flickr_-_GregTheBusker_%281%29.jpg)）、改変あり。
@@ -27,6 +31,7 @@
 - **F11 · アンボセリ（キリマンジャロ）、ケニア**：“Amboseli National Park and Mt. Kilimanjaro”、撮影：Ninaras、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)（[オリジナル](https://commons.wikimedia.org/wiki/File:Amboseli_National_Park_and_Mt._Kilimanjaro.jpg)）、改変あり。
 - **F12 · バオバブ街道、マダガスカル**：“Baobab 2”、撮影：Haïle Qui、[CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)（[オリジナル](https://commons.wikimedia.org/wiki/File:Baobab_2.jpg)）、改変あり。
 - **F13 · ライレイ（クラビ）、タイ**：“Railay Beach Panorama”、撮影：Wikigod at en.wikipedia、[CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)（[オリジナル](https://commons.wikimedia.org/wiki/File:Railay_Beach_Panorama.jpeg)）、改変あり。
+  - 参考資料：“West Railay Beach (30912357323)”、撮影：Sergio Tittarini from Shanghai, China、[CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)（[オリジナル](https://commons.wikimedia.org/wiki/File:West_Railay_Beach_%2830912357323%29.jpg)）
 - **F14 · 張家界（武陵源）、中国**：“Zhangjiajie National Forest Park”、撮影：Kuruman from Tokyo, Japan、[CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)（[オリジナル](https://commons.wikimedia.org/wiki/File:Zhangjiajie_National_Forest_Park.jpg)）、改変あり。
 - **F15 · 富士山（山中湖）、日本**：“Mount Fuji and Lake Yamanaka - panoramio”、撮影：Алексей Чикишев、[CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)（[オリジナル](https://commons.wikimedia.org/wiki/File:Mount_Fuji_and_Lake_Yamanaka_-_panoramio.jpg)）、改変あり。
 - **F16 · ホワイトヘブン（ヒル・インレット）、オーストラリア**：“Plage Whitesunday island”、撮影：Grizzy Kret、パブリックドメイン（[オリジナル](https://commons.wikimedia.org/wiki/File:Plage_Whitesunday_island.jpg)）。

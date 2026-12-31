@@ -1,6 +1,6 @@
 # Flip Atlas 圖片來源
 
-最後更新：2026年12月21日
+最後更新：2026年12月31日
 
 *本譯文與葡萄牙文版如有任何差異，以葡萄牙文版為準。*
 
@@ -19,6 +19,10 @@ Single Drop Games 推出的 **Flip Atlas**，其各站的背景是以開放授�
 - **F03 · 傑古沙龍冰河湖，冰島**：「Jökulsárlón Glacier Lake Panorama April 2025」，Manticorp 攝，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)（[原圖](https://commons.wikimedia.org/wiki/File:J%C3%B6kuls%C3%A1rl%C3%B3n_Glacier_Lake_Panorama_April_2025.jpg)），已修改。
 - **F04 · 米倫的阿爾卑斯山（艾格峰、僧侶峰和少女峰），瑞士**：「Panorama van de Alpen nabij Mürren met de Eiger, Mönch en de Jungfrau, RP-F-F01156-CQ」，Gebrüder Wehrli（Rijksmuseum）攝，[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)（[原圖](https://commons.wikimedia.org/wiki/File:Panorama_van_de_Alpen_nabij_M%C3%BCrren_met_de_Eiger,_M%C3%B6nch_en_de_Jungfrau,_RP-F-F01156-CQ.jpg)），已修改。
 - **F05 · 多洛米蒂山（塞切達山），義大利**：「Seceda 2.518 (Panorama) (Unsplash)」，Jaromír Kavan jerrykavan 攝，[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)（[原圖](https://commons.wikimedia.org/wiki/File:Seceda_2.518_%28Panorama%29_%28Unsplash%29.jpg)），已修改。
+  - 參考資料：「Seceda, Puez-Geisler, Dolomites - Flickr - Dmitry Djouce」，Dmitry Djouce from London 攝，[CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)（[原圖](https://commons.wikimedia.org/wiki/File:Seceda,_Puez-Geisler,_Dolomites_-_Flickr_-_Dmitry_Djouce.jpg)）
+  - 參考資料：「Dolomites - Flickr - Robert J Heath」，Robert J Heath 攝，[CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)（[原圖](https://commons.wikimedia.org/wiki/File:Dolomites_-_Flickr_-_Robert_J_Heath.jpg)）
+  - 參考資料：「Le Odle, Patrimonio dell'Unesco」，Franco Vannini 攝，[CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)（[原圖](https://commons.wikimedia.org/wiki/File:Le_Odle,_Patrimonio_dell%27Unesco.jpg)）
+  - 參考資料：「The Dolomites from Seceda」，BobTanGo 攝，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)（[原圖](https://commons.wikimedia.org/wiki/File:The_Dolomites_from_Seceda.jpg)）
 - **F06 · 克爾卡瀑布，克羅埃西亞**：「Krka waterfalls panorama」，old_s 攝，[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)（[原圖](https://commons.wikimedia.org/wiki/File:Krka_waterfalls_panorama.jpg)），已修改。
 - **F07 · 戈佐島懸崖，馬爾他**：「Gozo-cliffs」，Myriam Thyes 攝，公眾領域（[原圖](https://commons.wikimedia.org/wiki/File:Gozo-cliffs.jpg)）。
 - **F08 · 瓦地倫沙漠，約旦**：「Wadi Rum - Flickr - GregTheBusker (1)」，Greg Schechter from San Francisco, USA 攝，[CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)（[原圖](https://commons.wikimedia.org/wiki/File:Wadi_Rum_-_Flickr_-_GregTheBusker_%281%29.jpg)），已修改。
@@ -27,6 +31,7 @@ Single Drop Games 推出的 **Flip Atlas**，其各站的背景是以開放授�
 - **F11 · 安博塞利（吉力馬札羅山），肯亞**：「Amboseli National Park and Mt. Kilimanjaro」，Ninaras 攝，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)（[原圖](https://commons.wikimedia.org/wiki/File:Amboseli_National_Park_and_Mt._Kilimanjaro.jpg)），已修改。
 - **F12 · 猴麵包樹大道，馬達加斯加**：「Baobab 2」，Haïle Qui 攝，[CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)（[原圖](https://commons.wikimedia.org/wiki/File:Baobab_2.jpg)），已修改。
 - **F13 · 萊利（喀比），泰國**：「Railay Beach Panorama」，Wikigod at en.wikipedia 攝，[CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)（[原圖](https://commons.wikimedia.org/wiki/File:Railay_Beach_Panorama.jpeg)），已修改。
+  - 參考資料：「West Railay Beach (30912357323)」，Sergio Tittarini from Shanghai, China 攝，[CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)（[原圖](https://commons.wikimedia.org/wiki/File:West_Railay_Beach_%2830912357323%29.jpg)）
 - **F14 · 張家界（武陵源），中國**：「Zhangjiajie National Forest Park」，Kuruman from Tokyo, Japan 攝，[CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)（[原圖](https://commons.wikimedia.org/wiki/File:Zhangjiajie_National_Forest_Park.jpg)），已修改。
 - **F15 · 富士山（山中湖），日本**：「Mount Fuji and Lake Yamanaka - panoramio」，Алексей Чикишев 攝，[CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)（[原圖](https://commons.wikimedia.org/wiki/File:Mount_Fuji_and_Lake_Yamanaka_-_panoramio.jpg)），已修改。
 - **F16 · 白天堂海灘（希爾灣），澳洲**：「Plage Whitesunday island」，Grizzy Kret 攝，公眾領域（[原圖](https://commons.wikimedia.org/wiki/File:Plage_Whitesunday_island.jpg)）。

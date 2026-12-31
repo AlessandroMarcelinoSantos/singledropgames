@@ -1,6 +1,6 @@
 # Flip Atlas 이미지 크레딧
 
-최종 업데이트: 2026년 12월 21일
+최종 업데이트: 2026년 12월 31일
 
 *이 번역본과 포르투갈어판 사이에 차이가 있는 경우, 포르투갈어판이 우선합니다.*
 
@@ -19,6 +19,10 @@ Single Drop Games의 **Flip Atlas** 스테이지 배경은 자유롭게 이용�
 - **F03 · 요쿨살론, 아이슬란드:** “Jökulsárlón Glacier Lake Panorama April 2025”, Manticorp 촬영, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) ([원본](https://commons.wikimedia.org/wiki/File:J%C3%B6kuls%C3%A1rl%C3%B3n_Glacier_Lake_Panorama_April_2025.jpg)), 수정됨.
 - **F04 · 뮈렌의 알프스(아이거, 묀히, 융프라우), 스위스:** “Panorama van de Alpen nabij Mürren met de Eiger, Mönch en de Jungfrau, RP-F-F01156-CQ”, Gebrüder Wehrli (Rijksmuseum) 촬영, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) ([원본](https://commons.wikimedia.org/wiki/File:Panorama_van_de_Alpen_nabij_M%C3%BCrren_met_de_Eiger,_M%C3%B6nch_en_de_Jungfrau,_RP-F-F01156-CQ.jpg)), 수정됨.
 - **F05 · 돌로미티(세체다), 이탈리아:** “Seceda 2.518 (Panorama) (Unsplash)”, Jaromír Kavan jerrykavan 촬영, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) ([원본](https://commons.wikimedia.org/wiki/File:Seceda_2.518_%28Panorama%29_%28Unsplash%29.jpg)), 수정됨.
+  - 참고 자료: “Seceda, Puez-Geisler, Dolomites - Flickr - Dmitry Djouce”, Dmitry Djouce from London 촬영, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) ([원본](https://commons.wikimedia.org/wiki/File:Seceda,_Puez-Geisler,_Dolomites_-_Flickr_-_Dmitry_Djouce.jpg))
+  - 참고 자료: “Dolomites - Flickr - Robert J Heath”, Robert J Heath 촬영, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) ([원본](https://commons.wikimedia.org/wiki/File:Dolomites_-_Flickr_-_Robert_J_Heath.jpg))
+  - 참고 자료: “Le Odle, Patrimonio dell'Unesco”, Franco Vannini 촬영, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) ([원본](https://commons.wikimedia.org/wiki/File:Le_Odle,_Patrimonio_dell%27Unesco.jpg))
+  - 참고 자료: “The Dolomites from Seceda”, BobTanGo 촬영, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) ([원본](https://commons.wikimedia.org/wiki/File:The_Dolomites_from_Seceda.jpg))
 - **F06 · 크르카 폭포, 크로아티아:** “Krka waterfalls panorama”, old_s 촬영, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) ([원본](https://commons.wikimedia.org/wiki/File:Krka_waterfalls_panorama.jpg)), 수정됨.
 - **F07 · 고조섬 절벽, 몰타:** “Gozo-cliffs”, Myriam Thyes 촬영, 퍼블릭 도메인 ([원본](https://commons.wikimedia.org/wiki/File:Gozo-cliffs.jpg)).
 - **F08 · 와디 럼, 요르단:** “Wadi Rum - Flickr - GregTheBusker (1)”, Greg Schechter from San Francisco, USA 촬영, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) ([원본](https://commons.wikimedia.org/wiki/File:Wadi_Rum_-_Flickr_-_GregTheBusker_%281%29.jpg)), 수정됨.
@@ -27,6 +31,7 @@ Single Drop Games의 **Flip Atlas** 스테이지 배경은 자유롭게 이용�
 - **F11 · 암보셀리(킬리만자로), 케냐:** “Amboseli National Park and Mt. Kilimanjaro”, Ninaras 촬영, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) ([원본](https://commons.wikimedia.org/wiki/File:Amboseli_National_Park_and_Mt._Kilimanjaro.jpg)), 수정됨.
 - **F12 · 바오밥 거리, 마다가스카르:** “Baobab 2”, Haïle Qui 촬영, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) ([원본](https://commons.wikimedia.org/wiki/File:Baobab_2.jpg)), 수정됨.
 - **F13 · 라일레이(끄라비), 태국:** “Railay Beach Panorama”, Wikigod at en.wikipedia 촬영, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) ([원본](https://commons.wikimedia.org/wiki/File:Railay_Beach_Panorama.jpeg)), 수정됨.
+  - 참고 자료: “West Railay Beach (30912357323)”, Sergio Tittarini from Shanghai, China 촬영, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) ([원본](https://commons.wikimedia.org/wiki/File:West_Railay_Beach_%2830912357323%29.jpg))
 - **F14 · 장자제(우링위안), 중국:** “Zhangjiajie National Forest Park”, Kuruman from Tokyo, Japan 촬영, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) ([원본](https://commons.wikimedia.org/wiki/File:Zhangjiajie_National_Forest_Park.jpg)), 수정됨.
 - **F15 · 후지산(야마나카호), 일본:** “Mount Fuji and Lake Yamanaka - panoramio”, Алексей Чикишев 촬영, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) ([원본](https://commons.wikimedia.org/wiki/File:Mount_Fuji_and_Lake_Yamanaka_-_panoramio.jpg)), 수정됨.
 - **F16 · 화이트헤이븐(힐 인렛), 호주:** “Plage Whitesunday island”, Grizzy Kret 촬영, 퍼블릭 도메인 ([원본](https://commons.wikimedia.org/wiki/File:Plage_Whitesunday_island.jpg)).

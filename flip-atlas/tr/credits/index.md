@@ -1,6 +1,6 @@
 # Flip Atlas görselleri için emeği geçenler
 
-Son güncelleme: 21 Aralık 2026
+Son güncelleme: 31 Aralık 2026
 
 *Bu çeviri ile Portekizce sürüm arasında herhangi bir farklılık olması durumunda Portekizce sürüm geçerlidir.*
 
@@ -19,6 +19,10 @@ Aşağıdaki her fotoğrafçıya teşekkür ederiz. Creative Commons lisansları
 - **F03 · Jökulsárlón, İzlanda:** “Jökulsárlón Glacier Lake Panorama April 2025”, fotoğraf: Manticorp, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) ([orijinal](https://commons.wikimedia.org/wiki/File:J%C3%B6kuls%C3%A1rl%C3%B3n_Glacier_Lake_Panorama_April_2025.jpg)), değiştirildi.
 - **F04 · Mürren Alpleri (Eiger, Mönch ve Jungfrau), İsviçre:** “Panorama van de Alpen nabij Mürren met de Eiger, Mönch en de Jungfrau, RP-F-F01156-CQ”, fotoğraf: Gebrüder Wehrli (Rijksmuseum), [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) ([orijinal](https://commons.wikimedia.org/wiki/File:Panorama_van_de_Alpen_nabij_M%C3%BCrren_met_de_Eiger,_M%C3%B6nch_en_de_Jungfrau,_RP-F-F01156-CQ.jpg)), değiştirildi.
 - **F05 · Dolomitler (Seceda), İtalya:** “Seceda 2.518 (Panorama) (Unsplash)”, fotoğraf: Jaromír Kavan jerrykavan, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) ([orijinal](https://commons.wikimedia.org/wiki/File:Seceda_2.518_%28Panorama%29_%28Unsplash%29.jpg)), değiştirildi.
+  - Kaynaklar: “Seceda, Puez-Geisler, Dolomites - Flickr - Dmitry Djouce”, fotoğraf: Dmitry Djouce from London, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) ([orijinal](https://commons.wikimedia.org/wiki/File:Seceda,_Puez-Geisler,_Dolomites_-_Flickr_-_Dmitry_Djouce.jpg))
+  - Kaynaklar: “Dolomites - Flickr - Robert J Heath”, fotoğraf: Robert J Heath, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) ([orijinal](https://commons.wikimedia.org/wiki/File:Dolomites_-_Flickr_-_Robert_J_Heath.jpg))
+  - Kaynaklar: “Le Odle, Patrimonio dell'Unesco”, fotoğraf: Franco Vannini, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) ([orijinal](https://commons.wikimedia.org/wiki/File:Le_Odle,_Patrimonio_dell%27Unesco.jpg))
+  - Kaynaklar: “The Dolomites from Seceda”, fotoğraf: BobTanGo, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) ([orijinal](https://commons.wikimedia.org/wiki/File:The_Dolomites_from_Seceda.jpg))
 - **F06 · Krka Şelaleleri, Hırvatistan:** “Krka waterfalls panorama”, fotoğraf: old_s, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) ([orijinal](https://commons.wikimedia.org/wiki/File:Krka_waterfalls_panorama.jpg)), değiştirildi.
 - **F07 · Gozo Falezleri, Malta:** “Gozo-cliffs”, fotoğraf: Myriam Thyes, kamu malı ([orijinal](https://commons.wikimedia.org/wiki/File:Gozo-cliffs.jpg)).
 - **F08 · Wadi Rum, Ürdün:** “Wadi Rum - Flickr - GregTheBusker (1)”, fotoğraf: Greg Schechter from San Francisco, USA, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) ([orijinal](https://commons.wikimedia.org/wiki/File:Wadi_Rum_-_Flickr_-_GregTheBusker_%281%29.jpg)), değiştirildi.
@@ -27,6 +31,7 @@ Aşağıdaki her fotoğrafçıya teşekkür ederiz. Creative Commons lisansları
 - **F11 · Amboseli (Kilimanjaro), Kenya:** “Amboseli National Park and Mt. Kilimanjaro”, fotoğraf: Ninaras, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) ([orijinal](https://commons.wikimedia.org/wiki/File:Amboseli_National_Park_and_Mt._Kilimanjaro.jpg)), değiştirildi.
 - **F12 · Baobab Caddesi, Madagaskar:** “Baobab 2”, fotoğraf: Haïle Qui, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) ([orijinal](https://commons.wikimedia.org/wiki/File:Baobab_2.jpg)), değiştirildi.
 - **F13 · Railay (Krabi), Tayland:** “Railay Beach Panorama”, fotoğraf: Wikigod at en.wikipedia, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) ([orijinal](https://commons.wikimedia.org/wiki/File:Railay_Beach_Panorama.jpeg)), değiştirildi.
+  - Kaynaklar: “West Railay Beach (30912357323)”, fotoğraf: Sergio Tittarini from Shanghai, China, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) ([orijinal](https://commons.wikimedia.org/wiki/File:West_Railay_Beach_%2830912357323%29.jpg))
 - **F14 · Zhangjiajie (Wulingyuan), Çin:** “Zhangjiajie National Forest Park”, fotoğraf: Kuruman from Tokyo, Japan, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) ([orijinal](https://commons.wikimedia.org/wiki/File:Zhangjiajie_National_Forest_Park.jpg)), değiştirildi.
 - **F15 · Fuji Dağı (Yamanaka Gölü), Japonya:** “Mount Fuji and Lake Yamanaka - panoramio”, fotoğraf: Алексей Чикишев, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) ([orijinal](https://commons.wikimedia.org/wiki/File:Mount_Fuji_and_Lake_Yamanaka_-_panoramio.jpg)), değiştirildi.
 - **F16 · Whitehaven (Hill Inlet), Avustralya:** “Plage Whitesunday island”, fotoğraf: Grizzy Kret, kamu malı ([orijinal](https://commons.wikimedia.org/wiki/File:Plage_Whitesunday_island.jpg)).

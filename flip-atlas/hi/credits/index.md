@@ -1,6 +1,6 @@
 # Flip Atlas की तस्वीरों के क्रेडिट
 
-अंतिम अपडेट: 21 दिसंबर 2026
+अंतिम अपडेट: 31 दिसंबर 2026
 
 *इस अनुवाद और पुर्तगाली संस्करण के बीच किसी भी अंतर की स्थिति में, पुर्तगाली संस्करण मान्य होगा।*
 
@@ -19,6 +19,10 @@ Single Drop Games के **Flip Atlas** के लेवल के बैकग�
 - **F03 · योकुलसारलोन, आइसलैंड:** “Jökulsárlón Glacier Lake Panorama April 2025”, Manticorp की फ़ोटो, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) ([मूल](https://commons.wikimedia.org/wiki/File:J%C3%B6kuls%C3%A1rl%C3%B3n_Glacier_Lake_Panorama_April_2025.jpg)), संशोधित।
 - **F04 · म्यूरेन के आल्प्स (आइगर, मोंक और युंगफ़्राउ), स्विट्ज़रलैंड:** “Panorama van de Alpen nabij Mürren met de Eiger, Mönch en de Jungfrau, RP-F-F01156-CQ”, Gebrüder Wehrli (Rijksmuseum) की फ़ोटो, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) ([मूल](https://commons.wikimedia.org/wiki/File:Panorama_van_de_Alpen_nabij_M%C3%BCrren_met_de_Eiger,_M%C3%B6nch_en_de_Jungfrau,_RP-F-F01156-CQ.jpg)), संशोधित।
 - **F05 · डोलोमाइट्स (सेचेदा), इटली:** “Seceda 2.518 (Panorama) (Unsplash)”, Jaromír Kavan jerrykavan की फ़ोटो, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) ([मूल](https://commons.wikimedia.org/wiki/File:Seceda_2.518_%28Panorama%29_%28Unsplash%29.jpg)), संशोधित।
+  - संदर्भ: “Seceda, Puez-Geisler, Dolomites - Flickr - Dmitry Djouce”, Dmitry Djouce from London की फ़ोटो, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) ([मूल](https://commons.wikimedia.org/wiki/File:Seceda,_Puez-Geisler,_Dolomites_-_Flickr_-_Dmitry_Djouce.jpg))
+  - संदर्भ: “Dolomites - Flickr - Robert J Heath”, Robert J Heath की फ़ोटो, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) ([मूल](https://commons.wikimedia.org/wiki/File:Dolomites_-_Flickr_-_Robert_J_Heath.jpg))
+  - संदर्भ: “Le Odle, Patrimonio dell'Unesco”, Franco Vannini की फ़ोटो, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) ([मूल](https://commons.wikimedia.org/wiki/File:Le_Odle,_Patrimonio_dell%27Unesco.jpg))
+  - संदर्भ: “The Dolomites from Seceda”, BobTanGo की फ़ोटो, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) ([मूल](https://commons.wikimedia.org/wiki/File:The_Dolomites_from_Seceda.jpg))
 - **F06 · क्रका जलप्रपात, क्रोएशिया:** “Krka waterfalls panorama”, old_s की फ़ोटो, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) ([मूल](https://commons.wikimedia.org/wiki/File:Krka_waterfalls_panorama.jpg)), संशोधित।
 - **F07 · गोज़ो की चट्टानें, माल्टा:** “Gozo-cliffs”, Myriam Thyes की फ़ोटो, सार्वजनिक डोमेन ([मूल](https://commons.wikimedia.org/wiki/File:Gozo-cliffs.jpg))।
 - **F08 · वादी रम, जॉर्डन:** “Wadi Rum - Flickr - GregTheBusker (1)”, Greg Schechter from San Francisco, USA की फ़ोटो, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) ([मूल](https://commons.wikimedia.org/wiki/File:Wadi_Rum_-_Flickr_-_GregTheBusker_%281%29.jpg)), संशोधित।
@@ -27,6 +31,7 @@ Single Drop Games के **Flip Atlas** के लेवल के बैकग�
 - **F11 · अंबोसेली (किलिमंजारो), केन्या:** “Amboseli National Park and Mt. Kilimanjaro”, Ninaras की फ़ोटो, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) ([मूल](https://commons.wikimedia.org/wiki/File:Amboseli_National_Park_and_Mt._Kilimanjaro.jpg)), संशोधित।
 - **F12 · बाओबाब एवेन्यू, मेडागास्कर:** “Baobab 2”, Haïle Qui की फ़ोटो, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) ([मूल](https://commons.wikimedia.org/wiki/File:Baobab_2.jpg)), संशोधित।
 - **F13 · रेले (क्राबी), थाईलैंड:** “Railay Beach Panorama”, Wikigod at en.wikipedia की फ़ोटो, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) ([मूल](https://commons.wikimedia.org/wiki/File:Railay_Beach_Panorama.jpeg)), संशोधित।
+  - संदर्भ: “West Railay Beach (30912357323)”, Sergio Tittarini from Shanghai, China की फ़ोटो, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) ([मूल](https://commons.wikimedia.org/wiki/File:West_Railay_Beach_%2830912357323%29.jpg))
 - **F14 · झांगजियाजिए (वुलिंगयुआन), चीन:** “Zhangjiajie National Forest Park”, Kuruman from Tokyo, Japan की फ़ोटो, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) ([मूल](https://commons.wikimedia.org/wiki/File:Zhangjiajie_National_Forest_Park.jpg)), संशोधित।
 - **F15 · माउंट फ़ूजी (यामानाका झील), जापान:** “Mount Fuji and Lake Yamanaka - panoramio”, Алексей Чикишев की फ़ोटो, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) ([मूल](https://commons.wikimedia.org/wiki/File:Mount_Fuji_and_Lake_Yamanaka_-_panoramio.jpg)), संशोधित।
 - **F16 · व्हाइटहेवन (हिल इनलेट), ऑस्ट्रेलिया:** “Plage Whitesunday island”, Grizzy Kret की फ़ोटो, सार्वजनिक डोमेन ([मूल](https://commons.wikimedia.org/wiki/File:Plage_Whitesunday_island.jpg))।

@@ -1,6 +1,6 @@
 # Crédits des images de Flip Atlas
 
-Dernière mise à jour : 21 décembre 2026
+Dernière mise à jour : 31 décembre 2026
 
 *En cas de divergence entre cette traduction et la version portugaise, la version portugaise prévaut.*
 
@@ -19,6 +19,10 @@ Nous remercions chacun des photographes ci-dessous. Les licences Creative Common
 - **F03 · Jökulsárlón, Islande :** “Jökulsárlón Glacier Lake Panorama April 2025”, photo de Manticorp, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) ([original](https://commons.wikimedia.org/wiki/File:J%C3%B6kuls%C3%A1rl%C3%B3n_Glacier_Lake_Panorama_April_2025.jpg)), modifiée.
 - **F04 · Alpes de Mürren (Eiger, Mönch et Jungfrau), Suisse :** “Panorama van de Alpen nabij Mürren met de Eiger, Mönch en de Jungfrau, RP-F-F01156-CQ”, photo de Gebrüder Wehrli (Rijksmuseum), [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) ([original](https://commons.wikimedia.org/wiki/File:Panorama_van_de_Alpen_nabij_M%C3%BCrren_met_de_Eiger,_M%C3%B6nch_en_de_Jungfrau,_RP-F-F01156-CQ.jpg)), modifiée.
 - **F05 · Dolomites (Seceda), Italie :** “Seceda 2.518 (Panorama) (Unsplash)”, photo de Jaromír Kavan jerrykavan, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) ([original](https://commons.wikimedia.org/wiki/File:Seceda_2.518_%28Panorama%29_%28Unsplash%29.jpg)), modifiée.
+  - Références: “Seceda, Puez-Geisler, Dolomites - Flickr - Dmitry Djouce”, photo de Dmitry Djouce from London, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) ([original](https://commons.wikimedia.org/wiki/File:Seceda,_Puez-Geisler,_Dolomites_-_Flickr_-_Dmitry_Djouce.jpg))
+  - Références: “Dolomites - Flickr - Robert J Heath”, photo de Robert J Heath, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) ([original](https://commons.wikimedia.org/wiki/File:Dolomites_-_Flickr_-_Robert_J_Heath.jpg))
+  - Références: “Le Odle, Patrimonio dell'Unesco”, photo de Franco Vannini, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) ([original](https://commons.wikimedia.org/wiki/File:Le_Odle,_Patrimonio_dell%27Unesco.jpg))
+  - Références: “The Dolomites from Seceda”, photo de BobTanGo, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) ([original](https://commons.wikimedia.org/wiki/File:The_Dolomites_from_Seceda.jpg))
 - **F06 · Chutes de la Krka, Croatie :** “Krka waterfalls panorama”, photo de old_s, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) ([original](https://commons.wikimedia.org/wiki/File:Krka_waterfalls_panorama.jpg)), modifiée.
 - **F07 · Falaises de Gozo, Malte :** “Gozo-cliffs”, photo de Myriam Thyes, domaine public ([original](https://commons.wikimedia.org/wiki/File:Gozo-cliffs.jpg)).
 - **F08 · Wadi Rum, Jordanie :** “Wadi Rum - Flickr - GregTheBusker (1)”, photo de Greg Schechter from San Francisco, USA, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) ([original](https://commons.wikimedia.org/wiki/File:Wadi_Rum_-_Flickr_-_GregTheBusker_%281%29.jpg)), modifiée.
@@ -27,6 +31,7 @@ Nous remercions chacun des photographes ci-dessous. Les licences Creative Common
 - **F11 · Amboseli (Kilimandjaro), Kenya :** “Amboseli National Park and Mt. Kilimanjaro”, photo de Ninaras, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) ([original](https://commons.wikimedia.org/wiki/File:Amboseli_National_Park_and_Mt._Kilimanjaro.jpg)), modifiée.
 - **F12 · Allée des Baobabs, Madagascar :** “Baobab 2”, photo de Haïle Qui, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) ([original](https://commons.wikimedia.org/wiki/File:Baobab_2.jpg)), modifiée.
 - **F13 · Railay (Krabi), Thaïlande :** “Railay Beach Panorama”, photo de Wikigod at en.wikipedia, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) ([original](https://commons.wikimedia.org/wiki/File:Railay_Beach_Panorama.jpeg)), modifiée.
+  - Références: “West Railay Beach (30912357323)”, photo de Sergio Tittarini from Shanghai, China, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) ([original](https://commons.wikimedia.org/wiki/File:West_Railay_Beach_%2830912357323%29.jpg))
 - **F14 · Zhangjiajie (Wulingyuan), Chine :** “Zhangjiajie National Forest Park”, photo de Kuruman from Tokyo, Japan, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) ([original](https://commons.wikimedia.org/wiki/File:Zhangjiajie_National_Forest_Park.jpg)), modifiée.
 - **F15 · Mont Fuji (lac Yamanaka), Japon :** “Mount Fuji and Lake Yamanaka - panoramio”, photo de Алексей Чикишев, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) ([original](https://commons.wikimedia.org/wiki/File:Mount_Fuji_and_Lake_Yamanaka_-_panoramio.jpg)), modifiée.
 - **F16 · Whitehaven (Hill Inlet), Australie :** “Plage Whitesunday island”, photo de Grizzy Kret, domaine public ([original](https://commons.wikimedia.org/wiki/File:Plage_Whitesunday_island.jpg)).

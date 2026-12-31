@@ -1,6 +1,6 @@
 # Kredit gambar Flip Atlas
 
-Terakhir diperbarui: 21 Desember 2026
+Terakhir diperbarui: 31 Desember 2026
 
 *Jika terdapat perbedaan antara terjemahan ini dan versi bahasa Portugis, versi bahasa Portugis yang berlaku.*
 
@@ -19,6 +19,10 @@ Kami berterima kasih kepada setiap fotografer di bawah ini. Lisensi Creative Com
 - **F03 · Jökulsárlón, Islandia:** “Jökulsárlón Glacier Lake Panorama April 2025”, foto oleh Manticorp, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) ([asli](https://commons.wikimedia.org/wiki/File:J%C3%B6kuls%C3%A1rl%C3%B3n_Glacier_Lake_Panorama_April_2025.jpg)), dimodifikasi.
 - **F04 · Pegunungan Alpen di Mürren (Eiger, Mönch, dan Jungfrau), Swiss:** “Panorama van de Alpen nabij Mürren met de Eiger, Mönch en de Jungfrau, RP-F-F01156-CQ”, foto oleh Gebrüder Wehrli (Rijksmuseum), [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) ([asli](https://commons.wikimedia.org/wiki/File:Panorama_van_de_Alpen_nabij_M%C3%BCrren_met_de_Eiger,_M%C3%B6nch_en_de_Jungfrau,_RP-F-F01156-CQ.jpg)), dimodifikasi.
 - **F05 · Dolomit (Seceda), Italia:** “Seceda 2.518 (Panorama) (Unsplash)”, foto oleh Jaromír Kavan jerrykavan, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) ([asli](https://commons.wikimedia.org/wiki/File:Seceda_2.518_%28Panorama%29_%28Unsplash%29.jpg)), dimodifikasi.
+  - Referensi: “Seceda, Puez-Geisler, Dolomites - Flickr - Dmitry Djouce”, foto oleh Dmitry Djouce from London, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) ([asli](https://commons.wikimedia.org/wiki/File:Seceda,_Puez-Geisler,_Dolomites_-_Flickr_-_Dmitry_Djouce.jpg))
+  - Referensi: “Dolomites - Flickr - Robert J Heath”, foto oleh Robert J Heath, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) ([asli](https://commons.wikimedia.org/wiki/File:Dolomites_-_Flickr_-_Robert_J_Heath.jpg))
+  - Referensi: “Le Odle, Patrimonio dell'Unesco”, foto oleh Franco Vannini, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) ([asli](https://commons.wikimedia.org/wiki/File:Le_Odle,_Patrimonio_dell%27Unesco.jpg))
+  - Referensi: “The Dolomites from Seceda”, foto oleh BobTanGo, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) ([asli](https://commons.wikimedia.org/wiki/File:The_Dolomites_from_Seceda.jpg))
 - **F06 · Air Terjun Krka, Kroasia:** “Krka waterfalls panorama”, foto oleh old_s, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) ([asli](https://commons.wikimedia.org/wiki/File:Krka_waterfalls_panorama.jpg)), dimodifikasi.
 - **F07 · Tebing Gozo, Malta:** “Gozo-cliffs”, foto oleh Myriam Thyes, domain publik ([asli](https://commons.wikimedia.org/wiki/File:Gozo-cliffs.jpg)).
 - **F08 · Wadi Rum, Yordania:** “Wadi Rum - Flickr - GregTheBusker (1)”, foto oleh Greg Schechter from San Francisco, USA, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) ([asli](https://commons.wikimedia.org/wiki/File:Wadi_Rum_-_Flickr_-_GregTheBusker_%281%29.jpg)), dimodifikasi.
@@ -27,6 +31,7 @@ Kami berterima kasih kepada setiap fotografer di bawah ini. Lisensi Creative Com
 - **F11 · Amboseli (Kilimanjaro), Kenya:** “Amboseli National Park and Mt. Kilimanjaro”, foto oleh Ninaras, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) ([asli](https://commons.wikimedia.org/wiki/File:Amboseli_National_Park_and_Mt._Kilimanjaro.jpg)), dimodifikasi.
 - **F12 · Jalan Baobab, Madagaskar:** “Baobab 2”, foto oleh Haïle Qui, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) ([asli](https://commons.wikimedia.org/wiki/File:Baobab_2.jpg)), dimodifikasi.
 - **F13 · Railay (Krabi), Thailand:** “Railay Beach Panorama”, foto oleh Wikigod at en.wikipedia, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) ([asli](https://commons.wikimedia.org/wiki/File:Railay_Beach_Panorama.jpeg)), dimodifikasi.
+  - Referensi: “West Railay Beach (30912357323)”, foto oleh Sergio Tittarini from Shanghai, China, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) ([asli](https://commons.wikimedia.org/wiki/File:West_Railay_Beach_%2830912357323%29.jpg))
 - **F14 · Zhangjiajie (Wulingyuan), Tiongkok:** “Zhangjiajie National Forest Park”, foto oleh Kuruman from Tokyo, Japan, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) ([asli](https://commons.wikimedia.org/wiki/File:Zhangjiajie_National_Forest_Park.jpg)), dimodifikasi.
 - **F15 · Gunung Fuji (Danau Yamanaka), Jepang:** “Mount Fuji and Lake Yamanaka - panoramio”, foto oleh Алексей Чикишев, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) ([asli](https://commons.wikimedia.org/wiki/File:Mount_Fuji_and_Lake_Yamanaka_-_panoramio.jpg)), dimodifikasi.
 - **F16 · Whitehaven (Hill Inlet), Australia:** “Plage Whitesunday island”, foto oleh Grizzy Kret, domain publik ([asli](https://commons.wikimedia.org/wiki/File:Plage_Whitesunday_island.jpg)).

@@ -1,6 +1,6 @@
 # Авторы изображений Flip Atlas
 
-Последнее обновление: 21 декабря 2026 г.
+Последнее обновление: 31 декабря 2026 г.
 
 *В случае каких-либо расхождений между этим переводом и версией на португальском языке преимущественную силу имеет версия на португальском языке.*
 
@@ -19,6 +19,10 @@
 - **F03 · Йёкюльсаурлоун, Исландия:** “Jökulsárlón Glacier Lake Panorama April 2025”, фото: Manticorp, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) ([оригинал](https://commons.wikimedia.org/wiki/File:J%C3%B6kuls%C3%A1rl%C3%B3n_Glacier_Lake_Panorama_April_2025.jpg)), изменено.
 - **F04 · Альпы у Мюррена (Эйгер, Мёнх и Юнгфрау), Швейцария:** “Panorama van de Alpen nabij Mürren met de Eiger, Mönch en de Jungfrau, RP-F-F01156-CQ”, фото: Gebrüder Wehrli (Rijksmuseum), [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) ([оригинал](https://commons.wikimedia.org/wiki/File:Panorama_van_de_Alpen_nabij_M%C3%BCrren_met_de_Eiger,_M%C3%B6nch_en_de_Jungfrau,_RP-F-F01156-CQ.jpg)), изменено.
 - **F05 · Доломитовые Альпы (Сечеда), Италия:** “Seceda 2.518 (Panorama) (Unsplash)”, фото: Jaromír Kavan jerrykavan, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) ([оригинал](https://commons.wikimedia.org/wiki/File:Seceda_2.518_%28Panorama%29_%28Unsplash%29.jpg)), изменено.
+  - Референсы: “Seceda, Puez-Geisler, Dolomites - Flickr - Dmitry Djouce”, фото: Dmitry Djouce from London, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) ([оригинал](https://commons.wikimedia.org/wiki/File:Seceda,_Puez-Geisler,_Dolomites_-_Flickr_-_Dmitry_Djouce.jpg))
+  - Референсы: “Dolomites - Flickr - Robert J Heath”, фото: Robert J Heath, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) ([оригинал](https://commons.wikimedia.org/wiki/File:Dolomites_-_Flickr_-_Robert_J_Heath.jpg))
+  - Референсы: “Le Odle, Patrimonio dell'Unesco”, фото: Franco Vannini, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) ([оригинал](https://commons.wikimedia.org/wiki/File:Le_Odle,_Patrimonio_dell%27Unesco.jpg))
+  - Референсы: “The Dolomites from Seceda”, фото: BobTanGo, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) ([оригинал](https://commons.wikimedia.org/wiki/File:The_Dolomites_from_Seceda.jpg))
 - **F06 · Водопады Крка, Хорватия:** “Krka waterfalls panorama”, фото: old_s, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) ([оригинал](https://commons.wikimedia.org/wiki/File:Krka_waterfalls_panorama.jpg)), изменено.
 - **F07 · Скалы Гозо, Мальта:** “Gozo-cliffs”, фото: Myriam Thyes, общественное достояние ([оригинал](https://commons.wikimedia.org/wiki/File:Gozo-cliffs.jpg)).
 - **F08 · Вади-Рам, Иордания:** “Wadi Rum - Flickr - GregTheBusker (1)”, фото: Greg Schechter from San Francisco, USA, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) ([оригинал](https://commons.wikimedia.org/wiki/File:Wadi_Rum_-_Flickr_-_GregTheBusker_%281%29.jpg)), изменено.
@@ -27,6 +31,7 @@
 - **F11 · Амбосели (Килиманджаро), Кения:** “Amboseli National Park and Mt. Kilimanjaro”, фото: Ninaras, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) ([оригинал](https://commons.wikimedia.org/wiki/File:Amboseli_National_Park_and_Mt._Kilimanjaro.jpg)), изменено.
 - **F12 · Аллея баобабов, Мадагаскар:** “Baobab 2”, фото: Haïle Qui, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) ([оригинал](https://commons.wikimedia.org/wiki/File:Baobab_2.jpg)), изменено.
 - **F13 · Рейлей (Краби), Таиланд:** “Railay Beach Panorama”, фото: Wikigod at en.wikipedia, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) ([оригинал](https://commons.wikimedia.org/wiki/File:Railay_Beach_Panorama.jpeg)), изменено.
+  - Референсы: “West Railay Beach (30912357323)”, фото: Sergio Tittarini from Shanghai, China, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) ([оригинал](https://commons.wikimedia.org/wiki/File:West_Railay_Beach_%2830912357323%29.jpg))
 - **F14 · Чжанцзяцзе (Улинъюань), Китай:** “Zhangjiajie National Forest Park”, фото: Kuruman from Tokyo, Japan, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) ([оригинал](https://commons.wikimedia.org/wiki/File:Zhangjiajie_National_Forest_Park.jpg)), изменено.
 - **F15 · Гора Фудзи (озеро Яманака), Япония:** “Mount Fuji and Lake Yamanaka - panoramio”, фото: Алексей Чикишев, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) ([оригинал](https://commons.wikimedia.org/wiki/File:Mount_Fuji_and_Lake_Yamanaka_-_panoramio.jpg)), изменено.
 - **F16 · Уайтхейвен (Хилл-Инлет), Австралия:** “Plage Whitesunday island”, фото: Grizzy Kret, общественное достояние ([оригинал](https://commons.wikimedia.org/wiki/File:Plage_Whitesunday_island.jpg)).
