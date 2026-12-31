@@ -8,7 +8,7 @@ Son güncelleme: 31 Aralık 2026
 
 Yaratıcısı: Alessandro Marcelino Santos.
 
-Single Drop Games'in **Flip Atlas** oyunundaki bölüm arka planları, açık kullanım lisanslı gerçek fotoğraflardan yola çıkılarak oluşturulmuş özgün çalışmalardır. Sanat yönetimi bize aittir: yapay zekâ araçları (Google Gemini) her fotoğrafa oyunun stilini uyguladı, Upscayl (yapay zekâ ile büyütme) çözünürlüğü artırdı ve sonuç, sanat yönetimimiz altında gözden geçirilip rötuşlandı. Bu nedenle aşağıdaki tüm görseller orijinal fotoğrafa göre değiştirilmiştir. Logo, oyun taşları, oyun tahtası ve dünya küresi yapay zekâ kullanılmadan yapıldı.
+Single Drop Games'in **Flip Atlas** oyunundaki bölüm arka planları, açık kullanım lisanslı ya da kendi çektiğimiz gerçek fotoğraflardan yola çıkılarak oluşturulmuş özgün çalışmalardır. Sanat yönetimi bize aittir: yapay zekâ araçları (Google Gemini) her fotoğrafa oyunun stilini uyguladı, Upscayl (yapay zekâ ile büyütme) çözünürlüğü artırdı ve sonuç, sanat yönetimimiz altında gözden geçirilip rötuşlandı. Bu nedenle aşağıdaki tüm görseller orijinal fotoğrafa göre değiştirilmiştir.
 
 Aşağıdaki her fotoğrafçıya teşekkür ederiz. Creative Commons lisansları atıf yapılmasını, lisans bağlantısının verilmesini ve görselin değiştirildiğinin belirtilmesini ister; kamu malı veya CC0 fotoğraflar atıf gerektirmez, ancak nezaketen onları da belirtiyoruz.
 

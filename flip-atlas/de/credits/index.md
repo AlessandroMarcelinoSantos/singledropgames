@@ -8,7 +8,7 @@ Zuletzt aktualisiert: 31. Dezember 2026
 
 Erdacht von Alessandro Marcelino Santos.
 
-Die Hintergründe der Level von **Flip Atlas** von Single Drop Games sind Originalkunst, die auf Grundlage echter Fotos mit offener Lizenz entstanden ist. Die Art Direction liegt bei uns: KI-Tools (Google Gemini) haben den Stil des Spiels auf jedes Foto angewendet, Upscayl (KI-Hochskalierung) hat die Auflösung erhöht, und das Ergebnis wurde unter unserer Art Direction überprüft und nachbearbeitet. Deshalb wurden alle unten aufgeführten Bilder gegenüber dem Originalfoto bearbeitet. Das Logo, die Spielsteine, das Spielbrett und der Globus wurden ohne KI erstellt.
+Die Hintergründe der Level von **Flip Atlas** von Single Drop Games sind Originalkunst, die auf Grundlage echter Fotos mit offener Lizenz oder eigener Fotos entstanden ist. Die Art Direction liegt bei uns: KI-Tools (Google Gemini) haben den Stil des Spiels auf jedes Foto angewendet, Upscayl (KI-Hochskalierung) hat die Auflösung erhöht, und das Ergebnis wurde unter unserer Art Direction überprüft und nachbearbeitet. Deshalb wurden alle unten aufgeführten Bilder gegenüber dem Originalfoto bearbeitet.
 
 Wir danken allen unten genannten Fotografinnen und Fotografen. Die Creative-Commons-Lizenzen verlangen die Namensnennung, den Link zur Lizenz und den Hinweis, dass das Bild bearbeitet wurde; Fotos, die gemeinfrei oder CC0 sind, verlangen keine Namensnennung, aber wir nennen sie aus Höflichkeit.
 

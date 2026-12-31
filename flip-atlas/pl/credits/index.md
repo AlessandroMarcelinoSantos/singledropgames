@@ -8,7 +8,7 @@ Ostatnia aktualizacja: 31 grudnia 2026
 
 Twórca: Alessandro Marcelino Santos.
 
-Tła poziomów w **Flip Atlas** od Single Drop Games to oryginalna grafika stworzona na podstawie prawdziwych zdjęć na otwartych licencjach. Kierownictwo artystyczne należy do nas: narzędzia AI (Google Gemini) nałożyły styl gry na każde zdjęcie, Upscayl (skalowanie za pomocą AI) zwiększył rozdzielczość, a efekt został przejrzany i poprawiony pod naszym kierownictwem artystycznym. Dlatego wszystkie poniższe obrazy zostały zmodyfikowane w stosunku do oryginalnego zdjęcia. Logo, pionki, plansza i globus powstały bez użycia AI.
+Tła poziomów w **Flip Atlas** od Single Drop Games to oryginalna grafika stworzona na podstawie prawdziwych zdjęć na otwartych licencjach lub naszych własnych. Kierownictwo artystyczne należy do nas: narzędzia AI (Google Gemini) nałożyły styl gry na każde zdjęcie, Upscayl (skalowanie za pomocą AI) zwiększył rozdzielczość, a efekt został przejrzany i poprawiony pod naszym kierownictwem artystycznym. Dlatego wszystkie poniższe obrazy zostały zmodyfikowane w stosunku do oryginalnego zdjęcia.
 
 Dziękujemy każdemu z poniższych fotografów. Licencje Creative Commons wymagają podania autora, linku do licencji oraz informacji, że obraz został zmodyfikowany; zdjęcia w domenie publicznej lub na licencji CC0 nie wymagają podania autora, ale wymieniamy je z uprzejmości.
 

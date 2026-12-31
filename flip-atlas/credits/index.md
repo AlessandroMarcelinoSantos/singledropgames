@@ -6,7 +6,7 @@ Last updated: December 31, 2026
 
 [Português](../creditos/) · **English** · [Español](../es/credits/) · [Français](../fr/credits/) · [Deutsch](../de/credits/) · [Italiano](../it/credits/) · [Русский](../ru/credits/) · [Polski](../pl/credits/) · [Türkçe](../tr/credits/) · [Bahasa Indonesia](../id/credits/) · [日本語](../ja/credits/) · [한국어](../ko/credits/) · [简体中文](../zh-hans/credits/) · [繁體中文](../zh-hant/credits/) · [हिन्दी](../hi/credits/)
 
-The level backgrounds in **Flip Atlas**, by Single Drop Games, are original art created from openly licensed real photos. The art direction is ours: AI tools (Google Gemini) applied the game's style to each photo, Upscayl (AI upscaling) raised the resolution, and the result was reviewed and retouched under our art direction. That is why every image below has been modified from the original photo. The logo, the game pieces, the board and the globe were made without AI.
+The level backgrounds in **Flip Atlas**, by Single Drop Games, are original art created from openly licensed real photos or our own. The art direction is ours: AI tools (Google Gemini) applied the game's style to each photo, Upscayl (AI upscaling) raised the resolution, and the result was reviewed and retouched under our art direction. That is why every image below has been modified from the original photo.
 
 Thank you to every photographer below. Creative Commons licenses ask for credit, a link to the license, and a note that the image was modified; public domain and CC0 photos don't require credit, but we list them as a courtesy.
 

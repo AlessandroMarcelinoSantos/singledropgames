@@ -8,7 +8,7 @@ Terakhir diperbarui: 31 Desember 2026
 
 Digagas oleh Alessandro Marcelino Santos.
 
-Latar belakang level dalam **Flip Atlas**, dari Single Drop Games, adalah karya seni orisinal yang dibuat dari foto-foto nyata berlisensi terbuka. Pengarahan seninya adalah milik kami: alat AI (Google Gemini) menerapkan gaya game pada setiap foto, Upscayl (pembesaran berbasis AI) meningkatkan resolusinya, dan hasilnya ditinjau serta diretus di bawah pengarahan seni kami. Karena itu, semua gambar di bawah ini telah dimodifikasi dari foto aslinya. Logo, bidak, papan permainan, dan globe dibuat tanpa AI.
+Latar belakang level dalam **Flip Atlas**, dari Single Drop Games, adalah karya seni orisinal yang dibuat dari foto-foto nyata berlisensi terbuka atau milik kami sendiri. Pengarahan seninya adalah milik kami: alat AI (Google Gemini) menerapkan gaya game pada setiap foto, Upscayl (pembesaran berbasis AI) meningkatkan resolusinya, dan hasilnya ditinjau serta diretus di bawah pengarahan seni kami. Karena itu, semua gambar di bawah ini telah dimodifikasi dari foto aslinya.
 
 Kami berterima kasih kepada setiap fotografer di bawah ini. Lisensi Creative Commons mensyaratkan pencantuman kredit, tautan lisensi, dan keterangan bahwa gambar telah dimodifikasi; foto dalam domain publik atau CC0 tidak mensyaratkan kredit, tetapi kami tetap mencantumkannya sebagai bentuk penghargaan.
 

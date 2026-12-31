@@ -8,7 +8,7 @@ Dernière mise à jour : 31 décembre 2026
 
 Créé par Alessandro Marcelino Santos.
 
-Les fonds des niveaux de **Flip Atlas**, de Single Drop Games, sont des créations originales réalisées à partir de vraies photos sous licence libre. La direction artistique est la nôtre : des outils d'IA (Google Gemini) ont appliqué le style du jeu à chaque photo, Upscayl (agrandissement par IA) en a augmenté la résolution, et le résultat a été revu et retouché sous notre direction artistique. C'est pourquoi toutes les images ci-dessous ont été modifiées par rapport à la photo originale. Le logo, les pions, le plateau et le globe ont été réalisés sans IA.
+Les fonds des niveaux de **Flip Atlas**, de Single Drop Games, sont des créations originales réalisées à partir de vraies photos sous licence libre ou de nos propres photos. La direction artistique est la nôtre : des outils d'IA (Google Gemini) ont appliqué le style du jeu à chaque photo, Upscayl (agrandissement par IA) en a augmenté la résolution, et le résultat a été revu et retouché sous notre direction artistique. C'est pourquoi toutes les images ci-dessous ont été modifiées par rapport à la photo originale.
 
 Nous remercions chacun des photographes ci-dessous. Les licences Creative Commons demandent la mention de l'auteur, le lien vers la licence et l'indication que l'image a été modifiée ; les photos du domaine public ou sous CC0 n'exigent pas de mention, mais nous les citons par courtoisie.
 
