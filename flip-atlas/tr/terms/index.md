@@ -63,7 +63,7 @@ Bir maçın geçersiz sayılması otomatik olabilir. Askıya alma ve kapatma kar
 
 ## 4. Yazılan takma ad
 
-- Her oyuncunun rastgele belirlenmiş bir takma adı vardır. Bunu yazılmış bir takma adla yalnızca Google Play'e, Apple'a ya da PC'de ve Google Play yaşı bildirmediğinde Android'de kendi Google Hesaplarına veya her cihazda KWS yaş doğrulamasına göre **18 yaşında veya daha büyük** olanlar ya da denetlenen bir hesapta Google Play'in veya Apple'ın bildirdiği **ebeveyn veya vasi onayına** sahip olanlar değiştirebilir.
+- Her oyuncunun rastgele belirlenmiş bir takma adı vardır. Bunu yazılmış bir takma adla yalnızca Google Play'e, Apple'a ya da PC'de ve Google Play yaşı bildirmediğinde Android'de kendi Google Hesaplarına göre **18 yaşında veya daha büyük** olanlar ya da denetlenen bir hesapta Google Play'in veya Apple'ın bildirdiği **ebeveyn veya vasi onayına** sahip olanlar değiştirebilir.
 - Takma ad rakiplerinize ve tabloda görünür; çocuklar da onu görür. Bu nedenle şu özellikleri taşıyan bir takma ada **izin verilmez**:
   - birine hakaret eden, onu küçük düşüren veya tehdit eden;
   - ırk, renk, etnik köken, din, köken, cinsiyet, cinsel yönelim, engellilik veya yaş temelinde ayrımcılık yapan;
@@ -116,7 +116,7 @@ Bildirimin kendisi üzerinden, **30 gün** içinde bir kez itiraz edebilirsiniz.
 **Satın alma nasıl işler**
 - Satın alma cihazınızın mağazası üzerinden yapılır: Android'de Google Play, iPhone ve iPad'de App Store, Steam sürümünde Steam. Fiyat, siz onaylamadan önce ülkenizin para biriminde görünür. Ödeme, makbuz ve vergiler mağazanın sorumluluğundadır ve biz kartınızı asla görmeyiz.
 - Satın alma yapabilmek için oyun hesabınızda bir giriş (Google, Apple veya Steam) olması gerekir. Böylece cihaz değiştirirseniz satın aldıklarınız kaybolmaz.
-- Parayla satın almalar yalnızca resmî bir yolla doğrulanmış yaşınızla yapılır: Google Play, Apple, Google Hesabınız veya KWS ([gizlilik politikasındaki](../privacy/) "Parayla satın almalar" bölümüne bakın). Doğrulanmış bir yaş olmadan satın almalar kapalı kalır.
+- Parayla satın almalar yalnızca resmî bir yolla doğrulanmış yaşınızla yapılır: Google Play, Apple veya Google Hesabınız ([gizlilik politikasındaki](../privacy/) "Parayla satın almalar" bölümüne bakın). Doğrulanmış bir yaş olmadan satın almalar kapalı kalır.
 - Tek bir cüzdan vardır: bir mağazada satın aldıklarınız hesabın tüm cihazlarında geçerlidir.
 - Satın aldıklarınız hemen ya da mağaza ödemeyi onaylar onaylamaz teslim edilir.
 - Satın alınanlar en son harcanır: oyun önce oynayarak kazandığınız jetonları ve güçlendiricileri kullanır.

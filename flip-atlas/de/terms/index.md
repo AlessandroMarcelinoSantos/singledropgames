@@ -63,7 +63,7 @@ Die Annullierung einer Partie kann automatisch erfolgen. Sperrung und Schließun
 
 ## 4. Der eingegebene Spitzname
 
-- Jeder Spieler hat einen zufällig erzeugten Spitznamen. Nur wer laut Google Play, Apple, am PC und auf Android, wenn Google Play das Alter nicht mitteilt, laut seinem Google-Konto oder auf jedem Gerät laut der Altersprüfung durch KWS **18 Jahre oder älter** ist oder bei einem beaufsichtigten Konto eine von Google Play oder Apple mitgeteilte **Genehmigung der erziehungsberechtigten Person** hat, kann ihn durch einen eingegebenen Spitznamen ersetzen.
+- Jeder Spieler hat einen zufällig erzeugten Spitznamen. Nur wer laut Google Play, Apple, am PC und auf Android, wenn Google Play das Alter nicht mitteilt, laut seinem Google-Konto **18 Jahre oder älter** ist oder bei einem beaufsichtigten Konto eine von Google Play oder Apple mitgeteilte **Genehmigung der erziehungsberechtigten Person** hat, kann ihn durch einen eingegebenen Spitznamen ersetzen.
 - Der Spitzname wird deinen Gegnern und in der Tabelle angezeigt, auch Kindern. Deshalb ist ein Spitzname **nicht erlaubt**, der:
   - jemanden beleidigt, demütigt oder bedroht;
   - wegen Rasse, Hautfarbe, ethnischer Zugehörigkeit, Religion, Herkunft, Geschlecht, sexueller Orientierung, Behinderung oder Alter diskriminiert;
@@ -116,7 +116,7 @@ Inhalte, die auf eine Verletzung der Rechte von Kindern und Jugendlichen hindeut
 **Wie der Kauf funktioniert**
 - Der Kauf erfolgt über den Store deines Geräts: Google Play auf Android, den App Store auf iPhone und iPad und Steam in der Steam-Version. Der Preis wird in der Währung deines Landes angezeigt, bevor du bestätigst. Zahlung, Beleg und Steuern liegen beim Store, und wir sehen nie deine Karte.
 - Zum Kaufen muss das Spielkonto eine Anmeldung haben (Google, Apple oder Steam). So geht das Gekaufte nicht verloren, wenn du das Gerät wechselst.
-- Käufe mit Echtgeld gibt es nur mit über einen offiziellen Weg verifiziertem Alter: Google Play, Apple, dein Google-Konto oder KWS (siehe „Käufe mit Echtgeld“ in der [Datenschutzerklärung](../privacy/)). Ohne verifiziertes Alter bleiben Käufe gesperrt.
+- Käufe mit Echtgeld gibt es nur mit über einen offiziellen Weg verifiziertem Alter: Google Play, Apple oder dein Google-Konto (siehe „Käufe mit Echtgeld“ in der [Datenschutzerklärung](../privacy/)). Ohne verifiziertes Alter bleiben Käufe gesperrt.
 - Es gibt nur eine Wallet: Was du in einem Store kaufst, gilt auf allen Geräten des Kontos.
 - Was du gekauft hast, wird sofort geliefert oder sobald der Store die Zahlung bestätigt.
 - Gekauftes wird zuletzt verbraucht: Das Spiel nutzt zuerst die Münzen und Power-ups, die du beim Spielen verdient hast.

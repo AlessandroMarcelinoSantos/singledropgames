@@ -63,7 +63,7 @@ L'annulation d'une partie peut être automatique. La suspension et la fermeture 
 
 ## 4. Le pseudo saisi
 
-- Chaque joueur a un pseudo tiré au sort. Seules les personnes de **18 ans ou plus**, selon Google Play, Apple ou, sur PC et sur Android quand Google Play n'indique pas l'âge, selon leur compte Google, ou selon la vérification de l'âge par KWS, sur n'importe quel appareil, ou qui ont l'**approbation du parent ou tuteur** indiquée par Google Play ou Apple sur un compte supervisé, peuvent le remplacer par un pseudo saisi.
+- Chaque joueur a un pseudo tiré au sort. Seules les personnes de **18 ans ou plus**, selon Google Play, Apple ou, sur PC et sur Android quand Google Play n'indique pas l'âge, selon leur compte Google, ou qui ont l'**approbation du parent ou tuteur** indiquée par Google Play ou Apple sur un compte supervisé, peuvent le remplacer par un pseudo saisi.
 - Le pseudo est visible par vos adversaires et dans le classement, y compris par des enfants. C'est pourquoi **est interdit** tout pseudo qui :
   - offense, humilie ou menace quelqu'un ;
   - discrimine en raison de la race, de la couleur, de l'origine ethnique, de la religion, de l'origine, du genre, de l'orientation sexuelle, du handicap ou de l'âge ;
@@ -116,7 +116,7 @@ Tout contenu pouvant indiquer une atteinte aux droits des enfants et des adolesc
 **Comment fonctionne l'achat**
 - L'achat s'effectue via la boutique de votre appareil : Google Play sur Android, l'App Store sur iPhone et iPad, et Steam dans la version Steam. Le prix s'affiche dans la devise de votre pays avant que vous ne confirmiez. Le paiement, le reçu et les taxes sont gérés par la boutique, et nous ne voyons jamais la carte.
 - Pour acheter, le compte du jeu doit avoir une connexion (Google, Apple ou Steam). Ainsi, ce que vous avez acheté n'est pas perdu si vous changez d'appareil.
-- Les achats avec de l'argent réel n'ont lieu qu'avec votre âge vérifié par une voie officielle : Google Play, Apple, votre compte Google ou KWS (voir « Les achats avec de l'argent réel » dans la [politique de confidentialité](../privacy/)). Sans âge vérifié, les achats restent fermés.
+- Les achats avec de l'argent réel n'ont lieu qu'avec votre âge vérifié par une voie officielle : Google Play, Apple ou votre compte Google (voir « Les achats avec de l'argent réel » dans la [politique de confidentialité](../privacy/)). Sans âge vérifié, les achats restent fermés.
 - Il y a un seul portefeuille : ce que vous achetez dans une boutique est valable sur tous les appareils du compte.
 - Ce que vous avez acheté est livré immédiatement, ou dès que la boutique confirme le paiement.
 - Ce qui est acheté est dépensé en dernier : le jeu utilise d'abord les pièces et les bonus que vous avez gagnés en jouant.

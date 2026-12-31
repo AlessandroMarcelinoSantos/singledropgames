@@ -63,7 +63,7 @@ L'annullamento di una partita può essere automatico. La sospensione e la chiusu
 
 ## 4. Il nickname personalizzato
 
-- Ogni giocatore ha un nickname casuale. Solo chi ha **18 anni o più**, secondo Google Play, Apple o, su PC e su Android quando Google Play non comunica l'età, secondo il proprio account Google, o la verifica dell'età di KWS, su qualsiasi dispositivo, o l'**approvazione del genitore o tutore** comunicata da Google Play o Apple in un account supervisionato, può sostituirlo con un nickname personalizzato.
+- Ogni giocatore ha un nickname casuale. Solo chi ha **18 anni o più**, secondo Google Play, Apple o, su PC e su Android quando Google Play non comunica l'età, secondo il proprio account Google, o l'**approvazione del genitore o tutore** comunicata da Google Play o Apple in un account supervisionato, può sostituirlo con un nickname personalizzato.
 - Il nickname è visibile ai tuoi avversari e nella classifica, anche ai bambini. Per questo **non è consentito** un nickname che:
   - offenda, umili o minacci qualcuno;
   - discrimini per razza, colore, etnia, religione, origine, genere, orientamento sessuale, disabilità o età;
@@ -116,7 +116,7 @@ I contenuti che possano indicare una violazione dei diritti di bambini e adolesc
 **Come funziona l'acquisto**
 - L'acquisto avviene tramite lo store del tuo dispositivo: Google Play su Android, l'App Store su iPhone e iPad, e Steam nella versione Steam. Il prezzo compare nella valuta del tuo paese prima che tu confermi. Il pagamento, la ricevuta e le imposte sono gestiti dallo store, e noi non vediamo mai la carta.
 - Per acquistare, l'account del gioco deve avere un accesso (Google, Apple o Steam). Così, ciò che hai acquistato non va perso se cambi dispositivo.
-- Gli acquisti con denaro avvengono solo con la tua età verificata tramite un canale ufficiale: Google Play, Apple, il tuo account Google o KWS (vedi "Gli acquisti con denaro" nell'[informativa sulla privacy](../privacy/)). Senza l'età verificata, gli acquisti restano chiusi.
+- Gli acquisti con denaro avvengono solo con la tua età verificata tramite un canale ufficiale: Google Play, Apple o il tuo account Google (vedi "Gli acquisti con denaro" nell'[informativa sulla privacy](../privacy/)). Senza l'età verificata, gli acquisti restano chiusi.
 - C'è un solo portafoglio: ciò che acquisti in uno store vale su tutti i dispositivi dell'account.
 - Ciò che hai acquistato viene consegnato subito, o non appena lo store conferma il pagamento.
 - Ciò che è acquistato viene speso per ultimo: il gioco usa prima le monete e i potenziamenti che hai guadagnato giocando.
