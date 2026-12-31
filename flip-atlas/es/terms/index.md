@@ -1,6 +1,6 @@
 # Términos de uso de Flip Atlas: modo en línea y compras
 
-Última actualización: 28 de diciembre de 2026
+Última actualización: 31 de diciembre de 2026
 
 *En caso de cualquier diferencia entre esta traducción y la versión en portugués, prevalece la versión en portugués.*
 

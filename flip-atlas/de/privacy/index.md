@@ -1,6 +1,6 @@
 # Datenschutzerklärung von Flip Atlas
 
-Zuletzt aktualisiert: 28. Dezember 2026
+Zuletzt aktualisiert: 31. Dezember 2026
 
 *Bei Abweichungen zwischen dieser Übersetzung und der portugiesischen Fassung ist die portugiesische Fassung maßgeblich.*
 

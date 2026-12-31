@@ -1,6 +1,6 @@
 # Flip Atlas terms of use: online and purchases
 
-Last updated: December 28, 2026
+Last updated: December 31, 2026
 
 [Português](../termos/) · **English** · [Español](../es/terms/) · [Français](../fr/terms/) · [Deutsch](../de/terms/) · [Italiano](../it/terms/) · [Русский](../ru/terms/) · [Polski](../pl/terms/) · [Türkçe](../tr/terms/) · [Bahasa Indonesia](../id/terms/) · [日本語](../ja/terms/) · [한국어](../ko/terms/) · [简体中文](../zh-hans/terms/) · [繁體中文](../zh-hant/terms/) · [हिन्दी](../hi/terms/)
 

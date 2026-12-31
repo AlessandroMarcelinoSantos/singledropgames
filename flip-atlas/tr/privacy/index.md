@@ -1,6 +1,6 @@
 # Flip Atlas Gizlilik Politikası
 
-Son güncelleme: 28 Aralık 2026
+Son güncelleme: 31 Aralık 2026
 
 *Bu çeviri ile Portekizce sürüm arasında herhangi bir farklılık olması durumunda Portekizce sürüm geçerlidir.*
 
